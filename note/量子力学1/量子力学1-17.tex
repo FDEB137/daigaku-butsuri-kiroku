@@ -211,11 +211,15 @@ $\hat{x}\hat{T}(a)\ket{x}=(x+a)\hat{T}(a)\ket{x}$ を示す。
 &=\hat{T}(a)\frac{1}{\ii\hbar}\hat{p}\ket{x}
 \end{align*}
 $a=0$ で $\hat{T}(0)=1$ なので $\to -(\ii/\hbar)\hat{p}\ket{x}$
-\[ \pdv{}{a}\ket{x+a}=\pdv{}{x}\ket{x} \]
-\[ \therefore\ -\frac{\ii}{\hbar}\hat{p}\ket{x}=\pdv{}{x}\ket{x} \]
-\[ \therefore\ \hat{p}\ket{x}=\ii\hbar\pdv{}{x}\ket{x} \]
-\[ \kakimachigai{(\hat{p}\ket{x})^{*}}{(\cdots)^{\dagger}}=\bra{x}\hat{p}^{\dagger}=\bra{x}\hat{p} \]
-\[ \kakimachigai{\Bigl(\ii\hbar\pdv{}{x}\ket{x}\Bigr)^{*}}{(\cdots)^{\dagger}}=-\ii\hbar\pdv{}{x}\bra{x} \]
+\begin{align*}
+\pdv{}{a}\ket{x+a}&=\pdv{}{x}\ket{x}\\
+\therefore\ -\frac{\ii}{\hbar}\hat{p}\ket{x}&=\pdv{}{x}\ket{x}\\
+\therefore\ \hat{p}\ket{x}&=\ii\hbar\pdv{}{x}\ket{x}
+\end{align*}
+\begin{align*}
+\kakimachigai{(\hat{p}\ket{x})^{*}}{(\cdots)^{\dagger}}&=\bra{x}\hat{p}^{\dagger}=\bra{x}\hat{p}\\
+\kakimachigai{\Bigl(\ii\hbar\pdv{}{x}\ket{x}\Bigr)^{*}}{(\cdots)^{\dagger}}&=-\ii\hbar\pdv{}{x}\bra{x}
+\end{align*}
 \toi{3}{△}{計算}
 \begin{align*}
 \matrixel{x}{\hat{p}}{\psi}&=\ayamari{\ii\hbar}{-\ii\hbar}\pdv{}{x}(\braket{x}{\psi})\\
