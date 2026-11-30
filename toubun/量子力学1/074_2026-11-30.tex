@@ -1,0 +1,51 @@
+% 量子力学1 量子力学1-18 問題2（074-heisfree） 解いた日 2026-11-30
+%% kotae
+\toi{1}{◎}{}
+\begin{align*}
+\comm{\hat{x}}{\hat{H}}&=\frac{1}{2m}\comm{\hat{x}}{\hat{p}^{2}}\\
+&=\frac{1}{2m}(\comm{\hat{x}}{\hat{p}}\hat{p}+\hat{p}\comm{\hat{x}}{\hat{p}})\\
+&=\frac{\ii\hbar}{m}\hat{p}
+\end{align*}
+\begin{align*}
+\comm{\hat{p}}{\hat{H}}&=\frac{1}{2m}\comm{\hat{p}}{\hat{p}^{2}}\\
+&=0
+\end{align*}
+\toi{2}{◎}{}
+\begin{align*}
+\dv{}{t}\hat{x}_{\mathrm{H}}&=-\frac{\ii}{\hbar}\comm{\hat{x}_{\mathrm{H}}}{\hat{H}}\\
+&=-\frac{\ii}{\hbar}\bigl(\ee^{\ii\hat{H}t/\hbar}\comm{\hat{x}}{\hat{H}}\ee^{-\ii\hat{H}t/\hbar}\bigr)\\
+&=-\frac{\ii}{\hbar}\cdot\frac{\ii\hbar}{m}\hat{p}_{\mathrm{H}}
+\end{align*}
+\[ \therefore\ \dv{}{t}\hat{x}_{\mathrm{H}}=\frac{1}{m}\hat{p}_{\mathrm{H}} \]
+\begin{align*}
+\dv{}{t}\hat{p}_{\mathrm{H}}&=-\frac{\ii}{\hbar}\comm{\hat{p}_{\mathrm{H}}}{\hat{H}}\\
+&=-\frac{\ii}{\hbar}\bigl(\ee^{\ii\hat{H}t/\hbar}\comm{\hat{p}}{\hat{H}}\ee^{-\ii\hat{H}t/\hbar}\bigr)\\
+&=0
+\end{align*}
+\begin{align*}
+\hat{p}_{\mathrm{H}}&=\hat{p}\\
+\hat{x}_{\mathrm{H}}&=\frac{t}{m}\hat{p}+C
+\end{align*}
+\[ \therefore\ \hat{x}_{\mathrm{H}}=\frac{t}{m}\hat{p}+\hat{x} \]
+\toi{3}{◎}{}
+\begin{align*}
+&\comm{\hat{x}_{\mathrm{H}}(t)}{\hat{x}_{\mathrm{H}}(0)}\\
+&=\comm{\frac{t}{m}\hat{p}+\hat{x}}{\hat{x}}\\
+&=\frac{t}{m}\comm{\hat{p}}{\hat{x}}+\comm{\hat{x}}{\hat{x}}\\
+&=-\frac{\ii\hbar t}{m}
+\end{align*}
+\begin{align*}
+&\comm{\hat{x}_{\mathrm{H}}(t)}{\hat{p}_{\mathrm{H}}(t)}\\
+&=\comm{\frac{t}{m}\hat{p}+\hat{x}}{\hat{p}}\\
+&=\frac{t}{m}\comm{\hat{p}}{\hat{p}}+\comm{\hat{x}}{\hat{p}}\\
+&=\ii\hbar
+\end{align*}
+\toi{4}{○}{計算}
+\begin{align*}
+&\matrixel{\psi(0)}{\hat{x}_{\mathrm{H}}(t)}{\psi(0)}\\
+&=\matrixel{\psi(0)}{\frac{t}{m}\hat{p}+\hat{x}}{\psi(0)}\\
+&=\ayamari{\frac{t}{m}\expval{\hat{x}}_{0}+\expval{\hat{p}}_{0}}{\frac{t}{m}\expval{\hat{p}}_{0}+\expval{\hat{x}}_{0}}
+\end{align*}
+\naze{前の行は正しい。$t/m$ が掛かるのは $\hat{p}$ の項なので，$\expval{\hat{x}}_{t}=\expval{\hat{x}}_{0}+\expval{\hat{p}}_{0}t/m$ である。書いた式は2項目が運動量で，位置の次元と合わない。}
+%% kizuki
+\item \mae{第18章 問題1 (2)・11-10} 前の行まで正しいのに，最後の行に写すときに取り違えた（前回は数の答えをケットで書いた）。答えの各項の次元をそろえて確かめる。$\expval{\hat{x}}_{t}$ は位置なので，$\expval{\hat{p}}_{0}$ には $t/m$ が掛かっていなければならない。$t=0$ で $\expval{\hat{x}}_{0}$ に戻るかも見る。

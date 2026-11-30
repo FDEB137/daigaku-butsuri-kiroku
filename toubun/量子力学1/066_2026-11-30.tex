@@ -1,0 +1,35 @@
+% 量子力学1 量子力学1-17 問題2（066-delta） 解いた日 2026-11-30
+%% kotae
+\toi{1}{◎}{}
+\[ \hat{x}\ket{x'}=x'\kakimachigai{\ket{x}}{\ket{x'}} \]
+\[ \matrixel{x}{\hat{x}}{x'}=x'\delta(x-x') \]
+\toi{2}{◎}{}
+\begin{align*}
+\matrixel{x}{\hat{p}}{x'}&=-\ii\hbar\pdv{\braket{x}{x'}}{x}\\
+&=-\ii\hbar\pdv{}{x}\delta(x-x')\\
+&=-\ii\hbar\delta'(x-x')
+\end{align*}
+\toi{3}{◎}{}
+\begin{align*}
+\matrixel{x}{\hat{p}}{k}&=\hbar k\braket{x}{k}\\
+&=\frac{\hbar k}{\sqrt{2\pi}}\ee^{\ii kx}
+\end{align*}
+\begin{align*}
+\matrixel{x}{\hat{p}}{k}&=-\ii\hbar\pdv{\braket{x}{k}}{x}\\
+&=-\ii\hbar\pdv{}{x}\frac{\ee^{\ii kx}}{\sqrt{2\pi}}\\
+&=\frac{\hbar k}{\sqrt{2\pi}}\ee^{\ii kx}
+\end{align*}
+一致。
+\toi{4}{○}{記述}
+\begin{align*}
+&\int_{-\infty}^{\infty}\matrixel{x}{\hat{p}}{x'}\psi(x')\dd x'\\
+&=-\ii\hbar\int_{-\infty}^{\infty}\psi(x')\delta'(x-x')\dd x'\\
+&=-\ii\hbar\int_{-\infty}^{\infty}\psi'(x')\delta(x'-x)\dd x'\\
+&=-\ii\hbar\psi'(x)=-\ii\hbar\pdv{\braket{x}{\psi}}{x}
+\end{align*}
+一致。
+\naze{2行目から3行目の変形の根拠が無い（値は正しい）。$\delta'$ は奇関数なので $\delta'(x-x')=-\delta'(x'-x)$ で，第4章 問題4 (3) の $\int f(x')\delta'(x'-x)\dd x'=-f'(x)$ を使うと符号の反転が2回で打ち消して $+\psi'(x)$ になる。$x$ での微分を積分の外に出して $-\ii\hbar\,\partial_{x}\int\delta(x-x')\psi(x')\dd x'$ とする道筋がいちばん短い。}
+\naze{左辺の積分が，$\hat{p}$ と $\ket{\psi}$ の間に位置の完全性 $\int\ket{x'}\bra{x'}\dd x'=\hat{1}$ を挟んだ $\matrixel{x}{\hat{p}}{\psi}$ そのものであることが書かれていない。}
+%% kizuki
+\item \mae{第17章 問題2 (4)・11-08} 積分の中の $\delta'$ を動かす根拠をまた書かなかった。$\delta'(x-x')$ は「引数での微分」なので，積分変数 $x'$ で部分積分すると $\partial_{x'}\delta(x-x')=-\delta'(x-x')$ と符号が1つ出る。符号がどこで何回変わるかを1行書くか，$x$ での微分を積分の外に出す（積分変数でない変数での微分は外に出せる）。
+\item \mae{第17章 問題2 (4)・11-08} 「$\matrixel{x}{\hat{p}}{\psi}$ に一致することを示せ」は，左辺の積分が完全性を挟んだ $\matrixel{x}{\hat{p}}{\psi}$ そのものだ，と1行書いて結ぶ。前回も同じ論点が抜けた。

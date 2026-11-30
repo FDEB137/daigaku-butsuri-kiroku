@@ -1,13 +1,13 @@
 \documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
 \input{../../../templates/note.tex}
-\noteprint{量子力学1　第4章「数学的準備：デルタ関数・フーリエ級数・フーリエ変換」}{2026-11-25}
+\noteprint{量子力学1　第4章「数学的準備：デルタ関数・フーリエ級数・フーリエ変換」}{2026-11-30}
 %% note-moto	problems\量子力学1\shou04\量子力学1-4.tex
 \begin{document}
 \begin{kirokuichiran}
   \ichirangyou{\hyperlink{bt-m-019-fourier}{1}}{L1・計算}{◎◎}{S}{2026-10-18}
   \ichirangyou{\hyperlink{bt-m-028-delta}{2}}{L1・計算}{◎○◎}{A}{2026-10-28 (2)記述}
   \ichirangyou{3}{L1・計算}{}{未着手}{}
-  \ichirangyou{\hyperlink{bt-m-032-deltaprop}{4}}{L2・導出}{○×××}{E}{2026-10-28 (1)記述 (2)未着手 (3)未着手 (4)未着手}
+  \ichirangyou{\hyperlink{bt-m-032-deltaprop}{4}}{L2・導出}{◎○◎◎}{A}{2026-11-30 2回目 (2)計算}
   \ichirangyou{5}{L2・計算}{}{未着手}{}
   \ichirangyou{6}{L2・計算}{}{未着手}{}
   \ichirangyou{7}{L2・計算}{}{未着手}{}
@@ -125,7 +125,7 @@ $a$ を大きくすると，$k_{1}$ は小さくなるため，関数が鋭く�
 \end{mondai}
 
 \level{2}
-% toubun: kiroku\toubun\量子力学1\032_2026-10-28.tex
+% toubun: kiroku\toubun\量子力学1\032_2026-11-30.tex
 \mondaibangou{4}
 \begin{mondai}{032-deltaprop}{導出}{変数変換によるデルタ関数の性質，デルタ関数の微分}
 デルタ関数の定義 $\int f(x)\delta(x-a)\dd x=f(a)$ と，部分積分が使えて表面項が消えることだけを使って，次を示せ。$f$ は滑らかな関数とする。
@@ -138,35 +138,63 @@ $a$ を大きくすると，$k_{1}$ は小さくなるため，関数が鋭く�
     \item (2)，(3) を使って，次の2つの積分を求めよ。
     \[ I_{1}=\int_{-\infty}^{\infty}(x^{3}+1)\,\delta(x^{2}-4)\dd x,\qquad I_{2}=\int_{-\infty}^{\infty}x^{3}\,\delta'(x-2)\dd x \]
   \end{shoumon}
-\notekiroku{2026-10-28 E ○×××}
-\begin{kotaeutsushi}{2026-10-28}
-\toi{1}{○}{記述}
-i) $c>0$（$cx=z$ とおく）
+\notekiroku{2026-10-28 E ○××× → 2026-11-30 A ◎○◎◎}
+\begin{kotaeutsushi}{2026-11-30}
+\toi{1}{◎}{}
+i) $c>0$ のとき（$cx=z$，$c\,\dd x=\dd z$）
 \begin{align*}
 &\int_{-\infty}^{\infty}f(x)\delta(cx)\dd x\\
-&=\int_{-\infty}^{\infty}\ayamari{f(x)}{f(z/c)}\delta(z)\frac{\dd z}{c}
+&=\int_{-\infty}^{\infty}f\Bigl(\frac{z}{c}\Bigr)\delta(z)\frac{1}{c}\dd z\\
+&=\kakimachigai{\frac{\delta(0)}{c}}{\frac{f(0)}{c}}
 \end{align*}
-ii) $c<0$（$cx=z$ とおく）
+ii) $c<0$ のとき
 \begin{align*}
 &\int_{-\infty}^{\infty}f(x)\delta(cx)\dd x\\
-&=\int_{\infty}^{-\infty}\ayamari{f(x)}{f(z/c)}\delta(z)\frac{\dd z}{c}\\
-&=\int_{-\infty}^{\infty}f(x)\delta(z)\frac{\dd z}{-c}
+&=\int_{\infty}^{-\infty}f\Bigl(\frac{z}{c}\Bigr)\delta(z)\frac{1}{c}\dd z\\
+&=\int_{-\infty}^{\infty}f\Bigl(\frac{z}{c}\Bigr)\delta(z)\frac{1}{-c}\dd z\\
+&=-\frac{f(0)}{c}
 \end{align*}
+$\int_{-\infty}^{\infty}f(x)\delta(x)\dd x=f(0)$ より
+\[ \delta(cx)=\frac{1}{\abs{c}}\delta(x) \]
+\toi{2}{○}{計算}
+\begin{align*}
+&\int_{-\infty}^{\infty}f(x)\delta(x^{2}-a^{2})\dd x\\
+&=\int_{-\infty}^{0}f(x)\delta(x^{2}-a^{2})\dd x\\
+&\qquad+\int_{0}^{\infty}f(x)\delta(x^{2}-a^{2})\dd x\\
+&=\int_{\fumei}^{\ayamari{-\infty}{-a^{2}}}f(-\sqrt{z+a^{2}})\delta(z)\\
+&\qquad\times\frac{\dd z}{-2\sqrt{z+a^{2}}}\\
+&\qquad+\int_{\ayamari{0}{-a^{2}}}^{\infty}f(\sqrt{z+a^{2}})\delta(z)\frac{\dd z}{2\sqrt{z+a^{2}}}\\
+&=\frac{1}{2a}f(-a)+\frac{1}{2a}f(a)
+\end{align*}
+\naze{$z=x^{2}-a^{2}$ と置換したら積分の端も $z$ の値に直す。$x$ が $-\infty\to0$ のとき $z$ は $\infty\to-a^{2}$，$x$ が $0\to\infty$ のとき $z$ は $-a^{2}\to\infty$ である。書いた端では $z=0$ が積分の端に来たり（下端 $0$），区間が $z$ の動く範囲と違ったり（上端 $-\infty$）して，$\delta(z)$ の値をそのまま拾えるとは言えない。$-a^{2}<0$ で $z=0$ が区間の内側にあることを確かめて，初めて $f(\pm a)/(2a)$ が出る（値は正しい）。}
 よって
-\[ \delta(cx)=\frac{\delta(x)}{\abs{c}} \]
-\naze{置換したら $f$ の引数も $x=z/c$ に直す。$\delta(z)$ で $z=0$ の値をとると，i) は $f(0)/c$，ii) は $-f(0)/c$ で，まとめて $f(0)/\abs{c}$ になる。これが $\int f(x)\delta(x)\dd x/\abs{c}=f(0)/\abs{c}$ と等しいことを書いて，初めて結論が言える。}
-\toi{2}{×}{未着手}
-\[ \int \]
-\naze{積分記号を書いたところで止まっている。$\int f(x)\delta(x^{2}-a^{2})\dd x$ を $x>0$ と $x<0$ に分け，それぞれ $y=x^{2}-a^{2}$ と置換する。$x>0$ では $x=\sqrt{y+a^{2}}$，$\dd x=\dd y/(2\sqrt{y+a^{2}})$ で $y$ は $-a^{2}$ から $\infty$ まで動き，$f(a)/(2a)$ が出る。$x<0$ でも同様に $f(-a)/(2a)$ が出て，和が $\int f(x)\{\delta(x-a)+\delta(x+a)\}\dd x/(2a)$ と等しい。}
-\toi{3}{×}{未着手}
-\mikai
-\toi{4}{×}{未着手}
-\mikai
+\[ \delta(x^{2}-a^{2})=\frac{\delta(x-a)+\delta(x+a)}{2a} \]
+\toi{3}{◎}{}
+\begin{align*}
+&\int_{-\infty}^{\infty}f(x)\delta'(x-b)\dd x\\
+&=\underbrace{\Bigl[f(x)\delta(x-b)\Bigr]_{-\infty}^{\infty}}_{0}\\
+&\qquad-\int_{-\infty}^{\infty}f'(x)\delta(x-b)\dd x\\
+&=-f'(b)
+\end{align*}
+\toi{4}{◎}{}
+\begin{align*}
+I_{1}&=\int_{-\infty}^{\infty}(x^{3}+1)\frac{\delta(x-2)+\delta(x+2)}{4}\dd x\\
+&=\frac{1}{4}(2^{3}+1)+\frac{1}{4}((-2)^{3}+1)\\
+&=\frac{1}{2}
+\end{align*}
+\begin{align*}
+I_{2}&=\int_{-\infty}^{\infty}-3x^{2}\delta(x-2)\dd x\\
+&=-12
+\end{align*}
 \end{kotaeutsushi}
 \begin{kizuki}
+\item 置換をしたら，被積分関数だけでなく積分の端も新しい変数の値に直す（$x=0\to z=-a^{2}$，$x=\pm\infty\to z=\infty$）。デルタ関数の積分では「$z=0$ が積分区間の内側にあるか」で値が決まるので，端の値を書いてから $\delta(z)$ の定義を使う。
+\item \mae{第4章 問題4 (1)・10-28} 前回抜けた「置換したら $f(x)$ を $f(z/c)$ に直す」と (2)〜(4) は今回できている。i) の結果を $\delta(0)/c$ と書いた（正しくは $f(0)/c$。減点なし）。デルタ関数の積分で残るのは $f$ の値である。
+\end{kizuki}
+\begin{maekizuki}{2026-10-28}
 \item 置換 $z=cx$ をしたら，被積分関数の中の $x$ もすべて $z/c$ に書き換える（$f(x)\to f(z/c)$）。$\delta(z)$ で $z=0$ を代入して $f(0)/c$ のような値まで出し，右辺 $\delta(x)/\abs{c}$ を掛けて積分した $f(0)/\abs{c}$ と見比べてから結論する。
 \item (2) は (1) と同じ「置換して $\delta(y)$ の積分にし，$y=0$ での値を代入する」流れを，$x>0$ と $x<0$ の2つの範囲で1回ずつ行う。(3) は部分積分で微分を $\delta$ から $f$ に移し，表面項が消えることを使う。(4) は (2)(3) の結果に代入するだけなので，(2)(3) の導出で止まっても結果の式を使って先に解ける。
-\end{kizuki}
+\end{maekizuki}
 \begin{tadashii}
 \houshin デルタ関数を含む式の等号は「任意の $f$ を掛けて積分したものが等しい」という意味なので，積分の中で置換・部分積分をして，定義 $\int f(x)\delta(x-a)\dd x=f(a)$ の形に持ち込む。
 \keisan \shoumonkai{1} $y=cx$ と置換する。$c>0$ では $\dd x=\dd y/c$ で積分の向きは変わらないので，

@@ -1,0 +1,54 @@
+% 量子力学1 量子力学1-12 問題5（168-comm。答案では「問題3」と書いてあった） 解いた日 2026-11-30
+%% kotae
+\toi{1}{◎}{}
+\[ \comm{A}{BC}=ABC-BCA\quad\cdots\text{①} \]
+\begin{align*}
+&\comm{A}{B}C+B\comm{A}{C}\\
+&=(AB-BA)C+B(AC-CA)\\
+&=ABC-BAC+BAC-BCA\\
+&=ABC-BCA\quad\cdots\text{②}
+\end{align*}
+①②より $\comm{A}{BC}=\comm{A}{B}C+B\comm{A}{C}$
+\toi{2}{◎}{}
+\begin{align*}
+\comm{\hat{x}}{\hat{p}^{2}}&=\comm{\hat{x}}{\hat{p}}\hat{p}+\hat{p}\comm{\hat{x}}{\hat{p}}\\
+&=2\ii\hbar\hat{p}
+\end{align*}
+\toi{3}{◎}{}
+仮定：$\comm{\hat{x}}{\hat{p}^{n}}=\ii\hbar n\hat{p}^{n-1}$
+
+i) $n=1$ のとき
+\[ \comm{\hat{x}}{\hat{p}}=\ii\hbar\cdot1\cdot\hat{p}^{0}=\ii\hbar \]
+より成立。
+
+ii) $n=k$ で仮定が成り立つとき
+\begin{align*}
+\comm{\hat{x}}{\hat{p}^{k+1}}&=\comm{\hat{x}}{\hat{p}(\hat{p})^{k}}\\
+&=\comm{\hat{x}}{\hat{p}}\hat{p}^{k}+\hat{p}\comm{\hat{x}}{(\hat{p})^{k}}\\
+&=\ii\hbar\hat{p}^{k}+\hat{p}\cdot\ii\hbar k\hat{p}^{k-1}\\
+&=\ii\hbar(k+1)\hat{p}^{k}
+\end{align*}
+数学的帰納法より仮定は成り立つ。
+
+仮定：$\comm{\hat{p}}{\hat{x}^{n}}=-\ii\hbar n\hat{x}^{n-1}$
+
+i) $n=1$ のとき
+\[ \comm{\hat{p}}{\hat{x}}=-\ii\hbar\cdot1\cdot\hat{x}^{0}=-\ii\hbar \]
+より成立。
+
+ii) $n=k$ のとき
+\begin{align*}
+\comm{\hat{p}}{\hat{x}^{k+1}}&=\comm{\hat{p}}{\hat{x}(\hat{x})^{k}}\\
+&=\comm{\hat{p}}{\hat{x}}(\hat{x})^{k}+\hat{x}\comm{\hat{p}}{(\hat{x})^{k}}\\
+&=-\ii\hbar(\hat{x})^{k}+\hat{x}\cdot(-\ii\hbar k(\hat{x})^{k-1})\\
+&=-\ii\hbar(k+1)(\hat{x})^{k}
+\end{align*}
+\toi{4}{◎}{}
+\begin{align*}
+\{x,p^{n}\}_{\mathrm{PB}}&=\pdv{x}{x}\pdv{p^{n}}{p}-\pdv{x}{p}\pdv{p^{n}}{x}\\
+&=np^{n-1}
+\end{align*}
+これと $\ii\hbar$ の積は $\ii\hbar np^{n-1}$。
+\[ \comm{\hat{x}}{\hat{p}^{n}}=\ii\hbar n\hat{p}^{n-1} \]
+と一致する。
+%% kizuki

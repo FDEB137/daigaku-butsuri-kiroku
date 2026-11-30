@@ -1,0 +1,51 @@
+% 量子力学1 量子力学1-4 問題4（032-deltaprop） 解いた日 2026-11-30
+%% kotae
+\toi{1}{◎}{}
+i) $c>0$ のとき（$cx=z$，$c\,\dd x=\dd z$）
+\begin{align*}
+&\int_{-\infty}^{\infty}f(x)\delta(cx)\dd x\\
+&=\int_{-\infty}^{\infty}f\Bigl(\frac{z}{c}\Bigr)\delta(z)\frac{1}{c}\dd z\\
+&=\kakimachigai{\frac{\delta(0)}{c}}{\frac{f(0)}{c}}
+\end{align*}
+ii) $c<0$ のとき
+\begin{align*}
+&\int_{-\infty}^{\infty}f(x)\delta(cx)\dd x\\
+&=\int_{\infty}^{-\infty}f\Bigl(\frac{z}{c}\Bigr)\delta(z)\frac{1}{c}\dd z\\
+&=\int_{-\infty}^{\infty}f\Bigl(\frac{z}{c}\Bigr)\delta(z)\frac{1}{-c}\dd z\\
+&=-\frac{f(0)}{c}
+\end{align*}
+$\int_{-\infty}^{\infty}f(x)\delta(x)\dd x=f(0)$ より
+\[ \delta(cx)=\frac{1}{\abs{c}}\delta(x) \]
+\toi{2}{○}{計算}
+\begin{align*}
+&\int_{-\infty}^{\infty}f(x)\delta(x^{2}-a^{2})\dd x\\
+&=\int_{-\infty}^{0}f(x)\delta(x^{2}-a^{2})\dd x\\
+&\qquad+\int_{0}^{\infty}f(x)\delta(x^{2}-a^{2})\dd x\\
+&=\int_{\fumei}^{\ayamari{-\infty}{-a^{2}}}f(-\sqrt{z+a^{2}})\delta(z)\\
+&\qquad\times\frac{\dd z}{-2\sqrt{z+a^{2}}}\\
+&\qquad+\int_{\ayamari{0}{-a^{2}}}^{\infty}f(\sqrt{z+a^{2}})\delta(z)\frac{\dd z}{2\sqrt{z+a^{2}}}\\
+&=\frac{1}{2a}f(-a)+\frac{1}{2a}f(a)
+\end{align*}
+\naze{$z=x^{2}-a^{2}$ と置換したら積分の端も $z$ の値に直す。$x$ が $-\infty\to0$ のとき $z$ は $\infty\to-a^{2}$，$x$ が $0\to\infty$ のとき $z$ は $-a^{2}\to\infty$ である。書いた端では $z=0$ が積分の端に来たり（下端 $0$），区間が $z$ の動く範囲と違ったり（上端 $-\infty$）して，$\delta(z)$ の値をそのまま拾えるとは言えない。$-a^{2}<0$ で $z=0$ が区間の内側にあることを確かめて，初めて $f(\pm a)/(2a)$ が出る（値は正しい）。}
+よって
+\[ \delta(x^{2}-a^{2})=\frac{\delta(x-a)+\delta(x+a)}{2a} \]
+\toi{3}{◎}{}
+\begin{align*}
+&\int_{-\infty}^{\infty}f(x)\delta'(x-b)\dd x\\
+&=\underbrace{\Bigl[f(x)\delta(x-b)\Bigr]_{-\infty}^{\infty}}_{0}\\
+&\qquad-\int_{-\infty}^{\infty}f'(x)\delta(x-b)\dd x\\
+&=-f'(b)
+\end{align*}
+\toi{4}{◎}{}
+\begin{align*}
+I_{1}&=\int_{-\infty}^{\infty}(x^{3}+1)\frac{\delta(x-2)+\delta(x+2)}{4}\dd x\\
+&=\frac{1}{4}(2^{3}+1)+\frac{1}{4}((-2)^{3}+1)\\
+&=\frac{1}{2}
+\end{align*}
+\begin{align*}
+I_{2}&=\int_{-\infty}^{\infty}-3x^{2}\delta(x-2)\dd x\\
+&=-12
+\end{align*}
+%% kizuki
+\item 置換をしたら，被積分関数だけでなく積分の端も新しい変数の値に直す（$x=0\to z=-a^{2}$，$x=\pm\infty\to z=\infty$）。デルタ関数の積分では「$z=0$ が積分区間の内側にあるか」で値が決まるので，端の値を書いてから $\delta(z)$ の定義を使う。
+\item \mae{第4章 問題4 (1)・10-28} 前回抜けた「置換したら $f(x)$ を $f(z/c)$ に直す」と (2)〜(4) は今回できている。i) の結果を $\delta(0)/c$ と書いた（正しくは $f(0)/c$。減点なし）。デルタ関数の積分で残るのは $f$ の値である。

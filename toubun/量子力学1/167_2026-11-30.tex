@@ -1,0 +1,61 @@
+% 量子力学1 量子力学1-12 問題4（167-dagger） 解いた日 2026-11-30
+%% kotae
+\toi{1}{◎}{}
+\begin{align*}
+\matrixel{u}{X}{v}^{*}&=(\braket{u}{\phi}\braket{\chi}{v})^{*}\\
+&=\braket{\chi}{v}^{*}\braket{u}{\phi}^{*}\\
+&=\braket{v}{\chi}\braket{\phi}{u}\quad\cdots\text{①}
+\end{align*}
+定義より
+\[ \matrixel{u}{X}{v}^{*}=\matrixel{v}{X^{\dagger}}{u}\quad\cdots\text{②} \]
+①②より $X^{\dagger}=\ket{\chi}\bra{\phi}$
+\toi{2}{◎}{}
+i)
+\[ (AB)^{\dagger}=B^{\dagger}A^{\dagger}=BA \]
+$AB=BA$ とはいえない。どちらでもない。
+
+ii)
+\begin{align*}
+\comm{A}{B}^{\dagger}&=(AB-BA)^{\dagger}\\
+&=B^{\dagger}A^{\dagger}-A^{\dagger}B^{\dagger}=BA-AB\\
+\comm{A}{B}&=AB-BA=-(BA-AB)
+\end{align*}
+反エルミート
+
+iii)
+\begin{align*}
+(\ii\comm{A}{B})^{\dagger}&=-\ii(BA-AB)=\ii(AB-BA)\\
+\ii\comm{A}{B}&=\ii(AB-BA)
+\end{align*}
+よってエルミート
+
+iv)
+\[ (ABA)^{\dagger}=A^{\dagger}(AB)^{\dagger}=A^{\dagger}B^{\dagger}A^{\dagger}=ABA \]
+よってエルミート
+\toi{3}{○}{記述}
+\begin{align*}
+(\ee^{X})^{\dagger}&=\sum_{n=0}^{\infty}\Bigl(\frac{X^{n}}{n!}\Bigr)^{\dagger}=\sum_{n=0}^{\infty}\frac{(X^{\dagger})^{n}}{n!}\\
+&=\ee^{X^{\dagger}}
+\end{align*}
+\begin{align*}
+U^{\dagger}U&=(\ee^{\ii G})^{\dagger}\ee^{\ii G}=\ee^{-\ii G^{\dagger}}\ee^{\ii G}\\
+&=\ayamari{\ee^{\ii(G-G^{\dagger})}}{\ee^{-\ii G}\ee^{\ii G}}
+\end{align*}
+\naze{指数法則 $\ee^{A}\ee^{B}=\ee^{A+B}$ は $A$ と $B$ が交換するときだけ成り立つ。$-\ii G^{\dagger}$ と $\ii G$ は一般には交換しないので，この段階ではまとめられない。先に $G^{\dagger}=G$ を入れて $\ee^{-\ii G}\ee^{\ii G}$ とし，$-\ii G$ と $\ii G$ が交換することを書いてから $\ee^{0}=1$ とする。}
+$G$ はエルミートなので $G=G^{\dagger}$
+
+$U^{\dagger}U=I$ よって $U$ はユニタリ
+\toi{4}{◎}{}
+\begin{align*}
+\hat{D}(\alpha)^{\dagger}&=\bigl(\exp(\alpha\hat{a}^{\dagger}-\alpha^{*}\hat{a})\bigr)^{\dagger}\\
+&=\exp(\alpha^{*}\hat{a}-\alpha\hat{a}^{\dagger})=\hat{D}(-\alpha)
+\end{align*}
+\begin{align*}
+&\hat{D}(\alpha)^{\dagger}\hat{D}(\alpha)\\
+&=\exp(\alpha^{*}\hat{a}-\alpha\hat{a}^{\dagger})\exp(\alpha\hat{a}^{\dagger}-\alpha^{*}\hat{a})\\
+&=\exp(0)\\
+&=\hat{I}
+\end{align*}
+よって $\hat{D}(\alpha)$ はユニタリ
+%% kizuki
+\item \mae{第18章 問題1 (3)（073-unitary）・11-10} 指数法則 $\ee^{A}\ee^{B}=\ee^{A+B}$ は $A$ と $B$ が交換するときだけ使える。$\ee^{-\ii G^{\dagger}}\ee^{\ii G}$ のままではまとめられないので，エルミート性 $G^{\dagger}=G$ を先に使い，「$-\ii G$ と $\ii G$ は交換する」と書いてからまとめる。前回も $\hat{H}$ のエルミート性を使う場所を書かなかった。(4) は2つの指数が $X$ と $-X$ で交換することが式から見えるので，このまままとめてよい。

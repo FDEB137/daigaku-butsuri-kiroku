@@ -1,0 +1,73 @@
+% 量子力学1 量子力学1-18 問題1（073-unitary） 解いた日 2026-11-30
+%% kotae
+\toi{1}{◎}{}
+\begin{align*}
+&\ii\hbar\dv{}{t}\exp(-\ii\hat{H}t/\hbar)\\
+&=\ii\hbar\dv{}{t}\sum_{n=0}^{\infty}\frac{1}{n!}\Bigl(-\frac{\ii t}{\hbar}\Bigr)^{n}\hat{H}^{n}\\
+&=\ii\hbar\sum_{n=1}^{\infty}\frac{1}{n!}\Bigl(-\frac{\ii}{\hbar}\Bigr)^{n}nt^{n-1}\hat{H}^{n}\\
+&=\sum_{n=1}^{\infty}\frac{1}{(n-1)!}\Bigl(-\frac{\ii}{\hbar}\Bigr)^{n-1}t^{n-1}\hat{H}^{n-1}\hat{H}\\
+&=\exp\Bigl(-\frac{\ii\hat{H}t}{\hbar}\Bigr)\hat{H}\\
+&=\hat{U}\hat{H}\qquad(\comm{\hat{H}}{\hat{U}}=0\text{ より})\\
+&=\hat{H}\hat{U}
+\end{align*}
+\[ \ii\hbar\dv{}{t}\hat{U}=\hat{H}\hat{U} \]
+$\ket{\psi(0)}$ に両辺を作用させると
+\begin{align*}
+\ii\hbar\dv{}{t}\hat{U}\ket{\psi(0)}&=\hat{H}\hat{U}\ket{\psi(0)}\\
+\ii\hbar\dv{}{t}\ket{\psi(t)}&=\hat{H}\ket{\psi(t)}
+\end{align*}
+シュレーディンガー方程式を満たす。
+
+$\ket{\psi(t)}$ に $t=0$ を代入すると
+\[ \hat{U}(0)\ket{\psi(0)}=\hat{1}\ket{\psi(0)} \]
+より初期条件を満たす。
+\toi{2}{◎}{}
+\[ \ket{\psi(0)}=\frac{1}{\sqrt{3}}(\ket{E_{1}}+\ii\sqrt{2}\ket{E_{2}}) \]
+\begin{align*}
+\ket{\psi(t)}&=\hat{U}(t)\ket{\psi(0)}\\
+&=\sum_{n=0}^{\infty}\frac{1}{n!}\Bigl(-\frac{\ii t}{\hbar}\Bigr)^{n}\hat{H}^{n}\\
+&\qquad\times\frac{1}{\sqrt{3}}(\ket{E_{1}}+\ii\sqrt{2}\ket{E_{2}})\\
+&=\sum_{n=0}^{\infty}\frac{1}{n!}\Bigl(-\frac{\ii t}{\hbar}\Bigr)^{n}\\
+&\qquad\times\frac{1}{\sqrt{3}}(E_{1}^{n}\ket{E_{1}}+\ii\sqrt{2}E_{2}^{n}\ket{E_{2}})\\
+&=\frac{1}{\sqrt{3}}\Bigl(\exp\Bigl(-\frac{\ii E_{1}t}{\hbar}\Bigr)\ket{E_{1}}\\
+&\qquad+\ii\sqrt{2}\exp\Bigl(-\frac{\ii E_{2}t}{\hbar}\Bigr)\ket{E_{2}}\Bigr)
+\end{align*}
+\begin{align*}
+&\braket{\psi(t)}{\psi(t)}\\
+&=\frac{1}{\sqrt{3}}\Bigl(\exp\Bigl(\frac{\ii E_{1}t}{\hbar}\Bigr)\bra{E_{1}}\\
+&\qquad-\ii\sqrt{2}\exp\Bigl(\frac{\ii E_{2}t}{\hbar}\Bigr)\bra{E_{2}}\Bigr)\\
+&\qquad\cdot\frac{1}{\sqrt{3}}\Bigl(\exp\Bigl(-\frac{\ii E_{1}t}{\hbar}\Bigr)\ket{E_{1}}\\
+&\qquad+\ii\sqrt{2}\exp\Bigl(-\frac{\ii E_{2}t}{\hbar}\Bigr)\ket{E_{2}}\Bigr)\\
+&=\frac{1}{3}\braket{E_{1}}{E_{1}}+\frac{2}{3}\braket{E_{2}}{E_{2}}\\
+&=1
+\end{align*}
+\begin{align*}
+&\expval{\hat{H}}_{t}\\
+&=\frac{1}{\sqrt{3}}\Bigl(\exp\Bigl(\frac{\ii E_{1}t}{\hbar}\Bigr)\bra{E_{1}}\\
+&\qquad-\ii\sqrt{2}\exp\Bigl(\frac{\ii E_{2}t}{\hbar}\Bigr)\bra{E_{2}}\Bigr)\\
+&\qquad\cdot\frac{1}{\sqrt{3}}\Bigl(\exp\Bigl(-\frac{\ii E_{1}t}{\hbar}\Bigr)E_{1}\ket{E_{1}}\\
+&\qquad+\ii\sqrt{2}\exp\Bigl(-\frac{\ii E_{2}t}{\hbar}\Bigr)E_{2}\ket{E_{2}}\Bigr)\\
+&=\frac{1}{3}\Bigl(E_{1}\braket{E_{1}}{E_{1}}+2E_{2}\braket{E_{2}}{E_{2}}\\
+&\qquad+\ii\sqrt{2}\Bigl(\exp\Bigl(\frac{\ii(E_{1}-E_{2})t}{\hbar}\Bigr)E_{2}\braket{E_{1}}{E_{2}}\\
+&\qquad-\exp\Bigl(\frac{\ii(E_{2}-E_{1})t}{\hbar}\Bigr)E_{1}\braket{E_{2}}{E_{1}}\Bigr)\Bigr)\\
+&=\frac{1}{3}(E_{1}+2E_{2})
+\end{align*}
+\toi{3}{◎}{}
+\begin{align*}
+\hat{U}(t)^{\dagger}&=\Bigl(\sum_{n=0}^{\infty}\frac{1}{n!}\kakimachigai{\Bigl(\frac{-\ii t}{\hbar}\Bigr)\hat{H}}{(\cdots)^{n}\hat{H}^{n}}\Bigr)^{\dagger}\\
+&=\sum_{n=0}^{\infty}\frac{1}{n!}\kakimachigai{\Bigl(\frac{\ii t}{\hbar}\Bigr)\hat{H}}{(\cdots)^{n}\hat{H}^{n}}\\
+&=\exp\Bigl(\frac{\ii\hat{H}t}{\hbar}\Bigr)
+\end{align*}
+\begin{align*}
+\hat{U}(t)^{\dagger}\hat{U}(t)&=\exp\Bigl(\frac{\ii\hat{H}t}{\hbar}\Bigr)\exp\Bigl(-\frac{\ii\hat{H}t}{\hbar}\Bigr)\\
+&=\exp(0)\\
+&=\hat{1}
+\end{align*}
+\begin{align*}
+&\braket{\psi(t)}{\psi(t)}\\
+&=\kakimachigai{(\hat{U}(t)\ket{\psi(0)})^{*}}{(\cdots)^{\dagger}}(\hat{U}(t)\ket{\psi(0)})\\
+&=\matrixel{\psi(0)}{\hat{U}^{\dagger}(t)\hat{U}(t)}{\psi(0)}\\
+&=\matrixel{\psi(0)}{\hat{1}}{\psi(0)}\\
+&=\braket{\psi(0)}{\psi(0)}
+\end{align*}
+%% kizuki
