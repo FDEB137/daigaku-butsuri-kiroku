@@ -1,11 +1,11 @@
 \documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
 \input{../../../templates/note.tex}
-\noteprint{量子力学1　第18章「時間発展：シュレーディンガー像とハイゼンベルク像・自由粒子の波束」}{2026-11-25}
+\noteprint{量子力学1　第18章「時間発展：シュレーディンガー像とハイゼンベルク像・自由粒子の波束」}{2026-11-30}
 %% note-moto	problems\量子力学1\shou18\量子力学1-18.tex
 \begin{document}
 \begin{kirokuichiran}
-  \ichirangyou{\hyperlink{bt-m-073-unitary}{1}}{L1・計算}{○○○}{B}{2026-11-10 (1)記述 (2)記述 (3)記述}
-  \ichirangyou{\hyperlink{bt-m-074-heisfree}{2}}{L1・計算}{◎◎◎◎}{B}{2026-11-10 ヒント1}
+  \ichirangyou{\hyperlink{bt-m-073-unitary}{1}}{L1・計算}{◎◎◎}{S}{2026-11-30 2回目}
+  \ichirangyou{\hyperlink{bt-m-074-heisfree}{2}}{L1・計算}{◎◎◎○}{A}{2026-11-30 2回目 (4)計算}
   \ichirangyou{3}{L1・計算}{}{未着手}{}
   \ichirangyou{\hyperlink{bt-m-077-oscillator}{4}}{L2・計算}{◎◎○◎}{A}{2026-11-11 (3)計算}
   \ichirangyou{5}{L2・導出}{}{未着手}{}
@@ -20,7 +20,7 @@
 
 \mondaihen
 \level{1}
-% toubun: kiroku\toubun\量子力学1\073_2026-11-10.tex
+% toubun: kiroku\toubun\量子力学1\073_2026-11-30.tex
 \mondaibangou{1}
 \begin{mondai}{073-unitary}{計算}{時間発展の演算子 $\ee^{-\ii\hat{H}t/\hbar}$ がシュレーディンガー方程式を解くことと，そのユニタリ性によるノルムの保存}
 \begin{teisuu}
@@ -33,64 +33,71 @@
     \item $\ket{\psi(0)}=(\ket{E_{1}}+\ii\sqrt{2}\ket{E_{2}})/\sqrt{3}$ のとき，$\ket{\psi(t)}$ を $\ket{E_{1}}$，$\ket{E_{2}}$ で表し，$\braket{\psi(t)}{\psi(t)}$ と $\expval{\hat{H}}_{t}=\matrixel{\psi(t)}{\hat{H}}{\psi(t)}$ を求めよ。
     \item $\hat{U}(t)^{\dagger}=\exp(\ii\hat{H}t/\hbar)$ と $\hat{U}(t)^{\dagger}\hat{U}(t)=\hat{1}$ を示し，任意の $\ket{\psi(0)}$ について $\braket{\psi(t)}{\psi(t)}=\braket{\psi(0)}{\psi(0)}$ であることを導け。
   \end{shoumon}
-\notekiroku{2026-11-10 B ○○○}
-\begin{kotaeutsushi}{2026-11-10}
-\toi{1}{○}{記述}
+\notekiroku{2026-11-10 B ○○○ → 2026-11-30 S ◎◎◎}
+\begin{kotaeutsushi}{2026-11-30}
+\toi{1}{◎}{}
 \begin{align*}
-&\ii\hbar\frac{\dd\hat{U}}{\dd t}\\
-&=\ii\hbar\frac{\dd}{\dd t}\Bigl(\sum_{n=0}^{\infty}\frac{1}{n!}\Bigl(-\frac{\ii t}{\hbar}\Bigr)^{n}\hat{H}^{n}\Bigr)\\
-&=\ii\hbar\biggl(\frac{\dd}{\dd t}\Bigl(\frac{1}{0!}\Bigl(-\frac{\ii t}{\hbar}\Bigr)^{0}\hat{H}^{0}\Bigr)\\
-&\qquad+\sum_{n=1}^{\infty}\frac{\dd}{\dd t}\Bigl(\frac{1}{n!}\Bigl(-\frac{\ii}{\hbar}\Bigr)^{n}t^{n}\hat{H}^{n}\Bigr)\biggr)\\
-&=\ii\hbar\Bigl(0+\sum_{n=1}^{\infty}\frac{1}{n!}\Bigl(-\frac{\ii}{\hbar}\Bigr)^{n}nt^{n-1}\hat{H}^{n}\Bigr)\\
-&=\sum_{n=1}^{\infty}\frac{1}{(n-1)!}\Bigl(-\frac{\ii t}{\hbar}\Bigr)^{n-1}\hat{H}\hat{H}^{n-1}
-\end{align*}
-$n-1=m$ とする。
-\begin{align*}
-&=\hat{H}\sum_{m=0}^{\infty}\frac{1}{m!}\Bigl(-\frac{\ii t}{\hbar}\Bigr)^{m}\hat{H}^{m}\\
+&\ii\hbar\dv{}{t}\exp(-\ii\hat{H}t/\hbar)\\
+&=\ii\hbar\dv{}{t}\sum_{n=0}^{\infty}\frac{1}{n!}\Bigl(-\frac{\ii t}{\hbar}\Bigr)^{n}\hat{H}^{n}\\
+&=\ii\hbar\sum_{n=1}^{\infty}\frac{1}{n!}\Bigl(-\frac{\ii}{\hbar}\Bigr)^{n}nt^{n-1}\hat{H}^{n}\\
+&=\sum_{n=1}^{\infty}\frac{1}{(n-1)!}\Bigl(-\frac{\ii}{\hbar}\Bigr)^{n-1}t^{n-1}\hat{H}^{n-1}\hat{H}\\
+&=\exp\Bigl(-\frac{\ii\hat{H}t}{\hbar}\Bigr)\hat{H}\\
+&=\hat{U}\hat{H}\qquad(\comm{\hat{H}}{\hat{U}}=0\text{ より})\\
 &=\hat{H}\hat{U}
 \end{align*}
+\[ \ii\hbar\dv{}{t}\hat{U}=\hat{H}\hat{U} \]
+$\ket{\psi(0)}$ に両辺を作用させると
 \begin{align*}
-\ii\hbar\frac{\dd}{\dd t}\hat{U}(t)\ket{\psi(0)}&=\hat{H}\hat{U}\ket{\psi(0)}\\
-\therefore\quad\hat{H}\hat{U}\ket{\psi(0)}&=\hat{H}\hat{U}\ket{\psi(0)}
+\ii\hbar\dv{}{t}\hat{U}\ket{\psi(0)}&=\hat{H}\hat{U}\ket{\psi(0)}\\
+\ii\hbar\dv{}{t}\ket{\psi(t)}&=\hat{H}\ket{\psi(t)}
 \end{align*}
-より，シュレーディンガー方程式と初期条件を満たす。\nuke{$\hat{U}(0)=\hat{1}$}
-\naze{初期条件を満たす根拠が式にも文にも無い。級数に $t=0$ を入れると $n\ge1$ の項が消えて $\hat{U}(0)=\hat{1}$ となり，$\ket{\psi(t)}$ は $t=0$ で $\ket{\psi(0)}$ に戻る，を1行書く。}
-\toi{2}{○}{記述}
+シュレーディンガー方程式を満たす。
+
+$\ket{\psi(t)}$ に $t=0$ を代入すると
+\[ \hat{U}(0)\ket{\psi(0)}=\hat{1}\ket{\psi(0)} \]
+より初期条件を満たす。
+\toi{2}{◎}{}
+\[ \ket{\psi(0)}=\frac{1}{\sqrt{3}}(\ket{E_{1}}+\ii\sqrt{2}\ket{E_{2}}) \]
 \begin{align*}
-\ket{\psi(t)}&=\hat{U}(t)\frac{1}{\sqrt{3}}(\ket{E_{1}}+\ii\sqrt{2}\ket{E_{2}})\\
+\ket{\psi(t)}&=\hat{U}(t)\ket{\psi(0)}\\
 &=\sum_{n=0}^{\infty}\frac{1}{n!}\Bigl(-\frac{\ii t}{\hbar}\Bigr)^{n}\hat{H}^{n}\\
-&\qquad\times\Bigl(\frac{1}{\sqrt{3}}\ket{E_{1}}+\frac{\ii\sqrt{2}}{\sqrt{3}}\ket{E_{2}}\Bigr)\\
+&\qquad\times\frac{1}{\sqrt{3}}(\ket{E_{1}}+\ii\sqrt{2}\ket{E_{2}})\\
 &=\sum_{n=0}^{\infty}\frac{1}{n!}\Bigl(-\frac{\ii t}{\hbar}\Bigr)^{n}\\
-&\qquad\times\Bigl(\frac{1}{\sqrt{3}}E_{1}^{n}\ket{E_{1}}+\frac{\ii\sqrt{2}}{\sqrt{3}}E_{2}^{n}\ket{E_{2}}\Bigr)\\
-&=\frac{1}{\sqrt{3}}\exp\Bigl(-\frac{\ii E_{1}t}{\hbar}\Bigr)\ket{E_{1}}\\
-&\qquad+\frac{\ii\sqrt{2}}{\sqrt{3}}\exp\Bigl(-\frac{\ii E_{2}t}{\hbar}\Bigr)\ket{E_{2}}
+&\qquad\times\frac{1}{\sqrt{3}}(E_{1}^{n}\ket{E_{1}}+\ii\sqrt{2}E_{2}^{n}\ket{E_{2}})\\
+&=\frac{1}{\sqrt{3}}\Bigl(\exp\Bigl(-\frac{\ii E_{1}t}{\hbar}\Bigr)\ket{E_{1}}\\
+&\qquad+\ii\sqrt{2}\exp\Bigl(-\frac{\ii E_{2}t}{\hbar}\Bigr)\ket{E_{2}}\Bigr)
 \end{align*}
 \begin{align*}
 &\braket{\psi(t)}{\psi(t)}\\
-&=\frac{1}{3}\exp\Bigl(\frac{\ii E_{1}t}{\hbar}\Bigr)\exp\Bigl(-\frac{\ii E_{1}t}{\hbar}\Bigr)\braket{E_{1}}{E_{1}}\\
-&\qquad+\frac{2}{3}\exp\Bigl(\frac{\ii E_{2}t}{\hbar}\Bigr)\exp\Bigl(-\frac{\ii E_{2}t}{\hbar}\Bigr)\braket{E_{2}}{E_{2}}\\
+&=\frac{1}{\sqrt{3}}\Bigl(\exp\Bigl(\frac{\ii E_{1}t}{\hbar}\Bigr)\bra{E_{1}}\\
+&\qquad-\ii\sqrt{2}\exp\Bigl(\frac{\ii E_{2}t}{\hbar}\Bigr)\bra{E_{2}}\Bigr)\\
+&\qquad\cdot\frac{1}{\sqrt{3}}\Bigl(\exp\Bigl(-\frac{\ii E_{1}t}{\hbar}\Bigr)\ket{E_{1}}\\
+&\qquad+\ii\sqrt{2}\exp\Bigl(-\frac{\ii E_{2}t}{\hbar}\Bigr)\ket{E_{2}}\Bigr)\\
 &=\frac{1}{3}\braket{E_{1}}{E_{1}}+\frac{2}{3}\braket{E_{2}}{E_{2}}\\
 &=1
 \end{align*}
 \begin{align*}
-&\expval{\hat{H}}_{t}=\matrixel{\psi(t)}{\hat{H}}{\psi(t)}\\
-&=\Bigl(\frac{1}{\sqrt{3}}\exp\Bigl(\frac{\ii E_{1}t}{\hbar}\Bigr)\bra{E_{1}}\\
-&\qquad-\frac{\ii\sqrt{2}}{\sqrt{3}}\exp\Bigl(\frac{\ii E_{2}t}{\hbar}\Bigr)\bra{E_{2}}\Bigr)\\
-&\quad\times\Bigl(\frac{1}{\sqrt{3}}\exp\Bigl(-\frac{\ii E_{1}t}{\hbar}\Bigr)E_{1}\ket{E_{1}}\\
-&\qquad+\frac{\ii\sqrt{2}}{\sqrt{3}}\exp\Bigl(-\frac{\ii E_{2}t}{\hbar}\Bigr)E_{2}\ket{E_{2}}\Bigr)\\
-&=\frac{1}{3}E_{1}\braket{E_{1}}{E_{1}}+\frac{2}{3}E_{2}\braket{E_{2}}{E_{2}}+0+0\\
-&=\ayamari{\frac{1}{3}\ket{E_{1}}+\frac{2}{3}\ket{E_{2}}}{\frac{E_{1}+2E_{2}}{3}}
+&\expval{\hat{H}}_{t}\\
+&=\frac{1}{\sqrt{3}}\Bigl(\exp\Bigl(\frac{\ii E_{1}t}{\hbar}\Bigr)\bra{E_{1}}\\
+&\qquad-\ii\sqrt{2}\exp\Bigl(\frac{\ii E_{2}t}{\hbar}\Bigr)\bra{E_{2}}\Bigr)\\
+&\qquad\cdot\frac{1}{\sqrt{3}}\Bigl(\exp\Bigl(-\frac{\ii E_{1}t}{\hbar}\Bigr)E_{1}\ket{E_{1}}\\
+&\qquad+\ii\sqrt{2}\exp\Bigl(-\frac{\ii E_{2}t}{\hbar}\Bigr)E_{2}\ket{E_{2}}\Bigr)\\
+&=\frac{1}{3}\Bigl(E_{1}\braket{E_{1}}{E_{1}}+2E_{2}\braket{E_{2}}{E_{2}}\\
+&\qquad+\ii\sqrt{2}\Bigl(\exp\Bigl(\frac{\ii(E_{1}-E_{2})t}{\hbar}\Bigr)E_{2}\braket{E_{1}}{E_{2}}\\
+&\qquad-\exp\Bigl(\frac{\ii(E_{2}-E_{1})t}{\hbar}\Bigr)E_{1}\braket{E_{2}}{E_{1}}\Bigr)\Bigr)\\
+&=\frac{1}{3}(E_{1}+2E_{2})
 \end{align*}
-\naze{前の行は正しい。$\braket{E_{j}}{E_{j}}=1$ を入れると残るのは数で，期待値は数なので最後の行にケットが残るのは誤りである。正しくは $\expval{\hat{H}}_{t}=(E_{1}+2E_{2})/3$ である。}
-\toi{3}{○}{記述}
-\[ \comm{-\frac{\ii\hat{H}t}{\hbar}}{\frac{\ii\hat{H}t}{\hbar}}=0 \]
-より\quad\nuke{$\hat{U}(t)^{\dagger}=\exp(\ii\hat{H}t/\hbar)$ の導出}
+\toi{3}{◎}{}
 \begin{align*}
-\hat{U}(t)^{\dagger}\hat{U}(t)&=\exp\Bigl(-\frac{\ii\hat{H}t}{\hbar}+\frac{\ii\hat{H}t}{\hbar}\Bigr)\\
-&=\exp(\hat{0})\\
+\hat{U}(t)^{\dagger}&=\Bigl(\sum_{n=0}^{\infty}\frac{1}{n!}\kakimachigai{\Bigl(\frac{-\ii t}{\hbar}\Bigr)\hat{H}}{(\cdots)^{n}\hat{H}^{n}}\Bigr)^{\dagger}\\
+&=\sum_{n=0}^{\infty}\frac{1}{n!}\kakimachigai{\Bigl(\frac{\ii t}{\hbar}\Bigr)\hat{H}}{(\cdots)^{n}\hat{H}^{n}}\\
+&=\exp\Bigl(\frac{\ii\hat{H}t}{\hbar}\Bigr)
+\end{align*}
+\begin{align*}
+\hat{U}(t)^{\dagger}\hat{U}(t)&=\exp\Bigl(\frac{\ii\hat{H}t}{\hbar}\Bigr)\exp\Bigl(-\frac{\ii\hat{H}t}{\hbar}\Bigr)\\
+&=\exp(0)\\
 &=\hat{1}
 \end{align*}
-\naze{問われている $\hat{U}(t)^{\dagger}=\exp(\ii\hat{H}t/\hbar)$ を示さずに使っている。級数の各項で $(c\hat{H}^{n})^{\dagger}=c^{*}(\hat{H}^{\dagger})^{n}=c^{*}\hat{H}^{n}$（$\hat{H}^{\dagger}=\hat{H}$ による）を使うと，$-\ii t/\hbar$ が $\ii t/\hbar$ に変わって $\exp(\ii\hat{H}t/\hbar)$ になる。}
 \begin{align*}
 &\braket{\psi(t)}{\psi(t)}\\
 &=\kakimachigai{(\hat{U}(t)\ket{\psi(0)})^{*}}{(\cdots)^{\dagger}}(\hat{U}(t)\ket{\psi(0)})\\
@@ -99,53 +106,13 @@ $n-1=m$ とする。
 &=\braket{\psi(0)}{\psi(0)}
 \end{align*}
 \end{kotaeutsushi}
-\begin{kizuki}
+\begin{maekizuki}{2026-11-10}
 \item \mae{第7章 問題3（059-ring）・11-04} 条件が成り立つことを式に書かずに「満たす」とだけ書いた（前回は $\varphi'(L)=\varphi'(0)$）。今回は級数に $t=0$ を入れた $\hat{U}(0)=\hat{1}$ を1行置けば済む。
 \item \mae{第8章 問題7（072-translation）・11-08} $\hat{U}^{\dagger}=\exp(\ii\hat{H}t/\hbar)$ は $\hat{H}$ がエルミートだから成り立つ。$\hat{H}$ がエルミートでなければ $\hat{U}^{\dagger}\hat{U}=\hat{1}$ もノルムの保存も言えない。ケットからブラを作るのは $\dagger$ で，$*$ ではない（前回もブラを $(\cdots)^{*}$ と書いた）。
-\end{kizuki}
-\begin{tadashii}
-\houshin (1) は級数を項別に微分する。(2) は固有ケットに $\hat{U}$ を作用させると位相因子がかかるだけであることを使う。(3) は級数の各項のエルミート共役をとり，可換な場合の指数法則でまとめる。
-\keisan \shoumonkai{1} 級数で書くと
-\[ \hat{U}(t)=\sum_{n=0}^{\infty}\frac{1}{n!}\left(-\frac{\ii t}{\hbar}\right)^{n}\hat{H}^{n} \]
-である。$\hat{H}$ は時間によらないので，$t$ を含むのは係数だけである。$n=0$ の項は定数で微分すると $0$，$n\ge1$ の項は
-\[ \frac{\dd}{\dd t}\left[\frac{1}{n!}\left(-\frac{\ii t}{\hbar}\right)^{n}\hat{H}^{n}\right]=\frac{n}{n!}\left(-\frac{\ii}{\hbar}\right)^{n}t^{n-1}\hat{H}^{n}=-\frac{\ii\hat{H}}{\hbar}\cdot\frac{1}{(n-1)!}\left(-\frac{\ii t}{\hbar}\right)^{n-1}\hat{H}^{n-1} \]
-となる。$n-1=l$ と置き直して和をとると，
-\[ \frac{\dd\hat{U}}{\dd t}=-\frac{\ii\hat{H}}{\hbar}\sum_{l=0}^{\infty}\frac{1}{l!}\left(-\frac{\ii t}{\hbar}\right)^{l}\hat{H}^{l}=-\frac{\ii}{\hbar}\hat{H}\hat{U}(t) \]
-すなわち $\ii\hbar\,\dd\hat{U}/\dd t=\hat{H}\hat{U}$ である。$\ket{\psi(0)}$ は $t$ によらないので，両辺を $\ket{\psi(0)}$ に作用させると
-\[ \ii\hbar\frac{\dd}{\dd t}\ket{\psi(t)}=\hat{H}\ket{\psi(t)} \]
-を得る。また $t=0$ では級数の $n\ge1$ の項が消えて $\hat{U}(0)=\hat{1}$ なので，$\ket{\psi(t)}$ は $t=0$ で $\ket{\psi(0)}$ に一致する。
-
-\shoumonkai{2} $\hat{H}^{n}\ket{E_{j}}=E_{j}^{n}\ket{E_{j}}$ を級数に入れると（第17章の演算子の関数）
-\[ \hat{U}(t)\ket{E_{j}}=\sum_{n=0}^{\infty}\frac{1}{n!}\left(-\frac{\ii E_{j}t}{\hbar}\right)^{n}\ket{E_{j}}=\ee^{-\ii E_{j}t/\hbar}\ket{E_{j}} \]
-となる。$\hat{U}$ は線形なので
-\[ \ket{\psi(t)}=\frac{1}{\sqrt{3}}\left(\ee^{-\ii E_{1}t/\hbar}\ket{E_{1}}+\ii\sqrt{2}\,\ee^{-\ii E_{2}t/\hbar}\ket{E_{2}}\right) \]
-である。対応するブラは係数を複素共役にして
-\[ \bra{\psi(t)}=\frac{1}{\sqrt{3}}\left(\ee^{\ii E_{1}t/\hbar}\bra{E_{1}}-\ii\sqrt{2}\,\ee^{\ii E_{2}t/\hbar}\bra{E_{2}}\right) \]
-である。$\braket{E_{i}}{E_{j}}=\delta_{ij}$ により交差項は消え，位相因子は打ち消し合うので
-\[ \braket{\psi(t)}{\psi(t)}=\frac{1}{3}\left[1+(-\ii\sqrt{2})(\ii\sqrt{2})\right]=\frac{1}{3}(1+2)=1 \]
-となる。$\hat{H}\ket{\psi(t)}$ は各項に $E_{1}$，$E_{2}$ がかかるだけなので，同様に
-\[ \expval{\hat{H}}_{t}=\frac{1}{3}\left(E_{1}+2E_{2}\right) \]
-となり，時間によらない。
-
-\shoumonkai{3} 級数の各項のエルミート共役をとる。$(c\hat{A})^{\dagger}=c^{*}\hat{A}^{\dagger}$ と，積のエルミート共役は順序が逆になるが同じ $\hat{H}$ の積なので $(\hat{H}^{n})^{\dagger}=(\hat{H}^{\dagger})^{n}=\hat{H}^{n}$ であることから
-\[ \hat{U}(t)^{\dagger}=\sum_{n=0}^{\infty}\frac{1}{n!}\left(\frac{\ii t}{\hbar}\right)^{n}\hat{H}^{n}=\exp\left(\frac{\ii\hat{H}t}{\hbar}\right) \]
-である。$\ii\hat{H}t/\hbar$ と $-\ii\hat{H}t/\hbar$ はどちらも $\hat{H}$ の数倍なので交換し，第12章の指数法則が使える。
-\[ \hat{U}^{\dagger}\hat{U}=\exp\left(\frac{\ii\hat{H}t}{\hbar}-\frac{\ii\hat{H}t}{\hbar}\right)=\exp(0)=\hat{1} \]
-$\ket{\psi(t)}=\hat{U}\ket{\psi(0)}$ に対応するブラは $\bra{\psi(0)}\hat{U}^{\dagger}$ なので
-\[ \braket{\psi(t)}{\psi(t)}=\matrixel{\psi(0)}{\hat{U}^{\dagger}\hat{U}}{\psi(0)}=\braket{\psi(0)}{\psi(0)} \]
-となる。$t=0$ で規格化されていれば，任意の $t$ でも規格化されている。
-\kotae{\shoumonkai{1} $\ii\hbar\,\dd\hat{U}/\dd t=\hat{H}\hat{U}$，$\hat{U}(0)=\hat{1}$ \shoumonkai{2} $\ket{\psi(t)}=(\ee^{-\ii E_{1}t/\hbar}\ket{E_{1}}+\ii\sqrt{2}\,\ee^{-\ii E_{2}t/\hbar}\ket{E_{2}})/\sqrt{3}$，$\braket{\psi(t)}{\psi(t)}=1$，$\expval{\hat{H}}_{t}=(E_{1}+2E_{2})/3$ \shoumonkai{3} $\hat{U}^{\dagger}\hat{U}=\hat{1}$ よりノルムは保存する}
-\begin{ronten}
-  \item \shoumonkai{1} $\hat{H}$ が時間によらないので，級数の中で $t$ を含むのは係数だけであり，項別に微分してよいことを述べる。
-  \item \shoumonkai{1} 初期条件は，$t=0$ で $n\ge1$ の項が消えて $\hat{U}(0)=\hat{1}$ となることから確かめる。
-  \item \shoumonkai{3} $\hat{U}^{\dagger}$ の計算に $\hat{H}$ のエルミート性を使ったことと，指数法則を使う前に2つの指数が交換すること（どちらも $\hat{H}$ の数倍）を書く。
-\end{ronten}
-\kenzan (2) で $t=0$ とすると $\braket{\psi(0)}{\psi(0)}=(1+2)/3=1$ で，(3) の一般の結論と合う。$\expval{\hat{H}}_{t}$ は $E_{1}$ と $E_{2}$ を確率 $1/3$，$2/3$ で重みづけた平均で，両者の間にある。指数 $Et/\hbar$ は $\unit{\joule}\cdot\unit{\second}/(\unit{\joule\second})$ で無次元である。
-\tsumazuki ブラを作るときに係数 $\ii\sqrt{2}$ を $-\ii\sqrt{2}$ にし忘れると，$1-2=-1$ という負のノルムになる。$\hat{H}$ がエルミートでなければ $\hat{U}^{\dagger}=\ee^{\ii\hat{H}t/\hbar}$ が成り立たず，ノルムは保存しない。
-\end{tadashii}
+\end{maekizuki}
 \end{mondai}
 
-% toubun: kiroku\toubun\量子力学1\074_2026-11-10.tex
+% toubun: kiroku\toubun\量子力学1\074_2026-11-30.tex
 \mondaibangou{2}
 \begin{mondai}{074-heisfree}{計算}{ハイゼンベルク表示の運動方程式による自由粒子の $\hat{x}_{\mathrm{H}}(t)$，$\hat{p}_{\mathrm{H}}(t)$ と，異なる時刻の位置演算子の交換子}
 \begin{teisuu}
@@ -159,49 +126,85 @@ $\ket{\psi(t)}=\hat{U}\ket{\psi(0)}$ に対応するブラは $\bra{\psi(0)}\hat
     \item 交換子 $\comm{\hat{x}_{\mathrm{H}}(t)}{\hat{x}_{\mathrm{H}}(0)}$ と $\comm{\hat{x}_{\mathrm{H}}(t)}{\hat{p}_{\mathrm{H}}(t)}$ を求めよ。
     \item 状態 $\ket{\psi(0)}$ での位置の期待値 $\expval{\hat{x}}_{t}=\matrixel{\psi(0)}{\hat{x}_{\mathrm{H}}(t)}{\psi(0)}$ を，$\expval{\hat{x}}_{0}$，$\expval{\hat{p}}_{0}$，$m$，$t$ で表せ。
   \end{shoumon}
-\notekiroku{2026-11-10 B ◎◎◎◎ (ヒント1)}
-\begin{kotaeutsushi}{2026-11-10}
+\notekiroku{2026-11-10 B ◎◎◎◎ (ヒント1) → 2026-11-30 A ◎◎◎○}
+\begin{kotaeutsushi}{2026-11-30}
 \toi{1}{◎}{}
 \begin{align*}
-\comm{\hat{x}}{\hat{H}}&=\comm{\hat{x}}{\frac{\hat{p}^{2}}{2m}}\\
+\comm{\hat{x}}{\hat{H}}&=\frac{1}{2m}\comm{\hat{x}}{\hat{p}^{2}}\\
 &=\frac{1}{2m}(\comm{\hat{x}}{\hat{p}}\hat{p}+\hat{p}\comm{\hat{x}}{\hat{p}})\\
-&=\frac{1}{2m}(\ii\hbar\hat{p}+\ii\hbar\hat{p})\\
 &=\frac{\ii\hbar}{m}\hat{p}
 \end{align*}
-\[ \comm{\hat{p}}{\hat{H}}=\frac{1}{2m}\comm{\hat{p}}{\hat{p}^{2}}=0 \]
-\toi{2}{◎}{}
 \begin{align*}
-\frac{\dd\hat{x}_{\mathrm{H}}(t)}{\dd t}&=-\frac{\ii}{\hbar}\comm{\hat{x}_{\mathrm{H}}(t)}{\hat{H}}\\
-\frac{\dd\hat{p}_{\mathrm{H}}(t)}{\dd t}&=-\frac{\ii}{\hbar}\comm{\hat{p}_{\mathrm{H}}(t)}{\hat{H}}\\
-&=-\frac{\ii}{\hbar}\ee^{\ii\hat{H}t/\hbar}\comm{\hat{p}}{\hat{H}}\ee^{-\ii\hat{H}t/\hbar}\\
+\comm{\hat{p}}{\hat{H}}&=\frac{1}{2m}\comm{\hat{p}}{\hat{p}^{2}}\\
 &=0
 \end{align*}
-$\therefore$ $\hat{p}_{\mathrm{H}}(t)=\hat{p}$
+\toi{2}{◎}{}
 \begin{align*}
-\frac{\dd\hat{x}_{\mathrm{H}}(t)}{\dd t}&=-\frac{\ii}{\hbar}\ee^{\ii\hat{H}t/\hbar}\comm{\hat{x}}{\hat{H}}\ee^{-\ii\hat{H}t/\hbar}\\
-&=-\frac{\ii}{\hbar}\ee^{\ii\hat{H}t/\hbar}\frac{\ii\hbar}{m}\hat{p}\,\ee^{-\ii\hat{H}t/\hbar}\\
-&=\frac{1}{m}\hat{p}_{\mathrm{H}}(t)
+\dv{}{t}\hat{x}_{\mathrm{H}}&=-\frac{\ii}{\hbar}\comm{\hat{x}_{\mathrm{H}}}{\hat{H}}\\
+&=-\frac{\ii}{\hbar}\bigl(\ee^{\ii\hat{H}t/\hbar}\comm{\hat{x}}{\hat{H}}\ee^{-\ii\hat{H}t/\hbar}\bigr)\\
+&=-\frac{\ii}{\hbar}\cdot\frac{\ii\hbar}{m}\hat{p}_{\mathrm{H}}
 \end{align*}
-$\therefore$ $\hat{x}_{\mathrm{H}}(t)=\hat{x}+\frac{t}{m}\hat{p}$
+\[ \therefore\ \dv{}{t}\hat{x}_{\mathrm{H}}=\frac{1}{m}\hat{p}_{\mathrm{H}} \]
+\begin{align*}
+\dv{}{t}\hat{p}_{\mathrm{H}}&=-\frac{\ii}{\hbar}\comm{\hat{p}_{\mathrm{H}}}{\hat{H}}\\
+&=-\frac{\ii}{\hbar}\bigl(\ee^{\ii\hat{H}t/\hbar}\comm{\hat{p}}{\hat{H}}\ee^{-\ii\hat{H}t/\hbar}\bigr)\\
+&=0
+\end{align*}
+\begin{align*}
+\hat{p}_{\mathrm{H}}&=\hat{p}\\
+\hat{x}_{\mathrm{H}}&=\frac{t}{m}\hat{p}+C
+\end{align*}
+\[ \therefore\ \hat{x}_{\mathrm{H}}=\frac{t}{m}\hat{p}+\hat{x} \]
 \toi{3}{◎}{}
 \begin{align*}
-\comm{\hat{x}_{\mathrm{H}}(t)}{\hat{x}_{\mathrm{H}}(0)}&=\comm{\hat{x}+\frac{t}{m}\hat{p}}{\hat{x}}\\
-&=\comm{\hat{x}}{\hat{x}}+\frac{t}{m}\comm{\hat{p}}{\hat{x}}\\
+&\comm{\hat{x}_{\mathrm{H}}(t)}{\hat{x}_{\mathrm{H}}(0)}\\
+&=\comm{\frac{t}{m}\hat{p}+\hat{x}}{\hat{x}}\\
+&=\frac{t}{m}\comm{\hat{p}}{\hat{x}}+\comm{\hat{x}}{\hat{x}}\\
 &=-\frac{\ii\hbar t}{m}
 \end{align*}
 \begin{align*}
-\comm{\hat{x}_{\mathrm{H}}(t)}{\hat{p}_{\mathrm{H}}(t)}&=\comm{\hat{x}+\frac{t}{m}\hat{p}}{\hat{p}}\\
-&=\comm{\hat{x}}{\hat{p}}+\frac{t}{m}\comm{\hat{p}}{\hat{p}}\\
+&\comm{\hat{x}_{\mathrm{H}}(t)}{\hat{p}_{\mathrm{H}}(t)}\\
+&=\comm{\frac{t}{m}\hat{p}+\hat{x}}{\hat{p}}\\
+&=\frac{t}{m}\comm{\hat{p}}{\hat{p}}+\comm{\hat{x}}{\hat{p}}\\
 &=\ii\hbar
 \end{align*}
-\toi{4}{◎}{}
+\toi{4}{○}{計算}
 \begin{align*}
-\expval{\hat{x}}_{t}&=\matrixel{\psi(0)}{\hat{x}_{\mathrm{H}}(t)}{\psi(0)}\\
-&=\matrixel{\psi(0)}{\hat{x}}{\psi(0)}\\
-&\qquad+\frac{t}{m}\matrixel{\psi(0)}{\hat{p}}{\psi(0)}\\
-&=\expval{\hat{x}}_{0}+\frac{t}{m}\expval{\hat{p}}_{0}
+&\matrixel{\psi(0)}{\hat{x}_{\mathrm{H}}(t)}{\psi(0)}\\
+&=\matrixel{\psi(0)}{\frac{t}{m}\hat{p}+\hat{x}}{\psi(0)}\\
+&=\ayamari{\frac{t}{m}\expval{\hat{x}}_{0}+\expval{\hat{p}}_{0}}{\frac{t}{m}\expval{\hat{p}}_{0}+\expval{\hat{x}}_{0}}
 \end{align*}
+\naze{前の行は正しい。$t/m$ が掛かるのは $\hat{p}$ の項なので，$\expval{\hat{x}}_{t}=\expval{\hat{x}}_{0}+\expval{\hat{p}}_{0}t/m$ である。書いた式は2項目が運動量で，位置の次元と合わない。}
 \end{kotaeutsushi}
+\begin{kizuki}
+\item \mae{第18章 問題1 (2)・11-10} 前の行まで正しいのに，最後の行に写すときに取り違えた（前回は数の答えをケットで書いた）。答えの各項の次元をそろえて確かめる。$\expval{\hat{x}}_{t}$ は位置なので，$\expval{\hat{p}}_{0}$ には $t/m$ が掛かっていなければならない。$t=0$ で $\expval{\hat{x}}_{0}$ に戻るかも見る。
+\end{kizuki}
+\begin{tadashii}
+\houshin 交換子を計算し，要点整理の「積と交換子のハイゼンベルク表示」で運動方程式の右辺をハイゼンベルク表示の演算子で書く。$\hat{p}_{\mathrm{H}}$ が一定になるので，$\hat{x}_{\mathrm{H}}$ の方程式はそのまま積分できる。
+\keisan \shoumonkai{1} 積の公式と $\comm{\hat{x}}{\hat{p}}=\ii\hbar$ より
+\[ \comm{\hat{x}}{\hat{H}}=\frac{1}{2m}\left(\comm{\hat{x}}{\hat{p}}\hat{p}+\hat{p}\comm{\hat{x}}{\hat{p}}\right)=\frac{1}{2m}\cdot2\ii\hbar\hat{p}=\frac{\ii\hbar}{m}\hat{p} \]
+である。$\hat{p}$ は自分自身と交換するので $\comm{\hat{p}}{\hat{H}}=\comm{\hat{p}}{\hat{p}^{2}}/(2m)=0$ である。
+
+\shoumonkai{2} 要点整理より $\comm{\hat{x}_{\mathrm{H}}}{\hat{H}}=\ee^{\ii\hat{H}t/\hbar}\comm{\hat{x}}{\hat{H}}\ee^{-\ii\hat{H}t/\hbar}=(\ii\hbar/m)\hat{p}_{\mathrm{H}}$，同様に $\comm{\hat{p}_{\mathrm{H}}}{\hat{H}}=0$ である。運動方程式は
+\[ \dv{\hat{x}_{\mathrm{H}}}{t}=-\frac{\ii}{\hbar}\cdot\frac{\ii\hbar}{m}\hat{p}_{\mathrm{H}}=\frac{\hat{p}_{\mathrm{H}}}{m},\qquad \dv{\hat{p}_{\mathrm{H}}}{t}=0 \]
+となる。第2式と初期条件から $\hat{p}_{\mathrm{H}}(t)=\hat{p}$ である。これを第1式に入れると右辺は $t$ によらない演算子 $\hat{p}/m$ なので，$0$ から $t$ まで積分して
+\[ \hat{x}_{\mathrm{H}}(t)=\hat{x}+\frac{\hat{p}}{m}t \]
+を得る。
+
+\shoumonkai{3} (2) の結果を入れ，$\comm{\hat{x}}{\hat{x}}=0$，$\comm{\hat{p}}{\hat{x}}=-\ii\hbar$ を使う。
+\[ \comm{\hat{x}_{\mathrm{H}}(t)}{\hat{x}_{\mathrm{H}}(0)}=\comm{\hat{x}+\frac{t}{m}\hat{p}}{\hat{x}}=\frac{t}{m}\comm{\hat{p}}{\hat{x}}=-\frac{\ii\hbar t}{m} \]
+\[ \comm{\hat{x}_{\mathrm{H}}(t)}{\hat{p}_{\mathrm{H}}(t)}=\comm{\hat{x}+\frac{t}{m}\hat{p}}{\hat{p}}=\comm{\hat{x}}{\hat{p}}=\ii\hbar \]
+
+\shoumonkai{4} (2) の結果の期待値をとる。
+\[ \expval{\hat{x}}_{t}=\matrixel{\psi(0)}{\hat{x}+\frac{t}{m}\hat{p}}{\psi(0)}=\expval{\hat{x}}_{0}+\frac{\expval{\hat{p}}_{0}}{m}t \]
+\kotae{\shoumonkai{1} $\comm{\hat{x}}{\hat{H}}=\ii\hbar\hat{p}/m$，$\comm{\hat{p}}{\hat{H}}=0$ \shoumonkai{2} $\dd\hat{x}_{\mathrm{H}}/\dd t=\hat{p}_{\mathrm{H}}/m$，$\dd\hat{p}_{\mathrm{H}}/\dd t=0$；$\hat{p}_{\mathrm{H}}(t)=\hat{p}$，$\hat{x}_{\mathrm{H}}(t)=\hat{x}+\hat{p}t/m$ \shoumonkai{3} $\comm{\hat{x}_{\mathrm{H}}(t)}{\hat{x}_{\mathrm{H}}(0)}=-\ii\hbar t/m$，$\comm{\hat{x}_{\mathrm{H}}(t)}{\hat{p}_{\mathrm{H}}(t)}=\ii\hbar$ \shoumonkai{4} $\expval{\hat{x}}_{t}=\expval{\hat{x}}_{0}+\expval{\hat{p}}_{0}t/m$}
+\begin{ronten}
+  \item \shoumonkai{2} $\hat{H}$ が $\ee^{\pm\ii\hat{H}t/\hbar}$ と交換するので，ハイゼンベルク表示の交換子をシュレーディンガー表示の交換子から求めてよいことを述べる。
+  \item \shoumonkai{2} 先に $\hat{p}_{\mathrm{H}}$ が初期条件から一定と決まり，そのため $\hat{x}_{\mathrm{H}}$ の方程式の右辺が時間によらない演算子になって積分できることを書く。
+\end{ronten}
+\kenzan $\hbar t/m$ の次元は $\unit{\joule\second}\cdot\unit{\second}/\unit{\kilogram}=\unit{\metre\squared}$ で，位置の2乗の次元と合う。$t=0$ で $\comm{\hat{x}}{\hat{x}}=0$ に戻る。(4) は古典的な等速直線運動で，第3章の Ehrenfest の定理（$\dd\expval{x}/\dd t=\expval{p}/m$，力が0なら $\expval{p}$ は一定）と一致する。同時刻の正準交換関係は時間がたっても保たれる。
+\tsumazuki $\hat{H}_{\mathrm{H}}=\hat{H}$（$\hat{H}$ は $\ee^{\pm\ii\hat{H}t/\hbar}$ と交換する）を使わずに $\comm{\hat{x}_{\mathrm{H}}}{\hat{H}}$ を直接計算しようとすると行き詰まる。異なる時刻の位置演算子は交換しないので，時刻 $0$ と時刻 $t$ の位置を同時に確定した値とみることはできない。
+\end{tadashii}
 \end{mondai}
 
 \level{2}
