@@ -186,9 +186,9 @@ $\hat{x}\hat{T}(a)\ket{x}=(x+a)\hat{T}(a)\ket{x}$ を示す。
 \end{align*}
 \begin{align*}
 \comm{\hat{x}}{\hat{p}^{n}}&=\hat{x}\hat{p}^{n}-\hat{p}^{n}\hat{x}\\
-&=\ii\hbar n\hat{p}^{n-1}
+&=\ii\hbar n\hat{p}^{n-1}\\
+\therefore\ \hat{x}\hat{p}^{n}&=\ii\hbar n\hat{p}^{n-1}+\hat{p}^{n}\hat{x}
 \end{align*}
-\[ \therefore\ \hat{x}\hat{p}^{n}=\ii\hbar n\hat{p}^{n-1}+\hat{p}^{n}\hat{x} \]
 \begin{align*}
 \text{左辺}&=\frac{1}{0!}\Bigl(-\frac{\ii a}{\hbar}\Bigr)^{0}\hat{x}\hat{p}^{0}\ket{x}\\
 &\qquad+\sum_{n=1}^{\infty}\frac{1}{n!}\Bigl(-\frac{\ii a}{\hbar}\Bigr)^{n}\hat{x}\hat{p}^{n}\ket{x}\\
@@ -225,13 +225,12 @@ $a=0$ で $\hat{T}(0)=1$ なので $\to -(\ii/\hbar)\hat{p}\ket{x}$
 \matrixel{x}{\hat{p}}{\psi}&=\ayamari{\ii\hbar}{-\ii\hbar}\pdv{}{x}(\braket{x}{\psi})\\
 &=\ayamari{\ii\hbar}{-\ii\hbar}\psi'(x)
 \end{align*}
-\naze{(2) で求めたのは $\bra{x}\hat{p}=-\ii\hbar\,\partial_{x}\bra{x}$ で，右から $\ket{\psi}$ を掛けると $-\ii\hbar\psi'(x)$ になる。$+\ii\hbar$ はケットの式 $\hat{p}\ket{x}=\ii\hbar\,\partial_{x}\ket{x}$ の係数である。}
 \begin{align*}
 \matrixel{x}{\hat{p}^{2}}{\psi}&=\ayamari{\ii\hbar}{-\ii\hbar}\pdv{}{x}(\matrixel{x}{\hat{p}}{\psi})\\
 &=-\hbar^{2}\pdv[2]{}{x}\psi(x)\\
 &=-\hbar^{2}\psi''(x)
 \end{align*}
-\naze{符号の誤りを2回掛けるので打ち消し，$\matrixel{x}{\hat{p}^{2}}{\psi}=-\hbar^{2}\psi''(x)$ は正しい。}
+\naze{(2) で求めたのは $\bra{x}\hat{p}=-\ii\hbar\,\partial_{x}\bra{x}$ で，右から $\ket{\psi}$ を掛けると $-\ii\hbar\psi'(x)$ になる。$+\ii\hbar$ はケットの式 $\hat{p}\ket{x}=\ii\hbar\,\partial_{x}\ket{x}$ の係数である。$\hat{p}^{2}$ では符号の誤りが2回掛かって打ち消すので，$-\hbar^{2}\psi''(x)$ は正しい。}
 \[ \matrixel{x}{V(\hat{x})}{\psi}=V(x)\psi(x) \]
 \end{kotaeutsushi}
 \begin{kizuki}
