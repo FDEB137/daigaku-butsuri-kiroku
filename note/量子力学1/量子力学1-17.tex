@@ -1,12 +1,12 @@
 \documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
 \input{../../../templates/note.tex}
-\noteprint{量子力学1　第17章「ブラ・ケットと表示」}{2026-11-25}
+\noteprint{量子力学1　第17章「ブラ・ケットと表示」}{2026-11-30}
 %% note-moto	problems\量子力学1\shou17\量子力学1-17.tex
 \begin{document}
 \begin{kirokuichiran}
   \ichirangyou{\hyperlink{bt-m-065-matrix}{1}}{L1・計算}{◎◎◎}{S}{2026-11-08}
-  \ichirangyou{\hyperlink{bt-m-066-delta}{2}}{L1・計算}{◎○◎△}{B}{2026-11-08 (2)記述 (4)記述}
-  \ichirangyou{3}{L1・導出}{}{未着手}{}
+  \ichirangyou{\hyperlink{bt-m-066-delta}{2}}{L1・計算}{◎◎◎○}{A}{2026-11-30 2回目 (4)記述}
+  \ichirangyou{\hyperlink{bt-m-176-transl}{3}}{L1・導出}{◎◎△}{B}{2026-11-30 (3)計算}
   \ichirangyou{4}{L1・計算}{}{未着手}{}
   \ichirangyou{5}{L1・導出}{}{未着手}{}
   \ichirangyou{\hyperlink{bt-m-068-spectral}{6}}{L2・計算}{◎◎◎◎}{S}{2026-11-08}
@@ -80,7 +80,7 @@ $\ket{u_{1}},\ket{u_{2}}$ を2次元の空間の完全系をなす規格直交�
 \end{kotaeutsushi}
 \end{mondai}
 
-% toubun: kiroku\toubun\量子力学1\066_2026-11-08.tex
+% toubun: kiroku\toubun\量子力学1\066_2026-11-30.tex
 \mondaibangou{2}
 \begin{mondai}{066-delta}{計算}{連続固有値の固有ケットによる行列要素とデルタ関数}
 区間 $(-\infty,\infty)$ の1次元系で，$\ket{x}$ を $\hat{x}$ の固有値 $x$ の固有ケット，$\ket{k}$ を $\hat{p}$ の固有値 $\hbar k$ の固有ケットとし，$\braket{x}{x'}=\delta(x-x')$，$\braket{x}{k}=\ee^{\ii kx}/\sqrt{2\pi}$ とする。任意のケット $\ket{\psi}$ について
@@ -94,43 +94,48 @@ $\ket{u_{1}},\ket{u_{2}}$ を2次元の空間の完全系をなす規格直交�
     \[ \int_{-\infty}^{\infty}\matrixel{x}{\hat{p}}{x'}\psi(x')\dd x' \]
     を計算し，$\matrixel{x}{\hat{p}}{\psi}$ に一致することを示せ。
   \end{shoumon}
-\notekiroku{2026-11-08 B ◎○◎△}
-\begin{kotaeutsushi}{2026-11-08}
+\notekiroku{2026-11-08 B ◎○◎△ → 2026-11-30 A ◎◎◎○}
+\begin{kotaeutsushi}{2026-11-30}
 \toi{1}{◎}{}
-\[ x'\braket{x}{x'}=x'\delta(x-x') \]
-\toi{2}{○}{記述}
+\[ \hat{x}\ket{x'}=x'\kakimachigai{\ket{x}}{\ket{x'}} \]
+\[ \matrixel{x}{\hat{x}}{x'}=x'\delta(x-x') \]
+\toi{2}{◎}{}
 \begin{align*}
 \matrixel{x}{\hat{p}}{x'}&=-\ii\hbar\pdv{\braket{x}{x'}}{x}\\
-&=-\ii\hbar\pdv{}{x}\ayamari{\delta(x)}{\delta(x-x')}
+&=-\ii\hbar\pdv{}{x}\delta(x-x')\\
+&=-\ii\hbar\delta'(x-x')
 \end{align*}
-\naze{$\braket{x}{x'}=\delta(x-x')$ なので，デルタ関数の引数は $x-x'$ のままである。$\delta(x)$ では $x'$ がどこにも入らず，$x'$ によらない量になってしまう。}
 \toi{3}{◎}{}
+\begin{align*}
+\matrixel{x}{\hat{p}}{k}&=\hbar k\braket{x}{k}\\
+&=\frac{\hbar k}{\sqrt{2\pi}}\ee^{\ii kx}
+\end{align*}
 \begin{align*}
 \matrixel{x}{\hat{p}}{k}&=-\ii\hbar\pdv{\braket{x}{k}}{x}\\
 &=-\ii\hbar\pdv{}{x}\frac{\ee^{\ii kx}}{\sqrt{2\pi}}\\
 &=\frac{\hbar k}{\sqrt{2\pi}}\ee^{\ii kx}
 \end{align*}
-\begin{align*}
-\matrixel{x}{\hat{p}}{k}&=\hbar k\braket{x}{k}\\
-&=\frac{\hbar k}{\sqrt{2\pi}}\ee^{\ii kx}
-\end{align*}
-\toi{4}{△}{記述}
+一致。
+\toi{4}{○}{記述}
 \begin{align*}
 &\int_{-\infty}^{\infty}\matrixel{x}{\hat{p}}{x'}\psi(x')\dd x'\\
-&=\int_{-\infty}^{\infty}-\ii\hbar\Bigl(\pdv{}{x}\delta(x-x')\Bigr)\psi(x')\dd x'\\
-&=\int_{-\infty}^{\infty}-\ii\hbar\Bigl(\ayamari{\pdv{}{x}\psi(x')}{\pdv{\psi(x')}{x'}}\Bigr)\\
-&\qquad\times\delta(x-x')\dd x'\\
-&=-\ii\hbar\pdv{}{x}\psi(x)
+&=-\ii\hbar\int_{-\infty}^{\infty}\psi(x')\delta'(x-x')\dd x'\\
+&=-\ii\hbar\int_{-\infty}^{\infty}\psi'(x')\delta(x'-x)\dd x'\\
+&=-\ii\hbar\psi'(x)=-\ii\hbar\pdv{\braket{x}{\psi}}{x}
 \end{align*}
-\naze{$\psi(x')$ は $x$ によらないので，書いたとおりに読むと $\partial\psi(x')/\partial x=0$ で，この変形は成り立たない。$x$ での微分は積分変数 $x'$ に関係しないので積分の外に出し，$-\ii\hbar\,\partial_{x}\int\delta(x-x')\psi(x')\dd x'=-\ii\hbar\,\dd\psi/\dd x$ とする（または $\partial_{x}\delta(x-x')=-\partial_{x'}\delta(x-x')$ と直して部分積分すると，$\psi$ の微分は $x'$ での微分になる）。}
-\[ \matrixel{x}{\hat{p}}{\psi}\nuke{=}-\ii\hbar\pdv{}{x}\psi(x) \]
-\naze{左辺の積分が，$\hat{p}$ と $\ket{\psi}$ の間に位置の完全性 $\int\ket{x'}\bra{x'}\dd x'=\hat{1}$ を挟んだ $\matrixel{x}{\hat{p}}{\psi}$ そのものであることを書いて，2つを等号で結ぶ。}
+一致。
+\naze{2行目から3行目の変形の根拠が無い（値は正しい）。$\delta'$ は奇関数なので $\delta'(x-x')=-\delta'(x'-x)$ で，第4章 問題4 (3) の $\int f(x')\delta'(x'-x)\dd x'=-f'(x)$ を使うと符号の反転が2回で打ち消して $+\psi'(x)$ になる。$x$ での微分を積分の外に出して $-\ii\hbar\,\partial_{x}\int\delta(x-x')\psi(x')\dd x'$ とする道筋がいちばん短い。}
+\naze{左辺の積分が，$\hat{p}$ と $\ket{\psi}$ の間に位置の完全性 $\int\ket{x'}\bra{x'}\dd x'=\hat{1}$ を挟んだ $\matrixel{x}{\hat{p}}{\psi}$ そのものであることが書かれていない。}
 \end{kotaeutsushi}
 \begin{kizuki}
+\item \mae{第17章 問題2 (4)・11-08} 積分の中の $\delta'$ を動かす根拠をまた書かなかった。$\delta'(x-x')$ は「引数での微分」なので，積分変数 $x'$ で部分積分すると $\partial_{x'}\delta(x-x')=-\delta'(x-x')$ と符号が1つ出る。符号がどこで何回変わるかを1行書くか，$x$ での微分を積分の外に出す（積分変数でない変数での微分は外に出せる）。
+\item \mae{第17章 問題2 (4)・11-08} 「$\matrixel{x}{\hat{p}}{\psi}$ に一致することを示せ」は，左辺の積分が完全性を挟んだ $\matrixel{x}{\hat{p}}{\psi}$ そのものだ，と1行書いて結ぶ。前回も同じ論点が抜けた。
+\end{kizuki}
+\begin{maekizuki}{2026-11-08}
 \item 位置表示の行列要素 $\matrixel{x}{\hat{A}}{x'}$ は $x$ と $x'$ の2変数の関数（連続な添字の「行列」）である。答えに両方の変数が入っているかで確かめる。
 \item \mae{第3章 問題2・10-18，10-21} 答えの式の記号の書き落とし（前回は複素定数の $\abs{A}^{2}$ を $A^{2}$ と書いた）。答えを書いたら，問題に出てくる変数（ここでは $x$ と $x'$）がすべて入っているか，絶対値や引数が落ちていないかを見直す。
 \item \mae{第4章 問題7 (1)・10-28，第7章 問題8 (2)・11-07} デルタ関数や微分を含む積分の変形の根拠が無い。積分の中の微分を動かすときは，「どの変数での微分か」「積分の外に出すのか，部分積分なのか」を毎回書く。積分変数でない変数での微分は $\int\partial_{x}F(x,x')\dd x'=\partial_{x}\int F(x,x')\dd x'$ と外に出せる。
-\end{kizuki}
+\end{maekizuki}
 \begin{tadashii}
 \houshin 固有ケットの性質と規格化 $\braket{x}{x'}=\delta(x-x')$ で行列要素を書く。$\hat{p}$ の位置表示の式は任意の $\ket{\psi}$ で成り立つので，$\ket{x'}$ や $\ket{k}$ を代入できる。
 \keisan \shoumonkai{1} $\hat{x}\ket{x'}=x'\ket{x'}$ なので
@@ -160,6 +165,112 @@ $(x-x')\delta(x-x')=0$ なので，これは $x\,\delta(x-x')$ と書いても�
 \end{ronten}
 \kenzan $\delta(x-x')$ の次元は $1/\text{長さ}$ で，$\braket{x}{x'}$ と同じである。(2) は $\hbar\times(1/\text{長さ})^{2}$，(4) は $\hbar\times(\psi\text{ の次元})/\text{長さ}$ で，$\hat{p}$（運動量 $=\hbar/\text{長さ}$）を作用させた量として整合する。(3) で固有値 $\hbar k$ が出たことは，与えた式が運動量の固有ケットに正しく働く例である。
 \tsumazuki (2) で $\partial/\partial x'$ にすると符号が逆になる（$\partial\delta(x-x')/\partial x'=-\partial\delta(x-x')/\partial x$）。微分がどちらの変数についてかを確かめる。
+\end{tadashii}
+\end{mondai}
+
+% toubun: kiroku\toubun\量子力学1\176_2026-11-30.tex
+\mondaibangou{3}
+\begin{mondai}{176-transl}{導出}{平行移動演算子から位置表示での運動量演算子の作用を導く}
+1次元の系で，位置演算子 $\hat{x}$ の固有ケットを $\ket{x}$（$\hat{x}\ket{x}=x\ket{x}$，$\braket{x}{x'}=\delta(x-x')$），平行移動演算子を $\hat{T}(a)=\exp(-\ii a\hat{p}/\hbar)$（$a$ は実数）とする。第12章で示した $\hat{T}(a)^{\dagger}\hat{x}\,\hat{T}(a)=\hat{x}+a$ を用いてよい。
+  \begin{shoumon}
+    \item $\hat{T}(a)\ket{x}$ が $\hat{x}$ の固有値 $x+a$ の固有ケットであることを示せ。以下，位相を $\hat{T}(a)\ket{x}=\ket{x+a}$ と選ぶ。
+    \item この式の両辺を $a$ で微分して $a=0$ とおくことにより，$\hat{p}\ket{x}$ を $\ket{x}$ の $x$ による微分で表せ。さらにエルミート共役をとって $\bra{x}\hat{p}$ を求めよ。
+    \item 状態 $\ket{\psi}$ の位置表示の波動関数を $\psi(x)=\braket{x}{\psi}$ とする。$\matrixel{x}{\hat{p}}{\psi}$，$\matrixel{x}{\hat{p}^{2}}{\psi}$，$\matrixel{x}{V(\hat{x})}{\psi}$ を $\psi(x)$ で表せ。ただし $V(\hat{x})$ は $\hat{x}$ のべき級数で定義される関数とする。
+  \end{shoumon}
+\notekiroku{2026-11-30 B ◎◎△}
+\begin{kotaeutsushi}{2026-11-30}
+\toi{1}{◎}{}
+$\hat{x}\hat{T}(a)\ket{x}=(x+a)\hat{T}(a)\ket{x}$ を示す。
+\begin{align*}
+\text{左辺}&=\hat{x}\sum_{n=0}^{\infty}\frac{1}{n!}\Bigl(-\frac{\ii a}{\hbar}\Bigr)^{n}\hat{p}^{n}\ket{x}\\
+&=\sum_{n=0}^{\infty}\frac{1}{n!}\Bigl(-\frac{\ii a}{\hbar}\Bigr)^{n}\hat{x}\hat{p}^{n}\ket{x}
+\end{align*}
+\begin{align*}
+\comm{\hat{x}}{\hat{p}^{n}}&=\hat{x}\hat{p}^{n}-\hat{p}^{n}\hat{x}\\
+&=\ii\hbar n\hat{p}^{n-1}
+\end{align*}
+\[ \therefore\ \hat{x}\hat{p}^{n}=\ii\hbar n\hat{p}^{n-1}+\hat{p}^{n}\hat{x} \]
+\begin{align*}
+\text{左辺}&=\frac{1}{0!}\Bigl(-\frac{\ii a}{\hbar}\Bigr)^{0}\hat{x}\hat{p}^{0}\ket{x}\\
+&\qquad+\sum_{n=1}^{\infty}\frac{1}{n!}\Bigl(-\frac{\ii a}{\hbar}\Bigr)^{n}\hat{x}\hat{p}^{n}\ket{x}\\
+&=\frac{1}{0!}\Bigl(-\frac{\ii a}{\hbar}\Bigr)^{0}\hat{x}\hat{p}^{0}\ket{x}\\
+&\qquad+\sum_{n=1}^{\infty}\frac{1}{n!}\Bigl(-\frac{\ii a}{\hbar}\Bigr)^{n}\\
+&\qquad\qquad\times(\ii\hbar n\hat{p}^{n-1}+\hat{p}^{n}\hat{x})\ket{x}\\
+&=\sum_{n=1}^{\infty}\frac{a}{(n-1)!}\Bigl(-\frac{\ii a}{\hbar}\Bigr)^{n-1}\hat{p}^{n-1}\ket{x}\\
+&\qquad+\sum_{n=0}^{\infty}\frac{1}{n!}\Bigl(-\frac{\ii a}{\hbar}\Bigr)^{n}\hat{p}^{n}\hat{x}\ket{x}\\
+&=a\exp\Bigl(-\frac{\ii a\hat{p}}{\hbar}\Bigr)\ket{x}\\
+&\qquad+x\exp\Bigl(-\frac{\ii a\hat{p}}{\hbar}\Bigr)\ket{x}\\
+&=(x+a)\hat{T}(a)\ket{x}
+\end{align*}
+\toi{2}{◎}{}
+\[ \hat{T}(a)\ket{x}=\ket{x+a} \]
+\begin{align*}
+&\pdv{}{a}\Bigl(\sum_{n=0}^{\infty}\frac{1}{n!}\Bigl(-\frac{\ii a}{\hbar}\Bigr)^{n}\hat{p}^{n}\ket{x}\Bigr)\\
+&=\sum_{n=1}^{\infty}\frac{1}{n!}\Bigl(-\frac{\ii}{\hbar}\Bigr)^{n}na^{n-1}\hat{p}^{n}\ket{x}\\
+&=\sum_{n=1}^{\infty}\frac{1}{(n-1)!}\Bigl(-\frac{\ii}{\hbar}\Bigr)^{n-1}a^{n-1}\hat{p}^{n-1}\\
+&\qquad\times\frac{1}{\ii\hbar}\hat{p}\ket{x}\\
+&=\hat{T}(a)\frac{1}{\ii\hbar}\hat{p}\ket{x}
+\end{align*}
+$a=0$ で $\hat{T}(0)=1$ なので $\to -(\ii/\hbar)\hat{p}\ket{x}$
+\[ \pdv{}{a}\ket{x+a}=\pdv{}{x}\ket{x} \]
+\[ \therefore\ -\frac{\ii}{\hbar}\hat{p}\ket{x}=\pdv{}{x}\ket{x} \]
+\[ \therefore\ \hat{p}\ket{x}=\ii\hbar\pdv{}{x}\ket{x} \]
+\[ \kakimachigai{(\hat{p}\ket{x})^{*}}{(\cdots)^{\dagger}}=\bra{x}\hat{p}^{\dagger}=\bra{x}\hat{p} \]
+\[ \kakimachigai{\Bigl(\ii\hbar\pdv{}{x}\ket{x}\Bigr)^{*}}{(\cdots)^{\dagger}}=-\ii\hbar\pdv{}{x}\bra{x} \]
+\toi{3}{△}{計算}
+\begin{align*}
+\matrixel{x}{\hat{p}}{\psi}&=\ayamari{\ii\hbar}{-\ii\hbar}\pdv{}{x}(\braket{x}{\psi})\\
+&=\ayamari{\ii\hbar}{-\ii\hbar}\psi'(x)
+\end{align*}
+\naze{(2) で求めたのは $\bra{x}\hat{p}=-\ii\hbar\,\partial_{x}\bra{x}$ で，右から $\ket{\psi}$ を掛けると $-\ii\hbar\psi'(x)$ になる。$+\ii\hbar$ はケットの式 $\hat{p}\ket{x}=\ii\hbar\,\partial_{x}\ket{x}$ の係数である。}
+\begin{align*}
+\matrixel{x}{\hat{p}^{2}}{\psi}&=\ayamari{\ii\hbar}{-\ii\hbar}\pdv{}{x}(\matrixel{x}{\hat{p}}{\psi})\\
+&=-\hbar^{2}\pdv[2]{}{x}\psi(x)\\
+&=-\hbar^{2}\psi''(x)
+\end{align*}
+\naze{符号の誤りを2回掛けるので打ち消し，$\matrixel{x}{\hat{p}^{2}}{\psi}=-\hbar^{2}\psi''(x)$ は正しい。}
+\[ \matrixel{x}{V(\hat{x})}{\psi}=V(x)\psi(x) \]
+\end{kotaeutsushi}
+\begin{kizuki}
+\item $\hat{p}\ket{x}=\ii\hbar\,\partial_{x}\ket{x}$ と $\bra{x}\hat{p}=-\ii\hbar\,\partial_{x}\bra{x}$ は符号が逆で，波動関数 $\psi(x)=\braket{x}{\psi}$ に微分として働くのはブラの式（$-\ii\hbar$）である。同じ日に解いた問題2 の前提 $\matrixel{x}{\hat{p}}{\psi}=-\ii\hbar\,\partial_{x}\braket{x}{\psi}$ と見比べるか，平面波 $\psi=\ee^{\ii p_{0}x/\hbar}$ を入れて $p_{0}\psi$ になるかで検算する（$+\ii\hbar$ だと $-p_{0}\psi$ になる）。
+\item \mae{第17章 問題10（072-translation）・11-08，第18章 問題1（073-unitary）・11-10} ケットからブラを作る共役を $(\cdots)^{*}$ と書いた（減点なし。今回は第18章 問題1 (3) でも同じ）。ケット・演算子には $\dagger$，数には $*$ と使い分ける。
+\end{kizuki}
+\begin{tadashii}
+\houshin $\hat{T}(a)$ のユニタリ性と第12章の $\hat{T}(a)^{\dagger}\hat{x}\,\hat{T}(a)=\hat{x}+a$ から固有値を調べる。次に $\hat{T}(a)\ket{x}=\ket{x+a}$ を $a$ で微分し，生成子 $\hat{p}$ の作用を固有値ラベルの微分に移す。
+\keisan \shoumonkai{1} $\hat{p}$ はエルミートなので $\hat{T}(a)^{\dagger}=\exp(\ii a\hat{p}/\hbar)=\hat{T}(a)^{-1}$ であり，$\hat{T}(a)\hat{T}(a)^{\dagger}=1$ である。これを $\hat{x}$ の前に挟むと
+\begin{align*}
+  \hat{x}\,\hat{T}(a)\ket{x}
+  &=\hat{T}(a)\bigl(\hat{T}(a)^{\dagger}\hat{x}\,\hat{T}(a)\bigr)\ket{x}\\
+  &=\hat{T}(a)(\hat{x}+a)\ket{x}\\
+  &=(x+a)\,\hat{T}(a)\ket{x} .
+\end{align*}
+よって $\hat{T}(a)\ket{x}$ は $\hat{x}$ の固有値 $x+a$ の固有ケットである。
+
+\shoumonkai{2} $\dv{}{a}\hat{T}(a)=(-\ii\hat{p}/\hbar)\,\hat{T}(a)$ なので，左辺の微分は
+\[
+  \left.\dv{}{a}\hat{T}(a)\ket{x}\right|_{a=0}=-\frac{\ii}{\hbar}\hat{p}\ket{x} .
+\]
+右辺 $\ket{x+a}$ を $a$ で微分して $a=0$ とおいたものは，固有値ラベル $x$ についての微分 $\dv{}{x}\ket{x}$ である。両者を等しいとおき，両辺に $\ii\hbar$ を掛けると
+\[
+  \hat{p}\ket{x}=\ii\hbar\dv{}{x}\ket{x} .
+\]
+エルミート共役をとる。$\hat{p}^{\dagger}=\hat{p}$ であり，係数 $\ii\hbar$ は複素共役 $-\ii\hbar$ に変わるので
+\[
+  \bra{x}\hat{p}=-\ii\hbar\dv{}{x}\bra{x} .
+\]
+
+\shoumonkai{3} 上の式の右から $\ket{\psi}$ を掛ける（$\dv{}{x}$ はラベル $x$ にだけ作用する）。$\hat{p}^{2}$ は $\bra{x}\hat{p}^{2}=(\bra{x}\hat{p})\hat{p}$ として同じ式を2回使う。
+\begin{align*}
+  \matrixel{x}{\hat{p}}{\psi}&=-\ii\hbar\dv{}{x}\braket{x}{\psi}=-\ii\hbar\dv{\psi}{x} ,\\
+  \matrixel{x}{\hat{p}^{2}}{\psi}&=-\ii\hbar\dv{}{x}\matrixel{x}{\hat{p}}{\psi}=-\hbar^{2}\dv[2]{\psi}{x} .
+\end{align*}
+$\hat{x}$ はエルミートなので $\bra{x}\hat{x}=x\bra{x}$ であり，これを繰り返して $\bra{x}\hat{x}^{n}=x^{n}\bra{x}$ となる。$V(\hat{x})$ はべき $\hat{x}^{n}$ の線形結合なので，各項に適用して
+\[
+  \matrixel{x}{V(\hat{x})}{\psi}=V(x)\,\psi(x) .
+\]
+\kotae{\shoumonkai{1} $\hat{x}\,\hat{T}(a)\ket{x}=(x+a)\,\hat{T}(a)\ket{x}$ \shoumonkai{2} $\hat{p}\ket{x}=\ii\hbar\dv{}{x}\ket{x}$，$\bra{x}\hat{p}=-\ii\hbar\dv{}{x}\bra{x}$ \shoumonkai{3} $-\ii\hbar\psi'(x)$，$-\hbar^{2}\psi''(x)$，$V(x)\psi(x)$}
+\kenzan $\hbar$ を長さで割ると運動量の次元になる。平面波 $\psi(x)=\ee^{\ii p_{0}x/\hbar}$ を代入すると $-\ii\hbar\psi'=p_{0}\psi$ となり，運動量 $p_{0}$ の状態として正しい。
+\tsumazuki $\hat{p}\ket{x}$ と $\bra{x}\hat{p}$ では $\ii\hbar$ の符号が逆になる。波動関数 $\psi(x)$ に微分として作用するのは後者である。
 \end{tadashii}
 \end{mondai}
 
