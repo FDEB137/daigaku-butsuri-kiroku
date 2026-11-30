@@ -1,14 +1,14 @@
 \documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
 \input{../../../templates/note.tex}
-\noteprint{量子力学1　第12章「交換子・同時固有状態・演算子の関数」}{2026-11-25}
+\noteprint{量子力学1　第12章「交換子・同時固有状態・演算子の関数」}{2026-11-30}
 %% note-moto	problems\量子力学1\shou12\量子力学1-12.tex
 \begin{document}
 \begin{kirokuichiran}
   \ichirangyou{\hyperlink{bt-m-046-comm}{1}}{L1・計算}{◎◎◎△}{A}{2026-11-01 (4)計算}
   \ichirangyou{\hyperlink{bt-m-048-free}{2}}{L1・計算}{◎◎○}{A}{2026-11-01 (3)記述}
   \ichirangyou{\hyperlink{bt-m-047-shift}{3}}{L1・計算}{◎◎○}{A}{2026-11-08 (3)記述}
-  \ichirangyou{4}{L1・計算}{}{未着手}{}
-  \ichirangyou{5}{L1・計算}{}{未着手}{}
+  \ichirangyou{\hyperlink{bt-m-167-dagger}{4}}{L1・計算}{◎◎○◎}{A}{2026-11-30 (3)記述}
+  \ichirangyou{\hyperlink{bt-m-168-comm}{5}}{L1・計算}{◎◎◎◎}{S}{2026-11-30}
   \ichirangyou{6}{L2・説明}{}{未着手}{}
   \ichirangyou{\hyperlink{bt-m-052-transl}{7}}{L2・計算}{◎◎◎◎}{B}{2026-11-08 ヒント1}
   \ichirangyou{8}{L2・導出}{}{未着手}{}
@@ -218,6 +218,181 @@ f(x+a)&\ayamari{\simeq}{=}\sum_{n=0}^{\infty}\frac{a^{n}}{n!}\frac{\dd^{n}f}{\dd
 \kenzan $a=0$ では恒等演算子になり，どの結果も元の関数に戻る。指数の肩 $\ii a\hat{p}/\hbar$ は（長さ）×（運動量）/$\hbar$ で無次元である。(2) の固有値は絶対値が $1$ で，平行移動で関数の大きさが変わらないことと合う。
 \tsumazuki $\hat{D}^{n}$ は $n$ 回の微分であり，$\hat{D}f$ の $n$ 乗ではない。また，$\exp(a\hat{D})$ は $f$ のグラフを $x$ の正の向きではなく負の向きにずらす（$f(x+a)$ の $x=-a$ での値が $f(0)$）。
 \end{tadashii}
+\end{mondai}
+
+% toubun: kiroku\toubun\量子力学1\167_2026-11-30.tex
+\mondaibangou{4}
+\begin{mondai}{167-dagger}{計算}{エルミート共役の定義と積の規則，指数関数型演算子のユニタリ性}
+エルミート共役は，任意のケット $\lvert u\rangle,\lvert v\rangle$ に対して $\langle v\vert X^{\dagger}\vert u\rangle=\langle u\vert X\vert v\rangle^{*}$ で定義される。また $(XY)^{\dagger}=Y^{\dagger}X^{\dagger}$，$(cX)^{\dagger}=c^{*}X^{\dagger}$（$c$ は複素数）は用いてよい。
+  \begin{shoumon}
+    \item ケット $\lvert\phi\rangle,\lvert\chi\rangle$ から作った演算子 $X=\lvert\phi\rangle\langle\chi\rvert$ について，定義に戻って $X^{\dagger}=\lvert\chi\rangle\langle\phi\rvert$ を示せ。
+    \item $A,B$ をエルミート演算子とする。$AB$，$[A,B]$，$\ii[A,B]$，$ABA$ のそれぞれについて，エルミートか，反エルミート（$X^{\dagger}=-X$）か，一般にはどちらでもないかを答えよ。
+    \item 演算子の指数関数を次で定義する。
+      \[
+        \ee^{X}=\sum_{n=0}^{\infty}\frac{X^{n}}{n!}
+      \]
+      $(\ee^{X})^{\dagger}=\ee^{X^{\dagger}}$ を示し，$G$ がエルミートなら $U=\ee^{\ii G}$ がユニタリであることを示せ。
+    \item $[\hat{a},\hat{a}^{\dagger}]=1$ を満たす $\hat{a}$ と複素数 $\alpha$ から作った $\hat{D}(\alpha)=\exp(\alpha\hat{a}^{\dagger}-\alpha^{*}\hat{a})$ について，$\hat{D}(\alpha)^{\dagger}=\hat{D}(-\alpha)$ を示し，$\hat{D}(\alpha)$ がユニタリであることを示せ。
+  \end{shoumon}
+\notekiroku{2026-11-30 A ◎◎○◎}
+\begin{kotaeutsushi}{2026-11-30}
+\toi{1}{◎}{}
+\begin{align*}
+\matrixel{u}{X}{v}^{*}&=(\braket{u}{\phi}\braket{\chi}{v})^{*}\\
+&=\braket{\chi}{v}^{*}\braket{u}{\phi}^{*}\\
+&=\braket{v}{\chi}\braket{\phi}{u}\quad\cdots\text{①}
+\end{align*}
+定義より
+\[ \matrixel{u}{X}{v}^{*}=\matrixel{v}{X^{\dagger}}{u}\quad\cdots\text{②} \]
+①②より $X^{\dagger}=\ket{\chi}\bra{\phi}$
+\toi{2}{◎}{}
+i)
+\[ (AB)^{\dagger}=B^{\dagger}A^{\dagger}=BA \]
+$AB=BA$ とはいえない。どちらでもない。
+
+ii)
+\begin{align*}
+\comm{A}{B}^{\dagger}&=(AB-BA)^{\dagger}\\
+&=B^{\dagger}A^{\dagger}-A^{\dagger}B^{\dagger}=BA-AB\\
+\comm{A}{B}&=AB-BA=-(BA-AB)
+\end{align*}
+反エルミート
+
+iii)
+\begin{align*}
+(\ii\comm{A}{B})^{\dagger}&=-\ii(BA-AB)=\ii(AB-BA)\\
+\ii\comm{A}{B}&=\ii(AB-BA)
+\end{align*}
+よってエルミート
+
+iv)
+\[ (ABA)^{\dagger}=A^{\dagger}(AB)^{\dagger}=A^{\dagger}B^{\dagger}A^{\dagger}=ABA \]
+よってエルミート
+\toi{3}{○}{記述}
+\begin{align*}
+(\ee^{X})^{\dagger}&=\sum_{n=0}^{\infty}\Bigl(\frac{X^{n}}{n!}\Bigr)^{\dagger}=\sum_{n=0}^{\infty}\frac{(X^{\dagger})^{n}}{n!}\\
+&=\ee^{X^{\dagger}}
+\end{align*}
+\begin{align*}
+U^{\dagger}U&=(\ee^{\ii G})^{\dagger}\ee^{\ii G}=\ee^{-\ii G^{\dagger}}\ee^{\ii G}\\
+&=\ayamari{\ee^{\ii(G-G^{\dagger})}}{\ee^{-\ii G}\ee^{\ii G}}
+\end{align*}
+\naze{指数法則 $\ee^{A}\ee^{B}=\ee^{A+B}$ は $A$ と $B$ が交換するときだけ成り立つ。$-\ii G^{\dagger}$ と $\ii G$ は一般には交換しないので，この段階ではまとめられない。先に $G^{\dagger}=G$ を入れて $\ee^{-\ii G}\ee^{\ii G}$ とし，$-\ii G$ と $\ii G$ が交換することを書いてから $\ee^{0}=1$ とする。}
+$G$ はエルミートなので $G=G^{\dagger}$
+
+$U^{\dagger}U=I$ よって $U$ はユニタリ
+\toi{4}{◎}{}
+\begin{align*}
+\hat{D}(\alpha)^{\dagger}&=\bigl(\exp(\alpha\hat{a}^{\dagger}-\alpha^{*}\hat{a})\bigr)^{\dagger}\\
+&=\exp(\alpha^{*}\hat{a}-\alpha\hat{a}^{\dagger})=\hat{D}(-\alpha)
+\end{align*}
+\begin{align*}
+&\hat{D}(\alpha)^{\dagger}\hat{D}(\alpha)\\
+&=\exp(\alpha^{*}\hat{a}-\alpha\hat{a}^{\dagger})\exp(\alpha\hat{a}^{\dagger}-\alpha^{*}\hat{a})\\
+&=\exp(0)\\
+&=\hat{I}
+\end{align*}
+よって $\hat{D}(\alpha)$ はユニタリ
+\end{kotaeutsushi}
+\begin{kizuki}
+\item \mae{第18章 問題1 (3)（073-unitary）・11-10} 指数法則 $\ee^{A}\ee^{B}=\ee^{A+B}$ は $A$ と $B$ が交換するときだけ使える。$\ee^{-\ii G^{\dagger}}\ee^{\ii G}$ のままではまとめられないので，エルミート性 $G^{\dagger}=G$ を先に使い，「$-\ii G$ と $\ii G$ は交換する」と書いてからまとめる。前回も $\hat{H}$ のエルミート性を使う場所を書かなかった。(4) は2つの指数が $X$ と $-X$ で交換することが式から見えるので，このまままとめてよい。
+\end{kizuki}
+\begin{tadashii}
+\houshin 定義 $\langle v\vert X^{\dagger}\vert u\rangle=\langle u\vert X\vert v\rangle^{*}$ を任意のケットで確かめる。積と定数倍の共役の規則（順序の反転と係数の複素共役）を組み合わせる。
+\keisan
+\shoumonkai{1} 任意の $\lvert u\rangle,\lvert v\rangle$ に対して
+  \begin{align*}
+    \langle v\vert X^{\dagger}\vert u\rangle&=\langle u\vert X\vert v\rangle^{*}=(\langle u\vert\phi\rangle\langle\chi\vert v\rangle)^{*}\\
+    &=\langle\phi\vert u\rangle\langle v\vert\chi\rangle=\langle v\vert\bigl(\lvert\chi\rangle\langle\phi\rvert\bigr)\vert u\rangle .
+  \end{align*}
+  $\lvert u\rangle,\lvert v\rangle$ は任意なので $X^{\dagger}=\lvert\chi\rangle\langle\phi\rvert$。3つ目の等号では $\langle u\vert\phi\rangle^{*}=\langle\phi\vert u\rangle$ を使い，数どうしの積の順序を入れ替えた。
+\shoumonkai{2} $(AB)^{\dagger}=B^{\dagger}A^{\dagger}=BA$。これが $AB$ に等しいのは $[A,B]=0$ のときだけなので，一般にはどちらでもない。
+  \begin{align*}
+    [A,B]^{\dagger}&=(AB-BA)^{\dagger}=BA-AB=-[A,B],\\
+    (\ii[A,B])^{\dagger}&=(-\ii)[A,B]^{\dagger}=(-\ii)(-[A,B])=\ii[A,B],\\
+    (ABA)^{\dagger}&=A^{\dagger}B^{\dagger}A^{\dagger}=ABA .
+  \end{align*}
+  よって $[A,B]$ は反エルミート，$\ii[A,B]$ はエルミート，$ABA$ はエルミートである（積の規則を2回使う）。
+\shoumonkai{3} 積の規則を繰り返すと $(X^{n})^{\dagger}=(X^{\dagger})^{n}$。係数 $1/n!$ は実数なので複素共役を取っても変わらない。項ごとに共役を取って
+  \[
+    (\ee^{X})^{\dagger}=\sum_{n=0}^{\infty}\frac{(X^{\dagger})^{n}}{n!}=\ee^{X^{\dagger}} .
+  \]
+  $G^{\dagger}=G$ なら $(\ii G)^{\dagger}=-\ii G$ なので $U^{\dagger}=\ee^{-\ii G}$。$\ii G$ と $-\ii G$ は可換なので指数法則が使え，$U^{\dagger}U=\ee^{-\ii G+\ii G}=1$，同様に $UU^{\dagger}=1$。
+\shoumonkai{4} $X=\alpha\hat{a}^{\dagger}-\alpha^{*}\hat{a}$ とおくと $(\alpha\hat{a}^{\dagger})^{\dagger}=\alpha^{*}\hat{a}$，$(\alpha^{*}\hat{a})^{\dagger}=\alpha\hat{a}^{\dagger}$ より $X^{\dagger}=\alpha^{*}\hat{a}-\alpha\hat{a}^{\dagger}=-X$。(3) より $\hat{D}(\alpha)^{\dagger}=\ee^{-X}=\exp(-\alpha\hat{a}^{\dagger}+\alpha^{*}\hat{a})=\hat{D}(-\alpha)$。$X$ と $-X$ は可換なので $\hat{D}(\alpha)^{\dagger}\hat{D}(\alpha)=\hat{D}(\alpha)\hat{D}(\alpha)^{\dagger}=\ee^{0}=1$ となり，ユニタリである（$X=\ii G$，$G=-\ii X$ はエルミート，と見てもよい）。
+\kotae{\shoumonkai{1} $X^{\dagger}=\lvert\chi\rangle\langle\phi\rvert$ \shoumonkai{2} $AB$：一般にどちらでもない（$[A,B]=0$ のときだけエルミート），$[A,B]$：反エルミート，$\ii[A,B]$：エルミート，$ABA$：エルミート \shoumonkai{3} $(\ee^{X})^{\dagger}=\ee^{X^{\dagger}}$，$U^{\dagger}U=UU^{\dagger}=1$ \shoumonkai{4} $\hat{D}(\alpha)^{\dagger}=\hat{D}(-\alpha)=\hat{D}(\alpha)^{-1}$}
+\kenzan 1次元空間では演算子は数で，$\dagger$ は複素共役になる。このとき $\ee^{\ii G}$（$G$ 実数）は絶対値1で (3) と整合する。$A=B$ なら $[A,B]=0$ で，0 はエルミートかつ反エルミートなので (2) と矛盾しない。$\alpha=0$ で $\hat{D}(0)=1$ も (4) と整合する。
+\tsumazuki $(\alpha\hat{a}^{\dagger})^{\dagger}$ で係数の複素共役を忘れて $\alpha\hat{a}$ とする誤りが多い。また $(\ee^{X})^{\dagger}=\ee^{X^{\dagger}}$ の後に $\ee^{X^{\dagger}}\ee^{X}=\ee^{X^{\dagger}+X}$ とまとめられるのは，$X^{\dagger}$ と $X$ が可換なときだけである。
+\end{tadashii}
+\end{mondai}
+
+% toubun: kiroku\toubun\量子力学1\168_2026-11-30.tex
+\mondaibangou{5}
+\begin{mondai}{168-comm}{計算}{交換子の代数と正準交換関係，量子 Poisson 括弧との対応}
+$\hat{x},\hat{p}$ は1次元の位置・運動量演算子で，$[\hat{x},\hat{p}]=\ii\hbar$ を満たす。
+  \begin{shoumon}
+    \item 任意の演算子 $A,B,C$ について $[A,BC]=[A,B]C+B[A,C]$ を示せ。
+    \item $[\hat{x},\hat{p}^{2}]$ を求めよ。
+    \item 正の整数 $n$ について $[\hat{x},\hat{p}^{n}]=\ii\hbar n\hat{p}^{n-1}$ を数学的帰納法で示せ。また同様にして $[\hat{p},\hat{x}^{n}]$ を求めよ。
+    \item 古典力学の Poisson 括弧を次のように書く。
+      \[
+        \{u,v\}_{\mathrm{PB}}=\pdv{u}{x}\pdv{v}{p}-\pdv{u}{p}\pdv{v}{x}
+      \]
+      Dirac は交換子 $uv-vu$ を $\ii\hbar$ と「量子 Poisson 括弧」の積に対応させた。$\{x,p^{n}\}_{\mathrm{PB}}$ を計算し，(3) の $[\hat{x},\hat{p}^{n}]$ との関係を述べよ。
+  \end{shoumon}
+\notekiroku{2026-11-30 S ◎◎◎◎}
+\begin{kotaeutsushi}{2026-11-30}
+\toi{1}{◎}{}
+\[ \comm{A}{BC}=ABC-BCA\quad\cdots\text{①} \]
+\begin{align*}
+&\comm{A}{B}C+B\comm{A}{C}\\
+&=(AB-BA)C+B(AC-CA)\\
+&=ABC-BAC+BAC-BCA\\
+&=ABC-BCA\quad\cdots\text{②}
+\end{align*}
+①②より $\comm{A}{BC}=\comm{A}{B}C+B\comm{A}{C}$
+\toi{2}{◎}{}
+\begin{align*}
+\comm{\hat{x}}{\hat{p}^{2}}&=\comm{\hat{x}}{\hat{p}}\hat{p}+\hat{p}\comm{\hat{x}}{\hat{p}}\\
+&=2\ii\hbar\hat{p}
+\end{align*}
+\toi{3}{◎}{}
+仮定：$\comm{\hat{x}}{\hat{p}^{n}}=\ii\hbar n\hat{p}^{n-1}$
+
+i) $n=1$ のとき
+\[ \comm{\hat{x}}{\hat{p}}=\ii\hbar\cdot1\cdot\hat{p}^{0}=\ii\hbar \]
+より成立。
+
+ii) $n=k$ で仮定が成り立つとき
+\begin{align*}
+\comm{\hat{x}}{\hat{p}^{k+1}}&=\comm{\hat{x}}{\hat{p}(\hat{p})^{k}}\\
+&=\comm{\hat{x}}{\hat{p}}\hat{p}^{k}+\hat{p}\comm{\hat{x}}{(\hat{p})^{k}}\\
+&=\ii\hbar\hat{p}^{k}+\hat{p}\cdot\ii\hbar k\hat{p}^{k-1}\\
+&=\ii\hbar(k+1)\hat{p}^{k}
+\end{align*}
+数学的帰納法より仮定は成り立つ。
+
+仮定：$\comm{\hat{p}}{\hat{x}^{n}}=-\ii\hbar n\hat{x}^{n-1}$
+
+i) $n=1$ のとき
+\[ \comm{\hat{p}}{\hat{x}}=-\ii\hbar\cdot1\cdot\hat{x}^{0}=-\ii\hbar \]
+より成立。
+
+ii) $n=k$ のとき
+\begin{align*}
+\comm{\hat{p}}{\hat{x}^{k+1}}&=\comm{\hat{p}}{\hat{x}(\hat{x})^{k}}\\
+&=\comm{\hat{p}}{\hat{x}}(\hat{x})^{k}+\hat{x}\comm{\hat{p}}{(\hat{x})^{k}}\\
+&=-\ii\hbar(\hat{x})^{k}+\hat{x}\cdot(-\ii\hbar k(\hat{x})^{k-1})\\
+&=-\ii\hbar(k+1)(\hat{x})^{k}
+\end{align*}
+\toi{4}{◎}{}
+\begin{align*}
+\{x,p^{n}\}_{\mathrm{PB}}&=\pdv{x}{x}\pdv{p^{n}}{p}-\pdv{x}{p}\pdv{p^{n}}{x}\\
+&=np^{n-1}
+\end{align*}
+これと $\ii\hbar$ の積は $\ii\hbar np^{n-1}$。
+\[ \comm{\hat{x}}{\hat{p}^{n}}=\ii\hbar n\hat{p}^{n-1} \]
+と一致する。
+\end{kotaeutsushi}
 \end{mondai}
 
 \level{2}
