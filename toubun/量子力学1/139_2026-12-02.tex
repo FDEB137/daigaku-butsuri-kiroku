@@ -1,0 +1,88 @@
+% 量子力学1 量子力学1-5 問題8（139-parity。答案では「問題3」と書いてあった） 解いた日 2026-12-02
+%% kotae
+\toi{1}{◎}{}
+\begin{align*}
+\hat{P}^{2}\psi(x)&=\hat{P}\psi(-x)\\
+&=\psi(x)
+\end{align*}
+よって $\hat{P}^{2}=\hat{1}$
+
+$\hat{P}$ の固有値を $\lambda$ とおく。
+\begin{align*}
+\hat{P}^{2}\psi(x)&=\hat{P}\lambda\psi(x)\\
+&=\lambda^{2}\psi(x)\\
+&=\psi(x)
+\end{align*}
+\[ \therefore\ \lambda^{2}=1,\quad\lambda=\pm1 \]
+i) $\lambda=1$ のとき
+\[ \hat{P}\psi(x)=\psi(x)\qquad\therefore\ \psi(-x)=\psi(x) \]
+$\psi(x)$ は偶関数
+
+ii) $\lambda=-1$ のとき
+\[ \hat{P}\psi(x)=-\psi(x)\qquad\therefore\ \psi(-x)=-\psi(x) \]
+$\psi(x)$ は奇関数
+\toi{2}{◎}{}
+\[ \int\phi^{*}(\hat{P}\psi)\dd x=\int_{-\infty}^{\infty}\phi^{*}(x)\psi(-x)\dd x \]
+$x=-z$ とする。
+\begin{align*}
+&=\int_{\infty}^{-\infty}\phi^{*}(-z)\psi(z)\cdot(-\dd z)\\
+&=\int_{-\infty}^{\infty}\phi^{*}(-z)\psi(z)\dd z\\
+&=\int(\hat{P}\phi)^{*}\psi\dd x
+\end{align*}
+よって $\hat{P}$ はエルミート
+\toi{3}{○}{計算}
+\begin{align*}
+\hat{P}\hat{x}\psi(x)&=\hat{P}x\psi(x)\\
+&=-x\psi(-x)\\
+-\hat{x}\hat{P}\psi(x)&=-x\psi(-x)
+\end{align*}
+\[ \therefore\ \hat{P}\hat{x}=-\hat{x}\hat{P} \]
+\begin{align*}
+\hat{P}\hat{p}\psi(x)&=\hat{P}\Bigl(-\ii\hbar\dv{}{x}\psi(x)\Bigr)\\
+&=\hat{P}\bigl(-\ii\hbar\psi'(x)\bigr)\\
+&=-\ii\hbar\psi'(-x)\\
+-\hat{p}\hat{P}\psi(x)&=\ii\hbar\dv{}{x}\psi(-x)\\
+&=-\ii\hbar\psi'(-x)
+\end{align*}
+\[ \therefore\ \hat{P}\hat{p}=-\hat{p}\hat{P} \]
+\[ \comm{\hat{P}}{\hat{H}}=\frac{1}{2m}\comm{\hat{P}}{\hat{p}^{2}}+\comm{\hat{P}}{V(x)} \]
+\begin{align*}
+\comm{\hat{P}}{\hat{p}^{2}}&=\hat{P}\hat{p}^{2}-\hat{p}^{2}\hat{P}\\
+&=(\hat{P}\hat{p})\hat{p}-\hat{p}(\hat{p}\hat{P})\\
+&=-\hat{p}\hat{P}\hat{p}+\hat{p}\hat{P}\hat{p}\\
+&=0
+\end{align*}
+\begin{align*}
+&\comm{\hat{P}}{V(x)}\psi(x)\\
+&=\hat{P}\bigl(V(x)\psi(x)\bigr)-V(x)\hat{P}\psi(x)\\
+&=\bigl(V(-x)-V(x)\bigr)\ayamari{\psi(x)}{\psi(-x)}
+\end{align*}
+\naze{$\hat{P}$ は $V(x)\psi(x)$ 全体の引数を $-x$ にするので $V(-x)\psi(-x)$ になり，第2項も $V(x)\psi(-x)$ である。差は $\bigl(V(-x)-V(x)\bigr)\hat{P}\psi(x)$ で，$\comm{\hat{P}}{V(x)}=\bigl(V(-x)-V(x)\bigr)\hat{P}$ と右に $\hat{P}$ が残る。以降はこの誤りを引き継ぐ。結論 $V(-x)=V(x)$ は，$\hat{P}\psi$ が任意の関数をとれることから同じく出る。}
+\[ \therefore\ \comm{\hat{P}}{V(x)}=V(-x)-V(x) \]
+\[ \comm{\hat{P}}{\hat{H}}=V(-x)-V(x)=0 \]
+\[ \therefore\ V(-x)=V(x) \]
+\toi{4}{○}{記述}
+\begin{align*}
+&\int\psi^{*}(x)\hat{P}\psi(x)\dd x\\
+&=\int\psi^{*}(x)\psi(-x)\dd x\\
+&=(\pi\sigma^{2})^{-1/2}\int\exp\Bigl(\frac{-(x-x_{0})^{2}}{2\sigma^{2}}\Bigr)\\
+&\qquad\times\exp\Bigl(\frac{-(-x-x_{0})^{2}}{2\sigma^{2}}\Bigr)\dd x\\
+&=(\pi\sigma^{2})^{-1/2}\int\exp\Bigl(\frac{-x^{2}-x_{0}^{2}}{\sigma^{2}}\Bigr)\dd x\\
+&=(\pi\sigma^{2})^{-1/2}\exp\Bigl(-\frac{x_{0}^{2}}{\sigma^{2}}\Bigr)\\
+&\qquad\times\int\exp\Bigl(-\frac{x^{2}}{\sigma^{2}}\Bigr)\dd x\\
+&=(\pi\sigma^{2})^{-1/2}\exp\Bigl(-\frac{x_{0}^{2}}{\sigma^{2}}\Bigr)\sqrt{\sigma^{2}\pi}\\
+&=\exp\Bigl(-\frac{x_{0}^{2}}{\sigma^{2}}\Bigr)
+\end{align*}
+\[ \psi_{\pm}=\frac{1\pm\hat{P}}{2}\psi \]
+\begin{align*}
+&\int\Bigl\lvert\frac{1\pm\hat{P}}{2}\psi(x)\Bigr\rvert^{2}\dd x\\
+&=\frac{1}{4}\int\abs{\psi(x)\pm\psi(-x)}^{2}\dd x\\
+&=\frac{1}{4}\int\psi(x)^{2}\pm2\psi(x)\psi(-x)+\psi(-x)^{2}\dd x\\
+&=\frac{1}{4}\bigl(1\pm2\expval{\hat{P}}+1\bigr)\\
+&=\frac{1}{2}\bigl(1\pm\expval{\hat{P}}\bigr)\\
+&=\frac{1}{2}\Bigl(1\pm\exp\Bigl(-\frac{x_{0}^{2}}{\sigma^{2}}\Bigr)\Bigr)
+\end{align*}
+\naze{確率を求めるのに，偶関数と奇関数が直交することを書いていない。$\psi_{+}$ と $\psi_{-}$ は $\hat{P}$ の異なる固有値 $\pm1$ の固有関数で，$\hat{P}$ はエルミート（(2)）なので直交する。だから $\int\abs{\psi}^{2}\dd x=\int\abs{\psi_{+}}^{2}\dd x+\int\abs{\psi_{-}}^{2}\dd x$ と分かれ，各成分の積分が確率として読める。}
+%% kizuki
+\item (3) $\hat{P}$ は関数の引数 $x$ をすべて $-x$ にするので，$\hat{P}\bigl(V(x)\psi(x)\bigr)=V(-x)\psi(-x)$ で，$V$ と $\psi$ の両方の引数が変わる。演算子の等式を作るとき，右辺が関数だけになって $\hat{P}$ が消えたら，作用させた $\psi$ の引数を落としていないかを疑う。直前の $\hat{P}\hat{x}\psi=-x\psi(-x)$ と同じ形（右に $\psi(-x)$）になるはずと見比べて検算する。
+\item \mae{第5章 問題8 (4)・11-20} 前回と同じく，確率を求めるのに偶関数と奇関数が直交すること（(2) で示した $\hat{P}$ のエルミート性）を書かなかった。$\psi_{\pm}$ を作ったら，すぐに「$\hat{P}$ の異なる固有値の固有関数で，$\hat{P}$ がエルミートなので直交する」と1行書いてから $\int\abs{\psi_{\pm}}^{2}\dd x$ を計算する。$P_{+}+P_{-}=1$ の検算もこの直交性から出る。

@@ -1,6 +1,6 @@
 \documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
 \input{../../../templates/note.tex}
-\noteprint{量子力学1　第12章「交換子・同時固有状態・演算子の関数」}{2026-11-30}
+\noteprint{量子力学1　第12章「交換子・同時固有状態・演算子の関数」}{2026-12-01}
 %% note-moto	problems\量子力学1\shou12\量子力学1-12.tex
 \begin{document}
 \begin{kirokuichiran}
@@ -10,8 +10,8 @@
   \ichirangyou{\hyperlink{bt-m-167-dagger}{4}}{L1・計算}{◎◎○◎}{A}{2026-11-30 (3)記述}
   \ichirangyou{\hyperlink{bt-m-168-comm}{5}}{L1・計算}{◎◎◎◎}{S}{2026-11-30}
   \ichirangyou{6}{L2・説明}{}{未着手}{}
-  \ichirangyou{\hyperlink{bt-m-052-transl}{7}}{L2・計算}{◎◎◎◎}{B}{2026-11-08 ヒント1}
-  \ichirangyou{8}{L2・導出}{}{未着手}{}
+  \ichirangyou{\hyperlink{bt-m-052-transl}{7}}{L2・計算}{◎◎◎◎}{S}{2026-12-02 2回目}
+  \ichirangyou{\hyperlink{bt-m-172-bch}{8}}{L2・導出}{◎◎○◎◎}{A}{2026-12-02 (3)記述}
   \ichirangyou{9}{L3・導出}{}{未着手}{}
   \ichirangyou{10}{L3・導出}{}{未着手}{}
   \ichirangyou{11}{L4・導出}{}{未着手}{}
@@ -396,7 +396,7 @@ ii) $n=k$ のとき
 \end{mondai}
 
 \level{2}
-% toubun: kiroku\toubun\量子力学1\052_2026-11-08.tex
+% toubun: kiroku\toubun\量子力学1\052_2026-12-02.tex
 \mondaibangou{7}
 \begin{mondai}{052-transl}{計算}{交換子の帰納的な計算と演算子の指数関数を組み合わせた，並進の演算子による $\hat{x}$ の変換}
 1次元で $\comm{\hat{x}}{\hat{p}}=\ii\hbar$ とし，$a$ を実定数として次の演算子を考える。
@@ -408,60 +408,171 @@ ii) $n=k$ のとき
     \item $\hat{T}(a)^{-1}\hat{x}\hat{T}(a)$ を $\hat{x}$ で表せ。
     \item $\hat{p}=-\ii\hbar\,\dd/\dd x$ のとき $\hat{T}(a)\psi(x)$ を $\psi$ で表せ。また，(3) の結果を任意の関数 $\psi(x)$ に作用させて直接確かめよ。
   \end{shoumon}
-\notekiroku{2026-11-08 B ◎◎◎◎ (ヒント1)}
-\begin{kotaeutsushi}{2026-11-08}
+\notekiroku{2026-11-08 B ◎◎◎◎ (ヒント1) → 2026-12-02 S ◎◎◎◎}
+\begin{kotaeutsushi}{2026-12-02}
 \toi{1}{◎}{}
+仮定：$\comm{\hat{x}}{\hat{p}^{n}}=\ii\hbar n\hat{p}^{n-1}$
+
 i) $n=1$ のとき
-\[ \comm{\hat{x}}{\hat{p}}=\ii\hbar\cdot1\cdot\hat{p}^{0}=\ii\hbar \]
-ii) $\comm{\hat{x}}{\hat{p}^{k}}=\ii\hbar k\hat{p}^{k-1}$ と仮定する。
+\[ \comm{\hat{x}}{\hat{p}}=\ii\hbar\quad\text{より成り立つ。} \]
+ii) $n=k$ で仮定が成り立つとき
 \begin{align*}
-\comm{\hat{x}}{\hat{p}^{k+1}}&=\comm{\hat{x}}{\hat{p}\hat{p}^{k}}\\
-&=\hat{p}\comm{\hat{x}}{\hat{p}^{k}}+\comm{\hat{x}}{\hat{p}}\hat{p}^{k}\\
-&=\ii\hbar k\hat{p}^{k}+\ii\hbar\hat{p}^{k}\\
+\comm{\hat{x}}{\hat{p}^{k+1}}&=\comm{\hat{x}}{\hat{p}(\hat{p}^{k})}\\
+&=\comm{\hat{x}}{\hat{p}}\hat{p}^{k}+\hat{p}\comm{\hat{x}}{\hat{p}^{k}}\\
+&=\ii\hbar\hat{p}^{k}+\hat{p}(\ii\hbar k\hat{p}^{k-1})\\
 &=\ii\hbar(k+1)\hat{p}^{k}
 \end{align*}
+i)，ii) から数学的帰納法より
+\[ \comm{\hat{x}}{\hat{p}^{n}}=\ii\hbar n\hat{p}^{n-1} \]
 \toi{2}{◎}{}
 \begin{align*}
-&\comm{\hat{x}}{\hat{T}(a)}\\
-&=\Bigl[\hat{x},\sum_{n=0}^{\infty}\frac{1}{n!}\Bigl(-\frac{\ii a}{\hbar}\Bigr)^{n}\hat{p}^{n}\Bigr]\\
+\comm{\hat{x}}{\hat{T}(a)}&=\biggl[\hat{x},\sum_{n=0}^{\infty}\frac{1}{n!}\Bigl(-\frac{\ii a\hat{p}}{\hbar}\Bigr)^{n}\biggr]\\
 &=\sum_{n=0}^{\infty}\frac{1}{n!}\Bigl(-\frac{\ii a}{\hbar}\Bigr)^{n}\comm{\hat{x}}{\hat{p}^{n}}\\
-&=\frac{1}{0!}\Bigl(-\frac{\ii a}{\hbar}\Bigr)^{0}\comm{\hat{x}}{\hat{1}}\\
-&\qquad+\sum_{n=1}^{\infty}\frac{1}{n!}\Bigl(-\frac{\ii a}{\hbar}\Bigr)^{n}\ii\hbar n\hat{p}^{n-1}\\
-&=\sum_{n=1}^{\infty}\frac{1}{(n-1)!}\Bigl(-\frac{\ii a}{\hbar}\Bigr)^{n-1}\\
-&\qquad\times\Bigl(-\frac{\ii a}{\hbar}\Bigr)\ii\hbar\hat{p}^{n-1}\\
-&=a\sum_{n=1}^{\infty}\frac{1}{(n-1)!}\Bigl(-\frac{\ii a}{\hbar}\Bigr)^{n-1}\hat{p}^{n-1}
+&=\sum_{n=1}^{\infty}\frac{1}{n!}\Bigl(-\frac{\ii a}{\hbar}\Bigr)^{n}\comm{\hat{x}}{\hat{p}^{n}}
 \end{align*}
-（$n-1=m$ とおく）
+（脇に $\comm{\hat{x}}{\hat{p}^{0}}=0$ と書き，矢印で $n=0$ の項を除いた行につなぐ）
 \begin{align*}
-&=a\sum_{m=0}^{\infty}\frac{1}{m!}\Bigl(-\frac{\ii a}{\hbar}\Bigr)^{m}\hat{p}^{m}\\
+&=\sum_{n=1}^{\infty}\frac{1}{n!}\Bigl(-\frac{\ii a}{\hbar}\Bigr)^{n}\ii\hbar n\hat{p}^{n-1}\\
+&=\sum_{n=1}^{\infty}\frac{a}{(n-1)!}\Bigl(-\frac{\ii a}{\hbar}\Bigr)^{n-1}\hat{p}^{n-1}\\
+&=a\exp\Bigl(-\frac{\ii a\hat{p}}{\hbar}\Bigr)\\
 &=a\hat{T}(a)
 \end{align*}
 \toi{3}{◎}{}
 \begin{align*}
-&\hat{T}(a)^{-1}\comm{\hat{x}}{\hat{T}(a)}\\
-&=\hat{T}(a)^{-1}\hat{x}\hat{T}(a)-\underbrace{\hat{T}(a)^{-1}\hat{T}(a)}_{\hat{1}}\hat{x}
+\comm{\hat{x}}{\hat{T}(a)}&=\hat{x}\hat{T}(a)-\hat{T}(a)\hat{x}\\
+&=a\hat{T}(a)
 \end{align*}
+\[ \therefore\ \hat{x}\hat{T}(a)=\hat{T}(a)\hat{x}+a\hat{T}(a) \]
 \begin{align*}
-\therefore\ \hat{T}(a)^{-1}\hat{x}\hat{T}(a)&=\hat{T}(a)^{-1}a\hat{T}(a)+\hat{x}\\
-&=a+\hat{x}
+\hat{T}(a)^{-1}\hat{x}\hat{T}(a)&=\hat{T}(-a)\bigl(\hat{T}(a)\hat{x}+a\hat{T}(a)\bigr)\\
+&=\exp(0)\hat{x}+a\exp(0)\\
+&=\hat{x}+a
 \end{align*}
 \toi{4}{◎}{}
 \begin{align*}
-\hat{T}(a)\psi&=\sum_{n=0}^{\infty}\frac{1}{n!}\Bigl(-\frac{\ii a}{\hbar}\Bigr)^{n}\\
-&\qquad\times\Bigl(-\ii\hbar\frac{\dd}{\dd x}\Bigr)^{n}\psi(x)\\
-&=\sum_{n=0}^{\infty}\frac{(-a)^{n}}{n!}\frac{\dd^{n}}{\dd x^{n}}\psi(x)\\
+&\hat{T}(a)\psi(x)\\
+&=\exp\Bigl(-\frac{\ii a}{\hbar}\kakimachigai{-\ii\hbar\frac{\dd}{\dd x}}{(-\ii\hbar\tfrac{\dd}{\dd x})}\Bigr)\psi(x)\\
 &=\exp\Bigl(-a\frac{\dd}{\dd x}\Bigr)\psi(x)\\
 &=\psi(x-a)
 \end{align*}
 \begin{align*}
 &\hat{T}(a)^{-1}\hat{x}\hat{T}(a)\psi(x)\\
-&=\hat{T}(a)^{-1}\hat{x}\kakimachigai{\psi(x+a)}{\psi(x-a)}\\
-&=\hat{T}(a)^{-1}x\psi(x-a)\\
+&=\hat{T}(-a)\hat{x}\psi(x-a)\\
+&=\hat{T}(-a)x\psi(x-a)\\
 &=(x+a)\psi(x+a-a)\\
-&=(x+a)\psi(x)\\
-&=(a+\hat{x})\psi(x)
+&=(x+a)\psi(x)
 \end{align*}
+\[ \therefore\ \hat{T}(a)^{-1}\hat{x}\hat{T}(a)=\hat{x}+a \]
 \end{kotaeutsushi}
+\end{mondai}
+
+% toubun: kiroku\toubun\量子力学1\172_2026-12-02.tex
+\mondaibangou{8}
+\begin{mondai}{172-bch}{導出}{交換子が中心的な場合の BCH 公式の導出と演算子の順序の並べ替え}
+演算子 $A,B$ の交換子 $C=[A,B]$ が $A$ とも $B$ とも可換であるとする。$s$ は実数とする。
+  \begin{shoumon}
+    \item $\ee^{sA}B\ee^{-sA}=B+sC$ を示せ。
+    \item $F(s)=\ee^{sA}\ee^{sB}$ とおく。$\dv{F}{s}=(A+B+sC)F(s)$ を示せ。
+    \item $G(s)=\exp\bigl(s(A+B)+s^{2}C/2\bigr)$ も (2) と同じ微分方程式と初期条件 $G(0)=1$ を満たすことを示し，$\ee^{A}\ee^{B}=\ee^{A+B+C/2}$ を導け。
+    \item $[\hat{a},\hat{a}^{\dagger}]=1$ のとき，(3) を用いて $\hat{D}(\alpha)=\exp(\alpha\hat{a}^{\dagger}-\alpha^{*}\hat{a})$ を $\hat{D}(\alpha)=\ee^{\lvert\alpha\rvert^{2}/2}\ee^{-\alpha^{*}\hat{a}}\ee^{\alpha\hat{a}^{\dagger}}$ と書き換えられることを示せ。
+    \item 真空期待値 $\langle0\vert \hat{D}(\alpha)\vert0\rangle$ を，(4) の形と $\hat{D}(\alpha)=\ee^{-\lvert\alpha\rvert^{2}/2}\ee^{\alpha\hat{a}^{\dagger}}\ee^{-\alpha^{*}\hat{a}}$ の形の両方で計算し，一致することを確かめよ。必要なら $\langle0\vert\hat{a}^{m}(\hat{a}^{\dagger})^{n}\vert0\rangle=n!\,\delta_{mn}$ を用いてよい。
+  \end{shoumon}
+\notekiroku{2026-12-02 A ◎◎○◎◎}
+\begin{kotaeutsushi}{2026-12-02}
+\toi{1}{◎}{}
+\begin{align*}
+\ee^{sA}B\ee^{-sA}&=B+\comm{sA}{B}\\
+&\qquad+\frac{1}{2!}\underbrace{\kakimachigai{\comm{sA}{\comm{A}{B}}}{\comm{sA}{\comm{sA}{B}}}}_{0}+\cdots\\
+&=B+sC
+\end{align*}
+\toi{2}{◎}{}
+\begin{align*}
+\dv{F}{s}&=A\ee^{sA}\ee^{sB}+\ee^{sA}B\ee^{sB}\\
+&=A\ee^{sA}\ee^{sB}+\ee^{sA}B\ee^{-sA}\ee^{sA}\ee^{sB}\\
+&=(A+\ee^{sA}B\ee^{-sA})\ee^{sA}\ee^{sB}\\
+&=(A+B+sC)F(s)
+\end{align*}
+\toi{3}{○}{記述}
+\begin{align*}
+\dv{G}{s}&=(A+B+sC)\exp\bigl(s(A+B)+s^{2}C/2\bigr)\\
+&=(A+B+sC)G(s)
+\end{align*}
+\naze{演算子の指数関数を $\dv{}{s}\ee^{X(s)}=X'(s)\ee^{X(s)}$ と微分できるのは，$X(s)$ と $X'(s)$ が交換するときだけである。$X(s)=s(A+B)+s^{2}C/2$，$X'(s)=A+B+sC$ で，$C$ が $A$・$B$ と交換するので $X(s)$ と $X'(s)$ は交換する。このことを書いてから微分する。}
+\[ G(0)=\exp(0)=1 \]
+同じ微分方程式と初期条件を満たす。
+
+よって $F(s)=G(s)$
+\[ \ee^{sA}\ee^{sB}=\ee^{sA+sB+s^{2}C/2} \]
+$s=1$ のとき，
+\[ \ee^{A}\ee^{B}=\ee^{A+B+C/2} \]
+\toi{4}{◎}{}
+\[ \comm{\hat{a}}{1}=0,\quad\comm{\hat{a}^{\dagger}}{1}=0 \]
+\[ A=-\alpha^{*}\hat{a},\quad B=\alpha\hat{a}^{\dagger} \]
+\[ C=\comm{A}{B}=-\abs{\alpha}^{2}\comm{\hat{a}}{\hat{a}^{\dagger}}=-\abs{\alpha}^{2} \]
+\[ \hat{D}(\alpha)=\exp(A+B) \]
+\begin{align*}
+\hat{D}(\alpha)\ee^{-\abs{\alpha}^{2}/2}&=\exp(A+B+C/2)\\
+&=\ee^{A}\ee^{B}
+\end{align*}
+\begin{align*}
+\hat{D}(\alpha)&=\ee^{\abs{\alpha}^{2}/2}\ee^{A}\ee^{B}\\
+&=\ee^{\abs{\alpha}^{2}/2}\ee^{-\alpha^{*}\hat{a}}\ee^{\alpha\hat{a}^{\dagger}}
+\end{align*}
+\toi{5}{◎}{}
+（(4) の形）
+\begin{align*}
+&\matrixel{0}{\hat{D}(\alpha)}{0}\\
+&=\ee^{\abs{\alpha}^{2}/2}\bra{0}\biggl(\sum_{m=0}^{\infty}\frac{1}{m!}(-\alpha^{*}\hat{a})^{m}\biggr)\\
+&\qquad\times\biggl(\sum_{n=0}^{\infty}\frac{1}{n!}(\alpha\hat{a}^{\dagger})^{n}\biggr)\ket{0}\\
+&=\ee^{\abs{\alpha}^{2}/2}\sum_{n=0}^{\infty}\frac{1}{n!}\frac{1}{n!}(-\alpha^{*})^{n}\alpha^{n}\,n!\\
+&=\ee^{\abs{\alpha}^{2}/2}\sum_{n=0}^{\infty}\frac{1}{n!}(-\abs{\alpha}^{2})^{n}\\
+&=\ee^{\abs{\alpha}^{2}/2}\ee^{-\abs{\alpha}^{2}}\\
+&=\ee^{-\abs{\alpha}^{2}/2}
+\end{align*}
+\begin{align*}
+&\matrixel{0}{\hat{D}(\alpha)}{0}\\
+&=\ee^{-\abs{\alpha}^{2}/2}\bra{0}\biggl(\sum_{m=0}^{\infty}\frac{1}{m!}(\alpha\hat{a}^{\dagger})^{m}\biggr)\\
+&\qquad\times\biggl(\sum_{n=0}^{\infty}\frac{1}{n!}(-\alpha^{*}\hat{a})^{n}\biggr)\ket{0}
+\end{align*}
+$m\ge1$ において $\bra{0}\hat{a}^{\dagger}=0$ より，
+\[ \bra{0}\sum_{m=1}^{\infty}\frac{1}{m!}(\alpha\hat{a}^{\dagger})^{m}=0 \]
+$n\ge1$ において $\hat{a}\ket{0}=0$ より，
+\[ \sum_{n=1}^{\infty}\frac{1}{n!}(-\alpha^{*}\hat{a})^{n}\ket{0}=0 \]
+\begin{align*}
+&\matrixel{0}{\hat{D}(\alpha)}{0}\\
+&=\ee^{-\abs{\alpha}^{2}/2}\bra{0}\frac{1}{0!}(\alpha\hat{a}^{\dagger})^{0}\\
+&\qquad\frac{1}{0!}\kakimachigai{(\alpha^{*}\hat{a})^{0}}{(-\alpha^{*}\hat{a})^{0}}\ket{0}\\
+&=\ee^{-\abs{\alpha}^{2}/2}
+\end{align*}
+一致
+\end{kotaeutsushi}
+\begin{kizuki}
+\item \mae{第12章 問題4 (3)（167-dagger）・11-30} 演算子の指数関数を $\dv{}{s}\ee^{X(s)}=X'(s)\ee^{X(s)}$ と微分できるのは，$X(s)$ と $X'(s)$ が交換するときだけである（数の指数関数と同じ規則は，交換するときにしか使えない）。前回は指数法則 $\ee^{A}\ee^{B}=\ee^{A+B}$ を交換を確かめずに使った。この問題は交換しない演算子の指数関数が主題なので，指数関数の計算をするたびに「どれとどれが交換するから使える」を1行書く。ここでは $C$ が $A$・$B$ と交換するので $X=s(A+B)+s^{2}C/2$ と $X'=A+B+sC$ が交換する。
+\end{kizuki}
+\begin{tadashii}
+\houshin $C$ が $A,B$ と可換なので，展開公式の級数は1次で止まる。$F(s)$ の微分方程式を作り，同じ方程式と初期条件を満たす $G(s)$ と比べる（1階の線形微分方程式の解は初期条件で一意に決まる）。
+\keisan
+\shoumonkai{1} 展開公式で $[A,B]=C$，$[A,C]=0$ なので2次以降の項が消え，$\ee^{sA}B\ee^{-sA}=B+sC$。
+\shoumonkai{2} 積の微分と (1) より
+  \[
+    \dv{F}{s}=A\ee^{sA}\ee^{sB}+\ee^{sA}B\ee^{sB}=\bigl(A+\ee^{sA}B\ee^{-sA}\bigr)\ee^{sA}\ee^{sB}=(A+B+sC)F(s) .
+  \]
+\shoumonkai{3} $X(s)=s(A+B)+s^{2}C/2$ とおくと $X'(s)=A+B+sC$。$C$ は $A+B$ と可換なので $X'(s)$ と $X(s)$ は可換で，$\ee^{X(s+h)}=\ee^{X(s)}\ee^{hX'(s)+O(h^{2})}$ から $\dv{}{s}\ee^{X(s)}=X'(s)\ee^{X(s)}$。よって $G$ は (2) と同じ方程式を満たし，$G(0)=F(0)=1$。解の一意性より $F(s)=G(s)$。$s=1$ として $\ee^{A}\ee^{B}=\ee^{A+B+C/2}$。
+\shoumonkai{4} $A=-\alpha^{*}\hat{a}$，$B=\alpha\hat{a}^{\dagger}$ とすると $C=[A,B]=-\alpha^{*}\alpha[\hat{a},\hat{a}^{\dagger}]=-\lvert\alpha\rvert^{2}$（数なので $A,B$ と可換）。(3) より
+  \[
+    \ee^{-\alpha^{*}\hat{a}}\ee^{\alpha\hat{a}^{\dagger}}=\exp\Bigl(\alpha\hat{a}^{\dagger}-\alpha^{*}\hat{a}-\frac{\lvert\alpha\rvert^{2}}{2}\Bigr)=\ee^{-\lvert\alpha\rvert^{2}/2}\hat{D}(\alpha) .
+  \]
+  両辺に $\ee^{\lvert\alpha\rvert^{2}/2}$ を掛けて $\hat{D}(\alpha)=\ee^{\lvert\alpha\rvert^{2}/2}\ee^{-\alpha^{*}\hat{a}}\ee^{\alpha\hat{a}^{\dagger}}$。
+\shoumonkai{5} 正規順序の形：$\ee^{-\alpha^{*}\hat{a}}\lvert0\rangle=\lvert0\rangle$（$\hat{a}\lvert0\rangle=0$），$\langle0\rvert\ee^{\alpha\hat{a}^{\dagger}}=\langle0\rvert$（$\langle0\rvert\hat{a}^{\dagger}=(\hat{a}\lvert0\rangle)^{\dagger}=0$）より $\langle0\vert \hat{D}(\alpha)\vert0\rangle=\ee^{-\lvert\alpha\rvert^{2}/2}$。
+  (4) の形：指数を級数に展開して
+  \[
+    \langle0\vert \hat{D}(\alpha)\vert0\rangle=\ee^{\lvert\alpha\rvert^{2}/2}\sum_{m,n}\frac{(-\alpha^{*})^{m}\alpha^{n}}{m!\,n!}\langle0\vert\hat{a}^{m}(\hat{a}^{\dagger})^{n}\vert0\rangle=\ee^{\lvert\alpha\rvert^{2}/2}\sum_{n=0}^{\infty}\frac{(-\lvert\alpha\rvert^{2})^{n}}{n!}=\ee^{\lvert\alpha\rvert^{2}/2}\ee^{-\lvert\alpha\rvert^{2}}=\ee^{-\lvert\alpha\rvert^{2}/2} .
+  \]
+  両者は一致する。
+\kotae{\shoumonkai{1} $\ee^{sA}B\ee^{-sA}=B+sC$ \shoumonkai{2} $\dv{F}{s}=(A+B+sC)F(s)$ \shoumonkai{3} $\ee^{A}\ee^{B}=\ee^{A+B+C/2}$ \shoumonkai{4} $\hat{D}(\alpha)=\ee^{\lvert\alpha\rvert^{2}/2}\ee^{-\alpha^{*}\hat{a}}\ee^{\alpha\hat{a}^{\dagger}}$ \shoumonkai{5} どちらも $\langle0\vert \hat{D}(\alpha)\vert0\rangle=\ee^{-\lvert\alpha\rvert^{2}/2}$}
+\kenzan $C=0$ なら可換な場合の指数法則 $\ee^{A}\ee^{B}=\ee^{A+B}$ に戻る。$\alpha=0$ で $D=1$，$\langle0\vert D\vert0\rangle=1$。$\lvert\langle0\vert\alpha\rangle\rvert^{2}=\ee^{-\lvert\alpha\rvert^{2}}$ は，Poisson 分布の $n=0$ の確率と一致する。
+\tsumazuki 正規順序（$\hat{a}^{\dagger}$ が左）と反正規順序（$\hat{a}$ が左）で前の因子の符号が $\ee^{\mp\lvert\alpha\rvert^{2}/2}$ と逆になる。$C=[A,B]$ の順序を $[B,A]$ と取り違えると符号を誤る。
+\end{tadashii}
 \end{mondai}
 
 \noteowari

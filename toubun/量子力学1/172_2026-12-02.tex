@@ -1,0 +1,70 @@
+% 量子力学1 量子力学1-12 問題8（172-bch） 解いた日 2026-12-02
+%% kotae
+\toi{1}{◎}{}
+\begin{align*}
+\ee^{sA}B\ee^{-sA}&=B+\comm{sA}{B}\\
+&\qquad+\frac{1}{2!}\underbrace{\kakimachigai{\comm{sA}{\comm{A}{B}}}{\comm{sA}{\comm{sA}{B}}}}_{0}+\cdots\\
+&=B+sC
+\end{align*}
+\toi{2}{◎}{}
+\begin{align*}
+\dv{F}{s}&=A\ee^{sA}\ee^{sB}+\ee^{sA}B\ee^{sB}\\
+&=A\ee^{sA}\ee^{sB}+\ee^{sA}B\ee^{-sA}\ee^{sA}\ee^{sB}\\
+&=(A+\ee^{sA}B\ee^{-sA})\ee^{sA}\ee^{sB}\\
+&=(A+B+sC)F(s)
+\end{align*}
+\toi{3}{○}{記述}
+\begin{align*}
+\dv{G}{s}&=(A+B+sC)\exp\bigl(s(A+B)+s^{2}C/2\bigr)\\
+&=(A+B+sC)G(s)
+\end{align*}
+\naze{演算子の指数関数を $\dv{}{s}\ee^{X(s)}=X'(s)\ee^{X(s)}$ と微分できるのは，$X(s)$ と $X'(s)$ が交換するときだけである。$X(s)=s(A+B)+s^{2}C/2$，$X'(s)=A+B+sC$ で，$C$ が $A$・$B$ と交換するので $X(s)$ と $X'(s)$ は交換する。このことを書いてから微分する。}
+\[ G(0)=\exp(0)=1 \]
+同じ微分方程式と初期条件を満たす。
+
+よって $F(s)=G(s)$
+\[ \ee^{sA}\ee^{sB}=\ee^{sA+sB+s^{2}C/2} \]
+$s=1$ のとき，
+\[ \ee^{A}\ee^{B}=\ee^{A+B+C/2} \]
+\toi{4}{◎}{}
+\[ \comm{\hat{a}}{1}=0,\quad\comm{\hat{a}^{\dagger}}{1}=0 \]
+\[ A=-\alpha^{*}\hat{a},\quad B=\alpha\hat{a}^{\dagger} \]
+\[ C=\comm{A}{B}=-\abs{\alpha}^{2}\comm{\hat{a}}{\hat{a}^{\dagger}}=-\abs{\alpha}^{2} \]
+\[ \hat{D}(\alpha)=\exp(A+B) \]
+\begin{align*}
+\hat{D}(\alpha)\ee^{-\abs{\alpha}^{2}/2}&=\exp(A+B+C/2)\\
+&=\ee^{A}\ee^{B}
+\end{align*}
+\begin{align*}
+\hat{D}(\alpha)&=\ee^{\abs{\alpha}^{2}/2}\ee^{A}\ee^{B}\\
+&=\ee^{\abs{\alpha}^{2}/2}\ee^{-\alpha^{*}\hat{a}}\ee^{\alpha\hat{a}^{\dagger}}
+\end{align*}
+\toi{5}{◎}{}
+（(4) の形）
+\begin{align*}
+&\matrixel{0}{\hat{D}(\alpha)}{0}\\
+&=\ee^{\abs{\alpha}^{2}/2}\bra{0}\biggl(\sum_{m=0}^{\infty}\frac{1}{m!}(-\alpha^{*}\hat{a})^{m}\biggr)\\
+&\qquad\times\biggl(\sum_{n=0}^{\infty}\frac{1}{n!}(\alpha\hat{a}^{\dagger})^{n}\biggr)\ket{0}\\
+&=\ee^{\abs{\alpha}^{2}/2}\sum_{n=0}^{\infty}\frac{1}{n!}\frac{1}{n!}(-\alpha^{*})^{n}\alpha^{n}\,n!\\
+&=\ee^{\abs{\alpha}^{2}/2}\sum_{n=0}^{\infty}\frac{1}{n!}(-\abs{\alpha}^{2})^{n}\\
+&=\ee^{\abs{\alpha}^{2}/2}\ee^{-\abs{\alpha}^{2}}\\
+&=\ee^{-\abs{\alpha}^{2}/2}
+\end{align*}
+\begin{align*}
+&\matrixel{0}{\hat{D}(\alpha)}{0}\\
+&=\ee^{-\abs{\alpha}^{2}/2}\bra{0}\biggl(\sum_{m=0}^{\infty}\frac{1}{m!}(\alpha\hat{a}^{\dagger})^{m}\biggr)\\
+&\qquad\times\biggl(\sum_{n=0}^{\infty}\frac{1}{n!}(-\alpha^{*}\hat{a})^{n}\biggr)\ket{0}
+\end{align*}
+$m\ge1$ において $\bra{0}\hat{a}^{\dagger}=0$ より，
+\[ \bra{0}\sum_{m=1}^{\infty}\frac{1}{m!}(\alpha\hat{a}^{\dagger})^{m}=0 \]
+$n\ge1$ において $\hat{a}\ket{0}=0$ より，
+\[ \sum_{n=1}^{\infty}\frac{1}{n!}(-\alpha^{*}\hat{a})^{n}\ket{0}=0 \]
+\begin{align*}
+&\matrixel{0}{\hat{D}(\alpha)}{0}\\
+&=\ee^{-\abs{\alpha}^{2}/2}\bra{0}\frac{1}{0!}(\alpha\hat{a}^{\dagger})^{0}\\
+&\qquad\frac{1}{0!}\kakimachigai{(\alpha^{*}\hat{a})^{0}}{(-\alpha^{*}\hat{a})^{0}}\ket{0}\\
+&=\ee^{-\abs{\alpha}^{2}/2}
+\end{align*}
+一致
+%% kizuki
+\item \mae{第12章 問題4 (3)（167-dagger）・11-30} 演算子の指数関数を $\dv{}{s}\ee^{X(s)}=X'(s)\ee^{X(s)}$ と微分できるのは，$X(s)$ と $X'(s)$ が交換するときだけである（数の指数関数と同じ規則は，交換するときにしか使えない）。前回は指数法則 $\ee^{A}\ee^{B}=\ee^{A+B}$ を交換を確かめずに使った。この問題は交換しない演算子の指数関数が主題なので，指数関数の計算をするたびに「どれとどれが交換するから使える」を1行書く。ここでは $C$ が $A$・$B$ と交換するので $X=s(A+B)+s^{2}C/2$ と $X'=A+B+sC$ が交換する。

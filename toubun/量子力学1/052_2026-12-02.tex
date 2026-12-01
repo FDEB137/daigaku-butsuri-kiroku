@@ -1,0 +1,56 @@
+% 量子力学1 量子力学1-12 問題7（052-transl） 解いた日 2026-12-02
+%% kotae
+\toi{1}{◎}{}
+仮定：$\comm{\hat{x}}{\hat{p}^{n}}=\ii\hbar n\hat{p}^{n-1}$
+
+i) $n=1$ のとき
+\[ \comm{\hat{x}}{\hat{p}}=\ii\hbar\quad\text{より成り立つ。} \]
+ii) $n=k$ で仮定が成り立つとき
+\begin{align*}
+\comm{\hat{x}}{\hat{p}^{k+1}}&=\comm{\hat{x}}{\hat{p}(\hat{p}^{k})}\\
+&=\comm{\hat{x}}{\hat{p}}\hat{p}^{k}+\hat{p}\comm{\hat{x}}{\hat{p}^{k}}\\
+&=\ii\hbar\hat{p}^{k}+\hat{p}(\ii\hbar k\hat{p}^{k-1})\\
+&=\ii\hbar(k+1)\hat{p}^{k}
+\end{align*}
+i)，ii) から数学的帰納法より
+\[ \comm{\hat{x}}{\hat{p}^{n}}=\ii\hbar n\hat{p}^{n-1} \]
+\toi{2}{◎}{}
+\begin{align*}
+\comm{\hat{x}}{\hat{T}(a)}&=\biggl[\hat{x},\sum_{n=0}^{\infty}\frac{1}{n!}\Bigl(-\frac{\ii a\hat{p}}{\hbar}\Bigr)^{n}\biggr]\\
+&=\sum_{n=0}^{\infty}\frac{1}{n!}\Bigl(-\frac{\ii a}{\hbar}\Bigr)^{n}\comm{\hat{x}}{\hat{p}^{n}}\\
+&=\sum_{n=1}^{\infty}\frac{1}{n!}\Bigl(-\frac{\ii a}{\hbar}\Bigr)^{n}\comm{\hat{x}}{\hat{p}^{n}}
+\end{align*}
+（脇に $\comm{\hat{x}}{\hat{p}^{0}}=0$ と書き，矢印で $n=0$ の項を除いた行につなぐ）
+\begin{align*}
+&=\sum_{n=1}^{\infty}\frac{1}{n!}\Bigl(-\frac{\ii a}{\hbar}\Bigr)^{n}\ii\hbar n\hat{p}^{n-1}\\
+&=\sum_{n=1}^{\infty}\frac{a}{(n-1)!}\Bigl(-\frac{\ii a}{\hbar}\Bigr)^{n-1}\hat{p}^{n-1}\\
+&=a\exp\Bigl(-\frac{\ii a\hat{p}}{\hbar}\Bigr)\\
+&=a\hat{T}(a)
+\end{align*}
+\toi{3}{◎}{}
+\begin{align*}
+\comm{\hat{x}}{\hat{T}(a)}&=\hat{x}\hat{T}(a)-\hat{T}(a)\hat{x}\\
+&=a\hat{T}(a)
+\end{align*}
+\[ \therefore\ \hat{x}\hat{T}(a)=\hat{T}(a)\hat{x}+a\hat{T}(a) \]
+\begin{align*}
+\hat{T}(a)^{-1}\hat{x}\hat{T}(a)&=\hat{T}(-a)\bigl(\hat{T}(a)\hat{x}+a\hat{T}(a)\bigr)\\
+&=\exp(0)\hat{x}+a\exp(0)\\
+&=\hat{x}+a
+\end{align*}
+\toi{4}{◎}{}
+\begin{align*}
+&\hat{T}(a)\psi(x)\\
+&=\exp\Bigl(-\frac{\ii a}{\hbar}\kakimachigai{-\ii\hbar\frac{\dd}{\dd x}}{(-\ii\hbar\tfrac{\dd}{\dd x})}\Bigr)\psi(x)\\
+&=\exp\Bigl(-a\frac{\dd}{\dd x}\Bigr)\psi(x)\\
+&=\psi(x-a)
+\end{align*}
+\begin{align*}
+&\hat{T}(a)^{-1}\hat{x}\hat{T}(a)\psi(x)\\
+&=\hat{T}(-a)\hat{x}\psi(x-a)\\
+&=\hat{T}(-a)x\psi(x-a)\\
+&=(x+a)\psi(x+a-a)\\
+&=(x+a)\psi(x)
+\end{align*}
+\[ \therefore\ \hat{T}(a)^{-1}\hat{x}\hat{T}(a)=\hat{x}+a \]
+%% kizuki
