@@ -1,14 +1,14 @@
 \documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
 \input{../../../templates/note.tex}
-\noteprint{量子力学1　第20章「調和振動子：生成・消滅演算子」}{2026-11-25}
+\noteprint{量子力学1　第20章「調和振動子：生成・消滅演算子」}{2026-12-03}
 %% note-moto	problems\量子力学1\shou20\量子力学1-20.tex
 \begin{document}
 \begin{kirokuichiran}
   \ichirangyou{\hyperlink{bt-m-099-ladder}{1}}{L1・計算}{◎◎◎}{S}{2026-11-25}
   \ichirangyou{\hyperlink{bt-m-100-number}{2}}{L1・計算}{◎◎◎◎}{S}{2026-11-25}
   \ichirangyou{\hyperlink{bt-m-107-comm}{3}}{L1・計算}{◎◎◎○}{A}{2026-11-25 (4)記述}
-  \ichirangyou{4}{L1・計算}{}{未着手}{}
-  \ichirangyou{5}{L1・計算}{}{未着手}{}
+  \ichirangyou{\hyperlink{bt-m-109-ground}{4}}{L1・計算}{◎◎◎◎}{S}{2026-12-03}
+  \ichirangyou{\hyperlink{bt-m-110-x4}{5}}{L1・計算}{○◎◎○}{A}{2026-12-03 (1)記述 (4)記述}
   \ichirangyou{6}{L2・計算}{}{未着手}{}
   \ichirangyou{7}{L2・計算}{}{未着手}{}
   \ichirangyou{8}{L2・計算}{}{未着手}{}
@@ -273,6 +273,179 @@ $n=0$ では $\hat{a}\ket{0}=0$ で，右辺の係数 $\sqrt{0}=0$ と合う。$
 \end{ronten}
 \kenzan $n=1$ で (2) は $\comm{\hat{a}}{\hat{a}^{\dagger}}=1$ に戻る。(4) の結果から $\hat{n}\ket{n}=\hat{a}^{\dagger}\hat{a}\ket{n}=\sqrt{n}\,\hat{a}^{\dagger}\ket{n-1}=n\ket{n}$ となり，$\ket{n}$ が $\hat{n}$ の固有値 $n$ の固有状態であることと合う。これは要点整理に置いた作用の式と同じである。
 \tsumazuki (2) は $\comm{\hat{a}}{\hat{a}^{\dagger}}=1$ を「$\hat{a}^{\dagger}$ で微分する」操作のように見ると覚えやすい（$\dv{}{y}y^{n}=ny^{n-1}$ と同じ形）。積の公式で $\hat{B}$ と $\hat{C}$ の順序を入れ替えないこと（$\hat{a}^{\dagger}$ どうしは交換するのでこの問題では結果は変わらないが，一般には順序が効く）。
+\end{tadashii}
+\end{mondai}
+
+% toubun: kiroku\toubun\量子力学1\109_2026-12-03.tex
+\mondaibangou{4}
+\begin{mondai}{109-ground}{計算}{生成消滅演算子の位置表示と，$\hat{a}\phi_{0}=0$ から基底状態の波動関数を求めること}
+質量 $m$，角振動数 $\omega$ の1次元調和振動子を位置表示で考える（$\rho$・$\xi$ は要点整理の定義）。
+  \begin{shoumon}
+    \item $\hat{a}$ と $\hat{a}^{\dagger}$ を，$\xi$ と $\xi$ での微分の演算子で表せ。
+    \item $\hat{a}\phi_{0}=0$ を微分方程式として解き，規格化した基底状態の波動関数 $\phi_{0}(x)$ を求めよ（$A_{0}>0$）。また，$A_{0}$ の次元を答えよ。
+    \item (2) の $\phi_{0}$ が，位置表示の時間を含まないシュレーディンガー方程式をエネルギー $\hbar\omega/2$ で満たすことを，直接代入して確かめよ。
+    \item 電子が $\hbar\omega=\qty{1.00}{\electronvolt}$ の調和ポテンシャルにあるとき，$1/\rho$ を \unit{\nano\metre} 単位で有効数字3桁で求めよ（定数は定数表の値）。また，$1/\rho$ が，エネルギー $\hbar\omega/2$ の古典的な調和振動子の振幅に等しいことを示せ。
+  \end{shoumon}
+\notekiroku{2026-12-03 S ◎◎◎◎}
+\begin{kotaeutsushi}{2026-12-03}
+\toi{1}{◎}{}
+\begin{align*}
+\hat{a}&=\sqrt{\frac{m\omega}{2\hbar}}\,\hat{x}+\ii\sqrt{\frac{1}{2m\hbar\omega}}\cdot\left(-\ii\hbar\pdv{}{x}\right)\\
+&=\frac{1}{\sqrt{2}}\xi+\frac{1}{\sqrt{2}\rho}\cdot\pdv{}{\xi}\pdv{\xi}{x}\\
+&=\frac{1}{\sqrt{2}}\left(\xi+\dv{}{\xi}\right)
+\end{align*}
+\begin{align*}
+\hat{a}^{\dagger}&=\sqrt{\frac{m\omega}{2\hbar}}\,\hat{x}-\ii\sqrt{\frac{1}{2m\hbar\omega}}\cdot\left(-\ii\hbar\pdv{}{x}\right)\\
+&=\frac{1}{\sqrt{2}}\xi-\frac{1}{\sqrt{2}\rho}\pdv{}{\xi}\cdot\pdv{\xi}{x}\\
+&=\frac{1}{\sqrt{2}}\left(\xi-\dv{}{\xi}\right)
+\end{align*}
+\toi{2}{◎}{}
+\[ \hat{a}\phi_{0}=0 \]
+\[ \therefore\ \left(\xi+\dv{}{\xi}\right)\phi_{0}=0 \]
+\begin{gather*}
+xy+y'=0\\
+\frac{y'}{y}=-x\\
+\ln y=-\frac{1}{2}x^{2}+C\\
+y=C\ee^{-\frac{1}{2}x^{2}}
+\end{gather*}
+\[ \phi_{0}(x)=A_{0}\ee^{-\frac{1}{2}\rho^{2}x^{2}} \]
+\begin{align*}
+\int_{-\infty}^{\infty}\abs{\phi_{0}(x)}^{2}\dd x&=A_{0}^{2}\int\ee^{-\rho^{2}x^{2}}\dd x\\
+&=A_{0}^{2}\frac{\sqrt{\pi}}{\rho}\\
+&=1
+\end{align*}
+\[ \therefore\ A_{0}=\left(\frac{\rho}{\sqrt{\pi}}\right)^{1/2} \]
+\[ \rho=\sqrt{\frac{m\omega}{\hbar}}\qquad\left(\frac{\unit{\kilogram\per\second}}{\unit{\kilogram\metre\squared\per\second}}\right)^{1/2}=\unit{\per\metre} \]
+\[ \dim A_{0}=\unit{\metre}^{-1/2} \]
+長さの $-1/2$ 乗。
+\toi{3}{◎}{}
+\[ -\frac{\hbar^{2}}{2m}\phi_{0}''+V\phi_{0}=\frac{\hbar\omega}{2}\kakimachigai{\phi}{\phi_{0}} \]
+\begin{align*}
+\phi_{0}'&=-A_{0}\rho^{2}x\ee^{-\frac{1}{2}\rho^{2}x^{2}}\\
+\phi_{0}''&=-A_{0}\rho^{2}\left(\ee^{-\frac{1}{2}\rho^{2}x^{2}}-\rho^{2}x^{2}\ee^{-\frac{1}{2}\rho^{2}x^{2}}\right)\\
+&=(\rho^{4}x^{2}-\rho^{2})A_{0}\ee^{-\frac{1}{2}\rho^{2}x^{2}}\\
+&=(\rho^{4}x^{2}-\rho^{2})\phi_{0}
+\end{align*}
+\[ \left(-\frac{\hbar^{2}}{2m}(\rho^{4}x^{2}-\rho^{2})+\frac{m\omega^{2}x^{2}}{2}\right)\phi_{0} \]
+（括弧の中を矢印で次の行に計算する）
+\[ -\frac{\hbar^{2}}{2m}\cdot\frac{m^{2}\omega^{2}}{\hbar^{2}}x^{2}+\frac{\hbar^{2}}{2m}\cdot\frac{m\omega}{\hbar}+\frac{m\omega^{2}x^{2}}{2} \]
+\begin{align*}
+&=-\frac{m\omega^{2}x^{2}}{2}+\frac{\hbar\omega}{2}+\frac{m\omega^{2}x^{2}}{2}\\
+&=\frac{\hbar\omega}{2}
+\end{align*}
+より，シュレーディンガー方程式を満たす。
+\toi{4}{◎}{}
+\begin{align*}
+\frac{1}{\rho}&=\sqrt{\frac{\hbar}{m\omega}}=\sqrt{\frac{\hbar^{2}}{m_{e}\hbar\omega}}\\
+&=\qty{0.276}{\nano\metre}
+\end{align*}
+古典：
+\[ \frac{1}{2}m\omega^{2}x^{2}=\frac{\hbar\omega}{2} \]
+\[ x=\sqrt{\frac{\hbar}{m\omega}}=\frac{1}{\rho} \]
+\end{kotaeutsushi}
+\end{mondai}
+
+% toubun: kiroku\toubun\量子力学1\110_2026-12-03.tex
+\mondaibangou{5}
+\begin{mondai}{110-x4}{計算}{生成消滅演算子による $\hat{x}^{2}\ket{n}$ の展開と，$\expval{x^{2}}$・$\expval{x^{4}}$ の計算（位置表示の積分との照合）}
+調和振動子の固有状態 $\ket{n}$ について，次の問いに答えよ。
+  \begin{shoumon}
+    \item $\hat{x}\ket{n}$ と $\hat{x}^{2}\ket{n}$ を，$\ket{n-2}$，$\ket{n}$，$\ket{n+2}$ などの1次結合で表せ（係数は $b$ と $n$ で書く）。
+    \item $\expval{x^{2}}_{n}=\matrixel{n}{\hat{x}^{2}}{n}$ を求め，ポテンシャルエネルギーの期待値が $E_{n}/2$ であることを確かめよ。
+    \item $\expval{x^{4}}_{n}=\matrixel{n}{\hat{x}^{4}}{n}$ を，$\hat{x}^{2}\ket{n}$ のノルムの2乗として求めよ。
+    \item $n=0$ で，Level 1 の基底状態の問題で求めた $\phi_{0}$ の確率密度とガウス積分から $\expval{x^{4}}_{0}$ を直接計算し，(3) と一致することを確かめよ。
+  \end{shoumon}
+\notekiroku{2026-12-03 A ○◎◎○}
+\begin{kotaeutsushi}{2026-12-03}
+\toi{1}{○}{記述}
+\[ \alpha=\sqrt{\frac{m\omega}{2\hbar}},\qquad\beta=\sqrt{\frac{1}{2m\hbar\omega}} \]
+\begin{gather*}
+\hat{a}=\alpha\hat{x}+\ii\beta\hat{p}\\
+\hat{a}^{\dagger}=\alpha\hat{x}-\ii\beta\hat{p}\\
+\hat{x}=\frac{1}{2\alpha}(\hat{a}+\hat{a}^{\dagger})
+\end{gather*}
+（脇に $b=1/(2\alpha)$）
+\begin{align*}
+\hat{x}\ket{n}&=\frac{1}{2\alpha}\left(\hat{a}\ket{n}+\hat{a}^{\dagger}\ket{n}\right)\\
+&=\frac{1}{2\alpha}\left(\sqrt{n}\ket{n-1}+\sqrt{n+1}\ket{n+1}\right)\\
+&=b\left(\sqrt{n}\ket{n-1}+\sqrt{n+1}\ket{n+1}\right)
+\end{align*}
+\begin{align*}
+\hat{x}^{2}\ket{n}&=b^{2}\sqrt{n}(\hat{a}+\hat{a}^{\dagger})\ket{n-1}\\
+&\qquad+b^{2}\sqrt{n+1}(\hat{a}+\hat{a}^{\dagger})\ket{n+1}\\
+&=b^{2}\bigl(\sqrt{n}\sqrt{n-1}\ket{n-2}+n\ket{n}\\
+&\qquad+(n+1)\ket{n}+\sqrt{n+1}\sqrt{n+2}\ket{n+2}\bigr)\\
+&=b^{2}\bigl(\sqrt{n}\sqrt{n-1}\ket{n-2}+(2n+1)\ket{n}\\
+&\qquad+\sqrt{n+1}\sqrt{n+2}\ket{n+2}\bigr)
+\end{align*}
+\nuke{$n=0,1$ の場合}
+\naze{$\ket{n-1}$，$\ket{n-2}$ は $n$ が小さいと存在しないケットである。$n=0$，$1$ では係数 $\sqrt{n}$，$\sqrt{n}\sqrt{n-1}$ が $0$ になり，存在しないケットは現れないことを一言書く（答案に必要な論点）。式と係数は正しい。}
+\toi{2}{◎}{}
+\begin{align*}
+\expval{x^{2}}_{n}&=\matrixel{n}{\hat{x}^{2}}{n}\\
+&=b^{2}(2n+1)\\
+&=\frac{\hbar}{2m\omega}(2n+1)
+\end{align*}
+\begin{align*}
+\expval{\tfrac{1}{2}m\omega^{2}x^{2}}_{n}&=\frac{1}{2}m\omega^{2}\expval{x^{2}}_{n}\\
+&=\frac{\hbar\omega}{4}(2n+1)\\
+&=\frac{\hbar\omega}{2}\left(n+\frac{1}{2}\right)\\
+&=\frac{E_{n}}{2}
+\end{align*}
+\toi{3}{◎}{}
+\begin{align*}
+\expval{x^{4}}_{n}&=\matrixel{n}{\hat{x}^{2}\hat{x}^{2}}{n}\\
+&=\abs{\hat{x}^{2}\ket{n}}^{2}\\
+&=b^{4}\bigl(n(n-1)+(2n+1)^{2}\\
+&\qquad+(n+1)(n+2)\bigr)
+\end{align*}
+（脇で筆算：$4n^{2}+4n+1$，$n^{2}-n$，$n^{2}+3n+2$ を足して $6n^{2}+6n+3$）
+\begin{align*}
+&=\left(\frac{\hbar}{2m\omega}\right)^{2}(6n^{2}+6n+3)\\
+&=\frac{3\hbar^{2}}{4m^{2}\omega^{2}}(2n^{2}+2n+1)
+\end{align*}
+\toi{4}{○}{記述}
+\[ \expval{x^{4}}_{0}=\frac{3\hbar^{2}}{4m^{2}\omega^{2}}\quad\cdots\text{①} \]
+\[ \phi_{0}=\left(\frac{m\omega}{\pi\hbar}\right)^{1/4}\exp\left(-\frac{1}{2}\rho^{2}x^{2}\right) \]
+\[ \int_{-\infty}^{\infty}\phi_{0}^{*}\hat{x}^{4}\phi_{0}\dd x \]
+\begin{align*}
+&=\frac{\rho}{\sqrt{\pi}}\int_{-\infty}^{\infty}x^{4}\exp(-\rho^{2}x^{2})\dd x\\
+&=\frac{\rho}{\sqrt{\pi}}\cdot\frac{1}{\rho^{4}}\int_{-\infty}^{\infty}\xi^{4}\ee^{-\xi^{2}}\frac{1}{\rho}\dd\xi\\
+&=\frac{1}{\sqrt{\pi}}\cdot\frac{\hbar^{2}}{m^{2}\omega^{2}}\cdot\frac{3\sqrt{\pi}}{4}\\
+&=\frac{3\hbar^{2}}{4\ayamari{m}{m^{2}}\omega^{2}}\quad\cdots\text{②}
+\end{align*}
+①②より一致。
+\naze{前の行の $\hbar^{2}/(m^{2}\omega^{2})$ から写すときに $m$ の2乗が落ちた。正しい値は ① と同じ $3\hbar^{2}/(4m^{2}\omega^{2})$ で一致の結論は正しいが，書いた ② のままでは ① と一致しない。}
+\end{kotaeutsushi}
+\begin{kizuki}
+\item \mae{第20章 問題3・11-25} $\ket{n-1}$，$\ket{n-2}$ を含む式で，端の $n$ の扱いを書かなかった（前回は $\hat{a}\ket{n}=\sqrt{n}\ket{n-1}$ で $n=0$ の確認なし）。$n$ を含むケットの式を書いたら，「$n=0,1$ では係数が $0$ で，存在しないケットは現れない」と1行添える習慣にする。
+\item 「一致する」と書く前に，2つの式を文字ごとに見比べる（① は $m^{2}$，② は $m$）。前の行から写すときは指数を1つずつ照らし，次元（$\expval{x^{4}}$ は長さの4乗：$\hbar^{2}/(m^{2}\omega^{2})$）で確かめる。
+\end{kizuki}
+\begin{tadashii}
+\houshin $\hat{x}=b(\hat{a}+\hat{a}^{\dagger})$ を $\ket{n}$ に2回作用させて $\hat{x}^{2}\ket{n}$ を求める。$\expval{x^{2}}$ は $\ket{n}$ の係数，$\expval{x^{4}}$ は $\hat{x}^{2}\ket{n}$ のノルムの2乗で，どちらも規格直交性で係数の計算になる。
+\keisan
+\shoumonkai{1} 要点整理の作用から次のようになる。
+\[ \hat{x}\ket{n}=b\left(\sqrt{n}\ket{n-1}+\sqrt{n+1}\ket{n+1}\right) \]
+各項にもう一度 $\hat{x}$ を作用させる。$\hat{x}\ket{n-1}=b(\sqrt{n-1}\ket{n-2}+\sqrt{n}\ket{n})$，$\hat{x}\ket{n+1}=b(\sqrt{n+1}\ket{n}+\sqrt{n+2}\ket{n+2})$ なので，次のようになる。
+\[ \hat{x}^{2}\ket{n}=b^{2}\left[\sqrt{n(n-1)}\ket{n-2}+(2n+1)\ket{n}+\sqrt{(n+1)(n+2)}\ket{n+2}\right] \]
+（$n=0$，$1$ では $\ket{n-2}$ の係数が $0$ になり，存在しないケットは現れない。）
+\shoumonkai{2} 規格直交性から $\matrixel{n}{\hat{x}^{2}}{n}$ は $\ket{n}$ の係数である。
+\[ \expval{x^{2}}_{n}=b^{2}(2n+1)=\frac{\hbar}{2m\omega}(2n+1) \]
+ポテンシャルエネルギーの期待値は次のようになり，$E_{n}$ の半分である。
+\[ \frac{m\omega^{2}}{2}\expval{x^{2}}_{n}=\frac{m\omega^{2}}{2}\cdot\frac{\hbar(2n+1)}{2m\omega}=\frac{\hbar\omega}{2}\left(n+\frac{1}{2}\right)=\frac{E_{n}}{2} \]
+\shoumonkai{3} $\hat{x}^{2}$ はエルミートなので，$\matrixel{n}{\hat{x}^{4}}{n}$ は $\hat{x}^{2}\ket{n}$ とそれ自身の内積である。規格直交性から係数の絶対値の2乗の和になる。
+\[ \expval{x^{4}}_{n}=b^{4}\left[n(n-1)+(2n+1)^{2}+(n+1)(n+2)\right]=b^{4}\left(6n^{2}+6n+3\right)=\frac{3\hbar^{2}}{4m^{2}\omega^{2}}\left(2n^{2}+2n+1\right) \]
+\shoumonkai{4} $n=0$ では，Level 1 の基底状態の問題の (2) の $\phi_{0}$ から，確率密度は $\abs{\phi_{0}}^{2}\dd x=\ee^{-\xi^{2}}\dd\xi/\sqrt{\pi}$ である。$x^{4}=\xi^{4}/\rho^{4}$ なので次のようになる。
+\[ \expval{x^{4}}_{0}=\frac{1}{\rho^{4}\sqrt{\pi}}\cdot\frac{3\sqrt{\pi}}{4}=\frac{3}{4\rho^{4}}=\frac{3\hbar^{2}}{4m^{2}\omega^{2}} \]
+(3) で $n=0$ とすると $3b^{4}=3\hbar^{2}/(4m^{2}\omega^{2})$ で，一致する。
+\kotae{\shoumonkai{1} $\hat{x}\ket{n}=b(\sqrt{n}\ket{n-1}+\sqrt{n+1}\ket{n+1})$，$\hat{x}^{2}\ket{n}=b^{2}[\sqrt{n(n-1)}\ket{n-2}+(2n+1)\ket{n}+\sqrt{(n+1)(n+2)}\ket{n+2}]$ \shoumonkai{2} $\expval{x^{2}}_{n}=b^{2}(2n+1)$，$\expval{V}=E_{n}/2$ \shoumonkai{3} $\expval{x^{4}}_{n}=b^{4}(6n^{2}+6n+3)$ \shoumonkai{4} $\expval{x^{4}}_{0}=3\hbar^{2}/(4m^{2}\omega^{2})=3b^{4}$ で一致}
+\begin{ronten}
+  \item \shoumonkai{1} $n=0$，$1$ では $\ket{n-2}$ の係数が $0$ になり，存在しないケットが現れないことを述べる。
+  \item \shoumonkai{2} 規格直交性から，$\matrixel{n}{\hat{x}^{2}}{n}$ には $\ket{n}$ の係数だけが残ることを書く。
+  \item \shoumonkai{3} $\hat{x}^{2}$ がエルミートなので $\matrixel{n}{\hat{x}^{4}}{n}$ が $\hat{x}^{2}\ket{n}$ のノルムの2乗になることを述べ，規格直交性から係数の絶対値の2乗の和になる理由を書く。
+\end{ronten}
+\kenzan 次元：$b$ は長さ（$\hbar/(m\omega)$ は $\unit{\joule\second}/(\unit{\kilogram\per\second})=\unit{\metre\squared}$）なので，$\expval{x^{4}}$ は（長さ）$^{4}$ である。$\expval{V}=E_{n}/2$ は，Level 2 の行列要素と不確定さの問題の (3) の運動エネルギーの期待値 $E_{n}/2$ と足すと $\expval{\hat{H}}=E_{n}$ になり，合う。
+\tsumazuki $\matrixel{n}{\hat{x}^{4}}{n}$ を $\expval{x^{2}}^{2}$ と等しいとしない（$n=0$ でも $3b^{4}\ne b^{4}$）。$\hat{x}^{2}\ket{n}$ の $\ket{n}$ の係数は，$\ket{n-1}$ を経由する道と $\ket{n+1}$ を経由する道の2つの和である。
 \end{tadashii}
 \end{mondai}
 
