@@ -1,0 +1,48 @@
+% 量子力学1 量子力学1-19 問題3（260-ccr） 解いた日 2026-12-03
+%% kotae
+\toi{1}{◎}{}
+\begin{align*}
+\comm{\hat{x}_{i}}{\hat{p}_{j}}f(\vect{r})&=(\hat{x}_{i}\hat{p}_{j}-\hat{p}_{j}\hat{x}_{i})f(\vect{r})\\
+&=x_{i}\left(-\ii\hbar\pdv{f(\vect{r})}{x_{j}}\right)\\
+&\qquad-\left(-\ii\hbar\pdv{}{x_{j}}\bigl(x_{i}f(\vect{r})\bigr)\right)
+\end{align*}
+i) $i=j$ のとき
+\begin{align*}
+&=-\ii\hbar x_{i}\pdv{f}{x_{i}}+\ii\hbar\left(f+x_{i}\pdv{f}{x_{i}}\right)\\
+&=\ii\hbar f(\vect{r})
+\end{align*}
+ii) $i\neq j$ のとき
+\begin{align*}
+&=-\ii\hbar x_{i}\pdv{f}{x_{j}}+\ii\hbar x_{i}\pdv{f}{x_{j}}\\
+&=0
+\end{align*}
+よって $\comm{\hat{x}_{i}}{\hat{p}_{j}}=\ii\hbar\delta_{ij}$。
+\begin{align*}
+\comm{\hat{p}_{i}}{\hat{p}_{j}}f(\vect{r})&=(\hat{p}_{i}\hat{p}_{j}-\hat{p}_{j}\hat{p}_{i})f(\vect{r})\\
+&=(-\ii\hbar)^{2}\\
+&\qquad\times\underbrace{\left(\pdv{}{x_{i}}\pdv{}{x_{j}}-\pdv{}{x_{j}}\pdv{}{x_{i}}\right)}_{0}f(\vect{r})
+\end{align*}
+偏微分の順序交換より $0$。よって $\comm{\hat{p}_{i}}{\hat{p}_{j}}=0$。
+\toi{2}{◎}{}
+\begin{align*}
+\comm{\hat{x}}{\hat{p}}\tilde{\phi}(p)&=(\hat{x}\hat{p}-\hat{p}\hat{x})\tilde{\phi}(p)\\
+&=+\ii\hbar\dv{}{p}\bigl(p\tilde{\phi}(p)\bigr)\\
+&\qquad-p\left(+\ii\hbar\dv{}{p}\tilde{\phi}(p)\right)\\
+&=+\ii\hbar\left(\tilde{\phi}(p)+p\dv{\tilde{\phi}}{p}\right)\\
+&\qquad-\ii\hbar p\dv{\tilde{\phi}}{p}\\
+&=\ii\hbar\tilde{\phi}(p)
+\end{align*}
+よって $\comm{\hat{x}}{\hat{p}}=\ii\hbar$。
+\toi{3}{○}{単位}
+\[ \{A,B\}_{\mathrm{PB}}=\pdv{A}{x}\pdv{B}{p}-\pdv{B}{x}\pdv{A}{p} \]
+（各因子から下へ矢印で次元につなぐ）
+\[ \frac{\dim A}{\dim x}\quad\frac{\dim B}{\dim p}\qquad\frac{\dim B}{\dim x}\quad\frac{\dim A}{\dim p} \]
+よって
+\[ \frac{\dim A\,\dim B}{\dim x\,\dim p} \]
+\[ \comm{\hat{A}}{\hat{B}}=\ii\hbar\{A,B\}_{\mathrm{PB}} \]
+\[ \dim A\,\dim B=\dim(\ii\hbar)\,\frac{\dim A\,\kakimachigai{\dim p}{\dim B}}{\dim x\,\dim p} \]
+\[ \dim\hbar=\dim x\,\dim p \]
+\[ \ayamari{\unit{\kilogram\metre\per\second\squared}}{\unit{\kilogram\metre\squared\per\second}}=\unit{\metre}\cdot\unit{\kilogram\metre\per\second} \]
+\naze{$\hbar$ の SI 単位は $\unit{\joule\second}=\unit{\kilogram\metre\squared\per\second}$ で，書いた $\unit{\kilogram\metre\per\second\squared}$ は力（\unit{\newton}）の単位である。右辺の $\dim x\,\dim p$ は正しく，左辺を \unit{\joule\second} から基本単位に直せば一致する（作用の次元）。}
+%% kizuki
+\item \mae{第6章 問題6・11-01} 単位を書き間違えた（前回は $\delta p$ の単位を \unit{\metre} と書いた）。$\hbar$ の単位は \unit{\joule\second} から出す：$\unit{\joule}=\unit{\kilogram\metre\squared\per\second\squared}$ に \unit{\second} を掛けて $\unit{\kilogram\metre\squared\per\second}$。等号の両辺で \unit{\metre} と \unit{\second} の指数を数えて一致を確かめる。

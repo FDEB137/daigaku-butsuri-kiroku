@@ -1,0 +1,42 @@
+% 量子力学1 量子力学1-19 問題4（261-order） 解いた日 2026-12-03
+%% kotae
+\toi{1}{◎}{}
+\begin{align*}
+\{x^{2},p\}_{\mathrm{PB}}&=\pdv{x^{2}}{x}\pdv{p}{p}-\pdv{x^{2}}{p}\pdv{p}{x}\\
+&=2x
+\end{align*}
+\begin{align*}
+\{x,p^{2}\}_{\mathrm{PB}}&=\pdv{x}{x}\pdv{p^{2}}{p}-\pdv{x}{p}\pdv{p^{2}}{x}\\
+&=2p
+\end{align*}
+\begin{align*}
+\{x^{2},p^{2}\}_{\mathrm{PB}}&=\pdv{x^{2}}{x}\pdv{p^{2}}{p}-\pdv{x^{2}}{p}\pdv{p^{2}}{x}\\
+&=4xp
+\end{align*}
+\toi{2}{◎}{}
+\begin{align*}
+\comm{\hat{x}^{2}}{\hat{p}}&=\hat{x}\comm{\hat{x}}{\hat{p}}+\comm{\hat{x}}{\hat{p}}\hat{x}\\
+&=2\ii\hbar\hat{x}\quad\longleftrightarrow\quad2\ii\hbar x
+\end{align*}
+\begin{align*}
+\comm{\hat{x}}{\hat{p}^{2}}&=\comm{\hat{x}}{\hat{p}}\hat{p}+\hat{p}\comm{\hat{x}}{\hat{p}}\\
+&=2\ii\hbar\hat{p}\quad\longleftrightarrow\quad2\ii\hbar p
+\end{align*}
+\begin{align*}
+\comm{\hat{x}^{2}}{\hat{p}^{2}}&=\hat{x}\comm{\hat{x}}{\hat{p}^{2}}+\comm{\hat{x}}{\hat{p}^{2}}\hat{x}\\
+&=2\ii\hbar(\hat{x}\hat{p}+\hat{p}\hat{x})\;\overset{\times}{\longleftrightarrow}\;4\ii\hbar xp
+\end{align*}
+\toi{3}{○}{記述}
+\[ (\hat{x}\hat{p})^{\dagger}=\hat{p}^{\dagger}\hat{x}^{\dagger}=\hat{p}\hat{x} \]
+$\comm{\hat{x}}{\hat{p}}=\ii\hbar$ より $\hat{x}\hat{p}\neq\hat{p}\hat{x}$。$\hat{x}\hat{p}$ はエルミートでない。
+\begin{gather*}
+\hat{x}\hat{p}-\hat{p}\hat{x}=\ii\hbar\\
+\frac{1}{2}\hat{x}\hat{p}=\frac{1}{2}\hat{p}\hat{x}+\frac{\ii\hbar}{2}\\
+\hat{x}\hat{p}=\frac{1}{2}(\hat{x}\hat{p}+\hat{p}\hat{x})+\frac{\ii\hbar}{2}
+\end{gather*}
+\[ xp=\frac{1}{2}(\hat{x}\hat{p}+\hat{p}\hat{x})\ ? \]
+$xp$ は実数 $\longleftrightarrow$ \ayamari{$\hat{x}\hat{p}$}{$xp$ に対応させる演算子}はエルミートである必要
+\naze{エルミートでないのは $\hat{x}\hat{p}$ 自身なので，この文は前半と食い違う。エルミートである必要があるのは $xp$ に対応させる演算子で，それが対称化した $(\hat{x}\hat{p}+\hat{p}\hat{x})/2$ である。理由は，物理量の演算子はエルミートでないと期待値が実数にならない（$\hat{x}\hat{p}$ の期待値は虚部 $\hbar/2$ をもつ）こと。(2) の3つ目を $4\ii\hbar\cdot(\hat{x}\hat{p}+\hat{p}\hat{x})/2$ と書き直すと，「$?$」を付けた置き換えが式で確かめられる。}
+%% kizuki
+\item 「どの演算子に置き換えたか」は式を並べて示す：$\comm{\hat{x}^{2}}{\hat{p}^{2}}=4\ii\hbar\cdot\frac{1}{2}(\hat{x}\hat{p}+\hat{p}\hat{x})$ と $\ii\hbar\{x^{2},p^{2}\}_{\mathrm{PB}}=4\ii\hbar xp$ を見比べれば，$xp\to(\hat{x}\hat{p}+\hat{p}\hat{x})/2$ と読める。
+\item エルミートが必要な理由は「期待値（測定値の平均）が実数になる」ことである。エルミートかどうかを言うときは，どの演算子のことか（$\hat{x}\hat{p}$ か対称化したものか）を主語にはっきり書く。

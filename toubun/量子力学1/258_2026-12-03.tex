@@ -1,0 +1,40 @@
+% 量子力学1 量子力学1-19 問題1（258-pbmotion） 解いた日 2026-12-03
+%% kotae
+\toi{1}{○}{記述}
+\begin{align*}
+\{x,p\}_{\mathrm{PB}}&=\pdv{x}{x}\pdv{p}{p}-\pdv{x}{p}\pdv{p}{x}\\
+&=1-0\\
+&=1
+\end{align*}
+\begin{align*}
+\{x,H\}_{\mathrm{PB}}&=\pdv{x}{x}\pdv{H}{p}-\pdv{x}{p}\pdv{H}{x}\\
+&=1\cdot\frac{p}{m}-0\\
+&=\frac{p}{m}
+\end{align*}
+\begin{align*}
+\{p,H\}_{\mathrm{PB}}&=\pdv{p}{x}\pdv{H}{p}-\pdv{p}{p}\pdv{H}{x}\\
+&=0-V'(x)\cdot1\\
+&=-V'(x)
+\end{align*}
+\nuke{正準方程式}
+\naze{3つの括弧は正しいが，問われている正準方程式を書いていない。$x,p$ はあらわに時間によらないので，$\dot{x}=\{x,H\}_{\mathrm{PB}}=p/m$，$\dot{p}=\{p,H\}_{\mathrm{PB}}=-V'(x)$ と書く（第1式は $p=m\dot{x}$，第2式は Newton の運動方程式）。}
+\toi{2}{◎}{}
+\begin{align*}
+\{A,H\}_{\mathrm{PB}}&=\pdv{A}{x}\pdv{H}{p}-\pdv{A}{p}\pdv{H}{x}\\
+&=p\cdot\frac{p}{m}-xV'(x)\\
+&=\frac{p^{2}}{m}-xV'(x)
+\end{align*}
+\toi{3}{△}{未着手}
+\begin{align*}
+\dv{G}{t}&=\{G,H\}_{\mathrm{PB}}+\pdv{G}{t}\\
+&=\left(\pdv{G}{x}\pdv{H}{p}-\pdv{G}{p}\pdv{H}{x}\right)+\pdv{G}{t}\\
+&=1\cdot\frac{p}{m}-0+\left(-\frac{p}{m}\right)\\
+&=0
+\end{align*}
+よって $G$ は保存する。
+
+$G$ の意味：？\ \nuke{初期位置}
+\naze{$t=0$ を入れると $G=x(0)$ なので，$G$ の値は初期位置である。$G=x-pt/m$ が一定であることは，等速直線運動 $x(t)=x(0)+pt/m$ の言い換えである。}
+%% kizuki
+\item 「正準方程式を書け」には，括弧を計算した後に $\dot{x}=\{x,H\}_{\mathrm{PB}}=p/m$，$\dot{p}=\{p,H\}_{\mathrm{PB}}=-V'(x)$ の形で1行書いて答える。括弧の値だけでは答えにならない。
+\item \mae{第9章 問題7・11-11} 同じ保存量 $G=x-pt/m$ の意味を述べられなかった（前回は量子版で $\hat{G}_{\mathrm{H}}=\hat{x}$ の意味を述べなかった）。時刻をあらわに含む保存量は，$t=0$ を代入して値を読む：$G=x(0)$（初期位置）。「意味を述べよ」が残ったら，まず $t=0$ を入れてみる。

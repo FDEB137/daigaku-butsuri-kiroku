@@ -1,0 +1,50 @@
+% 量子力学1 量子力学1-19 問題2（259-polar） 解いた日 2026-12-03
+%% kotae
+\toi{1}{◎}{}
+\[ p_{r}=\pdv{L}{\dot{r}}=m\dot{r} \]
+\[ p_{\varphi}=\pdv{L}{\dot{\varphi}}=mr^{2}\dot{\varphi} \]
+\begin{align*}
+H(r,\varphi,p_{r},p_{\varphi})&=\sum_{i}p_{i}\dot{q}_{i}-L\\
+&=p_{r}\dot{r}+p_{\varphi}\dot{\varphi}\\
+&\qquad-\frac{m}{2}\left(\dot{r}^{2}+r^{2}\dot{\varphi}^{2}\right)+V(r)\\
+&=\frac{p_{r}^{2}}{m}+\frac{p_{\varphi}^{2}}{mr^{2}}\\
+&\qquad-\frac{m}{2}\left(\frac{p_{r}^{2}}{m^{2}}+\frac{p_{\varphi}^{2}}{m^{2}r^{2}}\right)+V(r)\\
+&=\frac{p_{r}^{2}}{2m}+\frac{p_{\varphi}^{2}}{2mr^{2}}+V(r)
+\end{align*}
+\toi{2}{△}{計算}
+\begin{align*}
+\dot{r}&=\{r,H\}_{\mathrm{PB}}=\pdv{H}{p_{r}}=\frac{p_{r}}{m}\\
+\dot{\varphi}&=\{\varphi,H\}_{\mathrm{PB}}=\pdv{H}{p_{\varphi}}=\frac{p_{\varphi}}{mr^{2}}\\
+\dot{p}_{r}&=\{p_{r},H\}_{\mathrm{PB}}=-\pdv{H}{r}\\
+&=\ayamari{\frac{p_{\varphi}^{2}}{mr}}{\frac{p_{\varphi}^{2}}{mr^{3}}-V'(r)}\\
+\dot{p}_{\varphi}&=\{p_{\varphi},H\}_{\mathrm{PB}}=-\pdv{H}{\varphi}=0
+\end{align*}
+\naze{$p_{\varphi}^{2}/(2mr^{2})$ を $r$ で微分すると $-p_{\varphi}^{2}/(mr^{3})$ で，$r^{-2}$ の微分で指数が $-3$ になるのが落ちている。また $H$ の $V(r)$ も $r$ を含むので $-V'(r)$ が要る。正しくは $\dot{p}_{r}=p_{\varphi}^{2}/(mr^{3})-V'(r)$（第1項は遠心力に当たる）。}
+$p_{\varphi}$ は保存する。角運動量。
+\toi{3}{△}{計算}
+\begin{align*}
+\{\varphi,p_{\varphi}\}&=\pdv{\varphi}{x}\pdv{p_{\varphi}}{p_{x}}-\pdv{\varphi}{p_{x}}\pdv{p_{\varphi}}{x}\\
+&\qquad+\pdv{\varphi}{y}\pdv{p_{\varphi}}{p_{y}}-\pdv{\varphi}{p_{y}}\pdv{p_{\varphi}}{y}
+\end{align*}
+\[ \pdv{x}{\varphi}=-\frac{y}{\sin^{2}\varphi},\qquad\pdv{\varphi}{x}=-\frac{\sin^{2}\varphi}{y} \]
+\[ \pdv{y}{\varphi}=\frac{x}{\cos^{2}\varphi},\qquad\pdv{\varphi}{y}=\frac{\cos^{2}\varphi}{x} \]
+\begin{align*}
+\{\varphi,p_{\varphi}\}&=-\frac{\sin^{2}\varphi}{y}\cdot(-y)-0\\
+&\qquad+\frac{\cos^{2}\varphi}{x}\cdot x-0\\
+&=\sin^{2}\varphi+\cos^{2}\varphi\\
+&=1
+\end{align*}
+\begin{align*}
+\{r,p_{\varphi}\}_{\mathrm{PB}}&=\pdv{r}{x}\pdv{p_{\varphi}}{p_{x}}-\pdv{r}{p_{x}}\pdv{p_{\varphi}}{x}\\
+&\qquad+\pdv{r}{y}\pdv{p_{\varphi}}{p_{y}}-\pdv{r}{p_{y}}\pdv{p_{\varphi}}{y}\\
+&=\ayamari{\frac{1}{\cos\varphi}}{\cos\varphi}\cdot(-y)-0\\
+&\qquad+\ayamari{\frac{1}{\sin\varphi}}{\sin\varphi}\cdot x-0\\
+&=\frac{-y}{\cos\varphi}+\frac{x}{\sin\varphi}\\
+&=\ayamari{-r+r}{-r\tan\varphi+r\cot\varphi}\\
+&=0
+\end{align*}
+\naze{$\partial r/\partial x$ は $y$ を一定にした微分で，$r=\sqrt{x^{2}+y^{2}}$ から $\partial r/\partial x=x/r=\cos\varphi$，$\partial r/\partial y=y/r=\sin\varphi$ である。$x=r\cos\varphi$ の $\partial x/\partial r=\cos\varphi$ は $\varphi$ を一定にした微分なので，その逆数は $\partial r/\partial x$ にならない。書いた式でも $y/\cos\varphi=r\tan\varphi$ で $r$ ではなく，$0$ は導けていない。正しくは $\{r,p_{\varphi}\}_{\mathrm{PB}}=\cos\varphi\cdot(-y)+\sin\varphi\cdot x=-r\sin\varphi\cos\varphi+r\cos\varphi\sin\varphi=0$。}
+%% kizuki
+\item 偏微分の逆数 $\partial r/\partial x=1/(\partial x/\partial r)$ が成り立つのは，両方で同じ変数を一定にしたときだけである。Poisson 括弧は $(x,y,p_{x},p_{y})$ の関数として微分するので，$\partial r/\partial x$ は $y$ を一定にする。$\varphi$ の方は $y$ を一定にした $x=y/\tan\varphi$ から逆数をとったので正しかった。迷ったら $r=\sqrt{x^{2}+y^{2}}$ のように $x,y$ で書いてから微分する。
+\item 結果が「示せ」の値に合っても，途中の1行（$y/\cos\varphi=r$ か）を $x=r\cos\varphi$，$y=r\sin\varphi$ を入れて確かめる。
+\item $H$ を $r$ で微分するときは，$p_{\varphi}^{2}/(2mr^{2})$ と $V(r)$ の両方が $r$ を含む。項ごとに「$r$ を含むか」を見てから微分し，$r^{-2}$ の微分は $-2r^{-3}$ と書く。

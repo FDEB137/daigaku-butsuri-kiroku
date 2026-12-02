@@ -1,0 +1,25 @@
+% 素粒子原子核物理入門 素粒子原子核物理入門-2 問題3（145-renzoku） 解いた日 2026-12-03
+%% kotae
+\toi{1}{◎}{}
+\[ \partial_{\mu}j^{\mu}=\pdv{}{(ct)}c\rho+\pdv{}{x}j_{x}+\pdv{}{y}j_{y}+\pdv{}{z}j_{z} \]
+\[ \pdv{}{(ct)}c\rho=\pdv{\rho}{t} \]
+光速が消える。
+\[ \partial_{\mu}j^{\mu}=\pdv{\rho}{t}+\divg\vect{j}=0 \]
+\toi{2}{◎}{}
+\[ \partial_{\mu}j^{\mu}=\pdv{\rho}{t}+\pdv{j_{x}}{x}+0+0 \]
+\[ \pdv{\rho}{t}=-\frac{2(x-vt)}{a^{2}}\cdot(-v\rho) \]
+\[ \pdv{j_{x}}{x}=u\cdot\left(-\frac{2(x-vt)}{a^{2}}\right)\rho \]
+\[ \partial_{\mu}j^{\mu}=\frac{2(v-u)(x-vt)}{a^{2}}\rho \]
+すべての $x$，$t$ で $\partial_{\mu}j^{\mu}=0$ となるのは，$u=v$ のときのみ。
+
+$u$：電荷の速度，$v$：分布の形の速度 が等しい。
+\toi{3}{○}{記述}
+\[ \pdv{\rho}{t}=-\divg\vect{j} \]
+\[ \int_{V}\pdv{\rho}{t}\dd V=-\int_{V}\divg\vect{j}\dd V \]
+\nuke{$V$ は時間によらない}
+\[ \dv{}{t}Q_{V}(t)=-\oint\vect{j}\cdot\vect{n}\dd S \]
+電荷は生まれたり消えたりせず，$V$ 内の電荷の変化量は流れ出る量に等しい。
+\naze{2行目から3行目で $\int_{V}\partial\rho/\partial t\,\dd V=\dd Q_{V}/\dd t$ としたのは，領域 $V$ が時間によらず時間微分を積分の外に出せるからで，これを書く（答案に必要な論点）。右辺はガウスの発散定理で面積分に直した。説明は「$V$ の中の電荷が単位時間に減る量は，$S$ から単位時間に流れ出る電荷に等しい」と，増減の向きと「単位時間あたり」をはっきりさせる。}
+%% kizuki
+\item 時間微分と体積積分を入れ替えるときは「領域 $V$ が時間によらない」と書く。体積積分を面積分に直す行には「発散定理より」と添える。
+\item 「変化量」と書くと増えるのか減るのかがあいまいになる。$\dd Q_{V}/\dd t=-\oint_{S}\vect{j}\cdot\vect{n}\,\dd S$ の負号は「流れ出た分だけ減る」の意味で，文でもその向きを書く。

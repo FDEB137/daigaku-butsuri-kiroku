@@ -1,0 +1,64 @@
+% 量子力学1 量子力学1-20 問題5（110-x4） 解いた日 2026-12-03
+%% kotae
+\toi{1}{○}{記述}
+\[ \alpha=\sqrt{\frac{m\omega}{2\hbar}},\qquad\beta=\sqrt{\frac{1}{2m\hbar\omega}} \]
+\begin{gather*}
+\hat{a}=\alpha\hat{x}+\ii\beta\hat{p}\\
+\hat{a}^{\dagger}=\alpha\hat{x}-\ii\beta\hat{p}\\
+\hat{x}=\frac{1}{2\alpha}(\hat{a}+\hat{a}^{\dagger})
+\end{gather*}
+（脇に $b=1/(2\alpha)$）
+\begin{align*}
+\hat{x}\ket{n}&=\frac{1}{2\alpha}\left(\hat{a}\ket{n}+\hat{a}^{\dagger}\ket{n}\right)\\
+&=\frac{1}{2\alpha}\left(\sqrt{n}\ket{n-1}+\sqrt{n+1}\ket{n+1}\right)\\
+&=b\left(\sqrt{n}\ket{n-1}+\sqrt{n+1}\ket{n+1}\right)
+\end{align*}
+\begin{align*}
+\hat{x}^{2}\ket{n}&=b^{2}\sqrt{n}(\hat{a}+\hat{a}^{\dagger})\ket{n-1}\\
+&\qquad+b^{2}\sqrt{n+1}(\hat{a}+\hat{a}^{\dagger})\ket{n+1}\\
+&=b^{2}\bigl(\sqrt{n}\sqrt{n-1}\ket{n-2}+n\ket{n}\\
+&\qquad+(n+1)\ket{n}+\sqrt{n+1}\sqrt{n+2}\ket{n+2}\bigr)\\
+&=b^{2}\bigl(\sqrt{n}\sqrt{n-1}\ket{n-2}+(2n+1)\ket{n}\\
+&\qquad+\sqrt{n+1}\sqrt{n+2}\ket{n+2}\bigr)
+\end{align*}
+\nuke{$n=0,1$ の場合}
+\naze{$\ket{n-1}$，$\ket{n-2}$ は $n$ が小さいと存在しないケットである。$n=0$，$1$ では係数 $\sqrt{n}$，$\sqrt{n}\sqrt{n-1}$ が $0$ になり，存在しないケットは現れないことを一言書く（答案に必要な論点）。式と係数は正しい。}
+\toi{2}{◎}{}
+\begin{align*}
+\expval{x^{2}}_{n}&=\matrixel{n}{\hat{x}^{2}}{n}\\
+&=b^{2}(2n+1)\\
+&=\frac{\hbar}{2m\omega}(2n+1)
+\end{align*}
+\begin{align*}
+\expval{\tfrac{1}{2}m\omega^{2}x^{2}}_{n}&=\frac{1}{2}m\omega^{2}\expval{x^{2}}_{n}\\
+&=\frac{\hbar\omega}{4}(2n+1)\\
+&=\frac{\hbar\omega}{2}\left(n+\frac{1}{2}\right)\\
+&=\frac{E_{n}}{2}
+\end{align*}
+\toi{3}{◎}{}
+\begin{align*}
+\expval{x^{4}}_{n}&=\matrixel{n}{\hat{x}^{2}\hat{x}^{2}}{n}\\
+&=\abs{\hat{x}^{2}\ket{n}}^{2}\\
+&=b^{4}\bigl(n(n-1)+(2n+1)^{2}\\
+&\qquad+(n+1)(n+2)\bigr)
+\end{align*}
+（脇で筆算：$4n^{2}+4n+1$，$n^{2}-n$，$n^{2}+3n+2$ を足して $6n^{2}+6n+3$）
+\begin{align*}
+&=\left(\frac{\hbar}{2m\omega}\right)^{2}(6n^{2}+6n+3)\\
+&=\frac{3\hbar^{2}}{4m^{2}\omega^{2}}(2n^{2}+2n+1)
+\end{align*}
+\toi{4}{○}{記述}
+\[ \expval{x^{4}}_{0}=\frac{3\hbar^{2}}{4m^{2}\omega^{2}}\quad\cdots\text{①} \]
+\[ \phi_{0}=\left(\frac{m\omega}{\pi\hbar}\right)^{1/4}\exp\left(-\frac{1}{2}\rho^{2}x^{2}\right) \]
+\[ \int_{-\infty}^{\infty}\phi_{0}^{*}\hat{x}^{4}\phi_{0}\dd x \]
+\begin{align*}
+&=\frac{\rho}{\sqrt{\pi}}\int_{-\infty}^{\infty}x^{4}\exp(-\rho^{2}x^{2})\dd x\\
+&=\frac{\rho}{\sqrt{\pi}}\cdot\frac{1}{\rho^{4}}\int_{-\infty}^{\infty}\xi^{4}\ee^{-\xi^{2}}\frac{1}{\rho}\dd\xi\\
+&=\frac{1}{\sqrt{\pi}}\cdot\frac{\hbar^{2}}{m^{2}\omega^{2}}\cdot\frac{3\sqrt{\pi}}{4}\\
+&=\frac{3\hbar^{2}}{4\ayamari{m}{m^{2}}\omega^{2}}\quad\cdots\text{②}
+\end{align*}
+①②より一致。
+\naze{前の行の $\hbar^{2}/(m^{2}\omega^{2})$ から写すときに $m$ の2乗が落ちた。正しい値は ① と同じ $3\hbar^{2}/(4m^{2}\omega^{2})$ で一致の結論は正しいが，書いた ② のままでは ① と一致しない。}
+%% kizuki
+\item \mae{第20章 問題3・11-25} $\ket{n-1}$，$\ket{n-2}$ を含む式で，端の $n$ の扱いを書かなかった（前回は $\hat{a}\ket{n}=\sqrt{n}\ket{n-1}$ で $n=0$ の確認なし）。$n$ を含むケットの式を書いたら，「$n=0,1$ では係数が $0$ で，存在しないケットは現れない」と1行添える習慣にする。
+\item 「一致する」と書く前に，2つの式を文字ごとに見比べる（① は $m^{2}$，② は $m$）。前の行から写すときは指数を1つずつ照らし，次元（$\expval{x^{4}}$ は長さの4乗：$\hbar^{2}/(m^{2}\omega^{2})$）で確かめる。

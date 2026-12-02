@@ -1,0 +1,57 @@
+% 量子力学1 量子力学1-20 問題4（109-ground） 解いた日 2026-12-03
+%% kotae
+\toi{1}{◎}{}
+\begin{align*}
+\hat{a}&=\sqrt{\frac{m\omega}{2\hbar}}\,\hat{x}+\ii\sqrt{\frac{1}{2m\hbar\omega}}\cdot\left(-\ii\hbar\pdv{}{x}\right)\\
+&=\frac{1}{\sqrt{2}}\xi+\frac{1}{\sqrt{2}\rho}\cdot\pdv{}{\xi}\pdv{\xi}{x}\\
+&=\frac{1}{\sqrt{2}}\left(\xi+\dv{}{\xi}\right)
+\end{align*}
+\begin{align*}
+\hat{a}^{\dagger}&=\sqrt{\frac{m\omega}{2\hbar}}\,\hat{x}-\ii\sqrt{\frac{1}{2m\hbar\omega}}\cdot\left(-\ii\hbar\pdv{}{x}\right)\\
+&=\frac{1}{\sqrt{2}}\xi-\frac{1}{\sqrt{2}\rho}\pdv{}{\xi}\cdot\pdv{\xi}{x}\\
+&=\frac{1}{\sqrt{2}}\left(\xi-\dv{}{\xi}\right)
+\end{align*}
+\toi{2}{◎}{}
+\[ \hat{a}\phi_{0}=0 \]
+\[ \therefore\ \left(\xi+\dv{}{\xi}\right)\phi_{0}=0 \]
+\begin{gather*}
+xy+y'=0\\
+\frac{y'}{y}=-x\\
+\ln y=-\frac{1}{2}x^{2}+C\\
+y=C\ee^{-\frac{1}{2}x^{2}}
+\end{gather*}
+\[ \phi_{0}(x)=A_{0}\ee^{-\frac{1}{2}\rho^{2}x^{2}} \]
+\begin{align*}
+\int_{-\infty}^{\infty}\abs{\phi_{0}(x)}^{2}\dd x&=A_{0}^{2}\int\ee^{-\rho^{2}x^{2}}\dd x\\
+&=A_{0}^{2}\frac{\sqrt{\pi}}{\rho}\\
+&=1
+\end{align*}
+\[ \therefore\ A_{0}=\left(\frac{\rho}{\sqrt{\pi}}\right)^{1/2} \]
+\[ \rho=\sqrt{\frac{m\omega}{\hbar}}\qquad\left(\frac{\unit{\kilogram\per\second}}{\unit{\kilogram\metre\squared\per\second}}\right)^{1/2}=\unit{\per\metre} \]
+\[ \dim A_{0}=\unit{\metre}^{-1/2} \]
+長さの $-1/2$ 乗。
+\toi{3}{◎}{}
+\[ -\frac{\hbar^{2}}{2m}\phi_{0}''+V\phi_{0}=\frac{\hbar\omega}{2}\kakimachigai{\phi}{\phi_{0}} \]
+\begin{align*}
+\phi_{0}'&=-A_{0}\rho^{2}x\ee^{-\frac{1}{2}\rho^{2}x^{2}}\\
+\phi_{0}''&=-A_{0}\rho^{2}\left(\ee^{-\frac{1}{2}\rho^{2}x^{2}}-\rho^{2}x^{2}\ee^{-\frac{1}{2}\rho^{2}x^{2}}\right)\\
+&=(\rho^{4}x^{2}-\rho^{2})A_{0}\ee^{-\frac{1}{2}\rho^{2}x^{2}}\\
+&=(\rho^{4}x^{2}-\rho^{2})\phi_{0}
+\end{align*}
+\[ \left(-\frac{\hbar^{2}}{2m}(\rho^{4}x^{2}-\rho^{2})+\frac{m\omega^{2}x^{2}}{2}\right)\phi_{0} \]
+（括弧の中を矢印で次の行に計算する）
+\[ -\frac{\hbar^{2}}{2m}\cdot\frac{m^{2}\omega^{2}}{\hbar^{2}}x^{2}+\frac{\hbar^{2}}{2m}\cdot\frac{m\omega}{\hbar}+\frac{m\omega^{2}x^{2}}{2} \]
+\begin{align*}
+&=-\frac{m\omega^{2}x^{2}}{2}+\frac{\hbar\omega}{2}+\frac{m\omega^{2}x^{2}}{2}\\
+&=\frac{\hbar\omega}{2}
+\end{align*}
+より，シュレーディンガー方程式を満たす。
+\toi{4}{◎}{}
+\begin{align*}
+\frac{1}{\rho}&=\sqrt{\frac{\hbar}{m\omega}}=\sqrt{\frac{\hbar^{2}}{m_{e}\hbar\omega}}\\
+&=\qty{0.276}{\nano\metre}
+\end{align*}
+古典：
+\[ \frac{1}{2}m\omega^{2}x^{2}=\frac{\hbar\omega}{2} \]
+\[ x=\sqrt{\frac{\hbar}{m\omega}}=\frac{1}{\rho} \]
+%% kizuki

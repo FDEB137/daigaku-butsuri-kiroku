@@ -1,0 +1,99 @@
+% 素粒子原子核物理入門 素粒子原子核物理入門-2 問題1（008-lorentz） 解いた日 2026-12-03
+%% kotae
+\toi{1}{◎}{}
+\[ \beta=\frac{v}{c}=0.8=\frac{4}{5} \]
+\[ \gamma=\frac{1}{\sqrt{1-\beta^{2}}}=\frac{1}{0.6}=\frac{5}{3} \]
+\toi{2}{◎}{}
+\[ \begin{pmatrix}ct'\\x'\\y'\\z'\end{pmatrix}=\begin{pmatrix}\gamma&-\beta\gamma&0&0\\-\beta\gamma&\gamma&0&0\\0&0&1&0\\0&0&0&1\end{pmatrix}\begin{pmatrix}ct\\x\\y\\z\end{pmatrix} \]
+\begin{align*}
+ct'&=\gamma ct-\beta\gamma x\\
+&=\frac{5}{3}ct-\frac{4}{5}\cdot\frac{5}{3}x\\
+&=5-8\\
+&=\qty{-3.00}{\metre}
+\end{align*}
+\begin{align*}
+x'&=-\beta\gamma ct+\gamma x\\
+&=-\frac{4}{3}ct+\frac{5}{3}x\\
+&=-4+10\\
+&=\qty{6.00}{\metre}
+\end{align*}
+\begin{align*}
+(ct',x',y',z')&=(\qty{-3.00}{\metre},\qty{6.00}{\metre},\\
+&\qquad\qty{2.00}{\metre},0)
+\end{align*}
+\begin{align*}
+t'&=\frac{\num{-3.00}}{\qty{3.0e8}{\metre\per\second}}=\qty{-1.00e-8}{\second}\\
+&=\qty{-10.0}{\nano\second}
+\end{align*}
+$K$：後，$K'$：前
+\toi{3}{◎}{}
+\begin{align*}
+ct'&=\gamma ct-\beta\gamma x\\
+\beta x'&=-\beta^{2}\gamma ct+\beta\gamma x
+\end{align*}
+\begin{align*}
+\therefore\ ct'+\beta x'&=(1-\beta^{2})\gamma ct\\
+&=\frac{ct}{\gamma}
+\end{align*}
+\[ \therefore\ ct=\gamma ct'+\beta\gamma x' \]
+\begin{align*}
+x'&=-\beta\gamma ct+\gamma x\\
+&=-\beta\gamma(\gamma ct'+\beta\gamma x')+\gamma x\\
+&=-\beta\gamma^{2}ct'-\beta^{2}\gamma^{2}x'+\gamma x
+\end{align*}
+\[ \gamma x=\beta\gamma^{2}ct'+(1+\beta^{2}\gamma^{2})x' \]
+（脇で $1+\beta^{2}\gamma^{2}$ を計算）
+\[ 1+\frac{\beta^{2}}{1-\beta^{2}}=\frac{1}{1-\beta^{2}}=\gamma^{2} \]
+\[ x=\beta\gamma ct'+\gamma x' \]
+\[ \begin{pmatrix}ct\\x\\y\\z\end{pmatrix}=\begin{pmatrix}\gamma&\beta\gamma&&\\\beta\gamma&\gamma&&\\&&1&0\\&&0&1\end{pmatrix}\begin{pmatrix}ct'\\x'\\y'\\z'\end{pmatrix} \]
+\[ \begin{pmatrix}\gamma&-\beta\gamma&&\\-\beta\gamma&\gamma&&\\&&1&0\\&&0&1\end{pmatrix}\begin{pmatrix}\gamma&\beta\gamma&&\\\beta\gamma&\gamma&&\\&&1&0\\&&0&1\end{pmatrix} \]
+\begin{align*}
+&=\begin{pmatrix}A&0\\0&I\end{pmatrix}\begin{pmatrix}B&0\\0&I\end{pmatrix}\\
+&=\begin{pmatrix}AB&0\\0&I\end{pmatrix}
+\end{align*}
+\begin{align*}
+AB&=\begin{pmatrix}\gamma&-\beta\gamma\\-\beta\gamma&\gamma\end{pmatrix}\begin{pmatrix}\gamma&\beta\gamma\\\beta\gamma&\gamma\end{pmatrix}\\
+&=\gamma^{2}\begin{pmatrix}1-\beta^{2}&0\\0&-\beta^{2}+1\end{pmatrix}\\
+&=\begin{pmatrix}1&0\\0&1\end{pmatrix}
+\end{align*}
+\[ \begin{pmatrix}\gamma&-\beta\gamma&&\\-\beta\gamma&\gamma&&\\&&1&0\\&&0&1\end{pmatrix}\begin{pmatrix}\gamma&\beta\gamma&&\\\beta\gamma&\gamma&&\\&&1&0\\&&0&1\end{pmatrix}=I \]
+よって逆行列。
+\begin{align*}
+ct&=\gamma ct'+\beta\gamma\kakimachigai{x}{x'}\\
+&=\frac{5}{3}\cdot(-3)+\frac{4}{3}\cdot6\\
+&=\qty{3.00}{\metre}
+\end{align*}
+\begin{align*}
+x&=\beta\gamma ct'+\gamma x'\\
+&=\frac{4}{3}\cdot(-3)+\frac{5}{3}\cdot6\\
+&=\qty{6.00}{\metre}
+\end{align*}
+\toi{4}{○}{単位}
+\begin{gather*}
+ct'=\gamma ct-\beta\gamma x,\qquad y'=y\\
+x'=-\beta\gamma ct+\gamma x,\qquad z'=z
+\end{gather*}
+\begin{align*}
+I&=x'^{2}+y'^{2}+z'^{2}-(ct')^{2}\\
+&=(-\beta ct+x)^{2}\gamma^{2}+y^{2}+z^{2}\\
+&\qquad-(ct-\beta x)^{2}\gamma^{2}\\
+&=(\beta^{2}c^{2}t^{2}+x^{2}-2\beta ctx)\gamma^{2}+y^{2}+z^{2}\\
+&\qquad-(c^{2}t^{2}\kakimachigai{+}{-}2\beta ctx+\beta^{2}x^{2})\gamma^{2}\\
+&=(\beta^{2}-1)\gamma^{2}(ct)^{2}+(1-\beta^{2})\gamma^{2}x^{2}\\
+&\qquad+y^{2}+z^{2}\\
+&=x^{2}+y^{2}+z^{2}-(ct)^{2}
+\end{align*}
+よりローレンツ不変。
+\begin{align*}
+K:\ I&=6^{2}+2^{2}+0^{2}-3^{2}\\
+&=36+4-9\\
+&=31\nuke{\,\unit{\metre\squared}}
+\end{align*}
+\begin{align*}
+K':\ I&=6^{2}+2^{2}+0^{2}-(-3)^{2}\\
+&=31\nuke{\,\unit{\metre\squared}}
+\end{align*}
+\naze{$I$ は長さの2乗なので，単位 \unit{\metre\squared} を付けて有効数字3桁で $I=I'=\qty{31.0}{\metre\squared}$ と答える。計算と一致の結論は正しい。}
+%% kizuki
+\item 数値の答えには単位を付ける。$I=x^{2}+y^{2}+z^{2}-(ct)^{2}$ は長さの2乗なので \unit{\metre\squared}。座標を数で代入するときも $(\qty{6.00}{\metre})^{2}$ のように単位ごと入れると落とさない。
+\item 展開の途中で $(ct-\beta x)^{2}$ の交差項の符号を $+$ と書いた（次の行は正しい）。$(a-b)^{2}=a^{2}-2ab+b^{2}$ を書いたら，打ち消し合うはずの相手の交差項と見比べて符号を確かめる。

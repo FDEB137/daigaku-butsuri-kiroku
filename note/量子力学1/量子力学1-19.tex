@@ -1,0 +1,357 @@
+\documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
+\input{../../../templates/note.tex}
+\noteprint{量子力学1　第19章「正準量子化と Poisson 括弧」}{2026-12-03}
+%% note-moto	problems\量子力学1\shou19\量子力学1-19.tex
+\begin{document}
+\begin{kirokuichiran}
+  \ichirangyou{\hyperlink{bt-m-258-pbmotion}{1}}{L1・計算}{○◎△}{B}{2026-12-03 (1)記述 (3)未着手}
+  \ichirangyou{\hyperlink{bt-m-259-polar}{2}}{L1・計算}{◎△△}{C}{2026-12-03 (2)計算 (3)計算}
+  \ichirangyou{\hyperlink{bt-m-260-ccr}{3}}{L1・計算}{◎◎○}{A}{2026-12-03 (3)単位}
+  \ichirangyou{\hyperlink{bt-m-261-order}{4}}{L2・計算}{◎◎○}{A}{2026-12-03 (3)記述}
+  \ichirangyou{5}{L2・計算}{}{未着手}{}
+  \ichirangyou{6}{L2・計算}{}{未着手}{}
+  \ichirangyou{7}{L2・計算}{}{未着手}{}
+  \ichirangyou{8}{L3・導出}{}{未着手}{}
+  \ichirangyou{9}{L4・導出}{}{未着手}{}
+\end{kirokuichiran}
+
+\mondaihen
+\level{1}
+% toubun: kiroku\toubun\量子力学1\258_2026-12-03.tex
+\mondaibangou{1}
+\begin{mondai}{258-pbmotion}{計算}{Poisson 括弧の定義と運動方程式 $\dd A/\dd t=\{A,H\}_{\mathrm{PB}}+\partial A/\partial t$，時刻をあらわに含む保存量}
+質量 $m$ の粒子が1次元のポテンシャル $V(x)$ の中を運動し，ハミルトニアンは $H=p^{2}/(2m)+V(x)$ である。Poisson 括弧は要点整理の定義（$q=x$）で計算する。
+  \begin{shoumon}
+    \item $\{x,p\}_{\mathrm{PB}}$，$\{x,H\}_{\mathrm{PB}}$，$\{p,H\}_{\mathrm{PB}}$ を求め，正準方程式を書け。
+    \item $A=xp$ について $\{A,H\}_{\mathrm{PB}}$ を求めよ。
+    \item 自由粒子（$V=0$）について $G=x-pt/m$ とする。$G$ が保存量であることを運動方程式から示し，$G$ の値の意味を述べよ。
+  \end{shoumon}
+\notekiroku{2026-12-03 B ○◎△}
+\begin{kotaeutsushi}{2026-12-03}
+\toi{1}{○}{記述}
+\begin{align*}
+\{x,p\}_{\mathrm{PB}}&=\pdv{x}{x}\pdv{p}{p}-\pdv{x}{p}\pdv{p}{x}\\
+&=1-0\\
+&=1
+\end{align*}
+\begin{align*}
+\{x,H\}_{\mathrm{PB}}&=\pdv{x}{x}\pdv{H}{p}-\pdv{x}{p}\pdv{H}{x}\\
+&=1\cdot\frac{p}{m}-0\\
+&=\frac{p}{m}
+\end{align*}
+\begin{align*}
+\{p,H\}_{\mathrm{PB}}&=\pdv{p}{x}\pdv{H}{p}-\pdv{p}{p}\pdv{H}{x}\\
+&=0-V'(x)\cdot1\\
+&=-V'(x)
+\end{align*}
+\nuke{正準方程式}
+\naze{3つの括弧は正しいが，問われている正準方程式を書いていない。$x,p$ はあらわに時間によらないので，$\dot{x}=\{x,H\}_{\mathrm{PB}}=p/m$，$\dot{p}=\{p,H\}_{\mathrm{PB}}=-V'(x)$ と書く（第1式は $p=m\dot{x}$，第2式は Newton の運動方程式）。}
+\toi{2}{◎}{}
+\begin{align*}
+\{A,H\}_{\mathrm{PB}}&=\pdv{A}{x}\pdv{H}{p}-\pdv{A}{p}\pdv{H}{x}\\
+&=p\cdot\frac{p}{m}-xV'(x)\\
+&=\frac{p^{2}}{m}-xV'(x)
+\end{align*}
+\toi{3}{△}{未着手}
+\begin{align*}
+\dv{G}{t}&=\{G,H\}_{\mathrm{PB}}+\pdv{G}{t}\\
+&=\left(\pdv{G}{x}\pdv{H}{p}-\pdv{G}{p}\pdv{H}{x}\right)+\pdv{G}{t}\\
+&=1\cdot\frac{p}{m}-0+\left(-\frac{p}{m}\right)\\
+&=0
+\end{align*}
+よって $G$ は保存する。
+
+$G$ の意味：？\ \nuke{初期位置}
+\naze{$t=0$ を入れると $G=x(0)$ なので，$G$ の値は初期位置である。$G=x-pt/m$ が一定であることは，等速直線運動 $x(t)=x(0)+pt/m$ の言い換えである。}
+\end{kotaeutsushi}
+\begin{kizuki}
+\item 「正準方程式を書け」には，括弧を計算した後に $\dot{x}=\{x,H\}_{\mathrm{PB}}=p/m$，$\dot{p}=\{p,H\}_{\mathrm{PB}}=-V'(x)$ の形で1行書いて答える。括弧の値だけでは答えにならない。
+\item \mae{第9章 問題7・11-11} 同じ保存量 $G=x-pt/m$ の意味を述べられなかった（前回は量子版で $\hat{G}_{\mathrm{H}}=\hat{x}$ の意味を述べなかった）。時刻をあらわに含む保存量は，$t=0$ を代入して値を読む：$G=x(0)$（初期位置）。「意味を述べよ」が残ったら，まず $t=0$ を入れてみる。
+\end{kizuki}
+\begin{tadashii}
+\houshin 定義どおりに $x$ と $p$ で偏微分して Poisson 括弧を計算し，運動方程式 $\dd A/\dd t=\{A,H\}_{\mathrm{PB}}+\partial A/\partial t$ に入れる。
+\keisan \shoumonkai{1} $x$ は $p$ によらず，$p$ は $x$ によらないので，$\partial x/\partial x=\partial p/\partial p=1$，$\partial x/\partial p=\partial p/\partial x=0$ である。よって $\{x,p\}_{\mathrm{PB}}=1\cdot1-0\cdot0=1$。$\partial H/\partial p=p/m$，$\partial H/\partial x=V'(x)$ より
+\begin{align*}
+  \{x,H\}_{\mathrm{PB}}&=\pdv{x}{x}\pdv{H}{p}-\pdv{x}{p}\pdv{H}{x}=\frac{p}{m},\\
+  \{p,H\}_{\mathrm{PB}}&=\pdv{p}{x}\pdv{H}{p}-\pdv{p}{p}\pdv{H}{x}=-V'(x).
+\end{align*}
+$x,p$ はあらわに時間によらないので，運動方程式は $\dot{x}=\{x,H\}_{\mathrm{PB}}$，$\dot{p}=\{p,H\}_{\mathrm{PB}}$ となり，正準方程式は
+\[ \dot{x}=\frac{p}{m},\qquad \dot{p}=-V'(x) \]
+である（第1式は $p=m\dot{x}$，第2式は Newton の運動方程式）。
+\shoumonkai{2} $\partial(xp)/\partial x=p$，$\partial(xp)/\partial p=x$ より
+\[ \{xp,H\}_{\mathrm{PB}}=p\cdot\frac{p}{m}-x\,V'(x)=\frac{p^{2}}{m}-xV'(x) \]
+\shoumonkai{3} $V=0$ では $H=p^{2}/(2m)$ で，$\partial H/\partial x=0$。$\partial G/\partial x=1$ より $\{G,H\}_{\mathrm{PB}}=1\cdot p/m=p/m$。\daiji{$G$ は時刻 $t$ をあらわに含むので，運動方程式には $\partial G/\partial t=-p/m$ も足す}。
+\[ \dv{G}{t}=\{G,H\}_{\mathrm{PB}}+\pdv{G}{t}=\frac{p}{m}-\frac{p}{m}=0 \]
+よって $G$ は保存量である。$t=0$ で $G=x(0)$ なので，$G$ の値は初期位置であり，$G$ の保存は等速直線運動 $x(t)=x(0)+pt/m$ を言い換えたものである。
+\kotae{\shoumonkai{1} $\{x,p\}_{\mathrm{PB}}=1$，$\{x,H\}_{\mathrm{PB}}=p/m$，$\{p,H\}_{\mathrm{PB}}=-V'(x)$。正準方程式 $\dot{x}=p/m$，$\dot{p}=-V'(x)$ \shoumonkai{2} $p^{2}/m-xV'(x)$ \shoumonkai{3} $\dd G/\dd t=0$ で保存。値は初期位置 $x(0)$}
+\begin{ronten}
+  \item \shoumonkai{3} $G$ が時刻をあらわに含むので，$\{G,H\}_{\mathrm{PB}}$ に $\partial G/\partial t$ を足すことを書く。
+\end{ronten}
+\end{tadashii}
+\end{mondai}
+
+% toubun: kiroku\toubun\量子力学1\259_2026-12-03.tex
+\mondaibangou{2}
+\begin{mondai}{259-polar}{計算}{ラグランジアンからの正準運動量・ハミルトニアン・正準方程式と，一般化座標の正準変数の組（平面の極座標）}
+質量 $m$ の粒子が平面内で中心力のポテンシャル $V(r)$ を受けて運動する。極座標 $(r,\varphi)$（$x=r\cos\varphi$，$y=r\sin\varphi$）でのラグランジアンは次のとおりである。
+  \[ L=\frac{m}{2}\left(\dot{r}^{2}+r^{2}\dot{\varphi}^{2}\right)-V(r) \]
+  \begin{shoumon}
+    \item 正準運動量 $p_{r}$，$p_{\varphi}$ とハミルトニアン $H(r,\varphi,p_{r},p_{\varphi})$ を求めよ。
+    \item 4つの正準方程式を書き，$p_{\varphi}$ が保存量であることを示せ。$p_{\varphi}$ の物理的な意味を述べよ。
+    \item 直交座標の正準変数 $(x,y,p_{x},p_{y})$ を使うと，$\varphi$ は $\tan\varphi=y/x$ を満たし，$p_{\varphi}=xp_{y}-yp_{x}$ である。直交座標の Poisson 括弧で $\{\varphi,p_{\varphi}\}_{\mathrm{PB}}=1$，$\{r,p_{\varphi}\}_{\mathrm{PB}}=0$ を示せ（偏微分は局所的に計算してよい）。
+  \end{shoumon}
+\notekiroku{2026-12-03 C ◎△△}
+\begin{kotaeutsushi}{2026-12-03}
+\toi{1}{◎}{}
+\[ p_{r}=\pdv{L}{\dot{r}}=m\dot{r} \]
+\[ p_{\varphi}=\pdv{L}{\dot{\varphi}}=mr^{2}\dot{\varphi} \]
+\begin{align*}
+H(r,\varphi,p_{r},p_{\varphi})&=\sum_{i}p_{i}\dot{q}_{i}-L\\
+&=p_{r}\dot{r}+p_{\varphi}\dot{\varphi}\\
+&\qquad-\frac{m}{2}\left(\dot{r}^{2}+r^{2}\dot{\varphi}^{2}\right)+V(r)\\
+&=\frac{p_{r}^{2}}{m}+\frac{p_{\varphi}^{2}}{mr^{2}}\\
+&\qquad-\frac{m}{2}\left(\frac{p_{r}^{2}}{m^{2}}+\frac{p_{\varphi}^{2}}{m^{2}r^{2}}\right)+V(r)\\
+&=\frac{p_{r}^{2}}{2m}+\frac{p_{\varphi}^{2}}{2mr^{2}}+V(r)
+\end{align*}
+\toi{2}{△}{計算}
+\begin{align*}
+\dot{r}&=\{r,H\}_{\mathrm{PB}}=\pdv{H}{p_{r}}=\frac{p_{r}}{m}\\
+\dot{\varphi}&=\{\varphi,H\}_{\mathrm{PB}}=\pdv{H}{p_{\varphi}}=\frac{p_{\varphi}}{mr^{2}}\\
+\dot{p}_{r}&=\{p_{r},H\}_{\mathrm{PB}}=-\pdv{H}{r}\\
+&=\ayamari{\frac{p_{\varphi}^{2}}{mr}}{\frac{p_{\varphi}^{2}}{mr^{3}}-V'(r)}\\
+\dot{p}_{\varphi}&=\{p_{\varphi},H\}_{\mathrm{PB}}=-\pdv{H}{\varphi}=0
+\end{align*}
+\naze{$p_{\varphi}^{2}/(2mr^{2})$ を $r$ で微分すると $-p_{\varphi}^{2}/(mr^{3})$ で，$r^{-2}$ の微分で指数が $-3$ になるのが落ちている。また $H$ の $V(r)$ も $r$ を含むので $-V'(r)$ が要る。正しくは $\dot{p}_{r}=p_{\varphi}^{2}/(mr^{3})-V'(r)$（第1項は遠心力に当たる）。}
+$p_{\varphi}$ は保存する。角運動量。
+\toi{3}{△}{計算}
+\begin{align*}
+\{\varphi,p_{\varphi}\}&=\pdv{\varphi}{x}\pdv{p_{\varphi}}{p_{x}}-\pdv{\varphi}{p_{x}}\pdv{p_{\varphi}}{x}\\
+&\qquad+\pdv{\varphi}{y}\pdv{p_{\varphi}}{p_{y}}-\pdv{\varphi}{p_{y}}\pdv{p_{\varphi}}{y}
+\end{align*}
+\[ \pdv{x}{\varphi}=-\frac{y}{\sin^{2}\varphi},\qquad\pdv{\varphi}{x}=-\frac{\sin^{2}\varphi}{y} \]
+\[ \pdv{y}{\varphi}=\frac{x}{\cos^{2}\varphi},\qquad\pdv{\varphi}{y}=\frac{\cos^{2}\varphi}{x} \]
+\begin{align*}
+\{\varphi,p_{\varphi}\}&=-\frac{\sin^{2}\varphi}{y}\cdot(-y)-0\\
+&\qquad+\frac{\cos^{2}\varphi}{x}\cdot x-0\\
+&=\sin^{2}\varphi+\cos^{2}\varphi\\
+&=1
+\end{align*}
+\begin{align*}
+\{r,p_{\varphi}\}_{\mathrm{PB}}&=\pdv{r}{x}\pdv{p_{\varphi}}{p_{x}}-\pdv{r}{p_{x}}\pdv{p_{\varphi}}{x}\\
+&\qquad+\pdv{r}{y}\pdv{p_{\varphi}}{p_{y}}-\pdv{r}{p_{y}}\pdv{p_{\varphi}}{y}\\
+&=\ayamari{\frac{1}{\cos\varphi}}{\cos\varphi}\cdot(-y)-0\\
+&\qquad+\ayamari{\frac{1}{\sin\varphi}}{\sin\varphi}\cdot x-0\\
+&=\frac{-y}{\cos\varphi}+\frac{x}{\sin\varphi}\\
+&=\ayamari{-r+r}{-r\tan\varphi+r\cot\varphi}\\
+&=0
+\end{align*}
+\naze{$\partial r/\partial x$ は $y$ を一定にした微分で，$r=\sqrt{x^{2}+y^{2}}$ から $\partial r/\partial x=x/r=\cos\varphi$，$\partial r/\partial y=y/r=\sin\varphi$ である。$x=r\cos\varphi$ の $\partial x/\partial r=\cos\varphi$ は $\varphi$ を一定にした微分なので，その逆数は $\partial r/\partial x$ にならない。書いた式でも $y/\cos\varphi=r\tan\varphi$ で $r$ ではなく，$0$ は導けていない。正しくは $\{r,p_{\varphi}\}_{\mathrm{PB}}=\cos\varphi\cdot(-y)+\sin\varphi\cdot x=-r\sin\varphi\cos\varphi+r\cos\varphi\sin\varphi=0$。}
+\end{kotaeutsushi}
+\begin{kizuki}
+\item 偏微分の逆数 $\partial r/\partial x=1/(\partial x/\partial r)$ が成り立つのは，両方で同じ変数を一定にしたときだけである。Poisson 括弧は $(x,y,p_{x},p_{y})$ の関数として微分するので，$\partial r/\partial x$ は $y$ を一定にする。$\varphi$ の方は $y$ を一定にした $x=y/\tan\varphi$ から逆数をとったので正しかった。迷ったら $r=\sqrt{x^{2}+y^{2}}$ のように $x,y$ で書いてから微分する。
+\item 結果が「示せ」の値に合っても，途中の1行（$y/\cos\varphi=r$ か）を $x=r\cos\varphi$，$y=r\sin\varphi$ を入れて確かめる。
+\item $H$ を $r$ で微分するときは，$p_{\varphi}^{2}/(2mr^{2})$ と $V(r)$ の両方が $r$ を含む。項ごとに「$r$ を含むか」を見てから微分し，$r^{-2}$ の微分は $-2r^{-3}$ と書く。
+\end{kizuki}
+\begin{tadashii}
+\houshin 正準運動量を $L$ の速度での偏微分で求め，$H=p_{r}\dot{r}+p_{\varphi}\dot{\varphi}-L$ から速度を消す。(3) は直交座標の Poisson 括弧の定義で計算する。
+\keisan \shoumonkai{1} 正準運動量は
+\[ p_{r}=\pdv{L}{\dot{r}}=m\dot{r},\qquad p_{\varphi}=\pdv{L}{\dot{\varphi}}=mr^{2}\dot{\varphi} \]
+$\dot{r}=p_{r}/m$，$\dot{\varphi}=p_{\varphi}/(mr^{2})$ を代入すると
+\begin{align*}
+  H&=p_{r}\dot{r}+p_{\varphi}\dot{\varphi}-\frac{m}{2}\left(\dot{r}^{2}+r^{2}\dot{\varphi}^{2}\right)+V(r)\\
+  &=\frac{p_{r}^{2}}{m}+\frac{p_{\varphi}^{2}}{mr^{2}}-\frac{p_{r}^{2}}{2m}-\frac{p_{\varphi}^{2}}{2mr^{2}}+V(r)\\
+  &=\frac{p_{r}^{2}}{2m}+\frac{p_{\varphi}^{2}}{2mr^{2}}+V(r)
+\end{align*}
+\shoumonkai{2} 正準方程式は
+\begin{align*}
+  \dot{r}&=\pdv{H}{p_{r}}=\frac{p_{r}}{m}, & \dot{\varphi}&=\pdv{H}{p_{\varphi}}=\frac{p_{\varphi}}{mr^{2}},\\
+  \dot{p}_{r}&=-\pdv{H}{r}=\frac{p_{\varphi}^{2}}{mr^{3}}-V'(r), & \dot{p}_{\varphi}&=-\pdv{H}{\varphi}=0
+\end{align*}
+\daiji{$H$ は $\varphi$ を含まないので $\dot{p}_{\varphi}=0$} で，$p_{\varphi}$ は保存量である。$p_{\varphi}=mr^{2}\dot{\varphi}$ は平面に垂直な角運動量（$z$ 成分）で，$\dot{p}_{r}$ の第1項は遠心力に当たる。
+\shoumonkai{3} $\tan\varphi=y/x$ を $x$，$y$ で偏微分し，$\cos\varphi=x/r$ を使うと，$r=\sqrt{x^{2}+y^{2}}$ の偏微分と合わせて
+\[ \pdv{\varphi}{x}=-\frac{y}{r^{2}},\qquad \pdv{\varphi}{y}=\frac{x}{r^{2}},\qquad \pdv{r}{x}=\frac{x}{r},\qquad \pdv{r}{y}=\frac{y}{r} \]
+$\varphi$，$r$ は運動量によらないので，括弧のうち $\partial p_{\varphi}/\partial p_{x}=-y$，$\partial p_{\varphi}/\partial p_{y}=x$ との積だけが残る。
+\begin{align*}
+  \{\varphi,p_{\varphi}\}_{\mathrm{PB}}&=\pdv{\varphi}{x}\pdv{p_{\varphi}}{p_{x}}+\pdv{\varphi}{y}\pdv{p_{\varphi}}{p_{y}}=\frac{y^{2}}{r^{2}}+\frac{x^{2}}{r^{2}}=1,\\
+  \{r,p_{\varphi}\}_{\mathrm{PB}}&=\pdv{r}{x}\pdv{p_{\varphi}}{p_{x}}+\pdv{r}{y}\pdv{p_{\varphi}}{p_{y}}=-\frac{xy}{r}+\frac{xy}{r}=0
+\end{align*}
+よって $(\varphi,p_{\varphi})$ は，直交座標の Poisson 括弧で見ても正準変数の組になっている。
+\kotae{\shoumonkai{1} $p_{r}=m\dot{r}$，$p_{\varphi}=mr^{2}\dot{\varphi}$，$H=p_{r}^{2}/(2m)+p_{\varphi}^{2}/(2mr^{2})+V(r)$ \shoumonkai{2} $\dot{p}_{\varphi}=0$ で保存。角運動量の $z$ 成分 \shoumonkai{3} $\{\varphi,p_{\varphi}\}_{\mathrm{PB}}=1$，$\{r,p_{\varphi}\}_{\mathrm{PB}}=0$}
+\begin{ronten}
+  \item \shoumonkai{2} $H$ が $\varphi$ を含まないことから $\dot{p}_{\varphi}=0$ を結論することを書く。
+\end{ronten}
+\end{tadashii}
+\end{mondai}
+
+% toubun: kiroku\toubun\量子力学1\260_2026-12-03.tex
+\mondaibangou{3}
+\begin{mondai}{260-ccr}{計算}{正準量子化で得る正準交換関係と，その位置表示・運動量表示での実現，$\hbar$ の次元}
+量 $A$ の次元を $\dim A$ と書く。
+  \begin{shoumon}
+    \item 3次元の位置表示で，$\hat{x}_{i}$ を $x_{i}$ をかける演算子，$\hat{p}_{j}=-\ii\hbar\,\partial/\partial x_{j}$ とする（$i,j=1,2,3$）。任意の滑らかな関数 $f(\vect{r})$ に作用させて，$\comm{\hat{x}_{i}}{\hat{p}_{j}}=\ii\hbar\delta_{ij}$，$\comm{\hat{p}_{i}}{\hat{p}_{j}}=0$ を示せ。
+    \item 1次元の運動量表示で，波動関数を $\tilde{\psi}(p)$ とし，$\hat{p}$ を $p$ をかける演算子，$\hat{x}=\ii\hbar\,\dd/\dd p$ とする。$\comm{\hat{x}}{\hat{p}}=\ii\hbar$ を示せ。
+    \item 1自由度の Poisson 括弧 $\{A,B\}_{\mathrm{PB}}$ の次元は $\dim A\,\dim B/(\dim x\,\dim p)$ であることを示せ。これを使い，正準量子化の対応 $\comm{\hat{A}}{\hat{B}}\leftrightarrow\ii\hbar\{A,B\}_{\mathrm{PB}}$ の両辺の次元がそろうために $\hbar$ が持つべき次元を答え，$\hbar$ の SI 単位と比べよ。
+  \end{shoumon}
+\notekiroku{2026-12-03 A ◎◎○}
+\begin{kotaeutsushi}{2026-12-03}
+\toi{1}{◎}{}
+\begin{align*}
+\comm{\hat{x}_{i}}{\hat{p}_{j}}f(\vect{r})&=(\hat{x}_{i}\hat{p}_{j}-\hat{p}_{j}\hat{x}_{i})f(\vect{r})\\
+&=x_{i}\left(-\ii\hbar\pdv{f(\vect{r})}{x_{j}}\right)\\
+&\qquad-\left(-\ii\hbar\pdv{}{x_{j}}\bigl(x_{i}f(\vect{r})\bigr)\right)
+\end{align*}
+i) $i=j$ のとき
+\begin{align*}
+&=-\ii\hbar x_{i}\pdv{f}{x_{i}}+\ii\hbar\left(f+x_{i}\pdv{f}{x_{i}}\right)\\
+&=\ii\hbar f(\vect{r})
+\end{align*}
+ii) $i\neq j$ のとき
+\begin{align*}
+&=-\ii\hbar x_{i}\pdv{f}{x_{j}}+\ii\hbar x_{i}\pdv{f}{x_{j}}\\
+&=0
+\end{align*}
+よって $\comm{\hat{x}_{i}}{\hat{p}_{j}}=\ii\hbar\delta_{ij}$。
+\begin{align*}
+\comm{\hat{p}_{i}}{\hat{p}_{j}}f(\vect{r})&=(\hat{p}_{i}\hat{p}_{j}-\hat{p}_{j}\hat{p}_{i})f(\vect{r})\\
+&=(-\ii\hbar)^{2}\\
+&\qquad\times\underbrace{\left(\pdv{}{x_{i}}\pdv{}{x_{j}}-\pdv{}{x_{j}}\pdv{}{x_{i}}\right)}_{0}f(\vect{r})
+\end{align*}
+偏微分の順序交換より $0$。よって $\comm{\hat{p}_{i}}{\hat{p}_{j}}=0$。
+\toi{2}{◎}{}
+\begin{align*}
+\comm{\hat{x}}{\hat{p}}\tilde{\phi}(p)&=(\hat{x}\hat{p}-\hat{p}\hat{x})\tilde{\phi}(p)\\
+&=+\ii\hbar\dv{}{p}\bigl(p\tilde{\phi}(p)\bigr)\\
+&\qquad-p\left(+\ii\hbar\dv{}{p}\tilde{\phi}(p)\right)\\
+&=+\ii\hbar\left(\tilde{\phi}(p)+p\dv{\tilde{\phi}}{p}\right)\\
+&\qquad-\ii\hbar p\dv{\tilde{\phi}}{p}\\
+&=\ii\hbar\tilde{\phi}(p)
+\end{align*}
+よって $\comm{\hat{x}}{\hat{p}}=\ii\hbar$。
+\toi{3}{○}{単位}
+\[ \{A,B\}_{\mathrm{PB}}=\pdv{A}{x}\pdv{B}{p}-\pdv{B}{x}\pdv{A}{p} \]
+（各因子から下へ矢印で次元につなぐ）
+\[ \frac{\dim A}{\dim x}\quad\frac{\dim B}{\dim p}\qquad\frac{\dim B}{\dim x}\quad\frac{\dim A}{\dim p} \]
+よって
+\[ \frac{\dim A\,\dim B}{\dim x\,\dim p} \]
+\[ \comm{\hat{A}}{\hat{B}}=\ii\hbar\{A,B\}_{\mathrm{PB}} \]
+\[ \dim A\,\dim B=\dim(\ii\hbar)\,\frac{\dim A\,\kakimachigai{\dim p}{\dim B}}{\dim x\,\dim p} \]
+\[ \dim\hbar=\dim x\,\dim p \]
+\[ \ayamari{\unit{\kilogram\metre\per\second\squared}}{\unit{\kilogram\metre\squared\per\second}}=\unit{\metre}\cdot\unit{\kilogram\metre\per\second} \]
+\naze{$\hbar$ の SI 単位は $\unit{\joule\second}=\unit{\kilogram\metre\squared\per\second}$ で，書いた $\unit{\kilogram\metre\per\second\squared}$ は力（\unit{\newton}）の単位である。右辺の $\dim x\,\dim p$ は正しく，左辺を \unit{\joule\second} から基本単位に直せば一致する（作用の次元）。}
+\end{kotaeutsushi}
+\begin{kizuki}
+\item \mae{第6章 問題6・11-01} 単位を書き間違えた（前回は $\delta p$ の単位を \unit{\metre} と書いた）。$\hbar$ の単位は \unit{\joule\second} から出す：$\unit{\joule}=\unit{\kilogram\metre\squared\per\second\squared}$ に \unit{\second} を掛けて $\unit{\kilogram\metre\squared\per\second}$。等号の両辺で \unit{\metre} と \unit{\second} の指数を数えて一致を確かめる。
+\end{kizuki}
+\begin{tadashii}
+\houshin 交換子を任意の関数に作用させ，積の微分で残る項を見る。(3) は偏微分の次元から括弧の次元を出し，交換子の次元と比べる。
+\keisan \shoumonkai{1} \daiji{交換子は演算子どうしの関係なので，任意の関数 $f$ に作用させて調べる}。$\partial x_{i}/\partial x_{j}=\delta_{ij}$ を使うと
+\begin{align*}
+  \comm{\hat{x}_{i}}{\hat{p}_{j}}f&=x_{i}\left(-\ii\hbar\pdv{f}{x_{j}}\right)+\ii\hbar\pdv{}{x_{j}}(x_{i}f)\\
+  &=-\ii\hbar x_{i}\pdv{f}{x_{j}}+\ii\hbar\left(\delta_{ij}f+x_{i}\pdv{f}{x_{j}}\right)=\ii\hbar\delta_{ij}f
+\end{align*}
+任意の $f$ で成り立つので $\comm{\hat{x}_{i}}{\hat{p}_{j}}=\ii\hbar\delta_{ij}$。また
+\[ \comm{\hat{p}_{i}}{\hat{p}_{j}}f=(-\ii\hbar)^{2}\left(\frac{\partial^{2}f}{\partial x_{i}\partial x_{j}}-\frac{\partial^{2}f}{\partial x_{j}\partial x_{i}}\right)=0 \]
+で，\daiji{滑らかな関数では偏微分の順序を入れ替えられる}ことによる。座標どうしの $\comm{\hat{x}_{i}}{\hat{x}_{j}}=0$ は，関数をかける順序によらないことから従う。
+\shoumonkai{2} 任意の $\tilde{\psi}$ について
+\[ \comm{\hat{x}}{\hat{p}}\tilde{\psi}=\ii\hbar\dv{}{p}\bigl(p\tilde{\psi}\bigr)-p\,\ii\hbar\dv{\tilde{\psi}}{p}=\ii\hbar\left(\tilde{\psi}+p\dv{\tilde{\psi}}{p}\right)-\ii\hbar p\dv{\tilde{\psi}}{p}=\ii\hbar\tilde{\psi} \]
+よって運動量表示でも $\comm{\hat{x}}{\hat{p}}=\ii\hbar$ が成り立つ。同じ交換関係が，位置表示と運動量表示の2通りで実現されている。
+\shoumonkai{3} 偏微分 $\partial A/\partial q$ の次元は $\dim A/\dim q$ なので，括弧の第1項
+\[ \pdv{A}{x}\pdv{B}{p} \]
+の次元は $\dim A\,\dim B/(\dim x\,\dim p)$ で，第2項も同じである。交換子 $\comm{\hat{A}}{\hat{B}}$ の次元は $\dim A\,\dim B$ なので，両辺がそろうには
+\[ \dim\hbar=\dim x\,\dim p \]
+（作用の次元）でなければならない。$\dim x\,\dim p=\unit{\metre}\cdot\unit{\kilogram\metre\per\second}=\unit{\kilogram\metre\squared\per\second}$ で，$\hbar$ の SI 単位 $\unit{\joule\second}=\unit{\kilogram\metre\squared\per\second}$ と一致する。Level 1 の平面の極座標の問題の $(\varphi,p_{\varphi})$ でも，$\varphi$ は無次元，$p_{\varphi}$ は角運動量で，積は同じ作用の次元になる。
+\kotae{\shoumonkai{1} $\comm{\hat{x}_{i}}{\hat{p}_{j}}=\ii\hbar\delta_{ij}$，$\comm{\hat{p}_{i}}{\hat{p}_{j}}=0$ \shoumonkai{2} $\comm{\hat{x}}{\hat{p}}=\ii\hbar$ \shoumonkai{3} $\dim\hbar=\dim x\,\dim p$（作用の次元）。SI 単位 $\unit{\joule\second}=\unit{\kilogram\metre\squared\per\second}$ と一致}
+\begin{ronten}
+  \item \shoumonkai{1} 交換子の関係は，任意の関数に作用させて示すことを書く。
+  \item \shoumonkai{1} $\comm{\hat{p}_{i}}{\hat{p}_{j}}=0$ の根拠として，滑らかな関数では偏微分の順序を入れ替えられることを述べる。
+\end{ronten}
+\end{tadashii}
+\end{mondai}
+
+\level{2}
+% toubun: kiroku\toubun\量子力学1\261_2026-12-03.tex
+\mondaibangou{4}
+\begin{mondai}{261-order}{計算}{Poisson 括弧と交換子の対応 $\comm{\hat{A}}{\hat{B}}\leftrightarrow\ii\hbar\{A,B\}_{\mathrm{PB}}$ と，古典量の積を演算子にするときの順序（エルミートにする対称化）}
+1次元の位置と運動量について，$\comm{\hat{x}}{\hat{p}}=\ii\hbar$ とする。
+  \begin{shoumon}
+    \item Poisson 括弧 $\{x^{2},p\}_{\mathrm{PB}}$，$\{x,p^{2}\}_{\mathrm{PB}}$，$\{x^{2},p^{2}\}_{\mathrm{PB}}$ を求めよ。
+    \item 交換子 $\comm{\hat{x}^{2}}{\hat{p}}$，$\comm{\hat{x}}{\hat{p}^{2}}$，$\comm{\hat{x}^{2}}{\hat{p}^{2}}$ を，正準交換関係と積の公式だけを使って求め，(1) の $\ii\hbar$ 倍と比べよ。
+    \item $\hat{x}\hat{p}$ はエルミートでないことを示し，$\hat{x}\hat{p}$ をエルミートな演算子 $(\hat{x}\hat{p}+\hat{p}\hat{x})/2$ と数の和で表せ。これを使って，(2) の3つ目の結果が，$\ii\hbar\{x^{2},p^{2}\}_{\mathrm{PB}}$ の中の $xp$ をどの演算子に置き換えたものかを述べ，古典量 $xp$ に対応させる演算子としてそれが適当な理由を答えよ。
+  \end{shoumon}
+\notekiroku{2026-12-03 A ◎◎○}
+\begin{kotaeutsushi}{2026-12-03}
+\toi{1}{◎}{}
+\begin{align*}
+\{x^{2},p\}_{\mathrm{PB}}&=\pdv{x^{2}}{x}\pdv{p}{p}-\pdv{x^{2}}{p}\pdv{p}{x}\\
+&=2x
+\end{align*}
+\begin{align*}
+\{x,p^{2}\}_{\mathrm{PB}}&=\pdv{x}{x}\pdv{p^{2}}{p}-\pdv{x}{p}\pdv{p^{2}}{x}\\
+&=2p
+\end{align*}
+\begin{align*}
+\{x^{2},p^{2}\}_{\mathrm{PB}}&=\pdv{x^{2}}{x}\pdv{p^{2}}{p}-\pdv{x^{2}}{p}\pdv{p^{2}}{x}\\
+&=4xp
+\end{align*}
+\toi{2}{◎}{}
+\begin{align*}
+\comm{\hat{x}^{2}}{\hat{p}}&=\hat{x}\comm{\hat{x}}{\hat{p}}+\comm{\hat{x}}{\hat{p}}\hat{x}\\
+&=2\ii\hbar\hat{x}\quad\longleftrightarrow\quad2\ii\hbar x
+\end{align*}
+\begin{align*}
+\comm{\hat{x}}{\hat{p}^{2}}&=\comm{\hat{x}}{\hat{p}}\hat{p}+\hat{p}\comm{\hat{x}}{\hat{p}}\\
+&=2\ii\hbar\hat{p}\quad\longleftrightarrow\quad2\ii\hbar p
+\end{align*}
+\begin{align*}
+\comm{\hat{x}^{2}}{\hat{p}^{2}}&=\hat{x}\comm{\hat{x}}{\hat{p}^{2}}+\comm{\hat{x}}{\hat{p}^{2}}\hat{x}\\
+&=2\ii\hbar(\hat{x}\hat{p}+\hat{p}\hat{x})\;\overset{\times}{\longleftrightarrow}\;4\ii\hbar xp
+\end{align*}
+\toi{3}{○}{記述}
+\[ (\hat{x}\hat{p})^{\dagger}=\hat{p}^{\dagger}\hat{x}^{\dagger}=\hat{p}\hat{x} \]
+$\comm{\hat{x}}{\hat{p}}=\ii\hbar$ より $\hat{x}\hat{p}\neq\hat{p}\hat{x}$。$\hat{x}\hat{p}$ はエルミートでない。
+\begin{gather*}
+\hat{x}\hat{p}-\hat{p}\hat{x}=\ii\hbar\\
+\frac{1}{2}\hat{x}\hat{p}=\frac{1}{2}\hat{p}\hat{x}+\frac{\ii\hbar}{2}\\
+\hat{x}\hat{p}=\frac{1}{2}(\hat{x}\hat{p}+\hat{p}\hat{x})+\frac{\ii\hbar}{2}
+\end{gather*}
+\[ xp=\frac{1}{2}(\hat{x}\hat{p}+\hat{p}\hat{x})\ ? \]
+$xp$ は実数 $\longleftrightarrow$ \ayamari{$\hat{x}\hat{p}$}{$xp$ に対応させる演算子}はエルミートである必要
+\naze{エルミートでないのは $\hat{x}\hat{p}$ 自身なので，この文は前半と食い違う。エルミートである必要があるのは $xp$ に対応させる演算子で，それが対称化した $(\hat{x}\hat{p}+\hat{p}\hat{x})/2$ である。理由は，物理量の演算子はエルミートでないと期待値が実数にならない（$\hat{x}\hat{p}$ の期待値は虚部 $\hbar/2$ をもつ）こと。(2) の3つ目を $4\ii\hbar\cdot(\hat{x}\hat{p}+\hat{p}\hat{x})/2$ と書き直すと，「$?$」を付けた置き換えが式で確かめられる。}
+\end{kotaeutsushi}
+\begin{kizuki}
+\item 「どの演算子に置き換えたか」は式を並べて示す：$\comm{\hat{x}^{2}}{\hat{p}^{2}}=4\ii\hbar\cdot\frac{1}{2}(\hat{x}\hat{p}+\hat{p}\hat{x})$ と $\ii\hbar\{x^{2},p^{2}\}_{\mathrm{PB}}=4\ii\hbar xp$ を見比べれば，$xp\to(\hat{x}\hat{p}+\hat{p}\hat{x})/2$ と読める。
+\item エルミートが必要な理由は「期待値（測定値の平均）が実数になる」ことである。エルミートかどうかを言うときは，どの演算子のことか（$\hat{x}\hat{p}$ か対称化したものか）を主語にはっきり書く。
+\end{kizuki}
+\begin{tadashii}
+\houshin (1) は定義どおりに偏微分する。(2) は積の公式で正準交換関係に帰着させ，(1) の $\ii\hbar$ 倍と比べる。(3) は積のエルミート共役の規則を使う。
+\keisan \shoumonkai{1} 定義から
+\begin{align*}
+  \{x^{2},p\}_{\mathrm{PB}}&=\pdv{x^{2}}{x}\pdv{p}{p}-\pdv{x^{2}}{p}\pdv{p}{x}=2x,\\
+  \{x,p^{2}\}_{\mathrm{PB}}&=\pdv{x}{x}\pdv{p^{2}}{p}-\pdv{x}{p}\pdv{p^{2}}{x}=2p,\\
+  \{x^{2},p^{2}\}_{\mathrm{PB}}&=2x\cdot2p-0=4xp.
+\end{align*}
+\shoumonkai{2} 積の公式（第1引数・第2引数の両方）と $\comm{\hat{x}}{\hat{p}}=\ii\hbar$ から
+\begin{align*}
+  \comm{\hat{x}^{2}}{\hat{p}}&=\hat{x}\comm{\hat{x}}{\hat{p}}+\comm{\hat{x}}{\hat{p}}\hat{x}=2\ii\hbar\hat{x},\\
+  \comm{\hat{x}}{\hat{p}^{2}}&=\comm{\hat{x}}{\hat{p}}\hat{p}+\hat{p}\comm{\hat{x}}{\hat{p}}=2\ii\hbar\hat{p},\\
+  \comm{\hat{x}^{2}}{\hat{p}^{2}}&=\hat{x}\comm{\hat{x}}{\hat{p}^{2}}+\comm{\hat{x}}{\hat{p}^{2}}\hat{x}=2\ii\hbar(\hat{x}\hat{p}+\hat{p}\hat{x}).
+\end{align*}
+前の2つは，(1) の $\ii\hbar$ 倍で $x\to\hat{x}$，$p\to\hat{p}$ としたものと一致する。3つ目は $\ii\hbar\{x^{2},p^{2}\}_{\mathrm{PB}}=4\ii\hbar xp$ と比べると，\daiji{$xp$ を $\hat{x}\hat{p}$ と $\hat{p}\hat{x}$ のどちらの順にするかで結果が違い，Poisson 括弧だけでは順序が決まらない}。
+\shoumonkai{3} \daiji{積のエルミート共役は順序が逆になり，$\hat{x},\hat{p}$ はエルミート}なので
+\[ (\hat{x}\hat{p})^{\dagger}=\hat{p}^{\dagger}\hat{x}^{\dagger}=\hat{p}\hat{x}=\hat{x}\hat{p}-\ii\hbar\neq\hat{x}\hat{p} \]
+で，$\hat{x}\hat{p}$ はエルミートでない。一方 $(\hat{x}\hat{p}+\hat{p}\hat{x})^{\dagger}=\hat{p}\hat{x}+\hat{x}\hat{p}$ でエルミートである。$\hat{x}\hat{p}$ を対称な部分と反対称な部分に分けると
+\[ \hat{x}\hat{p}=\frac{\hat{x}\hat{p}+\hat{p}\hat{x}}{2}+\frac{\comm{\hat{x}}{\hat{p}}}{2}=\frac{\hat{x}\hat{p}+\hat{p}\hat{x}}{2}+\frac{\ii\hbar}{2} \]
+(2) の3つ目は
+\[ \comm{\hat{x}^{2}}{\hat{p}^{2}}=4\ii\hbar\cdot\frac{\hat{x}\hat{p}+\hat{p}\hat{x}}{2} \]
+と書けるので，$\ii\hbar\{x^{2},p^{2}\}_{\mathrm{PB}}=4\ii\hbar xp$ の $xp$ を対称化した $(\hat{x}\hat{p}+\hat{p}\hat{x})/2$ に置き換えたものである。\daiji{物理量の演算子はエルミートでなければ期待値が実数にならない}（$\hat{x}\hat{p}$ の期待値は虚部 $\hbar/2$ をもつ）ので，実数の古典量 $xp$ には対称化したエルミートな演算子を対応させるのが適当である。両者の違い $\ii\hbar/2$ は $\hbar\to0$ で消える。
+\kotae{\shoumonkai{1} $2x$，$2p$，$4xp$ \shoumonkai{2} $2\ii\hbar\hat{x}$，$2\ii\hbar\hat{p}$，$2\ii\hbar(\hat{x}\hat{p}+\hat{p}\hat{x})$（前の2つは小問1の結果の $\ii\hbar$ 倍と一致） \shoumonkai{3} $\hat{x}\hat{p}=(\hat{x}\hat{p}+\hat{p}\hat{x})/2+\ii\hbar/2$。$xp$ を $(\hat{x}\hat{p}+\hat{p}\hat{x})/2$ に置き換えたもので，エルミートなので期待値が実数になる}
+\begin{ronten}
+  \item \shoumonkai{2} 3つ目の交換子では，Poisson 括弧の $xp$ に当たる演算子の順序が1通りに決まらないことを指摘する。
+  \item \shoumonkai{3} $(\hat{x}\hat{p})^{\dagger}=\hat{p}^{\dagger}\hat{x}^{\dagger}$ と順序が逆になることと，$\hat{x},\hat{p}$ がエルミートであることを使うと書く。
+  \item \shoumonkai{3} 対称化した演算子を選ぶ理由として，エルミートなら期待値が実数になり，実数の古典量 $xp$ に対応できることを述べる。
+\end{ronten}
+\end{tadashii}
+\end{mondai}
+
+\noteowari
+\end{document}
