@@ -1,0 +1,361 @@
+\documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
+\input{../../../templates/note.tex}
+\noteprint{素粒子原子核物理入門　第2章「特殊相対論：ローレンツ変換と4元ベクトル」}{2026-12-03}
+%% note-moto	problems\素粒子原子核物理入門\shou02\素粒子原子核物理入門-2.tex
+\begin{document}
+\begin{kirokuichiran}
+  \ichirangyou{\hyperlink{bt-m-008-lorentz}{1}}{L1・計算}{◎◎◎○}{A}{2026-12-03 (4)単位}
+  \ichirangyou{\hyperlink{bt-m-009-okure}{2}}{L1・計算}{◎▲◎○}{B}{2026-12-03 (2)立式 (4)記述}
+  \ichirangyou{\hyperlink{bt-m-145-renzoku}{3}}{L1・導出}{◎◎○}{A}{2026-12-03 (3)記述}
+  \ichirangyou{4}{L2・導出}{}{未着手}{}
+  \ichirangyou{5}{L2・説明}{}{未着手}{}
+  \ichirangyou{6}{L2・導出}{}{未着手}{}
+  \ichirangyou{7}{L2・導出}{}{未着手}{}
+  \ichirangyou{8}{L3・導出}{}{未着手}{}
+  \ichirangyou{9}{L3・計算}{}{未着手}{}
+  \ichirangyou{10}{L3・計算}{}{未着手}{}
+  \ichirangyou{11}{L4・導出}{}{未着手}{}
+\end{kirokuichiran}
+
+\mondaihen
+\level{1}
+% toubun: kiroku\toubun\素粒子原子核物理入門\008_2026-12-03.tex
+\mondaibangou{1}
+\begin{mondai}{008-lorentz}{計算}{特殊ローレンツ変換の行列・逆変換・ミンコフスキーノルムの2乗の不変性}
+\begin{teisuu}
+  真空中の光速 & $c$ & \qty{3.00e8}{\metre\per\second}\\
+\end{teisuu}
+慣性系 $K'$ は慣性系 $K$ に対して $x$ 軸の正の向きに速さ $V = 0.800c$ で運動している（$t = t' = 0$ に原点が一致）。$K$ で事象 P が $(ct, x, y, z) = (\qty{3.00}{\metre}, \qty{6.00}{\metre}, \qty{2.00}{\metre}, 0)$ に起きた。答えは有効数字3桁で求めよ。
+  \begin{shoumon}
+    \item $\beta$ と $\gamma$ を求めよ。
+    \item 特殊ローレンツ変換の行列を使って，$K'$ での事象 P の座標 $(ct', x', y', z')$ と時刻 $t'$（\unit{\nano\second} 単位）を求めよ。$K$ と $K'$ で，事象 P が原点の事象（$t = t' = 0$ に原点で起きた事象）より前か後かを比べよ。
+    \item 逆変換（$K'$ の座標から $K$ の座標を求める変換）の行列を，$\beta$ と $\gamma$ で書け。それが元の行列の逆行列であることを行列の積で確かめ，(2) の結果から事象 P の $K$ での座標が戻ることを確かめよ。
+    \item 一般の事象について $I = x^{2} + y^{2} + z^{2} - (ct)^{2}$ が特殊ローレンツ変換で変わらないことを示し，事象 P について $K$ と $K'$ で $I$ の値を求めて一致を確かめよ。
+  \end{shoumon}
+\notekiroku{2026-12-03 A ◎◎◎○}
+\begin{kotaeutsushi}{2026-12-03}
+\toi{1}{◎}{}
+\[ \beta=\frac{v}{c}=0.8=\frac{4}{5} \]
+\[ \gamma=\frac{1}{\sqrt{1-\beta^{2}}}=\frac{1}{0.6}=\frac{5}{3} \]
+\toi{2}{◎}{}
+\[ \begin{pmatrix}ct'\\x'\\y'\\z'\end{pmatrix}=\begin{pmatrix}\gamma&-\beta\gamma&0&0\\-\beta\gamma&\gamma&0&0\\0&0&1&0\\0&0&0&1\end{pmatrix}\begin{pmatrix}ct\\x\\y\\z\end{pmatrix} \]
+\begin{align*}
+ct'&=\gamma ct-\beta\gamma x\\
+&=\frac{5}{3}ct-\frac{4}{5}\cdot\frac{5}{3}x\\
+&=5-8\\
+&=\qty{-3.00}{\metre}
+\end{align*}
+\begin{align*}
+x'&=-\beta\gamma ct+\gamma x\\
+&=-\frac{4}{3}ct+\frac{5}{3}x\\
+&=-4+10\\
+&=\qty{6.00}{\metre}
+\end{align*}
+\begin{align*}
+(ct',x',y',z')&=(\qty{-3.00}{\metre},\qty{6.00}{\metre},\\
+&\qquad\qty{2.00}{\metre},0)
+\end{align*}
+\begin{align*}
+t'&=\frac{\num{-3.00}}{\qty{3.0e8}{\metre\per\second}}=\qty{-1.00e-8}{\second}\\
+&=\qty{-10.0}{\nano\second}
+\end{align*}
+$K$：後，$K'$：前
+\toi{3}{◎}{}
+\begin{align*}
+ct'&=\gamma ct-\beta\gamma x\\
+\beta x'&=-\beta^{2}\gamma ct+\beta\gamma x
+\end{align*}
+\begin{align*}
+\therefore\ ct'+\beta x'&=(1-\beta^{2})\gamma ct\\
+&=\frac{ct}{\gamma}
+\end{align*}
+\[ \therefore\ ct=\gamma ct'+\beta\gamma x' \]
+\begin{align*}
+x'&=-\beta\gamma ct+\gamma x\\
+&=-\beta\gamma(\gamma ct'+\beta\gamma x')+\gamma x\\
+&=-\beta\gamma^{2}ct'-\beta^{2}\gamma^{2}x'+\gamma x
+\end{align*}
+\[ \gamma x=\beta\gamma^{2}ct'+(1+\beta^{2}\gamma^{2})x' \]
+（脇で $1+\beta^{2}\gamma^{2}$ を計算）
+\[ 1+\frac{\beta^{2}}{1-\beta^{2}}=\frac{1}{1-\beta^{2}}=\gamma^{2} \]
+\[ x=\beta\gamma ct'+\gamma x' \]
+\[ \begin{pmatrix}ct\\x\\y\\z\end{pmatrix}=\begin{pmatrix}\gamma&\beta\gamma&&\\\beta\gamma&\gamma&&\\&&1&0\\&&0&1\end{pmatrix}\begin{pmatrix}ct'\\x'\\y'\\z'\end{pmatrix} \]
+\[ \begin{pmatrix}\gamma&-\beta\gamma&&\\-\beta\gamma&\gamma&&\\&&1&0\\&&0&1\end{pmatrix}\begin{pmatrix}\gamma&\beta\gamma&&\\\beta\gamma&\gamma&&\\&&1&0\\&&0&1\end{pmatrix} \]
+\begin{align*}
+&=\begin{pmatrix}A&0\\0&I\end{pmatrix}\begin{pmatrix}B&0\\0&I\end{pmatrix}\\
+&=\begin{pmatrix}AB&0\\0&I\end{pmatrix}
+\end{align*}
+\begin{align*}
+AB&=\begin{pmatrix}\gamma&-\beta\gamma\\-\beta\gamma&\gamma\end{pmatrix}\begin{pmatrix}\gamma&\beta\gamma\\\beta\gamma&\gamma\end{pmatrix}\\
+&=\gamma^{2}\begin{pmatrix}1-\beta^{2}&0\\0&-\beta^{2}+1\end{pmatrix}\\
+&=\begin{pmatrix}1&0\\0&1\end{pmatrix}
+\end{align*}
+\[ \begin{pmatrix}\gamma&-\beta\gamma&&\\-\beta\gamma&\gamma&&\\&&1&0\\&&0&1\end{pmatrix}\begin{pmatrix}\gamma&\beta\gamma&&\\\beta\gamma&\gamma&&\\&&1&0\\&&0&1\end{pmatrix}=I \]
+よって逆行列。
+\begin{align*}
+ct&=\gamma ct'+\beta\gamma\kakimachigai{x}{x'}\\
+&=\frac{5}{3}\cdot(-3)+\frac{4}{3}\cdot6\\
+&=\qty{3.00}{\metre}
+\end{align*}
+\begin{align*}
+x&=\beta\gamma ct'+\gamma x'\\
+&=\frac{4}{3}\cdot(-3)+\frac{5}{3}\cdot6\\
+&=\qty{6.00}{\metre}
+\end{align*}
+\toi{4}{○}{単位}
+\begin{gather*}
+ct'=\gamma ct-\beta\gamma x,\qquad y'=y\\
+x'=-\beta\gamma ct+\gamma x,\qquad z'=z
+\end{gather*}
+\begin{align*}
+I&=x'^{2}+y'^{2}+z'^{2}-(ct')^{2}\\
+&=(-\beta ct+x)^{2}\gamma^{2}+y^{2}+z^{2}\\
+&\qquad-(ct-\beta x)^{2}\gamma^{2}\\
+&=(\beta^{2}c^{2}t^{2}+x^{2}-2\beta ctx)\gamma^{2}+y^{2}+z^{2}\\
+&\qquad-(c^{2}t^{2}\kakimachigai{+}{-}2\beta ctx+\beta^{2}x^{2})\gamma^{2}\\
+&=(\beta^{2}-1)\gamma^{2}(ct)^{2}+(1-\beta^{2})\gamma^{2}x^{2}\\
+&\qquad+y^{2}+z^{2}\\
+&=x^{2}+y^{2}+z^{2}-(ct)^{2}
+\end{align*}
+よりローレンツ不変。
+\begin{align*}
+K:\ I&=6^{2}+2^{2}+0^{2}-3^{2}\\
+&=36+4-9\\
+&=31\nuke{\,\unit{\metre\squared}}
+\end{align*}
+\begin{align*}
+K':\ I&=6^{2}+2^{2}+0^{2}-(-3)^{2}\\
+&=31\nuke{\,\unit{\metre\squared}}
+\end{align*}
+\naze{$I$ は長さの2乗なので，単位 \unit{\metre\squared} を付けて有効数字3桁で $I=I'=\qty{31.0}{\metre\squared}$ と答える。計算と一致の結論は正しい。}
+\end{kotaeutsushi}
+\begin{kizuki}
+\item 数値の答えには単位を付ける。$I=x^{2}+y^{2}+z^{2}-(ct)^{2}$ は長さの2乗なので \unit{\metre\squared}。座標を数で代入するときも $(\qty{6.00}{\metre})^{2}$ のように単位ごと入れると落とさない。
+\item 展開の途中で $(ct-\beta x)^{2}$ の交差項の符号を $+$ と書いた（次の行は正しい）。$(a-b)^{2}=a^{2}-2ab+b^{2}$ を書いたら，打ち消し合うはずの相手の交差項と見比べて符号を確かめる。
+\end{kizuki}
+\begin{tadashii}
+\houshin 要点整理の特殊ローレンツ変換の行列に $\beta$，$\gamma$ を入れて事象の座標を変換する。逆変換は「$K$ は $K'$ に対して負の向きに速さ $V$ で動く」ので $V \to -V$（$\beta \to -\beta$）とした行列であり，積が単位行列になることで確かめる。$I$ の不変性は，変換式を代入して展開する。
+\keisan \shoumonkai{1} $\beta = V/c = 0.800$。
+\[
+  \gamma = \frac{1}{\sqrt{1 - 0.800^{2}}} = \frac{1}{\sqrt{0.360}} = \frac{1}{0.600} = 1.666\ldots
+\]
+よって $\gamma = 1.67$（正確には $5/3$。以下では $\gamma = 5/3$，$\beta\gamma = 4/3$ で計算する）。
+
+\shoumonkai{2} 行列の $ct'$ 行と $x'$ 行から，
+\begin{align*}
+  ct' &= \gamma(ct - \beta x) = \frac{5}{3}\left(\qty{3.00}{\metre} - 0.800 \times \qty{6.00}{\metre}\right) = \frac{5}{3} \times (\qty{-1.80}{\metre}) = \qty{-3.00}{\metre}\\
+  x' &= \gamma(x - \beta\, ct) = \frac{5}{3}\left(\qty{6.00}{\metre} - 0.800 \times \qty{3.00}{\metre}\right) = \frac{5}{3} \times \qty{3.60}{\metre} = \qty{6.00}{\metre}
+\end{align*}
+$y' = y = \qty{2.00}{\metre}$，$z' = z = 0$。時刻は
+\[
+  t' = \frac{ct'}{c} = \frac{\qty{-3.00}{\metre}}{\qty{3.00e8}{\metre\per\second}} = \qty{-1.00e-8}{\second} = \qty{-10.0}{\nano\second}
+\]
+$K$ では $t = \qty{3.00}{\metre}/c = \qty{10.0}{\nano\second} > 0$ なので，事象 P は原点の事象より後に起きる。$K'$ では $t' < 0$ なので，原点の事象より前に起きる。2つの事象の前後が座標系によって入れ替わる。
+
+\shoumonkai{3} 逆変換は $\beta \to -\beta$（$\gamma$ は $\beta^{2}$ だけで決まるので変わらない）として，
+\[
+  \begin{pmatrix} ct \\ x \end{pmatrix}
+  =
+  \begin{pmatrix} \gamma & \beta\gamma \\ \beta\gamma & \gamma \end{pmatrix}
+  \begin{pmatrix} ct' \\ x' \end{pmatrix},\qquad y = y',\quad z = z'
+\]
+元の行列との積を計算すると，
+\[
+  \begin{pmatrix} \gamma & \beta\gamma \\ \beta\gamma & \gamma \end{pmatrix}
+  \begin{pmatrix} \gamma & -\beta\gamma \\ -\beta\gamma & \gamma \end{pmatrix}
+  =
+  \begin{pmatrix} \gamma^{2} - \beta^{2}\gamma^{2} & -\beta\gamma^{2} + \beta\gamma^{2} \\ \beta\gamma^{2} - \beta\gamma^{2} & -\beta^{2}\gamma^{2} + \gamma^{2} \end{pmatrix}
+  =
+  \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}
+\]
+ここで $\gamma^{2}(1 - \beta^{2}) = 1$ を使った。よって逆行列である。(2) の結果に当てはめると，
+\begin{align*}
+  ct &= \frac{5}{3}\left(\qty{-3.00}{\metre} + 0.800 \times \qty{6.00}{\metre}\right) = \frac{5}{3} \times \qty{1.80}{\metre} = \qty{3.00}{\metre}\\
+  x &= \frac{5}{3}\left(\qty{6.00}{\metre} + 0.800 \times (\qty{-3.00}{\metre})\right) = \frac{5}{3} \times \qty{3.60}{\metre} = \qty{6.00}{\metre}
+\end{align*}
+となり，元の座標に戻る。
+
+\shoumonkai{4} $y' = y$，$z' = z$ なので，$(ct')^{2} - x'^{2}$ だけを調べればよい。
+\begin{align*}
+  (ct')^{2} - x'^{2}
+  &= \gamma^{2}\left[(ct - \beta x)^{2} - (x - \beta\, ct)^{2}\right]\\
+  &= \gamma^{2}\left[(ct)^{2} - 2\beta x\, ct + \beta^{2}x^{2} - x^{2} + 2\beta x\, ct - \beta^{2}(ct)^{2}\right]\\
+  &= \gamma^{2}(1 - \beta^{2})\left[(ct)^{2} - x^{2}\right] = (ct)^{2} - x^{2}
+\end{align*}
+よって $I' = x'^{2} + y'^{2} + z'^{2} - (ct')^{2} = I$。事象 P について，
+\begin{align*}
+  I &= (\qty{6.00}{\metre})^{2} + (\qty{2.00}{\metre})^{2} + 0 - (\qty{3.00}{\metre})^{2} = \qty{31.0}{\metre\squared}\\
+  I' &= (\qty{6.00}{\metre})^{2} + (\qty{2.00}{\metre})^{2} + 0 - (\qty{-3.00}{\metre})^{2} = \qty{31.0}{\metre\squared}
+\end{align*}
+で一致する。
+\kotae{\shoumonkai{1} $\beta = 0.800$，$\gamma = 1.67$ \shoumonkai{2} $(ct', x', y', z') = (\qty{-3.00}{\metre}, \qty{6.00}{\metre}, \qty{2.00}{\metre}, 0)$，$t' = \qty{-10.0}{\nano\second}$（$K$ では原点の事象より後，$K'$ では前） \shoumonkai{3} 逆変換の行列は $\beta \to -\beta$ としたもの（対角成分 $\gamma$，非対角成分 $+\beta\gamma$） \shoumonkai{4} $I = I' = \qty{31.0}{\metre\squared}$}
+\kenzan 次元：$ct$ と $x$ はどちらも長さで，$\beta$，$\gamma$ は無次元なので，変換の各項は長さになっている。極限：$\beta \to 0$ では $\gamma \to 1$ となり，$ct' \to ct$，$x' \to x - \beta\, ct = x - Vt$（ガリレイ変換）に戻る。(3) で元の座標に戻ったことは，(2) の計算の検算にもなっている。
+\tsumazuki 逆変換で $\gamma$ の符号や値を変えてしまう誤りが多い。$\gamma$ は $\beta^{2}$ だけで決まるので，$V \to -V$ でも変わらない。(2) で前後が入れ替わったのは，$ct - \beta x < 0$，すなわち $\beta > ct/x = 0.500$ だからである。$\beta < 1$ なのでこれには $x > ct$ が必要で，このとき $I > 0$ になる（$I > 0$ でも $\beta < 0.500$ なら入れ替わらない）。$I < 0$ の2事象（一方から光より遅い信号が届く2事象）では，特殊ローレンツ変換で前後は入れ替わらない。
+\end{tadashii}
+\end{mondai}
+
+% toubun: kiroku\toubun\素粒子原子核物理入門\009_2026-12-03.tex
+\mondaibangou{2}
+\begin{mondai}{009-okure}{計算}{運動する時計の遅れ・長さの収縮・速さの上限}
+\begin{teisuu}
+  真空中の光速 & $c$ & \qty{3.00e8}{\metre\per\second}\\
+\end{teisuu}
+慣性系 $K'$ は慣性系 $K$ に対して $x$ 軸の正の向きに速さ $V = 0.990c$ で運動している（$t = t' = 0$ に原点が一致）。答えは有効数字3桁で求めよ。
+  \begin{shoumon}
+    \item $\sqrt{1 - V^{2}/c^{2}}$ と $\gamma$ を求めよ。
+    \item $K$ の時刻 $t_{1} = \qty{1.00}{\micro\second}$ に，$K'$ の原点に置いた時計が示す時刻 $t'_{1}$ を求めよ。
+    \item $K'$ に静止した棒が $x'$ 軸に沿って置かれ，$K'$ で測った長さは $L_{0} = \qty{10.0}{\metre}$ である。$K$ で棒の両端の位置を同じ時刻 $t$ に測って得る長さ $L$ を，特殊ローレンツ変換の $x'$ の式から求めよ。
+    \item 仮に $V = 1.20c$ として特殊ローレンツ変換を使おうとすると何が起きるかを述べ，$V < c$ でなければならない理由を説明せよ。
+  \end{shoumon}
+\notekiroku{2026-12-03 B ◎▲◎○}
+\begin{kotaeutsushi}{2026-12-03}
+\toi{1}{◎}{}
+\begin{align*}
+\sqrt{1-\frac{v^{2}}{c^{2}}}&=\sqrt{1-(0.99)^{2}}\\
+&=0.141
+\end{align*}
+\[ \gamma=7.09 \]
+\toi{2}{▲}{立式}
+\[ ct'_{1}=\gamma ct_{1}-\underbrace{\beta\gamma x}_{\ayamari{0}{\beta^{2}\gamma ct_{1}}} \]
+\begin{align*}
+\therefore\ t'_{1}&=\gamma t_{1}\\
+&=\qty{7.09}{\micro\second}
+\end{align*}
+\naze{$K'$ の原点に置いた時計は，$K$ では $x=Vt_{1}=\beta ct_{1}$ にある（$x=0$ は $K$ の原点で，別の場所）。$ct'_{1}=\gamma(ct_{1}-\beta\cdot\beta ct_{1})=\gamma(1-\beta^{2})ct_{1}=ct_{1}/\gamma$ なので，$t'_{1}=t_{1}/\gamma=\qty{0.141}{\micro\second}$（運動する時計は遅れる）。以降はこの誤りを引き継ぐ。}
+\toi{3}{◎}{}
+\[ x'=-\underbrace{\beta\gamma ct}_{0}+\gamma x \]
+\[ x'_{A}=\gamma x_{A},\qquad x'_{B}=\gamma x_{B} \]
+\[ x'_{A}-x'_{B}=\gamma(x_{A}-x_{B}) \]
+\[ L_{0}=\gamma L \]
+\[ L=\qty{1.41}{\metre} \]
+\toi{4}{○}{記述}
+$\sqrt{1-\ayamari{\frac{c^{2}}{V^{2}}}{\frac{V^{2}}{c^{2}}}}$ の根号内が負の数となり，実数にならない。
+\naze{$V=1.20c$ では $1-V^{2}/c^{2}=1-1.44=-0.44<0$ である（書いた $c^{2}/V^{2}$ なら $1-1/1.44>0$ で負にならない）。根号が実数にならないと $x'$，$t'$ が虚数になり，実在の座標系の間の変換にならないので，$V<c$ でなければならない，まで書く。}
+\end{kotaeutsushi}
+\begin{kizuki}
+\item 「$K'$ の原点の時計」は，$K$ から見ると $x=Vt$ を動いている。$x=0$ は $K$ の原点で，そこにあるのは別の時計である。どの時計（どの点）の時刻を求めるのかを決めてから，その点の $x$ を変換の式に入れる。
+\item 検算：運動する時計は遅れるので $t'_{1}<t_{1}$ になるはずである。$t'_{1}=\gamma t_{1}>t_{1}$ が出たら条件の取り違えを疑う（(3) の $L<L_{0}$ は正しく縮んでいる）。
+\item 根号の中は (1) と同じ形 $1-V^{2}/c^{2}$ で書き，数値 $-0.44$ を入れて負になることを示してから，$V<c$ の結論を1文で書く。
+\end{kizuki}
+\begin{tadashii}
+\houshin (1) は定義どおり計算する。(2) は要点整理の「運動する時計の遅れ」の式を使う。(3) は特殊ローレンツ変換の $x'$ の式に，両端を同じ時刻 $t$ に測る条件を入れる。(4) は変換の係数の根号の中身の符号を見る。
+\keisan \shoumonkai{1} $\beta = 0.990$ より $1 - \beta^{2} = 1 - 0.9801 = 0.0199$。
+\[
+  \sqrt{1 - \frac{V^{2}}{c^{2}}} = \sqrt{0.0199} = 0.14107\ldots,\qquad
+  \gamma = \frac{1}{0.14107} = 7.0888\ldots
+\]
+よって $\sqrt{1 - V^{2}/c^{2}} = 0.141$，$\gamma = 7.09$。
+
+\shoumonkai{2} $K'$ の原点の時計の時刻は，
+\[
+  t'_{1} = \sqrt{1 - \frac{V^{2}}{c^{2}}}\; t_{1} = 0.14107 \times \qty{1.00}{\micro\second} = \qty{0.141}{\micro\second}
+\]
+
+\shoumonkai{3} 棒の両端を A，B とし，$K'$ での座標を $x'_{A}$，$x'_{B}$（$x'_{B} - x'_{A} = L_{0}$），$K$ で同じ時刻 $t$ に測った座標を $x_{A}$，$x_{B}$ とする。棒は $K'$ に静止しているので $x'_{A}$，$x'_{B}$ は時刻によらない。特殊ローレンツ変換の $x'$ の式から，
+\[
+  x'_{A} = \gamma(x_{A} - Vt),\qquad x'_{B} = \gamma(x_{B} - Vt)
+\]
+差をとると $Vt$ の項が消えて，
+\[
+  L_{0} = x'_{B} - x'_{A} = \gamma\,(x_{B} - x_{A}) = \gamma L
+  \quad\Longrightarrow\quad
+  L = \frac{L_{0}}{\gamma} = \sqrt{1 - \frac{V^{2}}{c^{2}}}\; L_{0}
+\]
+数値を入れると $L = 0.14107 \times \qty{10.0}{\metre} = \qty{1.41}{\metre}$。
+
+\shoumonkai{4} $V = 1.20c$ では $1 - V^{2}/c^{2} = 1 - 1.44 = -0.44 < 0$ となり，$\sqrt{1 - V^{2}/c^{2}}$ が実数にならない。すると $x'$，$t'$ が虚数になり，実在の座標系の間の変換として意味をもたない。特殊ローレンツ変換が実数の変換であるためには根号の中が正，すなわち $V^{2} < c^{2}$ でなければならない。よって慣性系（等速直線運動する物体）の速さは光速を超えられない。
+\kotae{\shoumonkai{1} $\sqrt{1 - V^{2}/c^{2}} = 0.141$，$\gamma = 7.09$ \shoumonkai{2} $t'_{1} = \qty{0.141}{\micro\second}$ \shoumonkai{3} $L = L_{0}/\gamma = \qty{1.41}{\metre}$ \shoumonkai{4} 根号の中が負になり座標が実数にならないので，$V < c$ でなければならない}
+\kenzan 次元：$t'_{1}$ は時間，$L$ は長さで，掛けた係数は無次元。極限：$V \to 0$ では $\gamma \to 1$ で $t'_{1} \to t_{1}$，$L \to L_{0}$ となり，ニュートン力学の結果に戻る。大小：$t'_{1} < t_{1}$（運動する時計は遅れる），$L < L_{0}$（運動する棒は縮む）で，講義の結果と合う。$\gamma\sqrt{1 - V^{2}/c^{2}} = 7.0888 \times 0.14107 = 1.000$ で (1) の値も整合する。
+\tsumazuki (3) で「同じ時刻に測る」のは $K$（棒が動いて見える系）での同時刻である。$K'$ で同時刻に測ると考えて $t'$ の式を使うと，$L = \gamma L_{0}$（伸びる）という逆の結果になってしまう。
+\end{tadashii}
+\end{mondai}
+
+% toubun: kiroku\toubun\素粒子原子核物理入門\145_2026-12-03.tex
+\mondaibangou{3}
+\begin{mondai}{145-renzoku}{導出}{縮約記法の読み方と，$\partial_{\mu}j^{\mu}=0$ が連続の方程式（電荷保存則）であること}
+\begin{teisuu}
+  真空中の光速 & $c$ & \qty{3.00e8}{\metre\per\second}\\
+\end{teisuu}
+4元電流密度を $j^{\mu}=(c\rho,j_{x},j_{y},j_{z})$，4元微分を $\partial_{\mu}=\partial/\partial x^{\mu}$（$x^{\mu}=(ct,x,y,z)$）とする。縮約記法では，同じ添字が上付きと下付きに1つずつ現れたら，その添字について $0$ から $3$ までの和をとる。
+  \begin{shoumon}
+    \item $\partial_{\mu}j^{\mu}$ を4つの項の和で書き，$\partial_{\mu}j^{\mu}=0$ が次の式と同じであることを示せ。光速 $c$ がどこで消えるかも述べよ。
+    \[
+      \pdv{\rho}{t}+\divg\vect{j}=0,\qquad \vect{j}=(j_{x},j_{y},j_{z})
+    \]
+    \item $x$ 方向に動く電荷のかたまりを考える。$\rho_{0}$，$a$，$v$，$u$ を正の定数として，電荷密度と電流密度を次のようにする。
+    \[
+      \rho(t,x)=\rho_{0}\exp\left[-\frac{(x-vt)^{2}}{a^{2}}\right],\qquad j_{x}=u\rho,\quad j_{y}=j_{z}=0
+    \]
+    $\partial_{\mu}j^{\mu}$ を計算し，これがすべての $t$，$x$ で $0$ になる（電荷が保存する）のは $u=v$ のときに限ることを示せ。$u$ と $v$ がそれぞれ何の速さを表すかに触れて，この条件の意味を述べよ。
+    \item 空間に固定した領域 $V$（境界は閉曲面 $S$，外向きの単位法線ベクトルは $\vect{n}$）の中の電荷を $Q_{V}(t)$ とする。$\partial_{\mu}j^{\mu}=0$ とガウスの発散定理から，次の式を導け。
+    \[
+      \dv{Q_{V}}{t}=-\oint_{S}\vect{j}\cdot\vect{n}\,\dd S,\qquad Q_{V}(t)=\int_{V}\rho\,\dd V
+    \]
+    この式の意味を「流れ出る」「生まれたり消えたり」の語を使って2文で説明せよ。
+  \end{shoumon}
+\notekiroku{2026-12-03 A ◎◎○}
+\begin{kotaeutsushi}{2026-12-03}
+\toi{1}{◎}{}
+\[ \partial_{\mu}j^{\mu}=\pdv{}{(ct)}c\rho+\pdv{}{x}j_{x}+\pdv{}{y}j_{y}+\pdv{}{z}j_{z} \]
+\[ \pdv{}{(ct)}c\rho=\pdv{\rho}{t} \]
+光速が消える。
+\[ \partial_{\mu}j^{\mu}=\pdv{\rho}{t}+\divg\vect{j}=0 \]
+\toi{2}{◎}{}
+\[ \partial_{\mu}j^{\mu}=\pdv{\rho}{t}+\pdv{j_{x}}{x}+0+0 \]
+\[ \pdv{\rho}{t}=-\frac{2(x-vt)}{a^{2}}\cdot(-v\rho) \]
+\[ \pdv{j_{x}}{x}=u\cdot\left(-\frac{2(x-vt)}{a^{2}}\right)\rho \]
+\[ \partial_{\mu}j^{\mu}=\frac{2(v-u)(x-vt)}{a^{2}}\rho \]
+すべての $x$，$t$ で $\partial_{\mu}j^{\mu}=0$ となるのは，$u=v$ のときのみ。
+
+$u$：電荷の速度，$v$：分布の形の速度 が等しい。
+\toi{3}{○}{記述}
+\[ \pdv{\rho}{t}=-\divg\vect{j} \]
+\[ \int_{V}\pdv{\rho}{t}\dd V=-\int_{V}\divg\vect{j}\dd V \]
+\nuke{$V$ は時間によらない}
+\[ \dv{}{t}Q_{V}(t)=-\oint\vect{j}\cdot\vect{n}\dd S \]
+電荷は生まれたり消えたりせず，$V$ 内の電荷の変化量は流れ出る量に等しい。
+\naze{2行目から3行目で $\int_{V}\partial\rho/\partial t\,\dd V=\dd Q_{V}/\dd t$ としたのは，領域 $V$ が時間によらず時間微分を積分の外に出せるからで，これを書く（答案に必要な論点）。右辺はガウスの発散定理で面積分に直した。説明は「$V$ の中の電荷が単位時間に減る量は，$S$ から単位時間に流れ出る電荷に等しい」と，増減の向きと「単位時間あたり」をはっきりさせる。}
+\end{kotaeutsushi}
+\begin{kizuki}
+\item 時間微分と体積積分を入れ替えるときは「領域 $V$ が時間によらない」と書く。体積積分を面積分に直す行には「発散定理より」と添える。
+\item 「変化量」と書くと増えるのか減るのかがあいまいになる。$\dd Q_{V}/\dd t=-\oint_{S}\vect{j}\cdot\vect{n}\,\dd S$ の負号は「流れ出た分だけ減る」の意味で，文でもその向きを書く。
+\end{kizuki}
+\begin{tadashii}
+\houshin (1) は縮約の規則どおり $\mu=0$〜$3$ の和に展開し，$x^{0}=ct$ を使う。(2) は $\rho$ が $x-vt$ だけの関数であることを使って合成関数の微分をする。(3) は (1) の連続の式を固定した領域で積分し，発散定理で面積分に直す。
+\keisan \shoumonkai{1} 上付きの $\mu$ と下付きの $\mu$ が1つずつあるので，$\mu=0,1,2,3$ の和をとる。
+\begin{align*}
+  \partial_{\mu}j^{\mu}
+  &= \partial_{0}j^{0}+\partial_{1}j^{1}+\partial_{2}j^{2}+\partial_{3}j^{3}\\
+  &= \pdv{(c\rho)}{(ct)}+\pdv{j_{x}}{x}+\pdv{j_{y}}{y}+\pdv{j_{z}}{z}\\
+  &= \pdv{\rho}{t}+\divg\vect{j}
+\end{align*}
+$c$ は定数なので，時間成分 $j^{0}=c\rho$ の $c$ と $x^{0}=ct$ の $c$ が打ち消し合う。よって $\partial_{\mu}j^{\mu}=0$ は連続の式 $\partial\rho/\partial t+\divg\vect{j}=0$ と同じである。
+
+\shoumonkai{2} $\xi=x-vt$ とおくと $\rho=\rho_{0}\exp(-\xi^{2}/a^{2})$ で，$\partial\xi/\partial t=-v$，$\partial\xi/\partial x=1$。合成関数の微分により，
+\[
+  \pdv{\rho}{t}=-v\dv{\rho}{\xi},\qquad \pdv{j_{x}}{x}=u\dv{\rho}{\xi},\qquad \dv{\rho}{\xi}=-\frac{2\xi}{a^{2}}\,\rho
+\]
+$j_{y}=j_{z}=0$ なので，
+\[
+  \partial_{\mu}j^{\mu}=\pdv{\rho}{t}+\pdv{j_{x}}{x}=(u-v)\dv{\rho}{\xi}=-\frac{2(u-v)(x-vt)}{a^{2}}\,\rho
+\]
+$\rho>0$ で，$x-vt$ は $x=vt$ 以外では $0$ でないので，すべての $t$，$x$ で $\partial_{\mu}j^{\mu}=0$ となるのは $u=v$ のときに限る。$j_{x}=u\rho$（電流密度＝電荷密度×速度）なので $u$ は電荷そのものが動く速さ，$\rho$ の山の位置 $x=vt$ が動くので $v$ は分布の形が動く速さである。電荷が保存するには，分布の形が電荷と同じ速さで動かなければならない。$u\neq v$ だと，各点での電荷密度の変化が電荷の流れでは説明できない。
+
+\shoumonkai{3} $V$ は時間によらないので，時間微分を積分の中に入れられる。(1) の連続の式とガウスの発散定理を使うと，
+\[
+  \dv{Q_{V}}{t}=\int_{V}\pdv{\rho}{t}\,\dd V=-\int_{V}\divg\vect{j}\,\dd V=-\oint_{S}\vect{j}\cdot\vect{n}\,\dd S
+\]
+右辺の面積分は，単位時間に $S$ を通って外へ流れ出る電荷である。$V$ の中の電荷が減る速さは $S$ から流れ出る電荷の量にちょうど等しく，電荷はどこでも生まれたり消えたりせず，流れを通してだけ増減する（これが「連続」の意味である）。
+\kotae{\shoumonkai{1} $\partial_{\mu}j^{\mu}=\partial(c\rho)/\partial(ct)+\partial j_{x}/\partial x+\partial j_{y}/\partial y+\partial j_{z}/\partial z=\partial\rho/\partial t+\divg\vect{j}$（$j^{0}$ の $c$ と $x^{0}=ct$ の $c$ が打ち消す） \shoumonkai{2} $\partial_{\mu}j^{\mu}=-2(u-v)(x-vt)\rho/a^{2}$ で，$0$ になるのは $u=v$（電荷の速さ $u$ と分布の形の速さ $v$ が等しい）のとき \shoumonkai{3} $V$ の中の電荷が単位時間に減る量は，$S$ から単位時間に流れ出る電荷に等しい。電荷は生まれたり消えたりせず，流れを通してだけ増減する}
+\begin{ronten}
+  \item \shoumonkai{1} 縮約の和が $\mu=0$〜$3$ であることと，$j^{0}=c\rho$ の $c$ と $x^{0}=ct$ の $c$ が打ち消すことを書く。
+  \item \shoumonkai{2} 「すべての $t$，$x$ で $0$」の条件から $u=v$ を導くこと（$\rho>0$ で，$x-vt$ は一般に $0$ でない）を述べ，$u$ が電荷そのものの速さ，$v$ が分布の形の速さであることを書く。
+  \item \shoumonkai{3} $V$ が時間によらないので時間微分を積分の中に入れられることを述べる。
+\end{ronten}
+\kenzan 次元：$\partial(c\rho)/\partial(ct)$ と $\partial j_{x}/\partial x$ はどちらも $\unit{\coulomb\per\metre\cubed\per\second}$（$\unit{\ampere\per\metre\squared}$ を長さで割ったもの）でそろう。特殊ケース：$u=v$ のとき $\rho$ は形を変えずに速さ $v$ で平行移動し，$j_{x}=v\rho$ はその電荷の流れそのものなので，保存するのは当然である。$u=0$（電流なし）では $\partial_{\mu}j^{\mu}=\partial\rho/\partial t\neq0$ となり，流れが無いのに電荷密度が変わるので保存しない。
+\tsumazuki 全空間の電荷 $\rho$ の $x$ についての積分は，$u\neq v$ でも時間によらない。それでも (2) で保存しないのは，連続の式が「ある場所で消えた電荷が流れを通らずに離れた場所に同時に現れる」ことも禁じる，全体の保存より強い条件（局所的な保存）だからである。同時刻は座標系によって違うので，相対論と矛盾しない保存則は局所的な形 $\partial_{\mu}j^{\mu}=0$ で書かれる。
+\end{tadashii}
+\end{mondai}
+
+\noteowari
+\end{document}
