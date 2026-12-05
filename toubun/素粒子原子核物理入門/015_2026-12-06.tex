@@ -1,0 +1,35 @@
+% 素粒子原子核物理入門 素粒子原子核物理入門-3 問題1（015-energy） 解いた日 2026-12-06
+%% kotae
+\toi{1}{◎}{}
+\begin{align*}
+E&=T+\mprot c^{2}\\
+&=\qty{2}{\giga\electronvolt}+\qty{938}{\mega\electronvolt}\\
+&=\qty{2.94}{\giga\electronvolt}
+\end{align*}
+\toi{2}{◎}{}
+\[ \gamma=\frac{E}{\mprot c^{2}}=3.13 \]
+\[ \gamma=\frac{1}{\sqrt{1-\beta^{2}}}\qquad\therefore\ 1-\beta^{2}=\frac{1}{\gamma^{2}} \]
+\begin{align*}
+\beta&=\sqrt{1-\frac{1}{\gamma^{2}}}\\
+&=0.948
+\end{align*}
+\toi{3}{○}{単位}
+\[ \beta=\frac{pc}{E} \]
+\begin{align*}
+\therefore\ pc&=\beta E\\
+&=\ayamari{\qty{2.79}{\giga\electronvolt}}{\qty{2.78}{\giga\electronvolt}}
+\end{align*}
+\[ E^{2}=(\mprot c^{2})^{2}+(pc)^{2} \]
+\begin{align*}
+\therefore\ pc&=\sqrt{E^{2}-\kakimachigai{\mprot c^{2}}{(\mprot c^{2})^{2}}}\\
+&=\qty{2.79}{\giga\electronvolt}
+\end{align*}
+\[ pc=\gamma\beta\mprot c^{2}=\qty{2.79}{\giga\electronvolt}\quad\text{一致} \]
+\naze{丸めた $E=\qty{2.94}{\giga\electronvolt}$ や $\beta=0.948$ から計算したので，最後の桁がずれた（3つの 2.79 はどれも同じ原因）。丸める前の $E=\qty{2.938}{\giga\electronvolt}$ を使うと $(pc)^{2}=(2.938-0.938)(2.938+0.938)\,\unit{\giga\electronvolt\squared}=\qty{7.752}{\giga\electronvolt\squared}$ で $pc=\qty{2.784}{\giga\electronvolt}\approx\qty{2.78}{\giga\electronvolt}$，$\gamma\beta\mprot c^{2}=3.132\times0.9477\times\qty{0.938}{\giga\electronvolt}=\qty{2.784}{\giga\electronvolt}$ で一致する。根号の中の静止エネルギーは $(\mprot c^{2})^{2}$ と2乗する（値は2乗して計算できている）。}
+\toi{4}{○}{単位}
+\[ \frac{p^{2}}{2\mprot}=\ayamari{\qty{4.16}{\giga\electronvolt}}{\qty{4.13}{\giga\electronvolt}}>T \]
+\naze{(3) の丸めた $pc$ を2乗して使ったので，ずれが広がった。$p^{2}/(2\mprot)=(pc)^{2}/(2\mprot c^{2})=7.752/(2\times0.938)\,\unit{\giga\electronvolt}=\qty{4.13}{\giga\electronvolt}$ である。比べるときは「$T=\qty{2.00}{\giga\electronvolt}$ の約2倍」と量で述べると，$\beta\approx0.95$ では非相対論の式がまったく使えないことがはっきりする。}
+%% kizuki
+\item \mae{第2章 問題1・12-02}有効数字3桁で答える問題でも，途中の値（$E=2.938$，$\gamma=3.132$）は4桁以上残して計算し，最後に3桁に丸める。丸めた $E=2.94$ から $pc$ を出すと 2.79 になり，それを2乗した (4) では 4.16 とずれが広がる。前回（$I=31$ を2桁・単位なしで答えた）と同じく，答えを書いたら桁数と単位を見直す。
+\item $(pc)^{2}=E^{2}-(\mprot c^{2})^{2}=(E-\mprot c^{2})(E+\mprot c^{2})$ と因数分解すると，$E-\mprot c^{2}=T=\qty{2.000}{\giga\electronvolt}$ がそのまま入り，丸めの誤差が入りにくい。根号の中の静止エネルギーは2乗を落とさずに書く。
+\item 非相対論の式との比較は「大きい」で終えず，何倍かを書く（$4.13/2.00\approx2$）。$T\ll\mprot c^{2}$ でないと $(pc)^{2}=T(T+2\mprot c^{2})\approx2\mprot c^{2}T$ が使えない，と理由まで言える。

@@ -1,0 +1,203 @@
+\documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
+\input{../../../templates/note.tex}
+\noteprint{素粒子原子核物理入門　第3章「相対論的運動学：エネルギー・運動量と崩壊」}{2026-12-06}
+%% note-moto	problems\素粒子原子核物理入門\shou03\素粒子原子核物理入門-3.tex
+\begin{document}
+\begin{kirokuichiran}
+  \ichirangyou{\hyperlink{bt-m-015-energy}{1}}{L1・計算}{◎◎○○}{A}{2026-12-06 (3)単位 (4)単位}
+  \ichirangyou{\hyperlink{bt-m-016-hikou}{2}}{L1・計算}{◎◎◎}{S}{2026-12-06}
+  \ichirangyou{\hyperlink{bt-m-017-gousei}{3}}{L2・計算}{◎◎◎◎}{S}{2026-12-06}
+  \ichirangyou{4}{L2・計算}{}{未着手}{}
+  \ichirangyou{5}{L2・計算}{}{未着手}{}
+  \ichirangyou{6}{L3・導出}{}{未着手}{}
+  \ichirangyou{7}{L3・導出}{}{未着手}{}
+  \ichirangyou{8}{L4・導出}{}{未着手}{}
+\end{kirokuichiran}
+
+\mondaihen
+\level{1}
+% toubun: kiroku\toubun\素粒子原子核物理入門\015_2026-12-06.tex
+\mondaibangou{1}
+\begin{mondai}{015-energy}{計算}{相対論的なエネルギー・運動量・$\gamma$・$\beta$ の関係と，非相対論の式が使えないこと}
+\begin{teisuu}
+  光速 & $c$ & \qty{3.00e8}{\metre\per\second}\\
+  陽子の静止エネルギー & $\mprot c^{2}$ & \qty{938}{\mega\electronvolt}\\
+  $\pi^{+}$ 中間子の静止エネルギー & $m_{\pi^{+}}c^{2}$ & \qty{140}{\mega\electronvolt}\\
+  $\pi^{0}$ 中間子の静止エネルギー & $m_{\pi^{0}}c^{2}$ & \qty{135}{\mega\electronvolt}\\
+  $\mu$ 粒子の静止エネルギー & $m_{\mu}c^{2}$ & \qty{106}{\mega\electronvolt}\\
+  $K^{+}$ 中間子の静止エネルギー & $m_{K}c^{2}$ & \qty{494}{\mega\electronvolt}\\
+  $K^{+}$ 中間子の寿命 & $\tau_{K}$ & \qty{1.24e-8}{\second}\\
+  $\mu$ 粒子の寿命 & $\tau_{\mu}$ & \qty{2.20e-6}{\second}\\
+\end{teisuu}
+運動エネルギー $T=\qty{2.00}{\giga\electronvolt}$ の陽子について，次の量を有効数字3桁で求めよ。
+  \begin{shoumon}
+    \item 全エネルギー $E$。
+    \item ローレンツ因子 $\gamma$ と $\beta=v/c$。
+    \item 運動量の大きさ $p$（$pc$ を \unit{\giga\electronvolt} で答えよ）。$E$ と $\mprot c^{2}$ から求め，$\gamma\beta\mprot c^{2}$ と一致することを確かめよ。
+    \item 非相対論の式 $p^{2}/(2\mprot)$ に前の小問の $p$ を代入した値を求め，$T$ と比べよ。
+  \end{shoumon}
+\notekiroku{2026-12-06 A ◎◎○○}
+\begin{kotaeutsushi}{2026-12-06}
+\toi{1}{◎}{}
+\begin{align*}
+E&=T+\mprot c^{2}\\
+&=\qty{2}{\giga\electronvolt}+\qty{938}{\mega\electronvolt}\\
+&=\qty{2.94}{\giga\electronvolt}
+\end{align*}
+\toi{2}{◎}{}
+\[ \gamma=\frac{E}{\mprot c^{2}}=3.13 \]
+\[ \gamma=\frac{1}{\sqrt{1-\beta^{2}}}\qquad\therefore\ 1-\beta^{2}=\frac{1}{\gamma^{2}} \]
+\begin{align*}
+\beta&=\sqrt{1-\frac{1}{\gamma^{2}}}\\
+&=0.948
+\end{align*}
+\toi{3}{○}{単位}
+\[ \beta=\frac{pc}{E} \]
+\begin{align*}
+\therefore\ pc&=\beta E\\
+&=\ayamari{\qty{2.79}{\giga\electronvolt}}{\qty{2.78}{\giga\electronvolt}}
+\end{align*}
+\[ E^{2}=(\mprot c^{2})^{2}+(pc)^{2} \]
+\begin{align*}
+\therefore\ pc&=\sqrt{E^{2}-\kakimachigai{\mprot c^{2}}{(\mprot c^{2})^{2}}}\\
+&=\qty{2.79}{\giga\electronvolt}
+\end{align*}
+\[ pc=\gamma\beta\mprot c^{2}=\qty{2.79}{\giga\electronvolt}\quad\text{一致} \]
+\naze{丸めた $E=\qty{2.94}{\giga\electronvolt}$ や $\beta=0.948$ から計算したので，最後の桁がずれた（3つの 2.79 はどれも同じ原因）。丸める前の $E=\qty{2.938}{\giga\electronvolt}$ を使うと $(pc)^{2}=(2.938-0.938)(2.938+0.938)\,\unit{\giga\electronvolt\squared}=\qty{7.752}{\giga\electronvolt\squared}$ で $pc=\qty{2.784}{\giga\electronvolt}\approx\qty{2.78}{\giga\electronvolt}$，$\gamma\beta\mprot c^{2}=3.132\times0.9477\times\qty{0.938}{\giga\electronvolt}=\qty{2.784}{\giga\electronvolt}$ で一致する。根号の中の静止エネルギーは $(\mprot c^{2})^{2}$ と2乗する（値は2乗して計算できている）。}
+\toi{4}{○}{単位}
+\[ \frac{p^{2}}{2\mprot}=\ayamari{\qty{4.16}{\giga\electronvolt}}{\qty{4.13}{\giga\electronvolt}}>T \]
+\naze{(3) の丸めた $pc$ を2乗して使ったので，ずれが広がった。$p^{2}/(2\mprot)=(pc)^{2}/(2\mprot c^{2})=7.752/(2\times0.938)\,\unit{\giga\electronvolt}=\qty{4.13}{\giga\electronvolt}$ である。比べるときは「$T=\qty{2.00}{\giga\electronvolt}$ の約2倍」と量で述べると，$\beta\approx0.95$ では非相対論の式がまったく使えないことがはっきりする。}
+\end{kotaeutsushi}
+\begin{kizuki}
+\item \mae{第2章 問題1・12-02}有効数字3桁で答える問題でも，途中の値（$E=2.938$，$\gamma=3.132$）は4桁以上残して計算し，最後に3桁に丸める。丸めた $E=2.94$ から $pc$ を出すと 2.79 になり，それを2乗した (4) では 4.16 とずれが広がる。前回（$I=31$ を2桁・単位なしで答えた）と同じく，答えを書いたら桁数と単位を見直す。
+\item $(pc)^{2}=E^{2}-(\mprot c^{2})^{2}=(E-\mprot c^{2})(E+\mprot c^{2})$ と因数分解すると，$E-\mprot c^{2}=T=\qty{2.000}{\giga\electronvolt}$ がそのまま入り，丸めの誤差が入りにくい。根号の中の静止エネルギーは2乗を落とさずに書く。
+\item 非相対論の式との比較は「大きい」で終えず，何倍かを書く（$4.13/2.00\approx2$）。$T\ll\mprot c^{2}$ でないと $(pc)^{2}=T(T+2\mprot c^{2})\approx2\mprot c^{2}T$ が使えない，と理由まで言える。
+\end{kizuki}
+\begin{tadashii}
+\houshin 全エネルギーを $E=T+\mprot c^{2}$ で出し，$\gamma=E/(\mprot c^{2})$ から $\beta$ を，$E^{2}=(pc)^{2}+(mc^{2})^{2}$ から $pc$ を求める。最後に非相対論の式と比べる。
+\keisan \shoumonkai{1} 全エネルギーは運動エネルギーと静止エネルギーの和なので
+\[ E=T+\mprot c^{2}=\qty{2.00}{\giga\electronvolt}+\qty{0.938}{\giga\electronvolt}=\qty{2.938}{\giga\electronvolt}\approx\qty{2.94}{\giga\electronvolt}. \]
+\shoumonkai{2} $E=\gamma\mprot c^{2}$ より
+\[ \gamma=\frac{E}{\mprot c^{2}}=\frac{2.938}{0.938}=3.132\approx3.13. \]
+$\gamma=1/\sqrt{1-\beta^{2}}$ を $\beta$ について解くと
+\[ \beta=\sqrt{1-\frac{1}{\gamma^{2}}}=\sqrt{1-\frac{1}{3.132^{2}}}=\sqrt{1-0.1019}=0.948. \]
+\shoumonkai{3} エネルギーと運動量の関係式から，因数分解して
+\[ (pc)^{2}=E^{2}-(\mprot c^{2})^{2}=(2.938-0.938)(2.938+0.938)\,\unit{\giga\electronvolt\squared}=2.000\times3.876\,\unit{\giga\electronvolt\squared}=7.752\,\unit{\giga\electronvolt\squared}. \]
+よって $pc=\qty{2.784}{\giga\electronvolt}\approx\qty{2.78}{\giga\electronvolt}$。一方，$p=\gamma\beta\mprot c$ から
+\[ \gamma\beta\mprot c^{2}=3.132\times0.9477\times\qty{0.938}{\giga\electronvolt}=\qty{2.784}{\giga\electronvolt} \]
+で一致する。
+\shoumonkai{4} $p^{2}/(2\mprot)$ を $pc$ と $\mprot c^{2}$ で書くと
+\[ \frac{p^{2}}{2\mprot}=\frac{(pc)^{2}}{2\mprot c^{2}}=\frac{7.752}{2\times0.938}\,\unit{\giga\electronvolt}=\qty{4.13}{\giga\electronvolt}. \]
+これは $T=\qty{2.00}{\giga\electronvolt}$ の約2倍で，$\beta\approx0.95$ では非相対論の式はまったく使えない。
+\kotae{\shoumonkai{1} $E=\qty{2.94}{\giga\electronvolt}$ \shoumonkai{2} $\gamma=3.13$，$\beta=0.948$ \shoumonkai{3} $pc=\qty{2.78}{\giga\electronvolt}$ \shoumonkai{4} $\qty{4.13}{\giga\electronvolt}$（$T$ の約2倍）}
+\kenzan $\beta=pc/E=2.784/2.938=0.948$ で \shoumonkai{2} と一致する。$E^{2}=(pc)^{2}+(mc^{2})^{2}$ の各項はすべてエネルギーの2乗で次元が合う。$T\ll\mprot c^{2}$ なら $(pc)^{2}=T(T+2\mprot c^{2})\approx2\mprot c^{2}T$ となり $p^{2}/(2\mprot)\approx T$ に戻るので，ずれは $T$ が $\mprot c^{2}$ と同程度以上であることによる。
+\tsumazuki $T$ と $E$ を取り違えて $\gamma=T/(\mprot c^{2})$ としやすい。$\gamma$ は全エネルギーと静止エネルギーの比である。
+\end{tadashii}
+\end{mondai}
+
+% toubun: kiroku\toubun\素粒子原子核物理入門\016_2026-12-06.tex
+\mondaibangou{2}
+\begin{mondai}{016-hikou}{計算}{時間の遅れと，崩壊までの平均飛行距離 $\ell=\gamma\beta c\tau$}
+\begin{teisuu}
+  光速 & $c$ & \qty{3.00e8}{\metre\per\second}\\
+  陽子の静止エネルギー & $\mprot c^{2}$ & \qty{938}{\mega\electronvolt}\\
+  $\pi^{+}$ 中間子の静止エネルギー & $m_{\pi^{+}}c^{2}$ & \qty{140}{\mega\electronvolt}\\
+  $\pi^{0}$ 中間子の静止エネルギー & $m_{\pi^{0}}c^{2}$ & \qty{135}{\mega\electronvolt}\\
+  $\mu$ 粒子の静止エネルギー & $m_{\mu}c^{2}$ & \qty{106}{\mega\electronvolt}\\
+  $K^{+}$ 中間子の静止エネルギー & $m_{K}c^{2}$ & \qty{494}{\mega\electronvolt}\\
+  $K^{+}$ 中間子の寿命 & $\tau_{K}$ & \qty{1.24e-8}{\second}\\
+  $\mu$ 粒子の寿命 & $\tau_{\mu}$ & \qty{2.20e-6}{\second}\\
+\end{teisuu}
+運動量の大きさが $pc=\qty{2.00}{\giga\electronvolt}$ の $K^{+}$ 中間子がまっすぐ飛んでいる。定数は定数表の値を使い，有効数字3桁で答えよ。
+  \begin{shoumon}
+    \item $\gamma\beta$，$\gamma$，$\beta$ を求めよ。
+    \item 実験室系での寿命 $\gamma\tau_{K}$ と，崩壊までの平均飛行距離 $\ell$ を求めよ。
+    \item $\ell$ は $c\tau_{K}$ より長い。$K^{+}$ の速さは $c$ を超えないのに，なぜこうなるのかを1〜2文で説明せよ。
+  \end{shoumon}
+\notekiroku{2026-12-06 S ◎◎◎}
+\begin{kotaeutsushi}{2026-12-06}
+\toi{1}{◎}{}
+\[ pc=\gamma\beta m_{K}c^{2} \]
+\[ \therefore\ \gamma\beta=\frac{pc}{m_{K}c^{2}}=4.0486\qquad\underline{4.05} \]
+\[ \gamma=\frac{E}{m_{K}c^{2}} \]
+\begin{align*}
+E&=\sqrt{(pc)^{2}+(m_{K}c^{2})^{2}}\\
+&=\kakimachigai{2.060}{\qty{2.060}{\giga\electronvolt}}
+\end{align*}
+\[ \gamma=4.170\qquad\underline{4.17} \]
+\[ \beta=\frac{pc}{E}=0.9708\qquad\underline{0.971} \]
+\toi{2}{◎}{}
+\[ \gamma\tau_{K}=\qty{5.17e-8}{\second} \]
+\begin{align*}
+\ell&=\beta c\cdot\gamma\tau_{K}\\
+&=\qty{15.07}{\metre}
+\end{align*}
+\[ \underline{\qty{15.1}{\metre}} \]
+\toi{3}{◎}{}
+$K^{+}$ の時間が遅れて寿命が延びるから。
+\end{kotaeutsushi}
+\end{mondai}
+
+\level{2}
+% toubun: kiroku\toubun\素粒子原子核物理入門\017_2026-12-06.tex
+\mondaibangou{3}
+\begin{mondai}{017-gousei}{計算}{非弾性衝突でのエネルギー・運動量の保存と，質量の和が保存しないこと}
+\begin{teisuu}
+  光速 & $c$ & \qty{3.00e8}{\metre\per\second}\\
+  陽子の静止エネルギー & $\mprot c^{2}$ & \qty{938}{\mega\electronvolt}\\
+  $\pi^{+}$ 中間子の静止エネルギー & $m_{\pi^{+}}c^{2}$ & \qty{140}{\mega\electronvolt}\\
+  $\pi^{0}$ 中間子の静止エネルギー & $m_{\pi^{0}}c^{2}$ & \qty{135}{\mega\electronvolt}\\
+  $\mu$ 粒子の静止エネルギー & $m_{\mu}c^{2}$ & \qty{106}{\mega\electronvolt}\\
+  $K^{+}$ 中間子の静止エネルギー & $m_{K}c^{2}$ & \qty{494}{\mega\electronvolt}\\
+  $K^{+}$ 中間子の寿命 & $\tau_{K}$ & \qty{1.24e-8}{\second}\\
+  $\mu$ 粒子の寿命 & $\tau_{\mu}$ & \qty{2.20e-6}{\second}\\
+\end{teisuu}
+質量 $m$ の粒子Aが速さ $4c/5$ で $x$ 軸の正の向きに進み，静止している質量 $m$ の粒子Bに衝突して，1つの複合粒子（質量 $M$）になった。
+  \begin{shoumon}
+    \item 衝突前の系全体のエネルギー $E_{\mathrm{tot}}$ と運動量の大きさ $p_{\mathrm{tot}}$ を $m$，$c$ で表せ。
+    \item $M$ を $m$ で表せ。$M$ と $2m$ の大小を述べよ。
+    \item 複合粒子の速さ $V$ を求めよ。
+    \item 衝突前の粒子Aの運動エネルギー $T_{\mathrm{A}}$ のうち，静止エネルギーの増加 $(M-2m)c^{2}$ に変わった割合を有効数字3桁で求めよ。
+  \end{shoumon}
+\notekiroku{2026-12-06 S ◎◎◎◎}
+\begin{kotaeutsushi}{2026-12-06}
+\toi{1}{◎}{}
+\[ E_{\mathrm{A}}=\gamma mc^{2} \]
+\[ \beta=\frac{4}{5}\qquad\gamma=\frac{1}{\sqrt{1-(4/5)^{2}}}=\frac{5}{3} \]
+\begin{align*}
+E_{\mathrm{A}}&=\frac{5}{3}mc^{2}\\
+E_{\mathrm{B}}&=mc^{2}\\
+E_{\mathrm{tot}}&=\frac{8}{3}mc^{2}
+\end{align*}
+\begin{align*}
+p_{\mathrm{A}}c&=\beta E_{\mathrm{A}}=\frac{4}{3}mc^{2}\\
+p_{\mathrm{B}}c&=0
+\end{align*}
+\[ \therefore\ p_{\mathrm{tot}}=\frac{4}{3}mc \]
+\toi{2}{◎}{}
+\begin{align*}
+Mc^{2}&=\sqrt{E_{\mathrm{tot}}^{2}-(p_{\mathrm{tot}}c)^{2}}\\
+&=\sqrt{\frac{64}{9}\kakimachigai{mc^{4}}{m^{2}c^{4}}-\frac{16}{9}\kakimachigai{mc^{4}}{m^{2}c^{4}}}\\
+&=\frac{4}{\sqrt{3}}mc^{2}
+\end{align*}
+\[ M=\frac{4}{\sqrt{3}}m\qquad\frac{4}{\sqrt{3}}\approx2.31 \]
+\[ M>2m \]
+\toi{3}{◎}{}
+\begin{align*}
+\beta&=\frac{p_{\mathrm{tot}}c}{E_{\mathrm{tot}}}=\frac{(4/3)mc^{2}}{(8/3)mc^{2}}\\
+&=\frac{1}{2}
+\end{align*}
+\[ V=\frac{1}{2}c \]
+\toi{4}{◎}{}
+\[ T_{\mathrm{A}}=E_{\mathrm{A}}-mc^{2}=\frac{2}{3}mc^{2} \]
+\[ (M-2m)c^{2}=\left(\frac{4}{\sqrt{3}}-2\right)mc^{2} \]
+\begin{align*}
+\frac{(4/\sqrt{3}-2)mc^{2}}{(2/3)mc^{2}}&=2\sqrt{3}-3\\
+&=0.4641
+\end{align*}
+\[ \underline{0.464} \]
+\end{kotaeutsushi}
+\end{mondai}
+
+\noteowari
+\end{document}
