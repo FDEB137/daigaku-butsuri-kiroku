@@ -1,0 +1,30 @@
+% 素粒子原子核物理入門 素粒子原子核物理入門-2 問題6（012-bibun） 解いた日 2026-12-05
+%% kotae
+\toi{1}{◎}{}
+\begin{align*}
+\pdv{}{\tau'}&=\pdv{\tau}{\tau'}\pdv{}{\tau}+\pdv{x}{\tau'}\pdv{}{x}\\
+&=\gamma\pdv{}{\tau}+\beta\gamma\pdv{}{x}\\
+\pdv{}{x'}&=\pdv{\tau}{x'}\pdv{}{\tau}+\pdv{x}{x'}\pdv{}{x}\\
+&=\beta\gamma\pdv{}{\tau}+\gamma\pdv{}{x}
+\end{align*}
+\toi{2}{◎}{}
+\[
+\begin{pmatrix}\pdv{}{\tau'}\\[4pt] \pdv{}{x'}\end{pmatrix}
+=\begin{pmatrix}\gamma&\beta\gamma\\ \beta\gamma&\gamma\end{pmatrix}
+\begin{pmatrix}\pdv{}{\tau}\\[4pt] \pdv{}{x}\end{pmatrix}
+\]
+$(\tau,x)$ の変換行列と逆の関係。
+\begin{align*}
+\pdv{f}{\tau'}&=\pdv{}{\tau'}\bigl(\gamma(\kakimachigai{x}{x'}+\beta\tau')\bigr)=\beta\gamma\\
+\pdv{f}{\tau'}&=\gamma\pdv{f}{\tau}+\beta\gamma\pdv{f}{x}=0+\beta\gamma
+\end{align*}
+\toi{3}{◎}{}
+\begin{align*}
+&\pdv[2]{}{\tau'}-\pdv[2]{}{x'}-\pdv[2]{}{y'}-\pdv[2]{}{z'}\\
+&=\gamma^{2}\left(\pdv{}{\tau}+\beta\pdv{}{x}\right)^{2}-\gamma^{2}\left(\beta\pdv{}{\tau}+\pdv{}{x}\right)^{2}\\
+&\qquad-\pdv[2]{}{y}-\pdv[2]{}{z}\\
+&=\gamma^{2}\left((1-\beta^{2})\pdv[2]{}{\tau}-(1-\beta^{2})\pdv[2]{}{x}\right)\\
+&\qquad-\pdv[2]{}{y}-\pdv[2]{}{z}\\
+&=\pdv[2]{}{\tau}-\pdv[2]{}{x}-\pdv[2]{}{y}-\pdv[2]{}{z}
+\end{align*}
+%% kizuki

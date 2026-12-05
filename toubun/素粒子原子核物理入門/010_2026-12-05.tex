@@ -1,0 +1,48 @@
+% 素粒子原子核物理入門 素粒子原子核物理入門-2 問題4（010-galilei） 解いた日 2026-12-05
+%% kotae
+\toi{1}{◎}{}
+\[ x'=x-Vt,\qquad t'=t \]
+\begin{align*}
+f(x,t)&=g(x-ct)\\
+f(x',t')&=g(x'+Vt'-ct')\\
+&=g\bigl(x'-(c-V)t'\bigr)
+\end{align*}
+$c-V$ で伝わる。
+\toi{2}{◎}{}
+\[ x'-(c-V)t'=u \]
+\begin{align*}
+\frac{1}{c^{2}}\pdv[2]{}{t'}f&=\frac{1}{c^{2}}\kakimachigai{\pdv[2]{u}{t'}}{\left(\pdv{u}{t'}\right)^{2}}\pdv[2]{}{u}g(u)\\
+&=\frac{1}{c^{2}}\bigl(-(c-V)\bigr)^{2}g''(u)\\
+&=\frac{(c-V)^{2}}{c^{2}}g''(u)
+\end{align*}
+\begin{align*}
+&-\frac{2V}{c^{2}}\frac{\partial^{2}}{\partial x'\,\partial t'}f\\
+&=-\frac{2V}{c^{2}}\pdv{u}{x'}\pdv{u}{t'}\pdv[2]{}{u}g(u)\\
+&=-\frac{2V}{c^{2}}\cdot1\cdot\bigl(-(c-V)\bigr)g''(u)\\
+&=\frac{2V(c-V)}{c^{2}}g''(u)
+\end{align*}
+\begin{align*}
+\frac{V^{2}}{c^{2}}\pdv[2]{}{x'}f&=\frac{V^{2}}{c^{2}}\kakimachigai{\pdv[2]{u}{x'}}{\left(\pdv{u}{x'}\right)^{2}}\pdv[2]{}{u}g(u)\\
+&=\frac{V^{2}}{c^{2}}g''(u)
+\end{align*}
+\begin{align*}
+&\biggl(\frac{1}{c^{2}}\biggl(\pdv[2]{}{t'}-2V\frac{\partial^{2}}{\partial x'\,\partial t'}\\
+&\qquad+V^{2}\pdv[2]{}{x'}\biggr)-\pdv[2]{}{x'}\biggr)f\\
+&=\biggl(\frac{(c-V)^{2}}{c^{2}}+\frac{2V(c-V)}{c^{2}}+\frac{V^{2}}{c^{2}}-1\biggr)g''(u)\\
+&=\biggl(\frac{c^{2}-2cV+V^{2}+2cV-2V^{2}+V^{2}}{c^{2}}\\
+&\qquad-1\biggr)g''(u)\\
+&=0
+\end{align*}
+\begin{align*}
+&\left(\frac{1}{c^{2}}\pdv[2]{}{t'}-\pdv[2]{}{x'}\right)f\\
+&=\left(\frac{(c-V)^{2}}{c^{2}}-1\right)g''(u)\\
+&=\frac{V^{2}-2cV}{c^{2}}g''(u)\neq0
+\end{align*}
+\toi{3}{◎}{}
+\begin{align*}
+f&=g\biggl(\gamma(x'+Vt')-c\gamma\left(t'+\frac{V}{c^{2}}x'\right)\biggr)\\
+&=g\bigl(\gamma(1-\beta)x'-\gamma(c-V)t'\bigr)\\
+&=g\bigl(\gamma(1-\beta)(x'-ct')\bigr)
+\end{align*}
+速さは $c$。
+%% kizuki

@@ -1,15 +1,15 @@
 \documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
 \input{../../../templates/note.tex}
-\noteprint{素粒子原子核物理入門　第2章「特殊相対論：ローレンツ変換と4元ベクトル」}{2026-12-03}
+\noteprint{素粒子原子核物理入門　第2章「特殊相対論：ローレンツ変換と4元ベクトル」}{2026-12-05}
 %% note-moto	problems\素粒子原子核物理入門\shou02\素粒子原子核物理入門-2.tex
 \begin{document}
 \begin{kirokuichiran}
   \ichirangyou{\hyperlink{bt-m-008-lorentz}{1}}{L1・計算}{◎◎◎○}{A}{2026-12-02 (4)単位}
   \ichirangyou{\hyperlink{bt-m-009-okure}{2}}{L1・計算}{◎▲◎○}{B}{2026-12-02 (2)立式 (4)記述}
   \ichirangyou{\hyperlink{bt-m-145-renzoku}{3}}{L1・導出}{◎◎○}{A}{2026-12-02 (3)記述}
-  \ichirangyou{4}{L2・導出}{}{未着手}{}
+  \ichirangyou{\hyperlink{bt-m-010-galilei}{4}}{L2・導出}{◎◎◎}{S}{2026-12-05}
   \ichirangyou{5}{L2・説明}{}{未着手}{}
-  \ichirangyou{6}{L2・導出}{}{未着手}{}
+  \ichirangyou{\hyperlink{bt-m-012-bibun}{6}}{L2・導出}{◎◎◎}{S}{2026-12-05}
   \ichirangyou{7}{L2・導出}{}{未着手}{}
   \ichirangyou{8}{L3・導出}{}{未着手}{}
   \ichirangyou{9}{L3・計算}{}{未着手}{}
@@ -322,14 +322,14 @@ $u$：電荷の速度，$v$：分布の形の速度 が等しい。
 \end{kizuki}
 \begin{tadashii}
 \houshin (1) は縮約の規則どおり $\mu=0$〜$3$ の和に展開し，$x^{0}=ct$ を使う。(2) は $\rho$ が $x-vt$ だけの関数であることを使って合成関数の微分をする。(3) は (1) の連続の式を固定した領域で積分し，発散定理で面積分に直す。
-\keisan \shoumonkai{1} 上付きの $\mu$ と下付きの $\mu$ が1つずつあるので，$\mu=0,1,2,3$ の和をとる。
+\keisan \shoumonkai{1} 上付きの $\mu$ と下付きの $\mu$ が1つずつあるので，\daiji{$\mu=0,1,2,3$ の和をとる}。
 \begin{align*}
   \partial_{\mu}j^{\mu}
   &= \partial_{0}j^{0}+\partial_{1}j^{1}+\partial_{2}j^{2}+\partial_{3}j^{3}\\
   &= \pdv{(c\rho)}{(ct)}+\pdv{j_{x}}{x}+\pdv{j_{y}}{y}+\pdv{j_{z}}{z}\\
   &= \pdv{\rho}{t}+\divg\vect{j}
 \end{align*}
-$c$ は定数なので，時間成分 $j^{0}=c\rho$ の $c$ と $x^{0}=ct$ の $c$ が打ち消し合う。よって $\partial_{\mu}j^{\mu}=0$ は連続の式 $\partial\rho/\partial t+\divg\vect{j}=0$ と同じである。
+\daiji{$c$ は定数なので，時間成分 $j^{0}=c\rho$ の $c$ と $x^{0}=ct$ の $c$ が打ち消し合う。}よって $\partial_{\mu}j^{\mu}=0$ は連続の式 $\partial\rho/\partial t+\divg\vect{j}=0$ と同じである。
 
 \shoumonkai{2} $\xi=x-vt$ とおくと $\rho=\rho_{0}\exp(-\xi^{2}/a^{2})$ で，$\partial\xi/\partial t=-v$，$\partial\xi/\partial x=1$。合成関数の微分により，
 \[
@@ -339,9 +339,9 @@ $j_{y}=j_{z}=0$ なので，
 \[
   \partial_{\mu}j^{\mu}=\pdv{\rho}{t}+\pdv{j_{x}}{x}=(u-v)\dv{\rho}{\xi}=-\frac{2(u-v)(x-vt)}{a^{2}}\,\rho
 \]
-$\rho>0$ で，$x-vt$ は $x=vt$ 以外では $0$ でないので，すべての $t$，$x$ で $\partial_{\mu}j^{\mu}=0$ となるのは $u=v$ のときに限る。$j_{x}=u\rho$（電流密度＝電荷密度×速度）なので $u$ は電荷そのものが動く速さ，$\rho$ の山の位置 $x=vt$ が動くので $v$ は分布の形が動く速さである。電荷が保存するには，分布の形が電荷と同じ速さで動かなければならない。$u\neq v$ だと，各点での電荷密度の変化が電荷の流れでは説明できない。
+\daiji{$\rho>0$ で，$x-vt$ は $x=vt$ 以外では $0$ でないので，すべての $t$，$x$ で $\partial_{\mu}j^{\mu}=0$ となるのは $u=v$ のときに限る。}$j_{x}=u\rho$（電流密度＝電荷密度×速度）なので \daiji{$u$ は電荷そのものが動く速さ，$\rho$ の山の位置 $x=vt$ が動くので $v$ は分布の形が動く速さである。}電荷が保存するには，分布の形が電荷と同じ速さで動かなければならない。$u\neq v$ だと，各点での電荷密度の変化が電荷の流れでは説明できない。
 
-\shoumonkai{3} $V$ は時間によらないので，時間微分を積分の中に入れられる。(1) の連続の式とガウスの発散定理を使うと，
+\shoumonkai{3} \daiji{$V$ は時間によらないので，時間微分を積分の中に入れられる。}(1) の連続の式とガウスの発散定理を使うと，
 \[
   \dv{Q_{V}}{t}=\int_{V}\pdv{\rho}{t}\,\dd V=-\int_{V}\divg\vect{j}\,\dd V=-\oint_{S}\vect{j}\cdot\vect{n}\,\dd S
 \]
@@ -355,6 +355,141 @@ $\rho>0$ で，$x-vt$ は $x=vt$ 以外では $0$ でないので，すべての
 \kenzan 次元：$\partial(c\rho)/\partial(ct)$ と $\partial j_{x}/\partial x$ はどちらも $\unit{\coulomb\per\metre\cubed\per\second}$（$\unit{\ampere\per\metre\squared}$ を長さで割ったもの）でそろう。特殊ケース：$u=v$ のとき $\rho$ は形を変えずに速さ $v$ で平行移動し，$j_{x}=v\rho$ はその電荷の流れそのものなので，保存するのは当然である。$u=0$（電流なし）では $\partial_{\mu}j^{\mu}=\partial\rho/\partial t\neq0$ となり，流れが無いのに電荷密度が変わるので保存しない。
 \tsumazuki 全空間の電荷 $\rho$ の $x$ についての積分は，$u\neq v$ でも時間によらない。それでも (2) で保存しないのは，連続の式が「ある場所で消えた電荷が流れを通らずに離れた場所に同時に現れる」ことも禁じる，全体の保存より強い条件（局所的な保存）だからである。同時刻は座標系によって違うので，相対論と矛盾しない保存則は局所的な形 $\partial_{\mu}j^{\mu}=0$ で書かれる。
 \end{tadashii}
+\end{mondai}
+
+\level{2}
+% toubun: kiroku\toubun\素粒子原子核物理入門\010_2026-12-05.tex
+\mondaibangou{4}
+\begin{mondai}{010-galilei}{導出}{ガリレイ変換とローレンツ変換での波の伝わる速さと波動方程式の形}
+\begin{teisuu}
+  真空中の光速 & $c$ & \qty{3.00e8}{\metre\per\second}\\
+\end{teisuu}
+$x$ 方向に伝わる波を考える。慣性系 $K$ で，$g$ を2回微分できる任意の関数として
+  \[
+    f(x, t) = g(x - ct)
+  \]
+  とすると，$f$ は波動方程式
+  \[
+    \left(\frac{1}{c^{2}}\pdv[2]{}{t} - \pdv[2]{}{x}\right) f = 0
+  \]
+  を満たし，$x$ の正の向きに速さ $c$ で伝わる。慣性系 $K'$ は $K$ に対して $x$ 軸の正の向きに速さ $V$（$0 < V < c$）で運動している。
+  \begin{shoumon}
+    \item $K$ と $K'$ をガリレイ変換で結ぶ。$f$ を $x'$ と $t'$ の関数として表し，$K'$ でこの波が伝わる速さを求めよ。
+    \item ガリレイ変換すると，波動方程式の演算子は次の形になる。 % 出典: p.12
+    \[
+      \frac{1}{c^{2}}\left(\pdv[2]{}{t'} - 2V\frac{\partial^{2}}{\partial x'\,\partial t'} + V^{2}\pdv[2]{}{x'}\right) - \pdv[2]{}{x'}
+    \]
+    (1) の $f$ がこの演算子で $0$ になることを確かめよ。また，$f$ が
+    \[
+      \left(\frac{1}{c^{2}}\pdv[2]{}{t'} - \pdv[2]{}{x'}\right) f = 0
+    \]
+    を満たさないこと（$V \neq 0$ かつ $g'' \neq 0$ のとき）を示せ。
+    \item 次に $K$ と $K'$ を特殊ローレンツ変換で結ぶ。逆変換 $x = \gamma(x' + Vt')$ と次の式を使って，$f$ が $x' - ct'$ だけの関数になることを示し，$K'$ でこの波が伝わる速さを求めよ。
+    \[
+      t = \gamma\left(t' + \frac{V}{c^{2}}x'\right)
+    \]
+  \end{shoumon}
+\notekiroku{2026-12-05 S ◎◎◎}
+\begin{kotaeutsushi}{2026-12-05}
+\toi{1}{◎}{}
+\[ x'=x-Vt,\qquad t'=t \]
+\begin{align*}
+f(x,t)&=g(x-ct)\\
+f(x',t')&=g(x'+Vt'-ct')\\
+&=g\bigl(x'-(c-V)t'\bigr)
+\end{align*}
+$c-V$ で伝わる。
+\toi{2}{◎}{}
+\[ x'-(c-V)t'=u \]
+\begin{align*}
+\frac{1}{c^{2}}\pdv[2]{}{t'}f&=\frac{1}{c^{2}}\kakimachigai{\pdv[2]{u}{t'}}{\left(\pdv{u}{t'}\right)^{2}}\pdv[2]{}{u}g(u)\\
+&=\frac{1}{c^{2}}\bigl(-(c-V)\bigr)^{2}g''(u)\\
+&=\frac{(c-V)^{2}}{c^{2}}g''(u)
+\end{align*}
+\begin{align*}
+&-\frac{2V}{c^{2}}\frac{\partial^{2}}{\partial x'\,\partial t'}f\\
+&=-\frac{2V}{c^{2}}\pdv{u}{x'}\pdv{u}{t'}\pdv[2]{}{u}g(u)\\
+&=-\frac{2V}{c^{2}}\cdot1\cdot\bigl(-(c-V)\bigr)g''(u)\\
+&=\frac{2V(c-V)}{c^{2}}g''(u)
+\end{align*}
+\begin{align*}
+\frac{V^{2}}{c^{2}}\pdv[2]{}{x'}f&=\frac{V^{2}}{c^{2}}\kakimachigai{\pdv[2]{u}{x'}}{\left(\pdv{u}{x'}\right)^{2}}\pdv[2]{}{u}g(u)\\
+&=\frac{V^{2}}{c^{2}}g''(u)
+\end{align*}
+\begin{align*}
+&\biggl(\frac{1}{c^{2}}\biggl(\pdv[2]{}{t'}-2V\frac{\partial^{2}}{\partial x'\,\partial t'}\\
+&\qquad+V^{2}\pdv[2]{}{x'}\biggr)-\pdv[2]{}{x'}\biggr)f\\
+&=\biggl(\frac{(c-V)^{2}}{c^{2}}+\frac{2V(c-V)}{c^{2}}+\frac{V^{2}}{c^{2}}-1\biggr)g''(u)\\
+&=\biggl(\frac{c^{2}-2cV+V^{2}+2cV-2V^{2}+V^{2}}{c^{2}}\\
+&\qquad-1\biggr)g''(u)\\
+&=0
+\end{align*}
+\begin{align*}
+&\left(\frac{1}{c^{2}}\pdv[2]{}{t'}-\pdv[2]{}{x'}\right)f\\
+&=\left(\frac{(c-V)^{2}}{c^{2}}-1\right)g''(u)\\
+&=\frac{V^{2}-2cV}{c^{2}}g''(u)\neq0
+\end{align*}
+\toi{3}{◎}{}
+\begin{align*}
+f&=g\biggl(\gamma(x'+Vt')-c\gamma\left(t'+\frac{V}{c^{2}}x'\right)\biggr)\\
+&=g\bigl(\gamma(1-\beta)x'-\gamma(c-V)t'\bigr)\\
+&=g\bigl(\gamma(1-\beta)(x'-ct')\bigr)
+\end{align*}
+速さは $c$。
+\end{kotaeutsushi}
+\end{mondai}
+
+% toubun: kiroku\toubun\素粒子原子核物理入門\012_2026-12-05.tex
+\mondaibangou{6}
+\begin{mondai}{012-bibun}{導出}{偏微分演算子の特殊ローレンツ変換とダランベルシアンの不変性}
+\begin{teisuu}
+  真空中の光速 & $c$ & \qty{3.00e8}{\metre\per\second}\\
+\end{teisuu}
+$\tau = ct$，$\tau' = ct'$ とおくと，特殊ローレンツ変換とその逆変換は
+  \[
+    \tau' = \gamma(\tau - \beta x),\quad x' = \gamma(x - \beta\tau),\qquad
+    \tau = \gamma(\tau' + \beta x'),\quad x = \gamma(x' + \beta\tau')
+  \]
+  （$y' = y$，$z' = z$）である。関数 $f(\tau, x, y, z)$ を $(\tau', x', y', z')$ の関数とみて偏微分する。
+  \begin{shoumon}
+    \item 合成関数の偏微分を使って，$\partial/\partial\tau'$ と $\partial/\partial x'$ を $\partial/\partial\tau$ と $\partial/\partial x$ で表せ。
+    \item (1) の結果を $2 \times 2$ の行列の形に書き，座標 $(\tau, x)$ の変換行列との関係を述べよ。また $f = x$ のとき，$\partial f/\partial\tau'$ を $x$ の逆変換の式から直接求め，(1) の結果と一致することを確かめよ。
+    \item ダランベルシアンが特殊ローレンツ変換で不変であること，すなわち次の式を示せ。
+    \[
+      \pdv[2]{}{\tau'} - \pdv[2]{}{x'} - \pdv[2]{}{y'} - \pdv[2]{}{z'}
+      = \pdv[2]{}{\tau} - \pdv[2]{}{x} - \pdv[2]{}{y} - \pdv[2]{}{z}
+    \]
+  \end{shoumon}
+\notekiroku{2026-12-05 S ◎◎◎}
+\begin{kotaeutsushi}{2026-12-05}
+\toi{1}{◎}{}
+\begin{align*}
+\pdv{}{\tau'}&=\pdv{\tau}{\tau'}\pdv{}{\tau}+\pdv{x}{\tau'}\pdv{}{x}\\
+&=\gamma\pdv{}{\tau}+\beta\gamma\pdv{}{x}\\
+\pdv{}{x'}&=\pdv{\tau}{x'}\pdv{}{\tau}+\pdv{x}{x'}\pdv{}{x}\\
+&=\beta\gamma\pdv{}{\tau}+\gamma\pdv{}{x}
+\end{align*}
+\toi{2}{◎}{}
+\[
+\begin{pmatrix}\pdv{}{\tau'}\\[4pt] \pdv{}{x'}\end{pmatrix}
+=\begin{pmatrix}\gamma&\beta\gamma\\ \beta\gamma&\gamma\end{pmatrix}
+\begin{pmatrix}\pdv{}{\tau}\\[4pt] \pdv{}{x}\end{pmatrix}
+\]
+$(\tau,x)$ の変換行列と逆の関係。
+\begin{align*}
+\pdv{f}{\tau'}&=\pdv{}{\tau'}\bigl(\gamma(\kakimachigai{x}{x'}+\beta\tau')\bigr)=\beta\gamma\\
+\pdv{f}{\tau'}&=\gamma\pdv{f}{\tau}+\beta\gamma\pdv{f}{x}=0+\beta\gamma
+\end{align*}
+\toi{3}{◎}{}
+\begin{align*}
+&\pdv[2]{}{\tau'}-\pdv[2]{}{x'}-\pdv[2]{}{y'}-\pdv[2]{}{z'}\\
+&=\gamma^{2}\left(\pdv{}{\tau}+\beta\pdv{}{x}\right)^{2}-\gamma^{2}\left(\beta\pdv{}{\tau}+\pdv{}{x}\right)^{2}\\
+&\qquad-\pdv[2]{}{y}-\pdv[2]{}{z}\\
+&=\gamma^{2}\left((1-\beta^{2})\pdv[2]{}{\tau}-(1-\beta^{2})\pdv[2]{}{x}\right)\\
+&\qquad-\pdv[2]{}{y}-\pdv[2]{}{z}\\
+&=\pdv[2]{}{\tau}-\pdv[2]{}{x}-\pdv[2]{}{y}-\pdv[2]{}{z}
+\end{align*}
+\end{kotaeutsushi}
 \end{mondai}
 
 \noteowari
