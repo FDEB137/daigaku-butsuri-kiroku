@@ -1,6 +1,6 @@
 \documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
 \input{../../../templates/note.tex}
-\noteprint{量子力学1　第20章「調和振動子：生成・消滅演算子」}{2026-12-03}
+\noteprint{量子力学1　第20章「調和振動子：生成・消滅演算子」}{2026-12-07}
 %% note-moto	problems\量子力学1\shou20\量子力学1-20.tex
 \begin{document}
 \begin{kirokuichiran}
@@ -9,9 +9,9 @@
   \ichirangyou{\hyperlink{bt-m-107-comm}{3}}{L1・計算}{◎◎◎○}{A}{2026-11-25 (4)記述}
   \ichirangyou{\hyperlink{bt-m-109-ground}{4}}{L1・計算}{◎◎◎◎}{S}{2026-12-02}
   \ichirangyou{\hyperlink{bt-m-110-x4}{5}}{L1・計算}{○◎◎○}{A}{2026-12-02 (1)記述 (4)記述}
-  \ichirangyou{6}{L2・計算}{}{未着手}{}
-  \ichirangyou{7}{L2・計算}{}{未着手}{}
-  \ichirangyou{8}{L2・計算}{}{未着手}{}
+  \ichirangyou{\hyperlink{bt-m-103-moments}{6}}{L2・計算}{◎◎◎◎}{S}{2026-12-07}
+  \ichirangyou{\hyperlink{bt-m-111-ortho}{7}}{L2・計算}{○○◎}{B}{2026-12-07 (1)記述 (2)記述}
+  \ichirangyou{\hyperlink{bt-m-147-superpos}{8}}{L2・計算}{◎◎◎○}{A}{2026-12-07 (4)記述}
   \ichirangyou{9}{L2・導出}{}{未着手}{}
   \ichirangyou{10}{L2・計算}{}{未着手}{}
   \ichirangyou{11}{L3・導出}{}{未着手}{}
@@ -247,7 +247,7 @@ i)，ii) から数学的帰納法により，仮定は正しいことが示さ�
 \[ \comm{\hat{a}}{(\hat{a}^{\dagger})^{2}}=\hat{a}^{\dagger}\comm{\hat{a}}{\hat{a}^{\dagger}}+\comm{\hat{a}}{\hat{a}^{\dagger}}\hat{a}^{\dagger}=2\hat{a}^{\dagger} \]
 次に $(\hat{a}^{\dagger})^{3}=(\hat{a}^{\dagger})^{2}\hat{a}^{\dagger}$ と分け，いま得た結果を使う。
 \[ \comm{\hat{a}}{(\hat{a}^{\dagger})^{3}}=(\hat{a}^{\dagger})^{2}\comm{\hat{a}}{\hat{a}^{\dagger}}+\comm{\hat{a}}{(\hat{a}^{\dagger})^{2}}\hat{a}^{\dagger}=(\hat{a}^{\dagger})^{2}+2(\hat{a}^{\dagger})^{2}=3(\hat{a}^{\dagger})^{2} \]
-\shoumonkai{2} (1) から $\comm{\hat{a}}{(\hat{a}^{\dagger})^{n}}=n(\hat{a}^{\dagger})^{n-1}$ と予想する。$n=1$ では $\comm{\hat{a}}{\hat{a}^{\dagger}}=1$ なので成り立つ。$n$ で成り立つと仮定すると，$(\hat{a}^{\dagger})^{n+1}=(\hat{a}^{\dagger})^{n}\hat{a}^{\dagger}$ と分けて
+\shoumonkai{2} (1) から $\comm{\hat{a}}{(\hat{a}^{\dagger})^{n}}=n(\hat{a}^{\dagger})^{n-1}$ と予想する。\daiji{$n=1$ では $\comm{\hat{a}}{\hat{a}^{\dagger}}=1$ なので成り立つ。}\daiji{$n$ で成り立つと仮定すると，$(\hat{a}^{\dagger})^{n+1}=(\hat{a}^{\dagger})^{n}\hat{a}^{\dagger}$ と分けて}
 \begin{align*}
   \comm{\hat{a}}{(\hat{a}^{\dagger})^{n+1}}
   &=(\hat{a}^{\dagger})^{n}\comm{\hat{a}}{\hat{a}^{\dagger}}+\comm{\hat{a}}{(\hat{a}^{\dagger})^{n}}\hat{a}^{\dagger}\\
@@ -255,15 +255,15 @@ i)，ii) から数学的帰納法により，仮定は正しいことが示さ�
 \end{align*}
 となり，$n+1$ でも成り立つ。よってすべての正の整数 $n$ で成り立つ。
 
-\shoumonkai{3} 積のエルミート共役は順序が逆になるので，
+\shoumonkai{3} \daiji{積のエルミート共役は順序が逆になる}ので，
 \[ (\comm{\hat{A}}{\hat{B}})^{\dagger}=(\hat{A}\hat{B}-\hat{B}\hat{A})^{\dagger}=\hat{B}^{\dagger}\hat{A}^{\dagger}-\hat{A}^{\dagger}\hat{B}^{\dagger}=\comm{\hat{B}^{\dagger}}{\hat{A}^{\dagger}} \]
 $\hat{A}=\hat{a}$，$\hat{B}=(\hat{a}^{\dagger})^{n}$ とすると $\hat{B}^{\dagger}=\hat{a}^{n}$，$\hat{A}^{\dagger}=\hat{a}^{\dagger}$ である。(2) の両辺の共役をとって
 \[ \comm{\hat{a}^{n}}{\hat{a}^{\dagger}}=\left(n(\hat{a}^{\dagger})^{n-1}\right)^{\dagger}=n\hat{a}^{n-1} \]
-\shoumonkai{4} $\hat{a}(\hat{a}^{\dagger})^{n}=\comm{\hat{a}}{(\hat{a}^{\dagger})^{n}}+(\hat{a}^{\dagger})^{n}\hat{a}$ と書き，$\hat{a}\ket{0}=0$ を使う（$n\ge 1$）。
+\shoumonkai{4} $\hat{a}(\hat{a}^{\dagger})^{n}=\comm{\hat{a}}{(\hat{a}^{\dagger})^{n}}+(\hat{a}^{\dagger})^{n}\hat{a}$ と書き，\daiji{$\hat{a}\ket{0}=0$ を使う（$n\ge 1$）}。
 \[ \hat{a}\ket{n}=\frac{1}{\sqrt{n!}}\left[n(\hat{a}^{\dagger})^{n-1}\ket{0}+(\hat{a}^{\dagger})^{n}\hat{a}\ket{0}\right]=\frac{n}{\sqrt{n!}}(\hat{a}^{\dagger})^{n-1}\ket{0} \]
 定義から $(\hat{a}^{\dagger})^{n-1}\ket{0}=\sqrt{(n-1)!}\,\ket{n-1}$ なので，
 \[ \hat{a}\ket{n}=\frac{n\sqrt{(n-1)!}}{\sqrt{n!}}\ket{n-1}=\sqrt{n}\,\ket{n-1} \]
-$n=0$ では $\hat{a}\ket{0}=0$ で，右辺の係数 $\sqrt{0}=0$ と合う。$\hat{a}^{\dagger}$ は定義に直接 $\hat{a}^{\dagger}$ を1つ足すだけなので，
+\daiji{$n=0$ では $\hat{a}\ket{0}=0$ で，右辺の係数 $\sqrt{0}=0$ と合う。}$\hat{a}^{\dagger}$ は定義に直接 $\hat{a}^{\dagger}$ を1つ足すだけなので，
 \[ \hat{a}^{\dagger}\ket{n}=\frac{1}{\sqrt{n!}}(\hat{a}^{\dagger})^{n+1}\ket{0}=\frac{\sqrt{(n+1)!}}{\sqrt{n!}}\ket{n+1}=\sqrt{n+1}\,\ket{n+1} \]
 \kotae{\shoumonkai{1} $2\hat{a}^{\dagger}$，$3(\hat{a}^{\dagger})^{2}$ \shoumonkai{2} $n(\hat{a}^{\dagger})^{n-1}$ \shoumonkai{3} $n\hat{a}^{n-1}$ \shoumonkai{4} $\hat{a}\ket{n}=\sqrt{n}\ket{n-1}$，$\hat{a}^{\dagger}\ket{n}=\sqrt{n+1}\ket{n+1}$}
 \begin{ronten}
@@ -428,12 +428,12 @@ y=C\ee^{-\frac{1}{2}x^{2}}
 \[ \hat{x}\ket{n}=b\left(\sqrt{n}\ket{n-1}+\sqrt{n+1}\ket{n+1}\right) \]
 各項にもう一度 $\hat{x}$ を作用させる。$\hat{x}\ket{n-1}=b(\sqrt{n-1}\ket{n-2}+\sqrt{n}\ket{n})$，$\hat{x}\ket{n+1}=b(\sqrt{n+1}\ket{n}+\sqrt{n+2}\ket{n+2})$ なので，次のようになる。
 \[ \hat{x}^{2}\ket{n}=b^{2}\left[\sqrt{n(n-1)}\ket{n-2}+(2n+1)\ket{n}+\sqrt{(n+1)(n+2)}\ket{n+2}\right] \]
-（$n=0$，$1$ では $\ket{n-2}$ の係数が $0$ になり，存在しないケットは現れない。）
-\shoumonkai{2} 規格直交性から $\matrixel{n}{\hat{x}^{2}}{n}$ は $\ket{n}$ の係数である。
+（\daiji{$n=0$，$1$ では $\ket{n-2}$ の係数が $0$ になり，存在しないケットは現れない。}）
+\shoumonkai{2} \daiji{規格直交性から $\matrixel{n}{\hat{x}^{2}}{n}$ は $\ket{n}$ の係数である。}
 \[ \expval{x^{2}}_{n}=b^{2}(2n+1)=\frac{\hbar}{2m\omega}(2n+1) \]
 ポテンシャルエネルギーの期待値は次のようになり，$E_{n}$ の半分である。
 \[ \frac{m\omega^{2}}{2}\expval{x^{2}}_{n}=\frac{m\omega^{2}}{2}\cdot\frac{\hbar(2n+1)}{2m\omega}=\frac{\hbar\omega}{2}\left(n+\frac{1}{2}\right)=\frac{E_{n}}{2} \]
-\shoumonkai{3} $\hat{x}^{2}$ はエルミートなので，$\matrixel{n}{\hat{x}^{4}}{n}$ は $\hat{x}^{2}\ket{n}$ とそれ自身の内積である。規格直交性から係数の絶対値の2乗の和になる。
+\shoumonkai{3} \daiji{$\hat{x}^{2}$ はエルミートなので，$\matrixel{n}{\hat{x}^{4}}{n}$ は $\hat{x}^{2}\ket{n}$ とそれ自身の内積である。規格直交性から係数の絶対値の2乗の和になる。}
 \[ \expval{x^{4}}_{n}=b^{4}\left[n(n-1)+(2n+1)^{2}+(n+1)(n+2)\right]=b^{4}\left(6n^{2}+6n+3\right)=\frac{3\hbar^{2}}{4m^{2}\omega^{2}}\left(2n^{2}+2n+1\right) \]
 \shoumonkai{4} $n=0$ では，Level 1 の基底状態の問題の (2) の $\phi_{0}$ から，確率密度は $\abs{\phi_{0}}^{2}\dd x=\ee^{-\xi^{2}}\dd\xi/\sqrt{\pi}$ である。$x^{4}=\xi^{4}/\rho^{4}$ なので次のようになる。
 \[ \expval{x^{4}}_{0}=\frac{1}{\rho^{4}\sqrt{\pi}}\cdot\frac{3\sqrt{\pi}}{4}=\frac{3}{4\rho^{4}}=\frac{3\hbar^{2}}{4m^{2}\omega^{2}} \]
@@ -446,6 +446,343 @@ y=C\ee^{-\frac{1}{2}x^{2}}
 \end{ronten}
 \kenzan 次元：$b$ は長さ（$\hbar/(m\omega)$ は $\unit{\joule\second}/(\unit{\kilogram\per\second})=\unit{\metre\squared}$）なので，$\expval{x^{4}}$ は（長さ）$^{4}$ である。$\expval{V}=E_{n}/2$ は，Level 2 の行列要素と不確定さの問題の (3) の運動エネルギーの期待値 $E_{n}/2$ と足すと $\expval{\hat{H}}=E_{n}$ になり，合う。
 \tsumazuki $\matrixel{n}{\hat{x}^{4}}{n}$ を $\expval{x^{2}}^{2}$ と等しいとしない（$n=0$ でも $3b^{4}\ne b^{4}$）。$\hat{x}^{2}\ket{n}$ の $\ket{n}$ の係数は，$\ket{n-1}$ を経由する道と $\ket{n+1}$ を経由する道の2つの和である。
+\end{tadashii}
+\end{mondai}
+
+\level{2}
+% toubun: kiroku\toubun\量子力学1\103_2026-12-07.tex
+\mondaibangou{6}
+\begin{mondai}{103-moments}{計算}{位置・運動量の行列要素と，固有状態での $\expval{\hat{x}^{2}}$・$\expval{\hat{p}^{2}}$・不確定さ}
+% 出典: 演義 No.12 [4] p.2 の手法（生成消滅演算子による期待値）を x, p に使う
+  質量 $m$・角振動数 $\omega$ の1次元調和振動子の規格化されたエネルギー固有状態 $\ket{n}$ を考える。要点整理の $\hat{x}$・$\hat{p}$ の式と $\hat{a}$・$\hat{a}^{\dagger}$ の作用を使う。
+  \begin{shoumon}
+    \item 行列要素 $\matrixel{n'}{\hat{x}}{n}$ を求め，0 にならない $n'$ を答えよ。また，$\matrixel{n}{\hat{x}}{n}$ と $\matrixel{n}{\hat{p}}{n}$ を求めよ。
+    \item $\matrixel{n}{\hat{x}^{2}}{n}$ と $\matrixel{n}{\hat{p}^{2}}{n}$ を求めよ。
+    \item 運動エネルギーとポテンシャルエネルギーの期待値を求め，それぞれを $E_{n}$ で表せ。
+    \item 標準偏差 $\delta x=\sqrt{\expval{\hat{x}^{2}}-\expval{\hat{x}}^{2}}$，$\delta p=\sqrt{\expval{\hat{p}^{2}}-\expval{\hat{p}}^{2}}$ の積 $\delta x\,\delta p$ を求めよ。
+  \end{shoumon}
+\notekiroku{2026-12-07 S ◎◎◎◎}
+\begin{kotaeutsushi}{2026-12-07}
+\toi{1}{◎}{}
+\begin{align*}
+\matrixel{n'}{\hat{x}}{n}&=\sqrt{\frac{\hbar}{2m\omega}}\bigl(\matrixel{n'}{\hat{a}}{n}\\
+&\qquad+\matrixel{n'}{\hat{a}^{\dagger}}{n}\bigr)\\
+&=\sqrt{\frac{\hbar}{2m\omega}}\bigl(\sqrt{n}\braket{n'}{n-1}\\
+&\qquad+\sqrt{n+1}\braket{n'}{n+1}\bigr)
+\end{align*}
+i) $n'=n-1$ のとき
+\[ \matrixel{n-1}{\hat{x}}{n}=\sqrt{\frac{n\hbar}{2m\omega}} \]
+ii) $n'=n+1$ のとき
+\[ \matrixel{n+1}{\hat{x}}{n}=\sqrt{\frac{(n+1)\hbar}{2m\omega}} \]
+\begin{align*}
+\matrixel{n}{\hat{x}}{n}&=0\\
+\matrixel{n}{\hat{p}}{n}&=0
+\end{align*}
+\toi{2}{◎}{}
+\[ \matrixel{n}{\hat{x}^{2}}{n}=\frac{\hbar}{2m\omega}\matrixel{n}{(\hat{a}+\hat{a}^{\dagger})^{2}}{n} \]
+\begin{align*}
+\matrixel{n}{(\hat{a}+\hat{a}^{\dagger})^{2}}{n}&=\matrixel{n}{\hat{a}^{2}}{n}+\matrixel{n}{\hat{a}^{\dagger2}}{n}\\
+&\qquad+\matrixel{n}{\hat{a}\hat{a}^{\dagger}}{n}\\
+&\qquad+\matrixel{n}{\hat{a}^{\dagger}\hat{a}}{n}\\
+&=0+0+\sqrt{n+1}\matrixel{n}{\hat{a}}{n+1}\\
+&\qquad+\sqrt{n}\matrixel{n}{\hat{a}^{\dagger}}{n-1}\\
+&=(n+1)\braket{n}{n}+n\braket{n}{n}\\
+&=2n+1
+\end{align*}
+\[ \matrixel{n}{\hat{x}^{2}}{n}=\frac{(2n+1)\hbar}{2m\omega} \]
+\[ \matrixel{n}{\hat{p}^{2}}{n}=-\frac{m\hbar\omega}{2}\matrixel{n}{(\hat{a}^{\dagger}-\hat{a})^{2}}{n} \]
+\[ \matrixel{n}{(\hat{a}^{\dagger}-\hat{a})^{2}}{n}=-(2n+1) \]
+\[ \matrixel{n}{\hat{p}^{2}}{n}=\frac{(2n+1)m\hbar\omega}{2} \]
+\toi{3}{◎}{}
+\begin{align*}
+\matrixel{n}{\frac{\hat{p}^{2}}{2m}}{n}&=\frac{1}{2m}\matrixel{n}{\hat{p}^{2}}{n}\\
+&=\frac{\hbar\omega}{2}\left(n+\frac{1}{2}\right)\\
+&=\frac{E_{n}}{2}
+\end{align*}
+\begin{align*}
+\matrixel{n}{\tfrac{1}{2}m\omega^{2}\hat{x}^{2}}{n}&=\frac{1}{2}m\omega^{2}\matrixel{n}{\hat{x}^{2}}{n}\\
+&=\frac{1}{2}m\omega^{2}\cdot\frac{(2n+1)\hbar}{2m\omega}\\
+&=\frac{\hbar\omega}{2}\left(n+\frac{1}{2}\right)\\
+&=\frac{E_{n}}{2}
+\end{align*}
+\toi{4}{◎}{}
+\begin{align*}
+\delta x&=\sqrt{\expval{\hat{x}^{2}}-\expval{\hat{x}}^{2}}\\
+&=\sqrt{\frac{(2n+1)\hbar}{2m\omega}-0}\\
+&=\sqrt{\frac{\hbar}{m\omega}\left(n+\frac{1}{2}\right)}
+\end{align*}
+\begin{align*}
+\delta p&=\sqrt{\expval{\hat{p}^{2}}-\expval{\hat{p}}^{2}}\\
+&=\sqrt{\frac{(2n+1)m\hbar\omega}{2}-0}\\
+&=\sqrt{m\hbar\omega\left(n+\frac{1}{2}\right)}
+\end{align*}
+\[ \delta x\cdot\delta p=\hbar\left(n+\frac{1}{2}\right) \]
+\end{kotaeutsushi}
+\end{mondai}
+
+% toubun: kiroku\toubun\量子力学1\111_2026-12-07.tex
+\mondaibangou{7}
+\begin{mondai}{111-ortho}{計算}{$\hat{a}^{m}(\hat{a}^{\dagger})^{n}\ket{0}$ の計算と，$\ket{n}$ の規格直交性}
+$\comm{\hat{a}}{\hat{a}^{\dagger}}=1$，$\hat{a}\ket{0}=0$，$\braket{0}{0}=1$ とし，$\ket{n}$ を要点整理のとおりに定める。Level 1 の交換子の問題の結果を使ってよい。
+  \begin{shoumon}
+    \item $m\le n$ のとき，$\hat{a}^{m}(\hat{a}^{\dagger})^{n}\ket{0}$ を $m$，$n$，$\hat{a}^{\dagger}$ で表し，$m$ についての帰納法で示せ。また，$m>n$ のときの値を答えよ。
+    \item (1) を使って $\braket{m}{n}$ を計算し，$\braket{m}{n}=\delta_{mn}$ を示せ。
+    \item $\hat{a}^{m}\ket{n}$ を $m\le n$ と $m>n$ の場合に分けて求めよ。これを使って $\matrixel{1}{\hat{a}^{2}}{3}$ を求め，$\hat{a}$ を1回ずつ作用させた結果と比べよ。
+  \end{shoumon}
+\notekiroku{2026-12-07 B ○○◎}
+\begin{kotaeutsushi}{2026-12-07}
+\toi{1}{○}{記述}
+\[ (\hat{a}^{\dagger})^{n}\ket{0}=\sqrt{n!}\ket{n} \]
+\begin{align*}
+\hat{a}^{m}\ket{n}&=\sqrt{n}\,\hat{a}^{m-1}\ket{n-1}\\
+&=\sqrt{\frac{n!}{(n-m)!}}\ket{n-m}
+\end{align*}
+仮定：
+\[ \hat{a}^{m}(\hat{a}^{\dagger})^{n}\ket{0}=\frac{n!}{\sqrt{(n-m)!}}\ket{n-m} \]
+i) $m=1$ のとき
+\begin{align*}
+\hat{a}(\hat{a}^{\dagger})^{n}\ket{0}&=\sqrt{n!}\,\hat{a}\ket{n}\\
+&=\frac{n!}{\sqrt{(n-1)!}}\ket{n-1}
+\end{align*}
+より成立。
+
+ii) $m=k$ で仮定が成り立つとき
+\begin{align*}
+\hat{a}^{k+1}(\hat{a}^{\dagger})^{n}\ket{0}&=\hat{a}\bigl(\hat{a}^{k}(\hat{a}^{\dagger})^{n}\ket{0}\bigr)\\
+&=\hat{a}\left(\frac{n!}{\sqrt{(n-k)!}}\ket{n-k}\right)\\
+&=n!\sqrt{\frac{n-k}{(n-k)!}}\ket{n-k-1}\\
+&=\frac{n!}{\sqrt{(n-k-1)!}}\ket{n-k-1}\\
+&=\frac{n!}{\sqrt{(n-(k+1))!}}\ket{n-(k+1)}
+\end{align*}
+\nuke{$k+1\le n$}
+
+i)，ii) と数学的帰納法より
+\[ \hat{a}^{m}(\hat{a}^{\dagger})^{n}\ket{0}=\frac{n!}{\sqrt{(n-m)!}}\ket{n-m} \]
+$m>n$ のとき
+\[ \hat{a}^{m}(\hat{a}^{\dagger})^{n}\ket{0}=0\quad\nuke{\text{理由}} \]
+\naze{帰納の段で $\hat{a}\ket{n-k}=\sqrt{n-k}\ket{n-k-1}$ を使えるのは $n-k\ge1$（$k+1\le n$）のときで，この条件を書く（答案に必要な論点）。$m>n$ では，$\hat{a}$ を $n$ 回作用させた時点で $n!\ket{0}$ になり，残りの $\hat{a}^{m-n}$ が $\hat{a}\ket{0}=0$ で 0 にする，と理由を書く（同）。式と答えは正しい（$\frac{n!}{\sqrt{(n-m)!}}\ket{n-m}=\frac{n!}{(n-m)!}(\hat{a}^{\dagger})^{n-m}\ket{0}$）。}
+\toi{2}{○}{記述}
+\begin{align*}
+\matrixel{0}{\hat{a}^{m}(\hat{a}^{\dagger})^{n}}{0}&=\bigl((\hat{a}^{\dagger})^{m}\ket{0}\bigr)^{*}\bigl((\hat{a}^{\dagger})^{n}\ket{0}\bigr)\\
+&=\bigl(\sqrt{m!}\ket{m}\bigr)^{*}\bigl(\sqrt{n!}\ket{n}\bigr)\\
+&=\sqrt{n!\,m!}\braket{m}{n}
+\end{align*}
+$m\le n$ のとき
+\[ \matrixel{0}{\hat{a}^{m}(\hat{a}^{\dagger})^{n}}{0}=\bra{0}\frac{n!}{\sqrt{(n-m)!}}\ket{n-m} \]
+\[ \therefore\ \braket{m}{n}=\frac{n!}{\sqrt{n!\,m!\,(n-m)!}}\braket{0}{n-m} \]
+$m=n$ のとき
+\begin{align*}
+&=\frac{n!}{\sqrt{n!\,n!\,0!}}\braket{0}{0}\\
+&=1
+\end{align*}
+$m<n$ のとき $\braket{0}{n-m}=0$ \nuke{理由}
+\[ \therefore\ \braket{m}{n}=0 \]
+$m>n$ のときも同様。
+
+よって $\braket{m}{n}=\delta_{mn}$。
+\naze{$m<n$ で $\braket{0}{n-m}=0$ とするのは $\ket{0}$ と $\ket{n-m}$ の直交を使っていて，示したいこと（規格直交性）を前提にしている。$\ket{n-m}\propto(\hat{a}^{\dagger})^{n-m}\ket{0}$ で，$\bra{0}(\hat{a}^{\dagger})^{k}$（$k\ge1$）は $\hat{a}^{k}\ket{0}=0$ のブラなので $\matrixel{0}{(\hat{a}^{\dagger})^{k}}{0}=0$，と理由を書く（答案に必要な論点）。$m>n$ は (1) の $\hat{a}^{m}(\hat{a}^{\dagger})^{n}\ket{0}=0$ から直接 0 と書けばよい。ケットからブラを作る共役は $*$ でなく $\dagger$ で書く（減点なし）。}
+\toi{3}{◎}{}
+i) $m\le n$
+\[ \hat{a}^{m}\ket{n}=\sqrt{\frac{n!}{(n-m)!}}\ket{n-m} \]
+ii) $m>n$
+\[ \hat{a}^{m}\ket{n}=0 \]
+\begin{align*}
+\matrixel{1}{\hat{a}^{2}}{3}&=\bra{1}\sqrt{\frac{3!}{(3-2)!}}\ket{3-2}\\
+&=\sqrt{6}
+\end{align*}
+\begin{align*}
+\matrixel{1}{\hat{a}^{2}}{3}&=\sqrt{3}\matrixel{1}{\hat{a}}{2}\\
+&=\sqrt{3}\cdot\sqrt{2}\braket{1}{1}\\
+&=\sqrt{6}
+\end{align*}
+一致。
+\end{kotaeutsushi}
+\begin{kizuki}
+\item \mae{第20章 問題3・11-25，問題5・12-02}$\ket{n-k-1}$ のように番号が下がるケットを使う式では，使える範囲（ここでは $n-k\ge1$）を1行添える。同じ章で3回目の同じ抜けである。$m>n$ の 0 も「$\hat{a}$ を $n$ 回で $\ket{0}$，次の $\hat{a}$ が $\hat{a}\ket{0}=0$ で消す」と理由を書く。
+\item 規格直交性を示す問題では，$\braket{0}{k}=0$（$k\ge1$）も示す対象の一部で，使ってはいけない。使ってよいのは $\hat{a}\ket{0}=0$，$\braket{0}{0}=1$，交換関係だけと決め，$\bra{0}(\hat{a}^{\dagger})^{k}=(\hat{a}^{k}\ket{0})^{\dagger}=0$ に戻して示す。
+\item \mae{第17章 問題3・11-30 ほか}ケットからブラを作る共役を $(\cdots)^{*}$ と書いた（減点なし）。ケット・演算子には $\dagger$，数には $*$ と使い分ける。
+\end{kizuki}
+\begin{tadashii}
+\houshin Level 1 の交換子の問題の (4) の途中で得た $\hat{a}(\hat{a}^{\dagger})^{k}\ket{0}=k(\hat{a}^{\dagger})^{k-1}\ket{0}$ をくり返し使う。内積はブラを $\bra{0}\hat{a}^{m}$ と書いて (1) に帰着させる。
+\keisan \shoumonkai{1} $m\le n$ について，次を $m$ の帰納法で示す。
+\[ \hat{a}^{m}(\hat{a}^{\dagger})^{n}\ket{0}=\frac{n!}{(n-m)!}(\hat{a}^{\dagger})^{n-m}\ket{0} \]
+\daiji{$m=0$ では両辺が等しい。}$m<n$ で成り立つと仮定し，左から $\hat{a}$ を掛けて \daiji{$\hat{a}(\hat{a}^{\dagger})^{k}\ket{0}=k(\hat{a}^{\dagger})^{k-1}\ket{0}$（$k=n-m\ge 1$）を使う}と
+\[ \hat{a}^{m+1}(\hat{a}^{\dagger})^{n}\ket{0}=\frac{n!}{(n-m)!}\,(n-m)(\hat{a}^{\dagger})^{n-m-1}\ket{0}=\frac{n!}{(n-m-1)!}(\hat{a}^{\dagger})^{n-(m+1)}\ket{0} \]
+となり，$m+1$ でも成り立つ。\daiji{$m>n$ では，$\hat{a}^{n}(\hat{a}^{\dagger})^{n}\ket{0}=n!\ket{0}$ に残りの $\hat{a}^{m-n}$ が作用して $\hat{a}\ket{0}=0$ により 0 になる。}
+
+\shoumonkai{2} $\ket{m}=(\hat{a}^{\dagger})^{m}\ket{0}/\sqrt{m!}$ のブラは，\daiji{$((\hat{a}^{\dagger})^{m})^{\dagger}=\hat{a}^{m}$ から $\bra{m}=\bra{0}\hat{a}^{m}/\sqrt{m!}$}。よって
+\[ \braket{m}{n}=\frac{1}{\sqrt{m!\,n!}}\matrixel{0}{\hat{a}^{m}(\hat{a}^{\dagger})^{n}}{0} \]
+$m<n$ のとき，(1) から $\matrixel{0}{\hat{a}^{m}(\hat{a}^{\dagger})^{n}}{0}$ は $\matrixel{0}{(\hat{a}^{\dagger})^{n-m}}{0}$ に比例する。\daiji{$\bra{0}(\hat{a}^{\dagger})^{k}$（$k\ge 1$）は $\hat{a}^{k}\ket{0}=0$ のブラなので 0 であり}，$\braket{m}{n}=0$。$m>n$ のときは (1) から直接 0。$m=n$ のときは
+\[ \braket{n}{n}=\frac{1}{n!}\cdot n!\,\braket{0}{0}=1 \]
+よって $\braket{m}{n}=\delta_{mn}$。
+
+\shoumonkai{3} $m\le n$ のとき，(1) と $(\hat{a}^{\dagger})^{n-m}\ket{0}=\sqrt{(n-m)!}\,\ket{n-m}$ から
+\[ \hat{a}^{m}\ket{n}=\frac{1}{\sqrt{n!}}\cdot\frac{n!}{(n-m)!}\sqrt{(n-m)!}\,\ket{n-m}=\sqrt{\frac{n!}{(n-m)!}}\,\ket{n-m} \]
+$m>n$ では $\hat{a}^{m}\ket{n}=0$。$m=2$，$n=3$ とすると $\hat{a}^{2}\ket{3}=\sqrt{3!/1!}\,\ket{1}=\sqrt{6}\,\ket{1}$ なので，(2) から $\matrixel{1}{\hat{a}^{2}}{3}=\sqrt{6}$。$\hat{a}\ket{n}=\sqrt{n}\ket{n-1}$ を2回使うと $\hat{a}^{2}\ket{3}=\sqrt{3}\,\hat{a}\ket{2}=\sqrt{3}\sqrt{2}\,\ket{1}$ で一致する。
+\kotae{\shoumonkai{1} $m\le n$：$\frac{n!}{(n-m)!}(\hat{a}^{\dagger})^{n-m}\ket{0}$，$m>n$：0 \shoumonkai{2} $\braket{m}{n}=\delta_{mn}$ \shoumonkai{3} $m\le n$：$\sqrt{n!/(n-m)!}\,\ket{n-m}$，$m>n$：0，$\matrixel{1}{\hat{a}^{2}}{3}=\sqrt{6}$}
+\begin{ronten}
+  \item \shoumonkai{1} 帰納法の出発点 $m=0$ を確かめ，帰納の段で Level 1 の交換子の問題の式を $k=n-m\ge1$ に使えることを書く。
+  \item \shoumonkai{1} $m>n$ では $\hat{a}$ を $n$ 回作用させた時点で $\ket{0}$ に比例し，残りの $\hat{a}$ が $\hat{a}\ket{0}=0$ で消すことを述べる。
+  \item \shoumonkai{2} $\bra{m}$ が $\bra{0}\hat{a}^{m}$ に比例する理由（共役で $\hat{a}^{\dagger}$ が $\hat{a}$ になる）と，$m<n$ で残る $\bra{0}(\hat{a}^{\dagger})^{k}$（$k\ge1$）が 0 になる理由を書き，$m<n$・$m=n$・$m>n$ に場合を分ける。
+\end{ronten}
+\kenzan (1) で $m=1$ とすると係数 $n$ になり，Level 1 の交換子の問題 の $\hat{a}(\hat{a}^{\dagger})^{n}\ket{0}=n(\hat{a}^{\dagger})^{n-1}\ket{0}$ と合う。(3) で $m=1$ とすると $\sqrt{n}\ket{n-1}$ に戻る。$m=n$ では $\hat{a}^{n}\ket{n}=\sqrt{n!}\ket{0}$ で，$\ket{n}$ の規格化の係数 $1/\sqrt{n!}$ と整合する。
+\tsumazuki $\bra{m}$ を $\bra{0}(\hat{a}^{\dagger})^{m}$ と書くのは誤り（エルミート共役で $\hat{a}^{\dagger}$ は $\hat{a}$ になる）。$m<n$ で $\bra{0}(\hat{a}^{\dagger})^{k}\ket{0}=0$ になる理由は，$\hat{a}^{\dagger}$ を左の $\bra{0}$ に作用させると $\hat{a}\ket{0}=0$ の共役になるからである。
+\end{tadashii}
+\end{mondai}
+
+% toubun: kiroku\toubun\量子力学1\147_2026-12-07.tex
+\mondaibangou{8}
+\begin{mondai}{147-superpos}{計算}{生成消滅演算子による，3つの固有状態の重ね合わせでの位置の期待値と標準偏差の時間変化}
+1次元調和振動子（質量 $m$，角振動数 $\omega$）で，$b=\sqrt{\hbar/(2m\omega)}$ とすると $\hat{x}=b(\hat{a}+\hat{a}^{\dagger})$ である。時刻 $0$ の状態を
+  \[ \ket{\psi(0)}=\frac{1}{\sqrt{3}}\left(\ket{0}+\ket{1}+\ket{2}\right) \]
+  とする。
+  \begin{shoumon}
+    \item 時刻 $t$ の状態 $\ket{\psi(t)}$ を書け。また，エネルギーの期待値を求め，時間によらないことを確かめよ。
+    \item $\expval{\hat{a}}_{t}$ を求め，$\expval{x}_{t}$ を $b$，$\omega$，$t$ で表せ。
+    \item $\hat{x}^{2}=b^{2}(\hat{a}^{2}+\hat{a}^{\dagger2}+2\hat{n}+1)$ を示し，$\expval{x^{2}}_{t}$ と，標準偏差の2乗 $\delta x(t)^{2}$ を求めよ。
+    \item $\delta x(t)$ の最大値と最小値を $b$ の何倍かとして有効数字3桁で求め，それぞれの時刻での $\expval{x}_{t}$ を答えよ。基底状態の $\delta x=b$ と比べよ。
+  \end{shoumon}
+\notekiroku{2026-12-07 A ◎◎◎○}
+\begin{kotaeutsushi}{2026-12-07}
+\toi{1}{◎}{}
+\[ \hat{U}(t)=\exp\left(-\frac{\ii}{\hbar}\hat{H}t\right) \]
+\begin{align*}
+\hat{U}(t)\ket{\psi(0)}&=\ket{\psi(t)}\\
+&=\frac{1}{\sqrt{3}}\exp\left(-\frac{\ii}{\hbar}\hat{H}t\right)\\
+&\qquad\bigl(\ket{0}+\ket{1}+\ket{2}\bigr)
+\end{align*}
+\begin{align*}
+\exp\left(-\frac{\ii}{\hbar}\hat{H}t\right)\ket{n}&=\exp\left(-\frac{\ii}{\hbar}E_{n}t\right)\ket{n}\\
+&=\exp\left(-\ii\omega\left(n+\frac{1}{2}\right)t\right)\ket{n}
+\end{align*}
+\begin{align*}
+\psi(t)&=\frac{1}{\sqrt{3}}\bigl(\ee^{-\frac{1}{2}\ii\omega t}\ket{0}+\ee^{-\frac{3}{2}\ii\omega t}\ket{1}\\
+&\qquad+\ee^{-\frac{5}{2}\ii\omega t}\ket{2}\bigr)\\
+&=\frac{1}{\sqrt{3}}\ee^{-\frac{1}{2}\ii\omega t}\bigl(\ket{0}+\ee^{-\ii\omega t}\ket{1}\\
+&\qquad+\ee^{-2\ii\omega t}\ket{2}\bigr)
+\end{align*}
+\begin{align*}
+\expval{E}&=\frac{1}{3}\left(\frac{\hbar\omega}{2}+\frac{3\hbar\omega}{2}+\frac{5\hbar\omega}{2}\right)\\
+&=\frac{3\hbar\omega}{2}
+\end{align*}
+時間によらない。
+\toi{2}{◎}{}
+\begin{align*}
+\expval{\hat{a}}_{t}&=\matrixel{\psi(t)}{\hat{a}}{\psi(t)}\\
+&=\frac{1}{\sqrt{3}}\ee^{\frac{1}{2}\ii\omega t}\bigl(\bra{0}+\ee^{\ii\omega t}\bra{1}+\ee^{2\ii\omega t}\bra{2}\bigr)\\
+&\qquad\hat{a}\biggl[\frac{1}{\sqrt{3}}\ee^{-\frac{1}{2}\ii\omega t}\bigl(\ket{0}+\ee^{-\ii\omega t}\ket{1}\\
+&\qquad+\ee^{-2\ii\omega t}\ket{2}\bigr)\biggr]\\
+&=\frac{1}{3}\bigl(\bra{0}+\ee^{\ii\omega t}\bra{1}+\ee^{2\ii\omega t}\bra{2}\bigr)\\
+&\qquad\hat{a}\bigl(\ket{0}+\ee^{-\ii\omega t}\ket{1}+\ee^{-2\ii\omega t}\ket{2}\bigr)
+\end{align*}
+\begin{align*}
+\hat{a}\bigl(\ket{0}+\ee^{-\ii\omega t}\ket{1}+\ee^{-2\ii\omega t}\ket{2}\bigr)&=0+\ee^{-\ii\omega t}\ket{0}\\
+&\qquad+\sqrt{2}\ee^{-2\ii\omega t}\ket{1}
+\end{align*}
+\begin{align*}
+\expval{\hat{a}}_{t}&=\frac{1}{3}\bigl(\bra{0}+\ee^{\ii\omega t}\bra{1}+\ee^{2\ii\omega t}\bra{2}\bigr)\\
+&\qquad\bigl(\ee^{-\ii\omega t}\ket{0}+\sqrt{2}\ee^{-2\ii\omega t}\ket{1}\bigr)\\
+&=\frac{1}{3}\bigl(\ee^{-\ii\omega t}+\sqrt{2}\ee^{-\ii\omega t}\bigr)\\
+&=\frac{1+\sqrt{2}}{3}\ee^{-\ii\omega t}
+\end{align*}
+\begin{align*}
+\expval{x}_{t}&=b\bigl(\expval{\hat{a}}_{t}+\expval{\hat{a}^{\dagger}}_{t}\bigr)\\
+&=\frac{1+\sqrt{2}}{3}b\bigl(\ee^{-\ii\omega t}+\ee^{\ii\omega t}\bigr)\\
+&=\frac{2+2\sqrt{2}}{3}b\cos\omega t
+\end{align*}
+\toi{3}{◎}{}
+\begin{align*}
+\hat{x}^{2}&=b^{2}(\hat{a}+\hat{a}^{\dagger})^{2}\\
+&=b^{2}(\hat{a}^{2}+\hat{a}^{\dagger2}+\hat{a}\hat{a}^{\dagger}+\hat{a}^{\dagger}\hat{a})\\
+&=b^{2}(\hat{a}^{2}+\hat{a}^{\dagger2}+2\hat{a}^{\dagger}\hat{a}+1)\\
+&=b^{2}(\hat{a}^{2}+\hat{a}^{\dagger2}+2\hat{n}+1)
+\end{align*}
+\begin{align*}
+\expval{x^{2}}_{t}&=b^{2}\bigl(\expval{\hat{a}^{2}}_{t}+\expval{\hat{a}^{\dagger2}}_{t}\\
+&\qquad+2\expval{\hat{n}}_{t}+1\bigr)
+\end{align*}
+\begin{align*}
+\expval{\hat{a}^{2}}_{t}&=\frac{1}{3}\bigl(\bra{0}+\ee^{\ii\omega t}\bra{1}+\ee^{2\ii\omega t}\bra{2}\bigr)\\
+&\qquad\hat{a}\bigl(\ee^{-\ii\omega t}\ket{0}+\ee^{-2\ii\omega t}\sqrt{2}\ket{1}\bigr)\\
+&=\kakimachigai{\,}{\tfrac{1}{3}}\bigl(\bra{0}+\ee^{\ii\omega t}\bra{1}+\ee^{2\ii\omega t}\bra{2}\bigr)\\
+&\qquad\bigl(0+\ee^{-2\ii\omega t}\sqrt{2}\ket{0}\bigr)\\
+&=\frac{\sqrt{2}}{3}\ee^{-2\ii\omega t}
+\end{align*}
+\[ \expval{\hat{a}^{\dagger2}}_{t}=\frac{\sqrt{2}}{3}\ee^{2\ii\omega t} \]
+\begin{align*}
+\expval{\hat{n}}_{t}&=\frac{1}{3}\bigl(\bra{0}+\ee^{\ii\omega t}\bra{1}+\ee^{2\ii\omega t}\bra{2}\bigr)\\
+&\qquad\bigl(0+\ee^{-\ii\omega t}\cdot1\ket{1}+\ee^{-2\ii\omega t}\cdot2\ket{2}\bigr)\\
+&=1
+\end{align*}
+\begin{align*}
+\expval{x^{2}}_{t}&=b^{2}\left(\frac{\sqrt{2}}{3}\bigl(\ee^{2\ii\omega t}+\ee^{-2\ii\omega t}\bigr)+3\right)\\
+&=b^{2}\left(\frac{2\sqrt{2}}{3}\cos2\omega t+3\right)
+\end{align*}
+\begin{align*}
+\delta x(t)^{2}&=\expval{x^{2}}_{t}-\expval{x}_{t}^{2}\\
+&=b^{2}\biggl(\frac{2\sqrt{2}}{3}\cos2\omega t+3\\
+&\qquad-\frac{(2+2\sqrt{2})^{2}}{9}\cos^{2}\omega t\biggr)\\
+&=b^{2}\biggl(\frac{6\sqrt{2}}{9}\cos2\omega t+3\\
+&\qquad-\frac{6+4\sqrt{2}}{9}(\cos2\omega t+1)\biggr)\\
+&=b^{2}\biggl(\Bigl(\frac{6\sqrt{2}}{9}-\frac{6}{9}-\frac{4\sqrt{2}}{9}\Bigr)\cos2\omega t\\
+&\qquad+3-\frac{6+4\sqrt{2}}{9}\biggr)\\
+&=b^{2}\left(\frac{2\sqrt{2}-6}{9}\cos2\omega t+\frac{21-4\sqrt{2}}{9}\right)
+\end{align*}
+\toi{4}{○}{記述}
+$\cos2\omega t=-1$，$\omega t=\pi/2$ など
+\begin{align*}
+\delta x(t)_{\max}&=b\sqrt{\frac{6-2\sqrt{2}}{9}+\frac{21-4\sqrt{2}}{9}}\\
+&=b\sqrt{3-\frac{2\sqrt{2}}{3}}\\
+&=\kakimachigai{1.43}{1.43b}
+\end{align*}
+$\cos2\omega t=1$，$\omega t=0,\pi$ など
+\begin{align*}
+\delta x(t)_{\min}&=b\sqrt{\frac{2\sqrt{2}-6}{9}+\frac{21-4\sqrt{2}}{9}}\\
+&=b\sqrt{\frac{15-2\sqrt{2}}{9}}\\
+&=\kakimachigai{1.16}{1.16b}
+\end{align*}
+（$\delta x(t)_{\max}$ から矢印で）
+\[ \expval{x}_{t}=0 \]
+（$\delta x(t)_{\min}$ から矢印で）
+\[ \expval{x}_{t}=\nuke{\pm}\frac{2+2\sqrt{2}}{3}b\simeq\nuke{\pm}1.61b \]
+\nuke{基底状態の $\delta x=b$ との比較}
+\naze{「基底状態の $\delta x=b$ と比べよ」に答えていない。最大 $1.43b$・最小 $1.16b$ のどちらも $b$ より大きく，この重ね合わせの波束は基底状態よりつねに広い（幅は角振動数 $2\omega$ で変わる），と1文書く。また最小になる時刻は $\omega t=0,\pi$ などと挙げたので，$\omega t=\pi$ では $\expval{x}_{t}=-1.61b$ になり，$\pm1.61b$（どちらも折り返しの瞬間）と答える。}
+\end{kotaeutsushi}
+\begin{kizuki}
+\item \mae{第19章 問題1・12-02}問いの最後の要求（ここでは「基底状態の $\delta x=b$ と比べよ」）を落とした。前回は $G$ の意味を述べずに終えた。解き終えたら問題文を文ごとに読み返し，「求めよ」「答えよ」「比べよ」のそれぞれに答えが書いてあるかを確かめる。
+\item 時刻を「$\omega t=0,\pi$ など」と複数挙げたら，それぞれの時刻での値を入れる（$\cos\omega t=\pm1$ なので $\expval{x}_{t}=\pm1.61b$）。
+\end{kizuki}
+\begin{tadashii}
+\houshin 時間発展は各固有状態に位相因子をかけるだけである。$\hat{x}$，$\hat{x}^{2}$ を生成消滅演算子で書き，$\hat{a}\ket{n}=\sqrt{n}\ket{n-1}$ などの作用で期待値を計算する。
+\keisan
+\shoumonkai{1} $E_{n}=(n+1/2)\hbar\omega$ なので
+\[ \ket{\psi(t)}=\frac{\ee^{-\ii\omega t/2}}{\sqrt{3}}\left(\ket{0}+\ee^{-\ii\omega t}\ket{1}+\ee^{-2\ii\omega t}\ket{2}\right) \]
+エネルギーの期待値は各確率 $1/3$ で重みをつけた平均で，$\expval{E}=(1/2+3/2+5/2)\hbar\omega/3=3\hbar\omega/2$。係数の絶対値は時間によらないので一定である。
+\shoumonkai{2} 全体の位相を除いた係数を $c_{n}=\ee^{-\ii n\omega t}/\sqrt{3}$ とする。\daiji{$\hat{a}\ket{\psi}=c_{1}\ket{0}+\sqrt{2}c_{2}\ket{1}$} なので
+\[ \daiji{\expval{\hat{a}}_{t}=c_{0}^{*}c_{1}+\sqrt{2}c_{1}^{*}c_{2}}=\frac{1}{3}\left(\ee^{-\ii\omega t}+\sqrt{2}\ee^{-\ii\omega t}\right)=\frac{1+\sqrt{2}}{3}\ee^{-\ii\omega t} \]
+$\expval{\hat{a}^{\dagger}}_{t}$ はその複素共役なので
+\[ \expval{x}_{t}=b\left(\expval{\hat{a}}_{t}+\expval{\hat{a}^{\dagger}}_{t}\right)=\frac{2(1+\sqrt{2})b}{3}\cos\omega t \]
+\shoumonkai{3} $\hat{x}^{2}=b^{2}(\hat{a}+\hat{a}^{\dagger})^{2}=b^{2}(\hat{a}^{2}+\hat{a}^{\dagger2}+\hat{a}\hat{a}^{\dagger}+\hat{a}^{\dagger}\hat{a})$ で，\daiji{$\hat{a}\hat{a}^{\dagger}=\hat{a}^{\dagger}\hat{a}+1=\hat{n}+1$ を使う}と示せる。$\hat{a}^{2}\ket{\psi}=\sqrt{2}c_{2}\ket{0}$ より $\expval{\hat{a}^{2}}_{t}=\sqrt{2}c_{0}^{*}c_{2}=(\sqrt{2}/3)\ee^{-2\ii\omega t}$，$\expval{\hat{n}}=(0+1+2)/3=1$ なので
+\[ \expval{x^{2}}_{t}=b^{2}\left(3+\frac{2\sqrt{2}}{3}\cos2\omega t\right) \]
+$\expval{x}_{t}^{2}=\frac{4(3+2\sqrt{2})}{9}b^{2}\cos^{2}\omega t=\frac{2(3+2\sqrt{2})}{9}b^{2}(1+\cos2\omega t)$ を引くと
+\[ \delta x(t)^{2}=b^{2}\left[\frac{21-4\sqrt{2}}{9}+\frac{2\sqrt{2}-6}{9}\cos2\omega t\right] \]
+\shoumonkai{4} $\cos2\omega t$ の係数は負なので，$\delta x^{2}$ は $\cos2\omega t=-1$（$\omega t=\pi/2$ など）で最大，$\cos2\omega t=1$（$\omega t=0,\pi$ など）で最小になる。
+\[ \frac{\delta x_{\max}^{2}}{b^{2}}=\frac{27-6\sqrt{2}}{9}=2.057,\qquad \frac{\delta x_{\min}^{2}}{b^{2}}=\frac{15-2\sqrt{2}}{9}=1.352 \]
+よって $\delta x_{\max}=1.43b$（このとき $\expval{x}=0$，中心を通る瞬間），$\delta x_{\min}=1.16b$（このとき $\expval{x}=\pm2(1+\sqrt{2})b/3=\pm1.61b$，折り返しの瞬間）。どちらも基底状態の $b$ より大きく，波束は角振動数 $2\omega$ で幅を変えながら振動する。
+\zu[$\ket{0}$，$\ket{1}$，$\ket{2}$ の準位と，$\hat{a}$（下向き）・$\hat{a}^{\dagger}$（上向き）の作用]{\begin{tikzpicture}[x=1cm,y=1cm]
+  \foreach \n in {0,1,2}{\draw[junni] (0,\n) -- (3,\n) node[right]{$\ket{\n}$，$E_{\n}=(\n+1/2)\hbar\omega$};}
+  \draw[yajirushi] (0.7,0.1) -- (0.7,0.9) node[midway,left]{$\hat{a}^{\dagger}$};
+  \draw[yajirushi] (1.3,0.9) -- (1.3,0.1) node[midway,right]{$\hat{a}$};
+  \draw[yajirushi] (0.7,1.1) -- (0.7,1.9) node[midway,left]{$\hat{a}^{\dagger}$};
+  \draw[yajirushi] (1.3,1.9) -- (1.3,1.1) node[midway,right]{$\hat{a}$};
+\end{tikzpicture}}
+\kotae{\shoumonkai{1} $\ket{\psi(t)}=\frac{\ee^{-\ii\omega t/2}}{\sqrt{3}}(\ket{0}+\ee^{-\ii\omega t}\ket{1}+\ee^{-2\ii\omega t}\ket{2})$，$\expval{E}=3\hbar\omega/2$（一定） \shoumonkai{2} $\expval{\hat{a}}_{t}=\frac{1+\sqrt{2}}{3}\ee^{-\ii\omega t}$，$\expval{x}_{t}=\frac{2(1+\sqrt{2})b}{3}\cos\omega t$ \shoumonkai{3} $\expval{x^{2}}_{t}=b^{2}(3+\frac{2\sqrt{2}}{3}\cos2\omega t)$，$\delta x^{2}=b^{2}\left[\frac{21-4\sqrt{2}}{9}+\frac{2\sqrt{2}-6}{9}\cos2\omega t\right]$ \shoumonkai{4} 最大 $1.43b$（$\expval{x}=0$ のとき），最小 $1.16b$（$\expval{x}=\pm1.61b$ のとき）。どちらも $b$ より大きい}
+\begin{ronten}
+  \item \shoumonkai{2} $\hat{a}$ の作用で現れる係数 $\sqrt{n}$ と，隣どうしの係数の積を書く。
+  \item \shoumonkai{3} $\hat{a}\hat{a}^{\dagger}=\hat{n}+1$（交換関係）を使って $\hat{x}^{2}$ を整理したことを書く。
+\end{ronten}
+\kenzan $t=0$ では $\expval{x}_{0}=1.61b$，$\delta x^{2}=1.352b^{2}$。$\expval{x^{2}}$ の時間平均 $3b^{2}$ は，$\expval{V}=m\omega^{2}\expval{x^{2}}/2$ の時間平均 $3\hbar\omega/4$ が $\expval{E}/2$ に等しいこと（調和振動子での運動エネルギーとポテンシャルエネルギーの平均の等分）と合う。
+\tsumazuki $\hat{a}^{2}$ と $\hat{a}^{\dagger2}$ の期待値は互いに複素共役で，和は $2\Re\expval{\hat{a}^{2}}$ になる。$\expval{x}^{2}$ を引き忘れて $\expval{x^{2}}$ を分散としない。
 \end{tadashii}
 \end{mondai}
 
