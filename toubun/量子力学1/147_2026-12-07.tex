@@ -1,0 +1,108 @@
+% 量子力学1 量子力学1-20 問題8（147-superpos） 解いた日 2026-12-07
+%% kotae
+\toi{1}{◎}{}
+\[ \hat{U}(t)=\exp\left(-\frac{\ii}{\hbar}\hat{H}t\right) \]
+\begin{align*}
+\hat{U}(t)\ket{\psi(0)}&=\ket{\psi(t)}\\
+&=\frac{1}{\sqrt{3}}\exp\left(-\frac{\ii}{\hbar}\hat{H}t\right)\\
+&\qquad\bigl(\ket{0}+\ket{1}+\ket{2}\bigr)
+\end{align*}
+\begin{align*}
+\exp\left(-\frac{\ii}{\hbar}\hat{H}t\right)\ket{n}&=\exp\left(-\frac{\ii}{\hbar}E_{n}t\right)\ket{n}\\
+&=\exp\left(-\ii\omega\left(n+\frac{1}{2}\right)t\right)\ket{n}
+\end{align*}
+\begin{align*}
+\psi(t)&=\frac{1}{\sqrt{3}}\bigl(\ee^{-\frac{1}{2}\ii\omega t}\ket{0}+\ee^{-\frac{3}{2}\ii\omega t}\ket{1}\\
+&\qquad+\ee^{-\frac{5}{2}\ii\omega t}\ket{2}\bigr)\\
+&=\frac{1}{\sqrt{3}}\ee^{-\frac{1}{2}\ii\omega t}\bigl(\ket{0}+\ee^{-\ii\omega t}\ket{1}\\
+&\qquad+\ee^{-2\ii\omega t}\ket{2}\bigr)
+\end{align*}
+\begin{align*}
+\expval{E}&=\frac{1}{3}\left(\frac{\hbar\omega}{2}+\frac{3\hbar\omega}{2}+\frac{5\hbar\omega}{2}\right)\\
+&=\frac{3\hbar\omega}{2}
+\end{align*}
+時間によらない。
+\toi{2}{◎}{}
+\begin{align*}
+\expval{\hat{a}}_{t}&=\matrixel{\psi(t)}{\hat{a}}{\psi(t)}\\
+&=\frac{1}{\sqrt{3}}\ee^{\frac{1}{2}\ii\omega t}\bigl(\bra{0}+\ee^{\ii\omega t}\bra{1}+\ee^{2\ii\omega t}\bra{2}\bigr)\\
+&\qquad\hat{a}\biggl[\frac{1}{\sqrt{3}}\ee^{-\frac{1}{2}\ii\omega t}\bigl(\ket{0}+\ee^{-\ii\omega t}\ket{1}\\
+&\qquad+\ee^{-2\ii\omega t}\ket{2}\bigr)\biggr]\\
+&=\frac{1}{3}\bigl(\bra{0}+\ee^{\ii\omega t}\bra{1}+\ee^{2\ii\omega t}\bra{2}\bigr)\\
+&\qquad\hat{a}\bigl(\ket{0}+\ee^{-\ii\omega t}\ket{1}+\ee^{-2\ii\omega t}\ket{2}\bigr)
+\end{align*}
+\begin{align*}
+\hat{a}\bigl(\ket{0}+\ee^{-\ii\omega t}\ket{1}+\ee^{-2\ii\omega t}\ket{2}\bigr)&=0+\ee^{-\ii\omega t}\ket{0}\\
+&\qquad+\sqrt{2}\ee^{-2\ii\omega t}\ket{1}
+\end{align*}
+\begin{align*}
+\expval{\hat{a}}_{t}&=\frac{1}{3}\bigl(\bra{0}+\ee^{\ii\omega t}\bra{1}+\ee^{2\ii\omega t}\bra{2}\bigr)\\
+&\qquad\bigl(\ee^{-\ii\omega t}\ket{0}+\sqrt{2}\ee^{-2\ii\omega t}\ket{1}\bigr)\\
+&=\frac{1}{3}\bigl(\ee^{-\ii\omega t}+\sqrt{2}\ee^{-\ii\omega t}\bigr)\\
+&=\frac{1+\sqrt{2}}{3}\ee^{-\ii\omega t}
+\end{align*}
+\begin{align*}
+\expval{x}_{t}&=b\bigl(\expval{\hat{a}}_{t}+\expval{\hat{a}^{\dagger}}_{t}\bigr)\\
+&=\frac{1+\sqrt{2}}{3}b\bigl(\ee^{-\ii\omega t}+\ee^{\ii\omega t}\bigr)\\
+&=\frac{2+2\sqrt{2}}{3}b\cos\omega t
+\end{align*}
+\toi{3}{◎}{}
+\begin{align*}
+\hat{x}^{2}&=b^{2}(\hat{a}+\hat{a}^{\dagger})^{2}\\
+&=b^{2}(\hat{a}^{2}+\hat{a}^{\dagger2}+\hat{a}\hat{a}^{\dagger}+\hat{a}^{\dagger}\hat{a})\\
+&=b^{2}(\hat{a}^{2}+\hat{a}^{\dagger2}+2\hat{a}^{\dagger}\hat{a}+1)\\
+&=b^{2}(\hat{a}^{2}+\hat{a}^{\dagger2}+2\hat{n}+1)
+\end{align*}
+\begin{align*}
+\expval{x^{2}}_{t}&=b^{2}\bigl(\expval{\hat{a}^{2}}_{t}+\expval{\hat{a}^{\dagger2}}_{t}\\
+&\qquad+2\expval{\hat{n}}_{t}+1\bigr)
+\end{align*}
+\begin{align*}
+\expval{\hat{a}^{2}}_{t}&=\frac{1}{3}\bigl(\bra{0}+\ee^{\ii\omega t}\bra{1}+\ee^{2\ii\omega t}\bra{2}\bigr)\\
+&\qquad\hat{a}\bigl(\ee^{-\ii\omega t}\ket{0}+\ee^{-2\ii\omega t}\sqrt{2}\ket{1}\bigr)\\
+&=\kakimachigai{\,}{\tfrac{1}{3}}\bigl(\bra{0}+\ee^{\ii\omega t}\bra{1}+\ee^{2\ii\omega t}\bra{2}\bigr)\\
+&\qquad\bigl(0+\ee^{-2\ii\omega t}\sqrt{2}\ket{0}\bigr)\\
+&=\frac{\sqrt{2}}{3}\ee^{-2\ii\omega t}
+\end{align*}
+\[ \expval{\hat{a}^{\dagger2}}_{t}=\frac{\sqrt{2}}{3}\ee^{2\ii\omega t} \]
+\begin{align*}
+\expval{\hat{n}}_{t}&=\frac{1}{3}\bigl(\bra{0}+\ee^{\ii\omega t}\bra{1}+\ee^{2\ii\omega t}\bra{2}\bigr)\\
+&\qquad\bigl(0+\ee^{-\ii\omega t}\cdot1\ket{1}+\ee^{-2\ii\omega t}\cdot2\ket{2}\bigr)\\
+&=1
+\end{align*}
+\begin{align*}
+\expval{x^{2}}_{t}&=b^{2}\left(\frac{\sqrt{2}}{3}\bigl(\ee^{2\ii\omega t}+\ee^{-2\ii\omega t}\bigr)+3\right)\\
+&=b^{2}\left(\frac{2\sqrt{2}}{3}\cos2\omega t+3\right)
+\end{align*}
+\begin{align*}
+\delta x(t)^{2}&=\expval{x^{2}}_{t}-\expval{x}_{t}^{2}\\
+&=b^{2}\biggl(\frac{2\sqrt{2}}{3}\cos2\omega t+3\\
+&\qquad-\frac{(2+2\sqrt{2})^{2}}{9}\cos^{2}\omega t\biggr)\\
+&=b^{2}\biggl(\frac{6\sqrt{2}}{9}\cos2\omega t+3\\
+&\qquad-\frac{6+4\sqrt{2}}{9}(\cos2\omega t+1)\biggr)\\
+&=b^{2}\biggl(\Bigl(\frac{6\sqrt{2}}{9}-\frac{6}{9}-\frac{4\sqrt{2}}{9}\Bigr)\cos2\omega t\\
+&\qquad+3-\frac{6+4\sqrt{2}}{9}\biggr)\\
+&=b^{2}\left(\frac{2\sqrt{2}-6}{9}\cos2\omega t+\frac{21-4\sqrt{2}}{9}\right)
+\end{align*}
+\toi{4}{○}{記述}
+$\cos2\omega t=-1$，$\omega t=\pi/2$ など
+\begin{align*}
+\delta x(t)_{\max}&=b\sqrt{\frac{6-2\sqrt{2}}{9}+\frac{21-4\sqrt{2}}{9}}\\
+&=b\sqrt{3-\frac{2\sqrt{2}}{3}}\\
+&=\kakimachigai{1.43}{1.43b}
+\end{align*}
+$\cos2\omega t=1$，$\omega t=0,\pi$ など
+\begin{align*}
+\delta x(t)_{\min}&=b\sqrt{\frac{2\sqrt{2}-6}{9}+\frac{21-4\sqrt{2}}{9}}\\
+&=b\sqrt{\frac{15-2\sqrt{2}}{9}}\\
+&=\kakimachigai{1.16}{1.16b}
+\end{align*}
+（$\delta x(t)_{\max}$ から矢印で）
+\[ \expval{x}_{t}=0 \]
+（$\delta x(t)_{\min}$ から矢印で）
+\[ \expval{x}_{t}=\nuke{\pm}\frac{2+2\sqrt{2}}{3}b\simeq\nuke{\pm}1.61b \]
+\nuke{基底状態の $\delta x=b$ との比較}
+\naze{「基底状態の $\delta x=b$ と比べよ」に答えていない。最大 $1.43b$・最小 $1.16b$ のどちらも $b$ より大きく，この重ね合わせの波束は基底状態よりつねに広い（幅は角振動数 $2\omega$ で変わる），と1文書く。また最小になる時刻は $\omega t=0,\pi$ などと挙げたので，$\omega t=\pi$ では $\expval{x}_{t}=-1.61b$ になり，$\pm1.61b$（どちらも折り返しの瞬間）と答える。}
+%% kizuki
+\item \mae{第19章 問題1・12-02}問いの最後の要求（ここでは「基底状態の $\delta x=b$ と比べよ」）を落とした。前回は $G$ の意味を述べずに終えた。解き終えたら問題文を文ごとに読み返し，「求めよ」「答えよ」「比べよ」のそれぞれに答えが書いてあるかを確かめる。
+\item 時刻を「$\omega t=0,\pi$ など」と複数挙げたら，それぞれの時刻での値を入れる（$\cos\omega t=\pm1$ なので $\expval{x}_{t}=\pm1.61b$）。

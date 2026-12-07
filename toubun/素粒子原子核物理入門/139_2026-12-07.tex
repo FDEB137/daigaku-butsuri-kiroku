@@ -1,0 +1,81 @@
+% 素粒子原子核物理入門 素粒子原子核物理入門-3 問題5（139-pimunu-hani） 解いた日 2026-12-07
+%% kotae
+\toi{1}{◎}{}
+\begin{align*}
+E_{\pi}^{*}&=m_{\pi}c^{2}\\
+E_{\nu_{\mu}}^{*}&=\kakimachigai{p_{\nu_{\mu}}}{p_{\nu_{\mu}}^{*}}c\\
+E_{\pi}^{*}&=E_{\mu}^{*}+E_{\nu_{\mu}}^{*}\\
+0&=\vect{p}_{\mu}^{*}c+\vect{p}_{\nu_{\mu}}^{*}c
+\end{align*}
+$\therefore\ p_{\mu}^{*}=p_{\nu_{\mu}}^{*}$。以下 $p^{*}$ とする。
+\begin{align*}
+E_{\mu}^{*}&=E_{\pi}^{*}-E_{\nu_{\mu}}^{*}\\
+&=m_{\pi}c^{2}-p^{*}c
+\end{align*}
+また
+\begin{align*}
+E_{\mu}^{*2}&=(m_{\mu}c^{2})^{2}+(p^{*}c)^{2}\\
+E_{\mu}^{*2}&=(m_{\mu}c^{2})^{2}+(m_{\pi}c^{2}-E_{\mu}^{*})^{2}
+\end{align*}
+\[ \therefore\ 0=m_{\mu}^{2}c^{4}+m_{\pi}^{2}c^{4}-2m_{\pi}c^{2}\kakimachigai{E_{\mu}}{E_{\mu}^{*}} \]
+\begin{align*}
+E_{\mu}^{*}&=\frac{m_{\mu}^{2}c^{4}+m_{\pi}^{2}c^{4}}{2m_{\pi}c^{2}}\\
+&=\frac{m_{\mu}^{2}+m_{\pi}^{2}}{2m_{\pi}}c^{2}\\
+&=110.128
+\end{align*}
+\[ \qty{110.13}{\mega\electronvolt} \]
+\begin{align*}
+p^{*}c&=m_{\pi}c^{2}-E_{\mu}^{*}\\
+&=\qty{29.87}{\mega\electronvolt}
+\end{align*}
+\begin{align*}
+T_{\mu}^{*}&=E_{\mu}^{*}-m_{\mu}c^{2}\\
+&=\qty{4.13}{\mega\electronvolt}
+\end{align*}
+\toi{2}{○}{単位}
+\begin{align*}
+E_{\pi}&=T_{\pi}+m_{\pi}c^{2}\\
+&=\qty{500}{\mega\electronvolt}\\
+p_{\pi}c&=\sqrt{E_{\pi}^{2}-(m_{\pi}c^{2})^{2}}\\
+&=\qty{480}{\mega\electronvolt}
+\end{align*}
+\[ \gamma=\frac{E_{\pi}}{m_{\pi}c^{2}}=3.5714 \]
+\[ 3.57 \]
+\[ \beta=\frac{p_{\pi}c}{E_{\pi}}=0.96 \]
+\[ \ayamari{0.96}{0.960} \]
+\naze{有効数字3桁で答える問題なので，$480/500=0.96$ のように割り切れる値でも $\beta=0.960$ と3桁で書く。値と求め方は正しい。}
+\toi{3}{○}{単位}
+\[ E_{\mu}=\gamma(E_{\mu}^{*}+\beta p^{*}c\cos\theta^{*}) \]
+max：$\cos\theta^{*}=1$ のとき
+\begin{align*}
+E_{\mu}&=\gamma(E_{\mu}^{*}+\beta p^{*}c)\\
+&=495.72
+\end{align*}
+\[ \ayamari{\qty{495}{\mega\electronvolt}}{\qty{496}{\mega\electronvolt}} \]
+min：$\cos\theta^{*}=-1$ のとき
+\begin{align*}
+E_{\mu}&=\gamma(E_{\mu}^{*}-\beta p^{*}c)\\
+&=290.90
+\end{align*}
+\[ \qty{291}{\mega\electronvolt} \]
+\begin{align*}
+\qty{291}{\mega\electronvolt}&\le E_{\mu}\le\ayamari{\qty{495}{\mega\electronvolt}}{\qty{496}{\mega\electronvolt}}\\
+\qty{185}{\mega\electronvolt}&\le T_{\mu}\le\ayamari{\qty{389}{\mega\electronvolt}}{\qty{390}{\mega\electronvolt}}
+\end{align*}
+\naze{495.72（丸める前の正しい値は 495.73）を3桁にするときに切り捨てた。四捨五入して $E_{\mu}$ の最大は \qty{496}{\mega\electronvolt}，$T_{\mu}$ の最大も $495.73-106=389.73$ で \qty{390}{\mega\electronvolt} である。式・$\cos\theta^{*}=\pm1$ が端になること・最小の側は正しい。}
+\toi{4}{○}{単位}
+\[ E_{\nu}=E_{\pi}-E_{\mu} \]
+\[ \ayamari{\qty{4.28}{\mega\electronvolt}}{\qty{4.27}{\mega\electronvolt}}\le E_{\nu}\le\qty{209}{\mega\electronvolt} \]
+\naze{途中で丸めた 495.72 から引いたので最後の桁がずれた。$\gamma=500/140$，$E_{\mu}^{*}=30836/280$ をそのまま使うと $E_{\mu,\max}=(500\times110.129+480\times29.871)/140=\qty{495.733}{\mega\electronvolt}$ で，$E_{\nu,\min}=500-495.733=\qty{4.27}{\mega\electronvolt}$ である。近い数の差は相対誤差が大きくなるので，引く前の値は桁を多めに残す。}
+\begin{align*}
+\frac{E_{\nu(\max)}}{E_{\pi}}&=\frac{E_{\pi}-E_{\mu(\min)}}{E_{\pi}}\\
+&=0.418\\
+&=1-\frac{\gamma(E_{\mu}^{*}-\beta p^{*}c)}{\gamma m_{\pi}c^{2}}\\
+&=1-\frac{m_{\pi}c^{2}-(1+\beta)p^{*}c}{m_{\pi}c^{2}}\\
+&=\frac{(1+\beta)p^{*}c}{m_{\pi}c^{2}}\\
+&\xrightarrow{\beta\to1}\frac{m_{\pi}^{2}-m_{\mu}^{2}}{m_{\pi}^{2}}\\
+&=1-\left(\frac{m_{\mu}}{m_{\pi}}\right)^{2}
+\end{align*}
+%% kizuki
+\item \mae{第3章 問題1・12-06，第2章 問題1・12-02}有効数字3桁の答えは四捨五入で丸め（495.72 は 495 でなく 496），割り切れる値も3桁で書く（$\beta=0.960$）。前回（丸めた $E$ から $pc$ を出して最後の桁がずれた，$I=31$ を2桁で答えた）に続いて3回目なので，答えに下線を引いたら最後の桁と丸め方を1つずつ見直す。
+\item 近い数の引き算（$E_{\nu,\min}=E_{\pi}-E_{\mu,\max}$）では，引く前の値を5桁以上残す。$E_{\mu}=(E_{\pi}E_{\mu}^{*}\pm p_{\pi}c\,p^{*}c)/(m_{\pi}c^{2})$ のように分数の形にしてから数を入れると，$\gamma=3.5714$ などの途中の丸めが入らない。

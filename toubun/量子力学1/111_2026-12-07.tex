@@ -1,0 +1,71 @@
+% 量子力学1 量子力学1-20 問題7（111-ortho） 解いた日 2026-12-07
+%% kotae
+\toi{1}{○}{記述}
+\[ (\hat{a}^{\dagger})^{n}\ket{0}=\sqrt{n!}\ket{n} \]
+\begin{align*}
+\hat{a}^{m}\ket{n}&=\sqrt{n}\,\hat{a}^{m-1}\ket{n-1}\\
+&=\sqrt{\frac{n!}{(n-m)!}}\ket{n-m}
+\end{align*}
+仮定：
+\[ \hat{a}^{m}(\hat{a}^{\dagger})^{n}\ket{0}=\frac{n!}{\sqrt{(n-m)!}}\ket{n-m} \]
+i) $m=1$ のとき
+\begin{align*}
+\hat{a}(\hat{a}^{\dagger})^{n}\ket{0}&=\sqrt{n!}\,\hat{a}\ket{n}\\
+&=\frac{n!}{\sqrt{(n-1)!}}\ket{n-1}
+\end{align*}
+より成立。
+
+ii) $m=k$ で仮定が成り立つとき
+\begin{align*}
+\hat{a}^{k+1}(\hat{a}^{\dagger})^{n}\ket{0}&=\hat{a}\bigl(\hat{a}^{k}(\hat{a}^{\dagger})^{n}\ket{0}\bigr)\\
+&=\hat{a}\left(\frac{n!}{\sqrt{(n-k)!}}\ket{n-k}\right)\\
+&=n!\sqrt{\frac{n-k}{(n-k)!}}\ket{n-k-1}\\
+&=\frac{n!}{\sqrt{(n-k-1)!}}\ket{n-k-1}\\
+&=\frac{n!}{\sqrt{(n-(k+1))!}}\ket{n-(k+1)}
+\end{align*}
+\nuke{$k+1\le n$}
+
+i)，ii) と数学的帰納法より
+\[ \hat{a}^{m}(\hat{a}^{\dagger})^{n}\ket{0}=\frac{n!}{\sqrt{(n-m)!}}\ket{n-m} \]
+$m>n$ のとき
+\[ \hat{a}^{m}(\hat{a}^{\dagger})^{n}\ket{0}=0\quad\nuke{\text{理由}} \]
+\naze{帰納の段で $\hat{a}\ket{n-k}=\sqrt{n-k}\ket{n-k-1}$ を使えるのは $n-k\ge1$（$k+1\le n$）のときで，この条件を書く（答案に必要な論点）。$m>n$ では，$\hat{a}$ を $n$ 回作用させた時点で $n!\ket{0}$ になり，残りの $\hat{a}^{m-n}$ が $\hat{a}\ket{0}=0$ で 0 にする，と理由を書く（同）。式と答えは正しい（$\frac{n!}{\sqrt{(n-m)!}}\ket{n-m}=\frac{n!}{(n-m)!}(\hat{a}^{\dagger})^{n-m}\ket{0}$）。}
+\toi{2}{○}{記述}
+\begin{align*}
+\matrixel{0}{\hat{a}^{m}(\hat{a}^{\dagger})^{n}}{0}&=\bigl((\hat{a}^{\dagger})^{m}\ket{0}\bigr)^{*}\bigl((\hat{a}^{\dagger})^{n}\ket{0}\bigr)\\
+&=\bigl(\sqrt{m!}\ket{m}\bigr)^{*}\bigl(\sqrt{n!}\ket{n}\bigr)\\
+&=\sqrt{n!\,m!}\braket{m}{n}
+\end{align*}
+$m\le n$ のとき
+\[ \matrixel{0}{\hat{a}^{m}(\hat{a}^{\dagger})^{n}}{0}=\bra{0}\frac{n!}{\sqrt{(n-m)!}}\ket{n-m} \]
+\[ \therefore\ \braket{m}{n}=\frac{n!}{\sqrt{n!\,m!\,(n-m)!}}\braket{0}{n-m} \]
+$m=n$ のとき
+\begin{align*}
+&=\frac{n!}{\sqrt{n!\,n!\,0!}}\braket{0}{0}\\
+&=1
+\end{align*}
+$m<n$ のとき $\braket{0}{n-m}=0$ \nuke{理由}
+\[ \therefore\ \braket{m}{n}=0 \]
+$m>n$ のときも同様。
+
+よって $\braket{m}{n}=\delta_{mn}$。
+\naze{$m<n$ で $\braket{0}{n-m}=0$ とするのは $\ket{0}$ と $\ket{n-m}$ の直交を使っていて，示したいこと（規格直交性）を前提にしている。$\ket{n-m}\propto(\hat{a}^{\dagger})^{n-m}\ket{0}$ で，$\bra{0}(\hat{a}^{\dagger})^{k}$（$k\ge1$）は $\hat{a}^{k}\ket{0}=0$ のブラなので $\matrixel{0}{(\hat{a}^{\dagger})^{k}}{0}=0$，と理由を書く（答案に必要な論点）。$m>n$ は (1) の $\hat{a}^{m}(\hat{a}^{\dagger})^{n}\ket{0}=0$ から直接 0 と書けばよい。ケットからブラを作る共役は $*$ でなく $\dagger$ で書く（減点なし）。}
+\toi{3}{◎}{}
+i) $m\le n$
+\[ \hat{a}^{m}\ket{n}=\sqrt{\frac{n!}{(n-m)!}}\ket{n-m} \]
+ii) $m>n$
+\[ \hat{a}^{m}\ket{n}=0 \]
+\begin{align*}
+\matrixel{1}{\hat{a}^{2}}{3}&=\bra{1}\sqrt{\frac{3!}{(3-2)!}}\ket{3-2}\\
+&=\sqrt{6}
+\end{align*}
+\begin{align*}
+\matrixel{1}{\hat{a}^{2}}{3}&=\sqrt{3}\matrixel{1}{\hat{a}}{2}\\
+&=\sqrt{3}\cdot\sqrt{2}\braket{1}{1}\\
+&=\sqrt{6}
+\end{align*}
+一致。
+%% kizuki
+\item \mae{第20章 問題3・11-25，問題5・12-02}$\ket{n-k-1}$ のように番号が下がるケットを使う式では，使える範囲（ここでは $n-k\ge1$）を1行添える。同じ章で3回目の同じ抜けである。$m>n$ の 0 も「$\hat{a}$ を $n$ 回で $\ket{0}$，次の $\hat{a}$ が $\hat{a}\ket{0}=0$ で消す」と理由を書く。
+\item 規格直交性を示す問題では，$\braket{0}{k}=0$（$k\ge1$）も示す対象の一部で，使ってはいけない。使ってよいのは $\hat{a}\ket{0}=0$，$\braket{0}{0}=1$，交換関係だけと決め，$\bra{0}(\hat{a}^{\dagger})^{k}=(\hat{a}^{k}\ket{0})^{\dagger}=0$ に戻して示す。
+\item \mae{第17章 問題3・11-30 ほか}ケットからブラを作る共役を $(\cdots)^{*}$ と書いた（減点なし）。ケット・演算子には $\dagger$，数には $*$ と使い分ける。

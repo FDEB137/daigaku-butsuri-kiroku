@@ -1,14 +1,14 @@
 \documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
 \input{../../../templates/note.tex}
-\noteprint{素粒子原子核物理入門　第3章「相対論的運動学：エネルギー・運動量と崩壊」}{2026-12-06}
+\noteprint{素粒子原子核物理入門　第3章「相対論的運動学：エネルギー・運動量と崩壊」}{2026-12-07}
 %% note-moto	problems\素粒子原子核物理入門\shou03\素粒子原子核物理入門-3.tex
 \begin{document}
 \begin{kirokuichiran}
   \ichirangyou{\hyperlink{bt-m-015-energy}{1}}{L1・計算}{◎◎○○}{A}{2026-12-06 (3)単位 (4)単位}
   \ichirangyou{\hyperlink{bt-m-016-hikou}{2}}{L1・計算}{◎◎◎}{S}{2026-12-06}
   \ichirangyou{\hyperlink{bt-m-017-gousei}{3}}{L2・計算}{◎◎◎◎}{S}{2026-12-06}
-  \ichirangyou{4}{L2・計算}{}{未着手}{}
-  \ichirangyou{5}{L2・計算}{}{未着手}{}
+  \ichirangyou{\hyperlink{bt-m-018-houkai}{4}}{L2・計算}{◎◎◎◎}{S}{2026-12-07}
+  \ichirangyou{\hyperlink{bt-m-139-pimunu-hani}{5}}{L2・計算}{◎○○○}{C}{2026-12-07 ヒント2 (2)単位 (3)単位 (4)単位}
   \ichirangyou{6}{L3・導出}{}{未着手}{}
   \ichirangyou{7}{L3・導出}{}{未着手}{}
   \ichirangyou{8}{L4・導出}{}{未着手}{}
@@ -197,6 +197,222 @@ Mc^{2}&=\sqrt{E_{\mathrm{tot}}^{2}-(p_{\mathrm{tot}}c)^{2}}\\
 \end{align*}
 \[ \underline{0.464} \]
 \end{kotaeutsushi}
+\end{mondai}
+
+% toubun: kiroku\toubun\素粒子原子核物理入門\018_2026-12-07.tex
+\mondaibangou{4}
+\begin{mondai}{018-houkai}{計算}{静止粒子の2体崩壊（質量のある2粒子への崩壊）}
+\begin{teisuu}
+  光速 & $c$ & \qty{3.00e8}{\metre\per\second}\\
+  陽子の静止エネルギー & $\mprot c^{2}$ & \qty{938}{\mega\electronvolt}\\
+  $\pi^{+}$ 中間子の静止エネルギー & $m_{\pi^{+}}c^{2}$ & \qty{140}{\mega\electronvolt}\\
+  $\pi^{0}$ 中間子の静止エネルギー & $m_{\pi^{0}}c^{2}$ & \qty{135}{\mega\electronvolt}\\
+  $\mu$ 粒子の静止エネルギー & $m_{\mu}c^{2}$ & \qty{106}{\mega\electronvolt}\\
+  $K^{+}$ 中間子の静止エネルギー & $m_{K}c^{2}$ & \qty{494}{\mega\electronvolt}\\
+  $K^{+}$ 中間子の寿命 & $\tau_{K}$ & \qty{1.24e-8}{\second}\\
+  $\mu$ 粒子の寿命 & $\tau_{\mu}$ & \qty{2.20e-6}{\second}\\
+\end{teisuu}
+静止している $K^{+}$ 中間子（質量 $M=m_{K}$）が $K^{+}\to\pi^{+}+\pi^{0}$ と崩壊する。$\pi^{+}$ の質量を $m_{1}$，$\pi^{0}$ の質量を $m_{2}$ とする。数値は定数表の値を使い，有効数字3桁で答えよ。
+  \begin{shoumon}
+    \item 崩壊後の $\pi^{+}$ と $\pi^{0}$ の運動量の大きさが等しいことを，保存則から説明せよ。
+    \item $\pi^{+}$ のエネルギー $E_{1}$ を $M$，$m_{1}$，$m_{2}$，$c$ で表し，値を \unit{\mega\electronvolt} で求めよ。
+    \item 運動量の大きさ $p$（$pc$ を \unit{\mega\electronvolt} で）と，$\pi^{+}$・$\pi^{0}$ の運動エネルギー $T_{1}$・$T_{2}$ を求めよ。
+    \item $\pi^{+}$ の速さ $\beta_{1}=v_{1}/c$ を求めよ。
+  \end{shoumon}
+\notekiroku{2026-12-07 S ◎◎◎◎}
+\begin{kotaeutsushi}{2026-12-07}
+\toi{1}{◎}{}
+$\pi^{+}$ の運動量を $\vect{p}_{+}$，$\pi^{0}$ の運動量を $\vect{p}_{0}$ とする。運動量保存則より
+\[ 0=\vect{p}_{+}+\vect{p}_{0}\qquad\therefore\ \vect{p}_{+}=-\vect{p}_{0} \]
+よって運動量の大きさは等しい。
+\toi{2}{◎}{}
+エネルギーの保存から
+\begin{align*}
+Mc^{2}&=\sqrt{(m_{1}c^{2})^{2}+(pc)^{2}}\\
+&\qquad+\sqrt{(m_{2}c^{2})^{2}+(pc)^{2}}
+\end{align*}
+\begin{align*}
+E_{1}&=\sqrt{(m_{1}c^{2})^{2}+(pc)^{2}}\\
+E_{2}&=\sqrt{(m_{2}c^{2})^{2}+(pc)^{2}}
+\end{align*}
+\begin{align*}
+Mc^{2}&=E_{1}+E_{2}\\
+E_{2}&=Mc^{2}-E_{1}\\
+E_{2}^{2}&=(Mc^{2})^{2}-2Mc^{2}E_{1}+E_{1}^{2}\\
+E_{2}^{2}-E_{1}^{2}&=(Mc^{2})^{2}-2Mc^{2}E_{1}
+\end{align*}
+\begin{align*}
+(m_{2}c^{2})^{2}-(m_{1}c^{2})^{2}&=(Mc^{2})^{2}-2Mc^{2}E_{1}\\
+2Mc^{2}E_{1}&=(M^{2}+m_{1}^{2}-m_{2}^{2})c^{4}\\
+E_{1}&=\frac{M^{2}+m_{1}^{2}-m_{2}^{2}}{2M}c^{2}\\
+&=248.39
+\end{align*}
+\[ \qty{248}{\mega\electronvolt} \]
+\toi{3}{◎}{}
+\begin{align*}
+pc&=\sqrt{E_{1}^{2}-(m_{1}c^{2})^{2}}\\
+&=205.17
+\end{align*}
+\[ \qty{205}{\mega\electronvolt} \]
+\begin{align*}
+T_{1}&=E_{1}-m_{1}c^{2}\\
+&=\kakimachigai{108.34}{108.39}
+\end{align*}
+\[ \qty{108}{\mega\electronvolt} \]
+\begin{align*}
+T_{2}&=E_{2}-m_{2}c^{2}\\
+&=Mc^{2}-E_{1}-m_{2}c^{2}\\
+&=110.61
+\end{align*}
+\[ \qty{111}{\mega\electronvolt} \]
+\toi{4}{◎}{}
+\[ \beta_{1}=\frac{pc}{E_{1}}=0.82599 \]
+\[ 0.826 \]
+\end{kotaeutsushi}
+\end{mondai}
+
+% toubun: kiroku\toubun\素粒子原子核物理入門\139_2026-12-07.tex
+\mondaibangou{5}
+\begin{mondai}{139-pimunu-hani}{計算}{運動する $\pi^{+}$ の2体崩壊 $\pi^{+}\to\mu^{+}+\nu_{\mu}$：静止系の値からローレンツ変換で求める $\mu^{+}$ とニュートリノの実験室系でのエネルギーの範囲}
+\begin{teisuu}
+  光速 & $c$ & \qty{3.00e8}{\metre\per\second}\\
+  陽子の静止エネルギー & $\mprot c^{2}$ & \qty{938}{\mega\electronvolt}\\
+  $\pi^{+}$ 中間子の静止エネルギー & $m_{\pi^{+}}c^{2}$ & \qty{140}{\mega\electronvolt}\\
+  $\pi^{0}$ 中間子の静止エネルギー & $m_{\pi^{0}}c^{2}$ & \qty{135}{\mega\electronvolt}\\
+  $\mu$ 粒子の静止エネルギー & $m_{\mu}c^{2}$ & \qty{106}{\mega\electronvolt}\\
+  $K^{+}$ 中間子の静止エネルギー & $m_{K}c^{2}$ & \qty{494}{\mega\electronvolt}\\
+  $K^{+}$ 中間子の寿命 & $\tau_{K}$ & \qty{1.24e-8}{\second}\\
+  $\mu$ 粒子の寿命 & $\tau_{\mu}$ & \qty{2.20e-6}{\second}\\
+\end{teisuu}
+運動エネルギー $T_{\pi}=\qty{360}{\mega\electronvolt}$ で $x$ 軸の正の向きに進む $\pi^{+}$ 中間子（質量 $m_{\pi}=m_{\pi^{+}}$）が，$\pi^{+}\to\mu^{+}+\nu_{\mu}$ と崩壊する。ニュートリノの質量は0とする。$\pi^{+}$ の静止系の量に $*$ を付け，静止系で $\mu^{+}$ の進む向きが $x$ 軸となす角を $\theta^{*}$ とする。粒子のエネルギーと運動量の $x$ 成分の組 $(E,p_{x}c)$ は $(ct,x)$ と同じ形でローレンツ変換され，実験室系のエネルギーは $E=\gamma(E^{*}+\beta p_{x}^{*}c)$ である（$\beta$，$\gamma$ は $\pi^{+}$ のもの）。数値は定数表の値を使い，有効数字3桁で答えよ。
+  \begin{shoumon}
+    \item $\pi^{+}$ の静止系での $\mu^{+}$ のエネルギー $E_{\mu}^{*}$，運動量の大きさ $p^{*}$（$p^{*}c$ を \unit{\mega\electronvolt} で），運動エネルギー $T_{\mu}^{*}$ を求めよ。
+    \item 実験室系での $\pi^{+}$ の全エネルギー $E_{\pi}$，運動量 $p_{\pi}c$，$\gamma$，$\beta$ を求めよ。
+    \item 実験室系での $\mu^{+}$ のエネルギー $E_{\mu}$ を $\theta^{*}$ の関数として表し，$E_{\mu}$ と運動エネルギー $T_{\mu}$ のとりうる範囲（最小値と最大値）を求めよ。
+    \item 実験室系でのニュートリノのエネルギー $E_{\nu}$ の範囲を求めよ。また，$E_{\nu}$ の最大値と $E_{\pi}$ の比を求め，$E_{\pi}\gg m_{\pi}c^{2}$ ではこの比が $1-(m_{\mu}/m_{\pi})^{2}$ に近づくことを示せ。
+  \end{shoumon}
+\notekiroku{2026-12-07 C ◎○○○ (ヒント2)}
+\begin{kotaeutsushi}{2026-12-07}
+\toi{1}{◎}{}
+\begin{align*}
+E_{\pi}^{*}&=m_{\pi}c^{2}\\
+E_{\nu_{\mu}}^{*}&=\kakimachigai{p_{\nu_{\mu}}}{p_{\nu_{\mu}}^{*}}c\\
+E_{\pi}^{*}&=E_{\mu}^{*}+E_{\nu_{\mu}}^{*}\\
+0&=\vect{p}_{\mu}^{*}c+\vect{p}_{\nu_{\mu}}^{*}c
+\end{align*}
+$\therefore\ p_{\mu}^{*}=p_{\nu_{\mu}}^{*}$。以下 $p^{*}$ とする。
+\begin{align*}
+E_{\mu}^{*}&=E_{\pi}^{*}-E_{\nu_{\mu}}^{*}\\
+&=m_{\pi}c^{2}-p^{*}c
+\end{align*}
+また
+\begin{align*}
+E_{\mu}^{*2}&=(m_{\mu}c^{2})^{2}+(p^{*}c)^{2}\\
+E_{\mu}^{*2}&=(m_{\mu}c^{2})^{2}+(m_{\pi}c^{2}-E_{\mu}^{*})^{2}
+\end{align*}
+\[ \therefore\ 0=m_{\mu}^{2}c^{4}+m_{\pi}^{2}c^{4}-2m_{\pi}c^{2}\kakimachigai{E_{\mu}}{E_{\mu}^{*}} \]
+\begin{align*}
+E_{\mu}^{*}&=\frac{m_{\mu}^{2}c^{4}+m_{\pi}^{2}c^{4}}{2m_{\pi}c^{2}}\\
+&=\frac{m_{\mu}^{2}+m_{\pi}^{2}}{2m_{\pi}}c^{2}\\
+&=110.128
+\end{align*}
+\[ \qty{110.13}{\mega\electronvolt} \]
+\begin{align*}
+p^{*}c&=m_{\pi}c^{2}-E_{\mu}^{*}\\
+&=\qty{29.87}{\mega\electronvolt}
+\end{align*}
+\begin{align*}
+T_{\mu}^{*}&=E_{\mu}^{*}-m_{\mu}c^{2}\\
+&=\qty{4.13}{\mega\electronvolt}
+\end{align*}
+\toi{2}{○}{単位}
+\begin{align*}
+E_{\pi}&=T_{\pi}+m_{\pi}c^{2}\\
+&=\qty{500}{\mega\electronvolt}\\
+p_{\pi}c&=\sqrt{E_{\pi}^{2}-(m_{\pi}c^{2})^{2}}\\
+&=\qty{480}{\mega\electronvolt}
+\end{align*}
+\[ \gamma=\frac{E_{\pi}}{m_{\pi}c^{2}}=3.5714 \]
+\[ 3.57 \]
+\[ \beta=\frac{p_{\pi}c}{E_{\pi}}=0.96 \]
+\[ \ayamari{0.96}{0.960} \]
+\naze{有効数字3桁で答える問題なので，$480/500=0.96$ のように割り切れる値でも $\beta=0.960$ と3桁で書く。値と求め方は正しい。}
+\toi{3}{○}{単位}
+\[ E_{\mu}=\gamma(E_{\mu}^{*}+\beta p^{*}c\cos\theta^{*}) \]
+max：$\cos\theta^{*}=1$ のとき
+\begin{align*}
+E_{\mu}&=\gamma(E_{\mu}^{*}+\beta p^{*}c)\\
+&=495.72
+\end{align*}
+\[ \ayamari{\qty{495}{\mega\electronvolt}}{\qty{496}{\mega\electronvolt}} \]
+min：$\cos\theta^{*}=-1$ のとき
+\begin{align*}
+E_{\mu}&=\gamma(E_{\mu}^{*}-\beta p^{*}c)\\
+&=290.90
+\end{align*}
+\[ \qty{291}{\mega\electronvolt} \]
+\begin{align*}
+\qty{291}{\mega\electronvolt}&\le E_{\mu}\le\ayamari{\qty{495}{\mega\electronvolt}}{\qty{496}{\mega\electronvolt}}\\
+\qty{185}{\mega\electronvolt}&\le T_{\mu}\le\ayamari{\qty{389}{\mega\electronvolt}}{\qty{390}{\mega\electronvolt}}
+\end{align*}
+\naze{495.72（丸める前の正しい値は 495.73）を3桁にするときに切り捨てた。四捨五入して $E_{\mu}$ の最大は \qty{496}{\mega\electronvolt}，$T_{\mu}$ の最大も $495.73-106=389.73$ で \qty{390}{\mega\electronvolt} である。式・$\cos\theta^{*}=\pm1$ が端になること・最小の側は正しい。}
+\toi{4}{○}{単位}
+\[ E_{\nu}=E_{\pi}-E_{\mu} \]
+\[ \ayamari{\qty{4.28}{\mega\electronvolt}}{\qty{4.27}{\mega\electronvolt}}\le E_{\nu}\le\qty{209}{\mega\electronvolt} \]
+\naze{途中で丸めた 495.72 から引いたので最後の桁がずれた。$\gamma=500/140$，$E_{\mu}^{*}=30836/280$ をそのまま使うと $E_{\mu,\max}=(500\times110.129+480\times29.871)/140=\qty{495.733}{\mega\electronvolt}$ で，$E_{\nu,\min}=500-495.733=\qty{4.27}{\mega\electronvolt}$ である。近い数の差は相対誤差が大きくなるので，引く前の値は桁を多めに残す。}
+\begin{align*}
+\frac{E_{\nu(\max)}}{E_{\pi}}&=\frac{E_{\pi}-E_{\mu(\min)}}{E_{\pi}}\\
+&=0.418\\
+&=1-\frac{\gamma(E_{\mu}^{*}-\beta p^{*}c)}{\gamma m_{\pi}c^{2}}\\
+&=1-\frac{m_{\pi}c^{2}-(1+\beta)p^{*}c}{m_{\pi}c^{2}}\\
+&=\frac{(1+\beta)p^{*}c}{m_{\pi}c^{2}}\\
+&\xrightarrow{\beta\to1}\frac{m_{\pi}^{2}-m_{\mu}^{2}}{m_{\pi}^{2}}\\
+&=1-\left(\frac{m_{\mu}}{m_{\pi}}\right)^{2}
+\end{align*}
+\end{kotaeutsushi}
+\begin{kizuki}
+\item \mae{第3章 問題1・12-06，第2章 問題1・12-02}有効数字3桁の答えは四捨五入で丸め（495.72 は 495 でなく 496），割り切れる値も3桁で書く（$\beta=0.960$）。前回（丸めた $E$ から $pc$ を出して最後の桁がずれた，$I=31$ を2桁で答えた）に続いて3回目なので，答えに下線を引いたら最後の桁と丸め方を1つずつ見直す。
+\item 近い数の引き算（$E_{\nu,\min}=E_{\pi}-E_{\mu,\max}$）では，引く前の値を5桁以上残す。$E_{\mu}=(E_{\pi}E_{\mu}^{*}\pm p_{\pi}c\,p^{*}c)/(m_{\pi}c^{2})$ のように分数の形にしてから数を入れると，$\gamma=3.5714$ などの途中の丸めが入らない。
+\end{kizuki}
+\begin{tadashii}
+\houshin まず $\pi^{+}$ の静止系で，静止した粒子の2体崩壊として $\mu^{+}$ のエネルギーと運動量を求める。それを与えられた変換で実験室系へ移すと，$E_{\mu}$ は $\cos\theta^{*}$ の1次式になるので，$\cos\theta^{*}=\pm1$ が範囲の端である。ニュートリノのエネルギーはエネルギー保存から求める。
+\keisan \shoumonkai{1} 静止系では崩壊前の全運動量が0なので，$\mu^{+}$ とニュートリノの運動量は大きさ $p^{*}$ が等しく逆向きである。ニュートリノは質量0なのでエネルギーは $p^{*}c$ で，エネルギー保存から $p^{*}c=m_{\pi}c^{2}-E_{\mu}^{*}$。これを $\mu^{+}$ の関係式に代入すると
+\[ (E_{\mu}^{*})^{2}=(m_{\pi}c^{2}-E_{\mu}^{*})^{2}+(m_{\mu}c^{2})^{2} \]
+で，展開すると $(E_{\mu}^{*})^{2}$ が消えて $E_{\mu}^{*}$ の1次式になる。よって
+\begin{align*}
+E_{\mu}^{*}&=\frac{m_{\pi}^{2}+m_{\mu}^{2}}{2m_{\pi}}c^{2}=\frac{140^{2}+106^{2}}{2\times140}\,\unit{\mega\electronvolt}=\qty{110.13}{\mega\electronvolt}\\
+p^{*}c&=m_{\pi}c^{2}-E_{\mu}^{*}=\frac{m_{\pi}^{2}-m_{\mu}^{2}}{2m_{\pi}}c^{2}=\qty{29.87}{\mega\electronvolt}
+\end{align*}
+運動エネルギーは $T_{\mu}^{*}=E_{\mu}^{*}-m_{\mu}c^{2}=\qty{4.13}{\mega\electronvolt}$。
+\shoumonkai{2} 全エネルギーは $E_{\pi}=T_{\pi}+m_{\pi}c^{2}=\qty{500}{\mega\electronvolt}$。運動量は
+\[ p_{\pi}c=\sqrt{E_{\pi}^{2}-(m_{\pi}c^{2})^{2}}=\sqrt{500^{2}-140^{2}}\,\unit{\mega\electronvolt}=\qty{480}{\mega\electronvolt} \]
+で，$\gamma=E_{\pi}/(m_{\pi}c^{2})=500/140=3.571$，$\beta=p_{\pi}c/E_{\pi}=480/500=0.960$。
+\shoumonkai{3} \daiji{$\mu^{+}$ は質量をもつので，静止系での運動量の $x$ 成分は $p_{x}^{*}c=p^{*}c\cos\theta^{*}$ である}。変換の式に入れ，$\gamma=E_{\pi}/(m_{\pi}c^{2})$，$\gamma\beta=p_{\pi}c/(m_{\pi}c^{2})$ を使うと
+\[ E_{\mu}=\gamma\left(E_{\mu}^{*}+\beta p^{*}c\cos\theta^{*}\right)=\frac{E_{\pi}E_{\mu}^{*}+p_{\pi}c\,p^{*}c\cos\theta^{*}}{m_{\pi}c^{2}} \]
+\daiji{これは $\cos\theta^{*}$ の1次式で係数が正なので，$\cos\theta^{*}=1$（静止系で前向き）で最大，$\cos\theta^{*}=-1$（後ろ向き）で最小になる}。
+\begin{align*}
+E_{\mu,\max}&=\frac{500\times110.13+480\times29.87}{140}\,\unit{\mega\electronvolt}=\frac{55\,064+14\,338}{140}\,\unit{\mega\electronvolt}=\qty{495.73}{\mega\electronvolt}\\
+E_{\mu,\min}&=\frac{55\,064-14\,338}{140}\,\unit{\mega\electronvolt}=\qty{290.90}{\mega\electronvolt}
+\end{align*}
+運動エネルギー $T_{\mu}=E_{\mu}-m_{\mu}c^{2}$ は $290.90-106=\qty{184.9}{\mega\electronvolt}$ から $495.73-106=\qty{389.7}{\mega\electronvolt}$ までである。
+\shoumonkai{4} \daiji{エネルギー保存から $E_{\nu}=E_{\pi}-E_{\mu}$ なので，$E_{\mu}$ が最大のとき $E_{\nu}$ は最小，$E_{\mu}$ が最小のとき最大である}。
+\[ E_{\nu,\min}=500-495.73=\qty{4.27}{\mega\electronvolt},\qquad E_{\nu,\max}=500-290.90=\qty{209.1}{\mega\electronvolt} \]
+比は $E_{\nu,\max}/E_{\pi}=209.1/500=0.418$。一般には，$E_{\pi}=\gamma m_{\pi}c^{2}$ と $m_{\pi}c^{2}-E_{\mu}^{*}=p^{*}c$ を使って
+\begin{align*}
+E_{\nu,\max}&=\gamma m_{\pi}c^{2}-\gamma\left(E_{\mu}^{*}-\beta p^{*}c\right)=\gamma(1+\beta)p^{*}c\\
+\frac{E_{\nu,\max}}{E_{\pi}}&=\daiji{(1+\beta)\frac{p^{*}c}{m_{\pi}c^{2}}}
+\end{align*}
+$E_{\pi}\gg m_{\pi}c^{2}$ では $\beta\to1$ で
+\[ \frac{E_{\nu,\max}}{E_{\pi}}\to\frac{2p^{*}c}{m_{\pi}c^{2}}=\frac{m_{\pi}^{2}-m_{\mu}^{2}}{m_{\pi}^{2}}=1-\left(\frac{m_{\mu}}{m_{\pi}}\right)^{2}=1-\left(\frac{106}{140}\right)^{2}=0.427 \]
+（$\beta=0.960$ では $1.960\times29.87/140=0.418$ で，上の値と一致する。）
+\kotae{\shoumonkai{1} $E_{\mu}^{*}=\qty{110}{\mega\electronvolt}$，$p^{*}c=\qty{29.9}{\mega\electronvolt}$，$T_{\mu}^{*}=\qty{4.13}{\mega\electronvolt}$ \shoumonkai{2} $E_{\pi}=\qty{500}{\mega\electronvolt}$，$p_{\pi}c=\qty{480}{\mega\electronvolt}$，$\gamma=3.57$，$\beta=0.960$ \shoumonkai{3} $E_{\mu}=\gamma(E_{\mu}^{*}+\beta p^{*}c\cos\theta^{*})$。$E_{\mu}$ は \qty{291}{\mega\electronvolt} から \qty{496}{\mega\electronvolt}，$T_{\mu}$ は \qty{185}{\mega\electronvolt} から \qty{390}{\mega\electronvolt} \shoumonkai{4} $E_{\nu}$ は \qty{4.27}{\mega\electronvolt} から \qty{209}{\mega\electronvolt}。比は $0.418$（$\beta\to1$ で $2p^{*}c/(m_{\pi}c^{2})=1-(m_{\mu}/m_{\pi})^{2}=0.427$）}
+\begin{ronten}
+  \item \shoumonkai{3} $\mu^{+}$ は質量をもつので静止系での運動量の $x$ 成分を $p^{*}c\cos\theta^{*}$ とし，$E_{\mu}$ が $\cos\theta^{*}$ の1次式（係数が正）であることから，範囲の端が $\cos\theta^{*}=\pm1$ であることを述べる。
+  \item \shoumonkai{4} エネルギー保存 $E_{\nu}=E_{\pi}-E_{\mu}$ から $E_{\nu}$ の最大が $E_{\mu}$ の最小に当たることを述べ，比を $(1+\beta)p^{*}c/(m_{\pi}c^{2})$ の形にしてから $\beta\to1$ とする。
+\end{ronten}
+\kenzan $E_{\mu,\max}$ の $\mu^{+}$ の実験室系での運動量は $p_{x}c=\gamma(p^{*}c+\beta E_{\mu}^{*})=3.571\times(29.87+0.960\times110.13)\,\unit{\mega\electronvolt}=\qty{484.3}{\mega\electronvolt}$ で，$\sqrt{484.3^{2}+106^{2}}\,\unit{\mega\electronvolt}=\qty{495.7}{\mega\electronvolt}$ と一致する。$E_{\mu,\max}+E_{\nu,\min}=E_{\mu,\min}+E_{\nu,\max}=\qty{500}{\mega\electronvolt}=E_{\pi}$ でエネルギーが保存している。$\beta\to0$ では最大値と最小値がともに $E_{\mu}^{*}$ になり，静止した $\pi^{+}$ の崩壊に戻る。$E_{\mu,\min}=\qty{291}{\mega\electronvolt}$ は $m_{\mu}c^{2}=\qty{106}{\mega\electronvolt}$ より大きく，運動エネルギーが負にならない。
+\tsumazuki 光子のように質量0の粒子なら $p_{x}^{*}c=E^{*}\cos\theta^{*}$ だが，$\mu^{+}$ では $p^{*}c=\beta^{*}E_{\mu}^{*}$（ここでは $\beta^{*}=0.271$）なので，$p_{x}^{*}c=E_{\mu}^{*}\cos\theta^{*}$ とすると範囲を大きく見積もってしまう。また，求めるのが全エネルギーか運動エネルギーかで $m_{\mu}c^{2}=\qty{106}{\mega\electronvolt}$ だけ違う。
+\end{tadashii}
 \end{mondai}
 
 \noteowari

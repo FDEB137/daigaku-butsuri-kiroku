@@ -1,0 +1,57 @@
+% 量子力学1 量子力学1-20 問題6（103-moments） 解いた日 2026-12-07
+%% kotae
+\toi{1}{◎}{}
+\begin{align*}
+\matrixel{n'}{\hat{x}}{n}&=\sqrt{\frac{\hbar}{2m\omega}}\bigl(\matrixel{n'}{\hat{a}}{n}\\
+&\qquad+\matrixel{n'}{\hat{a}^{\dagger}}{n}\bigr)\\
+&=\sqrt{\frac{\hbar}{2m\omega}}\bigl(\sqrt{n}\braket{n'}{n-1}\\
+&\qquad+\sqrt{n+1}\braket{n'}{n+1}\bigr)
+\end{align*}
+i) $n'=n-1$ のとき
+\[ \matrixel{n-1}{\hat{x}}{n}=\sqrt{\frac{n\hbar}{2m\omega}} \]
+ii) $n'=n+1$ のとき
+\[ \matrixel{n+1}{\hat{x}}{n}=\sqrt{\frac{(n+1)\hbar}{2m\omega}} \]
+\begin{align*}
+\matrixel{n}{\hat{x}}{n}&=0\\
+\matrixel{n}{\hat{p}}{n}&=0
+\end{align*}
+\toi{2}{◎}{}
+\[ \matrixel{n}{\hat{x}^{2}}{n}=\frac{\hbar}{2m\omega}\matrixel{n}{(\hat{a}+\hat{a}^{\dagger})^{2}}{n} \]
+\begin{align*}
+\matrixel{n}{(\hat{a}+\hat{a}^{\dagger})^{2}}{n}&=\matrixel{n}{\hat{a}^{2}}{n}+\matrixel{n}{\hat{a}^{\dagger2}}{n}\\
+&\qquad+\matrixel{n}{\hat{a}\hat{a}^{\dagger}}{n}\\
+&\qquad+\matrixel{n}{\hat{a}^{\dagger}\hat{a}}{n}\\
+&=0+0+\sqrt{n+1}\matrixel{n}{\hat{a}}{n+1}\\
+&\qquad+\sqrt{n}\matrixel{n}{\hat{a}^{\dagger}}{n-1}\\
+&=(n+1)\braket{n}{n}+n\braket{n}{n}\\
+&=2n+1
+\end{align*}
+\[ \matrixel{n}{\hat{x}^{2}}{n}=\frac{(2n+1)\hbar}{2m\omega} \]
+\[ \matrixel{n}{\hat{p}^{2}}{n}=-\frac{m\hbar\omega}{2}\matrixel{n}{(\hat{a}^{\dagger}-\hat{a})^{2}}{n} \]
+\[ \matrixel{n}{(\hat{a}^{\dagger}-\hat{a})^{2}}{n}=-(2n+1) \]
+\[ \matrixel{n}{\hat{p}^{2}}{n}=\frac{(2n+1)m\hbar\omega}{2} \]
+\toi{3}{◎}{}
+\begin{align*}
+\matrixel{n}{\frac{\hat{p}^{2}}{2m}}{n}&=\frac{1}{2m}\matrixel{n}{\hat{p}^{2}}{n}\\
+&=\frac{\hbar\omega}{2}\left(n+\frac{1}{2}\right)\\
+&=\frac{E_{n}}{2}
+\end{align*}
+\begin{align*}
+\matrixel{n}{\tfrac{1}{2}m\omega^{2}\hat{x}^{2}}{n}&=\frac{1}{2}m\omega^{2}\matrixel{n}{\hat{x}^{2}}{n}\\
+&=\frac{1}{2}m\omega^{2}\cdot\frac{(2n+1)\hbar}{2m\omega}\\
+&=\frac{\hbar\omega}{2}\left(n+\frac{1}{2}\right)\\
+&=\frac{E_{n}}{2}
+\end{align*}
+\toi{4}{◎}{}
+\begin{align*}
+\delta x&=\sqrt{\expval{\hat{x}^{2}}-\expval{\hat{x}}^{2}}\\
+&=\sqrt{\frac{(2n+1)\hbar}{2m\omega}-0}\\
+&=\sqrt{\frac{\hbar}{m\omega}\left(n+\frac{1}{2}\right)}
+\end{align*}
+\begin{align*}
+\delta p&=\sqrt{\expval{\hat{p}^{2}}-\expval{\hat{p}}^{2}}\\
+&=\sqrt{\frac{(2n+1)m\hbar\omega}{2}-0}\\
+&=\sqrt{m\hbar\omega\left(n+\frac{1}{2}\right)}
+\end{align*}
+\[ \delta x\cdot\delta p=\hbar\left(n+\frac{1}{2}\right) \]
+%% kizuki
