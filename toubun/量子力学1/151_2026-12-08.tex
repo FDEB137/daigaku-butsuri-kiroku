@@ -1,0 +1,50 @@
+% 量子力学1 量子力学1-21 問題1（151-coherent） 解いた日 2026-12-08
+%% kotae
+\toi{1}{△}{計算}
+\[ \kakimachigai{\bigl(\hat{a}\ket{\alpha}\bigr)^{*}=\bigl(\alpha\ket{\alpha}\bigr)^{*}}{(\cdots)^{\dagger}} \]
+\[ \therefore\ \bra{\alpha}\hat{a}^{\dagger}=\alpha^{*}\bra{\alpha} \]
+\begin{align*}
+\expval{\hat{n}}&=\matrixel{\alpha}{\hat{n}}{\alpha}\\
+&=\matrixel{\alpha}{\hat{a}^{\dagger}\hat{a}}{\alpha}\\
+&=\alpha\alpha^{*}\braket{\alpha}{\alpha}\\
+&=\abs{\alpha}^{2}
+\end{align*}
+\begin{align*}
+\expval{\hat{H}}&=\hbar\omega\bigl(\ayamari{2\expval{\hat{n}}+1}{\expval{\hat{n}}+1/2}\bigr)\\
+&=\hbar\omega(2\abs{\alpha}^{2}+1)
+\end{align*}
+\naze{$\hat{H}=\hbar\omega(\hat{n}+1/2)$ なので，括弧の中を2倍にした分だけ全体が2倍になっている。正しくは $\expval{\hat{H}}=\hbar\omega(\abs{\alpha}^{2}+1/2)$ である。以降はこの誤りを引き継ぐ。ケットからブラを作る共役は $*$ でなく $\dagger$ で書く（減点なし）。}
+\toi{2}{△}{計算}
+\begin{align*}
+\expval{x}&=\matrixel{\alpha}{\hat{x}}{\alpha}\\
+&=b\bigl(\matrixel{\alpha}{\hat{a}}{\alpha}+\matrixel{\alpha}{\hat{a}^{\dagger}}{\alpha}\bigr)\\
+&=b(\alpha+\alpha^{*})\\
+&=2b\Re(\alpha)
+\end{align*}
+\begin{align*}
+\expval{p}&=\matrixel{\alpha}{\hat{p}}{\alpha}\\
+&=\frac{\ii\hbar}{2b}\bigl(\matrixel{\alpha}{\hat{a}^{\dagger}}{\alpha}-\matrixel{\alpha}{\hat{a}}{\alpha}\bigr)\\
+&=\frac{\ii\hbar}{2b}(\alpha^{*}-\alpha)\\
+&=\ayamari{-\frac{\ii\hbar}{b}}{\frac{\hbar}{b}}\Im(\alpha)
+\end{align*}
+\naze{$\alpha^{*}-\alpha=-2\ii\Im\alpha$ の $\ii$ が落ちている。$\frac{\ii\hbar}{2b}(-2\ii\Im\alpha)=\frac{\hbar}{b}\Im\alpha$ である。$\hat{p}$ はエルミートなので期待値は実数で，$\ii$ が残った答えは誤りである。}
+\toi{3}{△}{立式}
+\begin{align*}
+\expval{\hat{n}^{2}}&=\matrixel{\alpha}{\hat{n}^{2}}{\alpha}\\
+&=\matrixel{\alpha}{\hat{a}^{\dagger}\hat{a}\hat{a}^{\dagger}\hat{a}}{\alpha}\\
+&=\abs{\alpha}^{2}\matrixel{\alpha}{\hat{a}\hat{a}^{\dagger}}{\alpha}\\
+&=\abs{\alpha}^{2}\bigl(\matrixel{\alpha}{\hat{a}^{\dagger}\hat{a}+1}{\alpha}\bigr)\\
+&=\abs{\alpha}^{4}+\abs{\alpha}^{2}
+\end{align*}
+\begin{align*}
+\delta n&=\ayamari{\expval{\hat{n}^{2}}-\expval{\hat{n}}^{2}}{\sqrt{\cdots}}\\
+&=\abs{\alpha}^{4}+\abs{\alpha}^{2}-\abs{\alpha}^{4}\\
+&=\abs{\alpha}^{2}
+\end{align*}
+$\alpha=2$ のとき
+\[ \expval{\hat{n}}=4,\qquad \delta n=4,\qquad \frac{\delta n}{\expval{\hat{n}}}=1 \]
+\naze{$\expval{\hat{n}^{2}}-\expval{\hat{n}}^{2}$ は分散で，標準偏差はその平方根 $\delta n=\sqrt{\expval{\hat{n}^{2}}-\expval{\hat{n}}^{2}}=\abs{\alpha}$ である。以降はこの誤りを引き継ぐ。正しくは $\alpha=2$ で $\expval{\hat{n}}=4$，$\delta n=2$，$\delta n/\expval{\hat{n}}=0.5$。}
+%% kizuki
+\item \mae{第1章 問題7・11-24} エネルギーの係数の誤り（前回は $E_{n}$ の係数 $1/2$ を落とした）。$\expval{\hat{H}}$ を出したら $\alpha=0$（基底状態 $\ket{0}$）を入れ，零点エネルギー $\hbar\omega/2$ になるかを確かめる。$\hbar\omega(2\abs{\alpha}^{2}+1)$ では $\hbar\omega$ になって合わない。
+\item \mae{第7章 問題2・11-04} $\ii$ の扱いの誤り（前回は $\ee^{-\ii kx_{0}}-\ee^{\ii kx_{0}}$ の符号）。$\alpha^{*}-\alpha=-2\ii\Im\alpha$，$\alpha+\alpha^{*}=2\Re\alpha$ は $\alpha=\ii$ を入れて確かめる。エルミート演算子の期待値に $\ii$ が残ったら，どこかで $\ii$ を落としている。
+\item 標準偏差は分散の平方根である。$\delta n/\expval{\hat{n}}=1/\abs{\alpha}$ が $\abs{\alpha}$ とともに小さくなる（数の相対的なばらつきが減り，古典的な振動に近づく）ことがこの小問の要点で，比が $1$ のままなら意味が合わないと気付ける。

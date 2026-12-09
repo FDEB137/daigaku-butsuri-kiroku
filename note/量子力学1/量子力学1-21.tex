@@ -1,0 +1,288 @@
+\documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
+\input{../../../templates/note.tex}
+\noteprint{量子力学1　第21章「調和振動子の時間発展とコヒーレント状態」}{2026-12-09}
+%% note-moto	problems\量子力学1\shou21\量子力学1-21.tex
+\begin{document}
+\begin{kirokuichiran}
+  \ichirangyou{\hyperlink{bt-m-151-coherent}{1}}{L1・計算}{△△△}{C}{2026-12-08 (1)計算 (2)計算 (3)立式}
+  \ichirangyou{\hyperlink{bt-m-104-heisenberg}{2}}{L2・計算}{◎◎◎◎}{B}{2026-12-08 ヒント1}
+  \ichirangyou{\hyperlink{bt-m-170-lemma}{3}}{L2・計算}{◎◎◎○}{B}{2026-12-08 ヒント1 (4)記述}
+  \ichirangyou{4}{L3・計算}{}{未着手}{}
+  \ichirangyou{5}{L3・計算}{}{未着手}{}
+  \ichirangyou{6}{L3・計算}{}{未着手}{}
+  \ichirangyou{7}{L3・導出}{}{未着手}{}
+  \ichirangyou{8}{L3・計算}{}{未着手}{}
+  \ichirangyou{9}{L4・計算}{}{未着手}{}
+  \ichirangyou{10}{L4・導出}{}{未着手}{}
+\end{kirokuichiran}
+
+\mondaihen
+\level{1}
+% toubun: kiroku\toubun\量子力学1\151_2026-12-08.tex
+\mondaibangou{1}
+\begin{mondai}{151-coherent}{計算}{コヒーレント状態の定義（消滅演算子の固有状態）から直接求める，数・エネルギー・位置・運動量の期待値と数の標準偏差}
+1次元調和振動子（質量 $m$，角振動数 $\omega$）で，$b=\sqrt{\hbar/(2m\omega)}$ とすると $\hat{x}=b(\hat{a}+\hat{a}^{\dagger})$，$\hat{p}=\ii\hbar(\hat{a}^{\dagger}-\hat{a})/(2b)$ である。要点整理のコヒーレント状態 $\ket{\alpha}$（$\hat{a}\ket{\alpha}=\alpha\ket{\alpha}$，規格化済み）を考える。
+  \begin{shoumon}
+    \item $\bra{\alpha}\hat{a}^{\dagger}=\alpha^{*}\bra{\alpha}$ を示し，$\expval{\hat{n}}$ と $\expval{\hat{H}}$ を $\alpha$ で表せ。
+    \item $\expval{x}$ と $\expval{p}$ を $\alpha$ の実部と虚部で表せ。
+    \item $\expval{\hat{n}^{2}}$ を求め，数の標準偏差 $\delta n$ を $\alpha$ で表せ。$\alpha=2$ のとき $\expval{\hat{n}}$，$\delta n$，$\delta n/\expval{\hat{n}}$ を求めよ。
+  \end{shoumon}
+\notekiroku{2026-12-08 C △△△}
+\begin{kotaeutsushi}{2026-12-08}
+\toi{1}{△}{計算}
+\[ \kakimachigai{\bigl(\hat{a}\ket{\alpha}\bigr)^{*}=\bigl(\alpha\ket{\alpha}\bigr)^{*}}{(\cdots)^{\dagger}} \]
+\[ \therefore\ \bra{\alpha}\hat{a}^{\dagger}=\alpha^{*}\bra{\alpha} \]
+\begin{align*}
+\expval{\hat{n}}&=\matrixel{\alpha}{\hat{n}}{\alpha}\\
+&=\matrixel{\alpha}{\hat{a}^{\dagger}\hat{a}}{\alpha}\\
+&=\alpha\alpha^{*}\braket{\alpha}{\alpha}\\
+&=\abs{\alpha}^{2}
+\end{align*}
+\begin{align*}
+\expval{\hat{H}}&=\hbar\omega\bigl(\ayamari{2\expval{\hat{n}}+1}{\expval{\hat{n}}+1/2}\bigr)\\
+&=\hbar\omega(2\abs{\alpha}^{2}+1)
+\end{align*}
+\naze{$\hat{H}=\hbar\omega(\hat{n}+1/2)$ なので，括弧の中を2倍にした分だけ全体が2倍になっている。正しくは $\expval{\hat{H}}=\hbar\omega(\abs{\alpha}^{2}+1/2)$ である。以降はこの誤りを引き継ぐ。ケットからブラを作る共役は $*$ でなく $\dagger$ で書く（減点なし）。}
+\toi{2}{△}{計算}
+\begin{align*}
+\expval{x}&=\matrixel{\alpha}{\hat{x}}{\alpha}\\
+&=b\bigl(\matrixel{\alpha}{\hat{a}}{\alpha}+\matrixel{\alpha}{\hat{a}^{\dagger}}{\alpha}\bigr)\\
+&=b(\alpha+\alpha^{*})\\
+&=2b\Re(\alpha)
+\end{align*}
+\begin{align*}
+\expval{p}&=\matrixel{\alpha}{\hat{p}}{\alpha}\\
+&=\frac{\ii\hbar}{2b}\bigl(\matrixel{\alpha}{\hat{a}^{\dagger}}{\alpha}-\matrixel{\alpha}{\hat{a}}{\alpha}\bigr)\\
+&=\frac{\ii\hbar}{2b}(\alpha^{*}-\alpha)\\
+&=\ayamari{-\frac{\ii\hbar}{b}}{\frac{\hbar}{b}}\Im(\alpha)
+\end{align*}
+\naze{$\alpha^{*}-\alpha=-2\ii\Im\alpha$ の $\ii$ が落ちている。$\frac{\ii\hbar}{2b}(-2\ii\Im\alpha)=\frac{\hbar}{b}\Im\alpha$ である。$\hat{p}$ はエルミートなので期待値は実数で，$\ii$ が残った答えは誤りである。}
+\toi{3}{△}{立式}
+\begin{align*}
+\expval{\hat{n}^{2}}&=\matrixel{\alpha}{\hat{n}^{2}}{\alpha}\\
+&=\matrixel{\alpha}{\hat{a}^{\dagger}\hat{a}\hat{a}^{\dagger}\hat{a}}{\alpha}\\
+&=\abs{\alpha}^{2}\matrixel{\alpha}{\hat{a}\hat{a}^{\dagger}}{\alpha}\\
+&=\abs{\alpha}^{2}\bigl(\matrixel{\alpha}{\hat{a}^{\dagger}\hat{a}+1}{\alpha}\bigr)\\
+&=\abs{\alpha}^{4}+\abs{\alpha}^{2}
+\end{align*}
+\begin{align*}
+\delta n&=\ayamari{\expval{\hat{n}^{2}}-\expval{\hat{n}}^{2}}{\sqrt{\cdots}}\\
+&=\abs{\alpha}^{4}+\abs{\alpha}^{2}-\abs{\alpha}^{4}\\
+&=\abs{\alpha}^{2}
+\end{align*}
+$\alpha=2$ のとき
+\[ \expval{\hat{n}}=4,\qquad \delta n=4,\qquad \frac{\delta n}{\expval{\hat{n}}}=1 \]
+\naze{$\expval{\hat{n}^{2}}-\expval{\hat{n}}^{2}$ は分散で，標準偏差はその平方根 $\delta n=\sqrt{\expval{\hat{n}^{2}}-\expval{\hat{n}}^{2}}=\abs{\alpha}$ である。以降はこの誤りを引き継ぐ。正しくは $\alpha=2$ で $\expval{\hat{n}}=4$，$\delta n=2$，$\delta n/\expval{\hat{n}}=0.5$。}
+\end{kotaeutsushi}
+\begin{kizuki}
+\item \mae{第1章 問題7・11-24} エネルギーの係数の誤り（前回は $E_{n}$ の係数 $1/2$ を落とした）。$\expval{\hat{H}}$ を出したら $\alpha=0$（基底状態 $\ket{0}$）を入れ，零点エネルギー $\hbar\omega/2$ になるかを確かめる。$\hbar\omega(2\abs{\alpha}^{2}+1)$ では $\hbar\omega$ になって合わない。
+\item \mae{第7章 問題2・11-04} $\ii$ の扱いの誤り（前回は $\ee^{-\ii kx_{0}}-\ee^{\ii kx_{0}}$ の符号）。$\alpha^{*}-\alpha=-2\ii\Im\alpha$，$\alpha+\alpha^{*}=2\Re\alpha$ は $\alpha=\ii$ を入れて確かめる。エルミート演算子の期待値に $\ii$ が残ったら，どこかで $\ii$ を落としている。
+\item 標準偏差は分散の平方根である。$\delta n/\expval{\hat{n}}=1/\abs{\alpha}$ が $\abs{\alpha}$ とともに小さくなる（数の相対的なばらつきが減り，古典的な振動に近づく）ことがこの小問の要点で，比が $1$ のままなら意味が合わないと気付ける。
+\end{kizuki}
+\begin{tadashii}
+\houshin 定義 $\hat{a}\ket{\alpha}=\alpha\ket{\alpha}$ とそのエルミート共役 $\bra{\alpha}\hat{a}^{\dagger}=\alpha^{*}\bra{\alpha}$ を使い，演算子を $\hat{a}^{\dagger}$ が左，$\hat{a}$ が右の順（正規順序）に並べてから期待値をとる。
+\keisan
+\shoumonkai{1} $\hat{a}\ket{\alpha}=\alpha\ket{\alpha}$ のエルミート共役は $\bra{\alpha}\hat{a}^{\dagger}=\alpha^{*}\bra{\alpha}$。$\braket{\alpha}{\alpha}=1$ なので
+\[ \expval{\hat{n}}=\matrixel{\alpha}{\hat{a}^{\dagger}\hat{a}}{\alpha}=\alpha^{*}\alpha=\abs{\alpha}^{2},\qquad \expval{\hat{H}}=\hbar\omega\left(\expval{\hat{n}}+\frac{1}{2}\right)=\hbar\omega\left(\abs{\alpha}^{2}+\frac{1}{2}\right) \]
+\shoumonkai{2} $\expval{\hat{a}}=\alpha$，$\expval{\hat{a}^{\dagger}}=\alpha^{*}$ なので
+\[ \expval{x}=b(\alpha+\alpha^{*})=2b\Re\alpha,\qquad \expval{p}=\frac{\ii\hbar}{2b}(\alpha^{*}-\alpha)=\frac{\ii\hbar}{2b}(-2\ii\Im\alpha)=\frac{\hbar}{b}\Im\alpha \]
+\shoumonkai{3} $\hat{a}\hat{a}^{\dagger}=\hat{a}^{\dagger}\hat{a}+1$ を使うと $\hat{n}^{2}=\hat{a}^{\dagger}\hat{a}\hat{a}^{\dagger}\hat{a}=\hat{a}^{\dagger2}\hat{a}^{2}+\hat{a}^{\dagger}\hat{a}$ なので
+\[ \expval{\hat{n}^{2}}=\abs{\alpha}^{4}+\abs{\alpha}^{2},\qquad \delta n=\sqrt{\expval{\hat{n}^{2}}-\expval{\hat{n}}^{2}}=\abs{\alpha} \]
+$\alpha=2$ では $\expval{\hat{n}}=4$，$\delta n=2$，$\delta n/\expval{\hat{n}}=0.5$ である。
+\kotae{\shoumonkai{1} $\expval{\hat{n}}=\abs{\alpha}^{2}$，$\expval{\hat{H}}=\hbar\omega(\abs{\alpha}^{2}+1/2)$ \shoumonkai{2} $\expval{x}=2b\Re\alpha$，$\expval{p}=(\hbar/b)\Im\alpha$ \shoumonkai{3} $\expval{\hat{n}^{2}}=\abs{\alpha}^{4}+\abs{\alpha}^{2}$，$\delta n=\abs{\alpha}$。$\alpha=2$ で $4$，$2$，$0.5$}
+\kenzan $\alpha=0$ では $\ket{0}$ に戻り，$\expval{\hat{n}}=0$，$\expval{\hat{H}}=\hbar\omega/2$，$\delta n=0$ で正しい。$\delta n/\expval{\hat{n}}=1/\abs{\alpha}$ は $\abs{\alpha}$ が大きいほど小さく，エネルギーの値が相対的にそろった古典的な振動に近づく。次元：$\hbar/b$ は運動量，$b$ は長さ。
+\tsumazuki $\expval{\hat{n}^{2}}$ を $\expval{\hat{n}}^{2}=\abs{\alpha}^{4}$ としない。$\hat{a}$ と $\hat{a}^{\dagger}$ の順序を入れ替えるときに $+1$ が出る。
+\end{tadashii}
+\end{mondai}
+
+\level{2}
+% toubun: kiroku\toubun\量子力学1\104_2026-12-08.tex
+\mondaibangou{2}
+\begin{mondai}{104-heisenberg}{計算}{生成消滅演算子とハミルトニアンの交換子，ハイゼンベルク表示での調和振動子の運動}
+% 出典: 演義 No.12 [3] p.2（[x,H]・[p,H] を，a・a† の交換子と運動方程式の形で問い直した）
+  質量 $m$・角振動数 $\omega$ の1次元調和振動子 $\hat{H}=\hbar\omega(\hat{a}^{\dagger}\hat{a}+1/2)$ を考える。ハイゼンベルク表示の演算子を $\hat{A}_{\mathrm{H}}(t)=\ee^{\ii\hat{H}t/\hbar}\hat{A}\,\ee^{-\ii\hat{H}t/\hbar}$（$\hat{A}_{\mathrm{H}}(0)=\hat{A}$）とする。
+  \begin{shoumon}
+    \item 交換子 $\comm{\hat{a}}{\hat{H}}$ と $\comm{\hat{a}^{\dagger}}{\hat{H}}$ を，$\comm{\hat{a}}{\hat{a}^{\dagger}}=1$ を使って求めよ。
+    \item $\hat{a}_{\mathrm{H}}(t)$ の運動方程式を書いて解き，$\hat{a}_{\mathrm{H}}(t)$ を $\hat{a}$ と $t$ で表せ。
+    \item $\hat{x}_{\mathrm{H}}(t)$ と $\hat{p}_{\mathrm{H}}(t)$ を $\hat{x}$・$\hat{p}$・$t$ で表せ。また，$\dv{\hat{x}_{\mathrm{H}}}{t}=\hat{p}_{\mathrm{H}}/m$ を確かめよ。
+    \item 時刻 $t=0$ の状態が $\ket{\psi}=(\ket{0}+\ket{1})/\sqrt{2}$ のとき，時刻 $t$ の期待値 $\expval{\hat{x}}_{t}$ と $\expval{\hat{p}}_{t}$ を求めよ。
+  \end{shoumon}
+\notekiroku{2026-12-08 B ◎◎◎◎ (ヒント1)}
+\begin{kotaeutsushi}{2026-12-08}
+\toi{1}{◎}{}
+\begin{align*}
+\comm{\hat{a}}{\hat{H}}&=\hbar\omega\bigl(\comm{\hat{a}}{\hat{a}^{\dagger}\hat{a}}+\comm{\hat{a}}{1/2}\bigr)\\
+&=\hbar\omega\bigl(\comm{\hat{a}}{\hat{a}^{\dagger}}\hat{a}+\hat{a}^{\dagger}\comm{\hat{a}}{\hat{a}}\bigr)\\
+&=\hbar\omega\,\hat{a}
+\end{align*}
+\begin{align*}
+\comm{\hat{a}^{\dagger}}{\hat{H}}&=\hbar\omega\bigl(\comm{\hat{a}^{\dagger}}{\hat{a}^{\dagger}\hat{a}}+\comm{\hat{a}^{\dagger}}{1/2}\bigr)\\
+&=\hbar\omega\bigl(\comm{\hat{a}^{\dagger}}{\hat{a}^{\dagger}}\hat{a}+\hat{a}^{\dagger}\comm{\hat{a}^{\dagger}}{\hat{a}}\bigr)\\
+&=-\hbar\omega\,\hat{a}^{\dagger}
+\end{align*}
+\toi{2}{◎}{}
+\begin{align*}
+\dv{\hat{a}_{\mathrm{H}}(t)}{t}&=-\frac{\ii}{\hbar}\comm{\hat{a}_{\mathrm{H}}}{\hat{H}}\\
+&=-\frac{\ii}{\hbar}\ee^{\ii\hat{H}t/\hbar}\comm{\hat{a}}{\hat{H}}\ee^{-\ii\hat{H}t/\hbar}\\
+&=-\frac{\ii}{\hbar}\hbar\omega\,\ee^{\ii\hat{H}t/\hbar}\hat{a}\,\ee^{-\ii\hat{H}t/\hbar}\\
+&=-\ii\omega\,\hat{a}_{\mathrm{H}}(t)
+\end{align*}
+\[ \hat{a}_{\mathrm{H}}(t)=\ee^{-\ii\omega t}\hat{a} \]
+\toi{3}{◎}{}
+\begin{align*}
+\hat{x}_{\mathrm{H}}(t)&=\sqrt{\frac{\hbar}{2m\omega}}\bigl(\hat{a}_{\mathrm{H}}(t)+\hat{a}^{\dagger}_{\mathrm{H}}(t)\bigr)\\
+&=\sqrt{\frac{\hbar}{2m\omega}}\bigl(\ee^{-\ii\omega t}\hat{a}+\ee^{\ii\omega t}\hat{a}^{\dagger}\bigr)\\
+&=\sqrt{\frac{\hbar}{2m\omega}}\biggl(\ee^{-\ii\omega t}\Bigl(\sqrt{\frac{m\omega}{2\hbar}}\,\hat{x}+\ii\sqrt{\frac{1}{2m\hbar\omega}}\,\hat{p}\Bigr)\\
+&\qquad+\ee^{\ii\omega t}\Bigl(\sqrt{\frac{m\omega}{2\hbar}}\,\hat{x}-\ii\sqrt{\frac{1}{2m\hbar\omega}}\,\hat{p}\Bigr)\biggr)\\
+&=\frac{1}{2}(\ee^{-\ii\omega t}+\ee^{\ii\omega t})\hat{x}\\
+&\qquad+\frac{\ii}{2m\omega}(\ee^{-\ii\omega t}-\ee^{\ii\omega t})\hat{p}\\
+&=\cos\omega t\,\hat{x}+\frac{1}{m\omega}\sin\omega t\,\hat{p}
+\end{align*}
+\begin{align*}
+\hat{p}_{\mathrm{H}}(t)&=\ii\sqrt{\frac{m\hbar\omega}{2}}\bigl(\hat{a}^{\dagger}_{\mathrm{H}}(t)-\hat{a}_{\mathrm{H}}(t)\bigr)\\
+&=\ii\sqrt{\frac{m\hbar\omega}{2}}\bigl(\ee^{\ii\omega t}\hat{a}^{\dagger}-\ee^{-\ii\omega t}\hat{a}\bigr)\\
+&=\ii\sqrt{\frac{m\hbar\omega}{2}}\biggl(\sqrt{\frac{m\omega}{2\hbar}}(\ee^{\ii\omega t}-\ee^{-\ii\omega t})\hat{x}\\
+&\qquad-\ii\sqrt{\frac{1}{2m\hbar\omega}}(\ee^{\ii\omega t}+\ee^{-\ii\omega t})\hat{p}\biggr)\\
+&=-m\omega\sin\omega t\,\hat{x}+\cos\omega t\,\hat{p}
+\end{align*}
+\begin{align*}
+\dv{\hat{x}_{\mathrm{H}}}{t}&=-\omega\sin\omega t\,\hat{x}+\frac{1}{m}\cos\omega t\,\hat{p}\\
+&=\frac{\hat{p}_{\mathrm{H}}}{m}
+\end{align*}
+\toi{4}{◎}{}
+\begin{align*}
+\matrixel{\psi}{\hat{a}}{\psi}&=\frac{\bra{0}+\bra{1}}{\sqrt{2}}\cdot\frac{0+\ket{0}}{\sqrt{2}}\\
+&=\frac{1}{2}
+\end{align*}
+\begin{align*}
+\matrixel{\psi}{\hat{a}^{\dagger}}{\psi}&=\frac{0+\bra{0}}{\sqrt{2}}\cdot\frac{\ket{0}+\ket{1}}{\sqrt{2}}\\
+&=\frac{1}{2}
+\end{align*}
+\begin{align*}
+\matrixel{\psi}{\hat{x}}{\psi}&=\sqrt{\frac{\hbar}{2m\omega}}\bigl(\matrixel{\psi}{\hat{a}}{\psi}\\
+&\qquad+\matrixel{\psi}{\hat{a}^{\dagger}}{\psi}\bigr)\\
+&=\sqrt{\frac{\hbar}{2m\omega}}
+\end{align*}
+\begin{align*}
+\matrixel{\psi}{\hat{p}}{\psi}&=\kakimachigai{\sqrt{\frac{m\hbar\omega}{2}}}{\ii\sqrt{\cdots}}\bigl(\matrixel{\psi}{\hat{a}^{\dagger}}{\psi}\\
+&\qquad-\matrixel{\psi}{\hat{a}}{\psi}\bigr)\\
+&=0
+\end{align*}
+\begin{align*}
+\expval{\hat{x}}_{t}&=\matrixel{\psi}{\hat{x}}{\psi}\cos\omega t\\
+&\qquad+\frac{1}{m\omega}\matrixel{\psi}{\hat{p}}{\psi}\sin\omega t\\
+&=\sqrt{\frac{\hbar}{2m\omega}}\cos\omega t
+\end{align*}
+\begin{align*}
+\expval{\hat{p}}_{t}&=-m\omega\matrixel{\psi}{\hat{x}}{\psi}\sin\omega t\\
+&\qquad+\matrixel{\psi}{\hat{p}}{\psi}\cos\omega t\\
+&=-\sqrt{\frac{m\hbar\omega}{2}}\sin\omega t
+\end{align*}
+\end{kotaeutsushi}
+\end{mondai}
+
+% toubun: kiroku\toubun\量子力学1\170_2026-12-08.tex
+\mondaibangou{3}
+\begin{mondai}{170-lemma}{計算}{$\ee^{sB}A\ee^{-sB}$ の微分方程式による評価と，数演算子の指数による位相空間の回転}
+線形演算子 $A,B$ と実数 $s$ について $F(s)=\ee^{sB}A\ee^{-sB}$ とおく。
+  \begin{shoumon}
+    \item $\dv{F}{s}=[B,F(s)]$ を示せ。
+    \item (i) $[B,A]=c$（$c$ は複素数。恒等演算子の $c$ 倍）のとき $F(s)=A+cs$ を示せ。(ii) $[B,A]=\lambda A$（$\lambda$ は複素数）のとき $F(s)=\ee^{\lambda s}A$ を示せ。
+    \item $[\hat{a},\hat{a}^{\dagger}]=1$，$\hat{n}=\hat{a}^{\dagger}\hat{a}$，$\theta$ を実数とする。$\ee^{\ii\theta\hat{n}}\hat{a}\,\ee^{-\ii\theta\hat{n}}$ と $\ee^{\ii\theta\hat{n}}\hat{a}^{\dagger}\ee^{-\ii\theta\hat{n}}$ を求めよ。
+    \item この小問に限り，$\hat{X}_{1},\hat{X}_{2}$ を無次元の演算子 $\hat{X}_{1}=(\hat{a}+\hat{a}^{\dagger})/\sqrt{2}$，$\hat{X}_{2}=\ii(\hat{a}^{\dagger}-\hat{a})/\sqrt{2}$（$[\hat{X}_{1},\hat{X}_{2}]=\ii$）とする。$\ee^{\ii\theta\hat{n}}\hat{X}_{1}\,\ee^{-\ii\theta\hat{n}}$ と $\ee^{\ii\theta\hat{n}}\hat{X}_{2}\,\ee^{-\ii\theta\hat{n}}$ を $\hat{X}_{1},\hat{X}_{2},\theta$ で表せ。さらに $\theta=\pi/2$ のとき $\hat{X}_{1},\hat{X}_{2}$ がそれぞれ何に移るかを答え，$(X_{1},X_{2})$ 平面の図形的な操作として解釈せよ。
+  \end{shoumon}
+\notekiroku{2026-12-08 B ◎◎◎○ (ヒント1)}
+\begin{kotaeutsushi}{2026-12-08}
+\toi{1}{◎}{}
+\begin{align*}
+\dv{F}{s}&=B\ee^{sB}A\ee^{-sB}+\ee^{sB}A(-B)\ee^{-sB}\\
+&=BF(s)-F(s)B\quad(\text{$B$ と $\ee^{-sB}$ は可換})\\
+&=[B,F(s)]
+\end{align*}
+\toi{2}{◎}{}
+(i)
+\begin{align*}
+[B,F(s)]&=\ee^{sB}(BA)\ee^{-sB}-\ee^{sB}(AB)\ee^{-sB}\\
+&=\ee^{sB}[B,A]\ee^{-sB}\\
+&=\ee^{sB}c\,\ee^{-sB}\\
+&=c
+\end{align*}
+\[ \dv{F}{s}=c,\qquad F(0)=A \]
+\[ \therefore\ F(s)=A+cs \]
+(ii)
+\begin{align*}
+\dv{F}{s}&=\lambda\ee^{sB}A\ee^{-sB}\\
+&=\lambda F(s)
+\end{align*}
+\[ \therefore\ F(s)=\ee^{\lambda s}A \]
+\toi{3}{◎}{}
+\begin{align*}
+[\hat{n},\hat{a}]&=[\hat{a}^{\dagger}\hat{a},\hat{a}]\\
+&=\hat{a}^{\dagger}[\hat{a},\hat{a}]+[\hat{a}^{\dagger},\hat{a}]\hat{a}\\
+&=-\hat{a}
+\end{align*}
+\[ \ee^{\ii\theta\hat{n}}\hat{a}\,\ee^{-\ii\theta\hat{n}}=\ee^{-\ii\theta}\hat{a} \]
+\begin{align*}
+[\hat{n},\hat{a}^{\dagger}]&=[\hat{a}^{\dagger}\hat{a},\hat{a}^{\dagger}]\\
+&=\hat{a}^{\dagger}[\hat{a},\hat{a}^{\dagger}]+[\hat{a}^{\dagger},\hat{a}^{\dagger}]\hat{a}\\
+&=\hat{a}^{\dagger}
+\end{align*}
+\[ \ee^{\ii\theta\hat{n}}\hat{a}^{\dagger}\ee^{-\ii\theta\hat{n}}=\ee^{\ii\theta}\hat{a}^{\dagger} \]
+\toi{4}{○}{記述}
+\begin{align*}
+\ee^{\ii\theta\hat{n}}\hat{X}_{1}\ee^{-\ii\theta\hat{n}}
+&=\frac{1}{\sqrt{2}}\bigl(\ee^{\ii\theta\hat{n}}\hat{a}\,\ee^{-\ii\theta\hat{n}}\\
+&\qquad+\ee^{\ii\theta\hat{n}}\hat{a}^{\dagger}\ee^{-\ii\theta\hat{n}}\bigr)\\
+&=\frac{1}{\sqrt{2}}(\ee^{-\ii\theta}\hat{a}+\ee^{\ii\theta}\hat{a}^{\dagger})\\
+&=\frac{1}{\sqrt{2}}\bigl(\cos\theta(\hat{a}+\hat{a}^{\dagger})\\
+&\qquad+\ii\sin\theta(\hat{a}^{\dagger}-\hat{a})\bigr)\\
+&=\hat{X}_{1}\cos\theta+\hat{X}_{2}\sin\theta
+\end{align*}
+\begin{align*}
+\ee^{\ii\theta\hat{n}}\hat{X}_{2}\ee^{-\ii\theta\hat{n}}
+&=\frac{\ii}{\sqrt{2}}\bigl(\ee^{\ii\theta\hat{n}}\hat{a}^{\dagger}\ee^{-\ii\theta\hat{n}}\\
+&\qquad-\ee^{\ii\theta\hat{n}}\hat{a}\,\ee^{-\ii\theta\hat{n}}\bigr)\\
+&=\frac{\ii}{\sqrt{2}}(\ee^{\ii\theta}\hat{a}^{\dagger}-\ee^{-\ii\theta}\hat{a})\\
+&=\frac{\ii}{\sqrt{2}}\bigl(\cos\theta(\hat{a}^{\dagger}-\hat{a})\\
+&\qquad\kakimachigai{-\sin\theta}{+\ii\sin\theta}(\hat{a}+\hat{a}^{\dagger})\bigr)\\
+&=\hat{X}_{2}\cos\theta-\hat{X}_{1}\sin\theta
+\end{align*}
+$\theta=\pi/2$
+\[ \ee^{\ii\pi\hat{n}/2}\hat{X}_{1}\ee^{-\ii\pi\hat{n}/2}=\hat{X}_{2} \]
+\[ \ee^{\ii\pi\hat{n}/2}\hat{X}_{2}\ee^{-\ii\pi\hat{n}/2}=-\hat{X}_{1} \]
+$(\hat{X}_{1},\hat{X}_{2})$ を $\theta$ \nuke{時計回りに} 回転
+\[ \begin{pmatrix}\ee^{\ii\theta\hat{n}}\hat{X}_{1}\ee^{-\ii\theta\hat{n}}\\ \ee^{\ii\theta\hat{n}}\hat{X}_{2}\ee^{-\ii\theta\hat{n}}\end{pmatrix}=\begin{pmatrix}\cos\theta&\sin\theta\\-\sin\theta&\cos\theta\end{pmatrix}\begin{pmatrix}\hat{X}_{1}\\ \kakimachigai{\hat{X}_{1}}{\hat{X}_{2}}\end{pmatrix} \]
+\naze{回転の向きが無い。正の角 $\theta$ の回転はふつう反時計回りを指すので，「$\theta$ 回転」だけでは逆向きに読める。書いた行列は点 $(X_{1},X_{2})=(1,0)$ を $(\cos\theta,-\sin\theta)$ に移すので，原点のまわりの角度 $\theta$ の時計回りの回転である（$\theta=\pi/2$ で $X_{1}$ 軸が $X_{2}$ 軸へ，$X_{2}$ 軸が $-X_{1}$ 軸へ移ることと同じ）。}
+\end{kotaeutsushi}
+\begin{kizuki}
+\item 位相空間の回転の向きは，点 $(1,0)$ がどこへ移るかで決めて言葉で書く。ここでは $(1,0)\to(\cos\theta,-\sin\theta)$ で時計回りである。$\theta=\omega t$ とすると問題2 (3) の $\hat{x}_{\mathrm{H}}=\hat{x}\cos\omega t+\hat{p}\sin(\omega t)/(m\omega)$ と同じ形で，調和振動子の時間発展が位相空間の時計回りの回転であることにつながる。
+\end{kizuki}
+\begin{tadashii}
+\houshin $\ee^{sB}$ の微分が $B\ee^{sB}=\ee^{sB}B$ であることを使い，$F(s)$ の微分方程式を立てて解く。解の一意性は，$s=0$ でのすべての階数の微分が決まればテイラー展開が決まることから言える。
+\keisan
+\shoumonkai{1} 積の微分より
+  \[
+    \dv{F}{s}=B\ee^{sB}A\ee^{-sB}+\ee^{sB}A(-B)\ee^{-sB}=\ee^{sB}(BA-AB)\ee^{-sB}=BF(s)-F(s)B=[B,F(s)] .
+  \]
+\shoumonkai{2} (i) $\dv{F}{s}=\ee^{sB}[B,A]\ee^{-sB}=c$。$F(0)=A$ から積分して $F(s)=A+cs$。
+  (ii) $\dv{F}{s}=\ee^{sB}\lambda A\ee^{-sB}=\lambda F(s)$。繰り返すと $F$ の $n$ 階微分は $\lambda^{n}F(s)$ で，$s=0$ で $\lambda^{n}A$。テイラー展開すると
+  \[
+    F(s)=\sum_{n=0}^{\infty}\frac{(\lambda s)^{n}}{n!}A=\ee^{\lambda s}A .
+  \]
+\shoumonkai{3} $[\hat{n},\hat{a}]=\hat{a}^{\dagger}\hat{a}\hat{a}-\hat{a}\hat{a}^{\dagger}\hat{a}=[\hat{a}^{\dagger},\hat{a}]\hat{a}=-\hat{a}$，$[\hat{n},\hat{a}^{\dagger}]=\hat{a}^{\dagger}[\hat{a},\hat{a}^{\dagger}]=\hat{a}^{\dagger}$。$B=\ii\hat{n}$，$s=\theta$ とすると $[\ii\hat{n},\hat{a}]=-\ii\hat{a}$（$\lambda=-\ii$），$[\ii\hat{n},\hat{a}^{\dagger}]=\ii\hat{a}^{\dagger}$（$\lambda=\ii$）。(2)(ii) より $\ee^{\ii\theta\hat{n}}\hat{a}\,\ee^{-\ii\theta\hat{n}}=\ee^{-\ii\theta}\hat{a}$，$\ee^{\ii\theta\hat{n}}\hat{a}^{\dagger}\ee^{-\ii\theta\hat{n}}=\ee^{\ii\theta}\hat{a}^{\dagger}$。
+\shoumonkai{4} (3) を代入して
+  \begin{align*}
+    \ee^{\ii\theta\hat{n}}\hat{X}_{1}\,\ee^{-\ii\theta\hat{n}}&=\frac{\ee^{-\ii\theta}\hat{a}+\ee^{\ii\theta}\hat{a}^{\dagger}}{\sqrt{2}}\\
+    &=\cos\theta\,\frac{\hat{a}+\hat{a}^{\dagger}}{\sqrt{2}}+\sin\theta\,\frac{\ii(\hat{a}^{\dagger}-\hat{a})}{\sqrt{2}}=\hat{X}_{1}\cos\theta+\hat{X}_{2}\sin\theta,\\
+    \ee^{\ii\theta\hat{n}}\hat{X}_{2}\,\ee^{-\ii\theta\hat{n}}&=\frac{\ii(\ee^{\ii\theta}\hat{a}^{\dagger}-\ee^{-\ii\theta}\hat{a})}{\sqrt{2}}\\
+    &=\cos\theta\,\frac{\ii(\hat{a}^{\dagger}-\hat{a})}{\sqrt{2}}-\sin\theta\,\frac{\hat{a}+\hat{a}^{\dagger}}{\sqrt{2}}=\hat{X}_{2}\cos\theta-\hat{X}_{1}\sin\theta .
+  \end{align*}
+  （$\ee^{\pm\ii\theta}=\cos\theta\pm\ii\sin\theta$ を展開し，$\hat{a}$ と $\hat{a}^{\dagger}$ の係数をまとめた。）$\theta=\pi/2$ では $\hat{X}_{1}\to\hat{X}_{2}$，$\hat{X}_{2}\to-\hat{X}_{1}$。$(X_{1},X_{2})$ 平面上の点 $(X_{1},X_{2})$ を $(X_{1}\cos\theta+X_{2}\sin\theta,\,-X_{1}\sin\theta+X_{2}\cos\theta)$ に移す操作，すなわち原点のまわりの角度 $\theta$ の時計回りの回転である。
+\kotae{\shoumonkai{1} $\dv{F}{s}=[B,F(s)]$ \shoumonkai{2} (i) $F(s)=A+cs$，(ii) $F(s)=\ee^{\lambda s}A$ \shoumonkai{3} $\ee^{-\ii\theta}\hat{a}$，$\ee^{\ii\theta}\hat{a}^{\dagger}$ \shoumonkai{4} $\hat{X}_{1}\cos\theta+\hat{X}_{2}\sin\theta$，$\hat{X}_{2}\cos\theta-\hat{X}_{1}\sin\theta$。$\theta=\pi/2$ で $\hat{X}_{1}\to\hat{X}_{2}$，$\hat{X}_{2}\to-\hat{X}_{1}$。位相空間の角度 $\theta$ の時計回りの回転}
+\kenzan $\theta=0$ で恒等変換，$\theta=2\pi$ で元に戻る。(3) の2式は互いにエルミート共役で整合する。変換後も交換関係が保たれる：$[\hat{X}_{1}\cos\theta+\hat{X}_{2}\sin\theta,\ \hat{X}_{2}\cos\theta-\hat{X}_{1}\sin\theta]=\cos^{2}\theta\,[\hat{X}_{1},\hat{X}_{2}]-\sin^{2}\theta\,[\hat{X}_{2},\hat{X}_{1}]=\ii$（ユニタリ変換は交換関係を保つ）。(2)(i) は $[B,A]$ が数なので展開公式の級数が1次で止まる場合に当たる。
+\tsumazuki $[\hat{n},\hat{a}]=-\hat{a}$ の符号を逆にすると，(3) の位相 $\ee^{\mp\ii\theta}$ が入れ替わる。$\hat{a}$ は $\hat{n}$ を1下げるので負符号になる，と覚えるとよい。
+\end{tadashii}
+\end{mondai}
+
+\noteowari
+\end{document}

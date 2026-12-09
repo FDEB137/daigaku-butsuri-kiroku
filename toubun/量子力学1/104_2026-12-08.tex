@@ -1,0 +1,72 @@
+% 量子力学1 量子力学1-21 問題2（104-heisenberg） 解いた日 2026-12-08
+%% kotae
+\toi{1}{◎}{}
+\begin{align*}
+\comm{\hat{a}}{\hat{H}}&=\hbar\omega\bigl(\comm{\hat{a}}{\hat{a}^{\dagger}\hat{a}}+\comm{\hat{a}}{1/2}\bigr)\\
+&=\hbar\omega\bigl(\comm{\hat{a}}{\hat{a}^{\dagger}}\hat{a}+\hat{a}^{\dagger}\comm{\hat{a}}{\hat{a}}\bigr)\\
+&=\hbar\omega\,\hat{a}
+\end{align*}
+\begin{align*}
+\comm{\hat{a}^{\dagger}}{\hat{H}}&=\hbar\omega\bigl(\comm{\hat{a}^{\dagger}}{\hat{a}^{\dagger}\hat{a}}+\comm{\hat{a}^{\dagger}}{1/2}\bigr)\\
+&=\hbar\omega\bigl(\comm{\hat{a}^{\dagger}}{\hat{a}^{\dagger}}\hat{a}+\hat{a}^{\dagger}\comm{\hat{a}^{\dagger}}{\hat{a}}\bigr)\\
+&=-\hbar\omega\,\hat{a}^{\dagger}
+\end{align*}
+\toi{2}{◎}{}
+\begin{align*}
+\dv{\hat{a}_{\mathrm{H}}(t)}{t}&=-\frac{\ii}{\hbar}\comm{\hat{a}_{\mathrm{H}}}{\hat{H}}\\
+&=-\frac{\ii}{\hbar}\ee^{\ii\hat{H}t/\hbar}\comm{\hat{a}}{\hat{H}}\ee^{-\ii\hat{H}t/\hbar}\\
+&=-\frac{\ii}{\hbar}\hbar\omega\,\ee^{\ii\hat{H}t/\hbar}\hat{a}\,\ee^{-\ii\hat{H}t/\hbar}\\
+&=-\ii\omega\,\hat{a}_{\mathrm{H}}(t)
+\end{align*}
+\[ \hat{a}_{\mathrm{H}}(t)=\ee^{-\ii\omega t}\hat{a} \]
+\toi{3}{◎}{}
+\begin{align*}
+\hat{x}_{\mathrm{H}}(t)&=\sqrt{\frac{\hbar}{2m\omega}}\bigl(\hat{a}_{\mathrm{H}}(t)+\hat{a}^{\dagger}_{\mathrm{H}}(t)\bigr)\\
+&=\sqrt{\frac{\hbar}{2m\omega}}\bigl(\ee^{-\ii\omega t}\hat{a}+\ee^{\ii\omega t}\hat{a}^{\dagger}\bigr)\\
+&=\sqrt{\frac{\hbar}{2m\omega}}\biggl(\ee^{-\ii\omega t}\Bigl(\sqrt{\frac{m\omega}{2\hbar}}\,\hat{x}+\ii\sqrt{\frac{1}{2m\hbar\omega}}\,\hat{p}\Bigr)\\
+&\qquad+\ee^{\ii\omega t}\Bigl(\sqrt{\frac{m\omega}{2\hbar}}\,\hat{x}-\ii\sqrt{\frac{1}{2m\hbar\omega}}\,\hat{p}\Bigr)\biggr)\\
+&=\frac{1}{2}(\ee^{-\ii\omega t}+\ee^{\ii\omega t})\hat{x}\\
+&\qquad+\frac{\ii}{2m\omega}(\ee^{-\ii\omega t}-\ee^{\ii\omega t})\hat{p}\\
+&=\cos\omega t\,\hat{x}+\frac{1}{m\omega}\sin\omega t\,\hat{p}
+\end{align*}
+\begin{align*}
+\hat{p}_{\mathrm{H}}(t)&=\ii\sqrt{\frac{m\hbar\omega}{2}}\bigl(\hat{a}^{\dagger}_{\mathrm{H}}(t)-\hat{a}_{\mathrm{H}}(t)\bigr)\\
+&=\ii\sqrt{\frac{m\hbar\omega}{2}}\bigl(\ee^{\ii\omega t}\hat{a}^{\dagger}-\ee^{-\ii\omega t}\hat{a}\bigr)\\
+&=\ii\sqrt{\frac{m\hbar\omega}{2}}\biggl(\sqrt{\frac{m\omega}{2\hbar}}(\ee^{\ii\omega t}-\ee^{-\ii\omega t})\hat{x}\\
+&\qquad-\ii\sqrt{\frac{1}{2m\hbar\omega}}(\ee^{\ii\omega t}+\ee^{-\ii\omega t})\hat{p}\biggr)\\
+&=-m\omega\sin\omega t\,\hat{x}+\cos\omega t\,\hat{p}
+\end{align*}
+\begin{align*}
+\dv{\hat{x}_{\mathrm{H}}}{t}&=-\omega\sin\omega t\,\hat{x}+\frac{1}{m}\cos\omega t\,\hat{p}\\
+&=\frac{\hat{p}_{\mathrm{H}}}{m}
+\end{align*}
+\toi{4}{◎}{}
+\begin{align*}
+\matrixel{\psi}{\hat{a}}{\psi}&=\frac{\bra{0}+\bra{1}}{\sqrt{2}}\cdot\frac{0+\ket{0}}{\sqrt{2}}\\
+&=\frac{1}{2}
+\end{align*}
+\begin{align*}
+\matrixel{\psi}{\hat{a}^{\dagger}}{\psi}&=\frac{0+\bra{0}}{\sqrt{2}}\cdot\frac{\ket{0}+\ket{1}}{\sqrt{2}}\\
+&=\frac{1}{2}
+\end{align*}
+\begin{align*}
+\matrixel{\psi}{\hat{x}}{\psi}&=\sqrt{\frac{\hbar}{2m\omega}}\bigl(\matrixel{\psi}{\hat{a}}{\psi}\\
+&\qquad+\matrixel{\psi}{\hat{a}^{\dagger}}{\psi}\bigr)\\
+&=\sqrt{\frac{\hbar}{2m\omega}}
+\end{align*}
+\begin{align*}
+\matrixel{\psi}{\hat{p}}{\psi}&=\kakimachigai{\sqrt{\frac{m\hbar\omega}{2}}}{\ii\sqrt{\cdots}}\bigl(\matrixel{\psi}{\hat{a}^{\dagger}}{\psi}\\
+&\qquad-\matrixel{\psi}{\hat{a}}{\psi}\bigr)\\
+&=0
+\end{align*}
+\begin{align*}
+\expval{\hat{x}}_{t}&=\matrixel{\psi}{\hat{x}}{\psi}\cos\omega t\\
+&\qquad+\frac{1}{m\omega}\matrixel{\psi}{\hat{p}}{\psi}\sin\omega t\\
+&=\sqrt{\frac{\hbar}{2m\omega}}\cos\omega t
+\end{align*}
+\begin{align*}
+\expval{\hat{p}}_{t}&=-m\omega\matrixel{\psi}{\hat{x}}{\psi}\sin\omega t\\
+&\qquad+\matrixel{\psi}{\hat{p}}{\psi}\cos\omega t\\
+&=-\sqrt{\frac{m\hbar\omega}{2}}\sin\omega t
+\end{align*}
+%% kizuki
