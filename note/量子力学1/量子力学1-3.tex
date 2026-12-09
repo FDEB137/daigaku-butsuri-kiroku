@@ -1,23 +1,24 @@
 \documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
 \input{../../../templates/note.tex}
-\noteprint{量子力学1　第3章「確率解釈・確率の流れ・期待値と Ehrenfest の定理」}{2026-11-25}
+\noteprint{量子力学1　第3章「確率解釈・確率の流れ・期待値と Ehrenfest の定理」}{2026-12-09}
 %% note-moto	problems\量子力学1\shou03\量子力学1-3.tex
 \begin{document}
 \begin{kirokuichiran}
-  \ichirangyou{\hyperlink{bt-m-017-norm}{1}}{L1・計算}{◎◎◎△}{A}{2026-10-18 (4)計算}
-  \ichirangyou{\hyperlink{bt-m-018-current}{2}}{L1・計算}{○○◎}{B}{2026-10-21 2回目 (1)記述 (2)記述}
-  \ichirangyou{3}{L1・計算}{}{未着手}{}
-  \ichirangyou{\hyperlink{bt-m-067-classical}{4}}{L1・計算}{◎○◎}{A}{2026-11-10 (2)単位}
-  \ichirangyou{\hyperlink{bt-m-020-gauss}{5}}{L2・計算}{◎△○}{B}{2026-10-18 (2)計算 (3)計算}
-  \ichirangyou{\hyperlink{bt-m-021-reflect}{6}}{L2・計算}{△○△}{C}{2026-10-18 (1)立式 (2)記述 (3)計算}
-  \ichirangyou{\hyperlink{bt-m-022-box}{7}}{L2・計算}{◎◎◎◎}{S}{2026-10-18}
-  \ichirangyou{8}{L2・計算}{}{未着手}{}
-  \ichirangyou{\hyperlink{bt-m-070-anharm}{9}}{L2・計算}{◎◎◎△}{B}{2026-11-11 ヒント1 (4)未着手}
-  \ichirangyou{\hyperlink{bt-m-025-absorb}{10}}{L3・導出}{◎◎◎}{S}{2026-10-29}
-  \ichirangyou{11}{L3・計算}{}{未着手}{}
-  \ichirangyou{12}{L3・導出}{}{未着手}{}
-  \ichirangyou{\hyperlink{bt-m-071-virial}{13}}{L3・導出}{◎◎◎◎}{B}{2026-11-11 ヒント1}
-  \ichirangyou{14}{L4・導出}{}{未着手}{}
+  \ichiranshuukei{2}{2}{4}{1}{5}{\fukushuu{bt-m-017-norm}{1}\fukushuu{bt-m-020-gauss}{5}\fukushuu{bt-m-021-reflect}{6}\fukushuu{bt-m-070-anharm}{9}}
+  \ichirangyou[y]{\hyperlink{bt-m-017-norm}{1}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{△}}{A}{2026-10-18}{}{(4)計算}
+  \ichirangyou{\hyperlink{bt-m-018-current}{2}}{L1・計算}{\hantei{○}\hantei{○}\hantei{◎}}{B}{2026-10-21}{2回目}{(1)記述 (2)記述 \saihatsu}
+  \ichirangyou{3}{L1・計算}{}{未着手}{}{}{}
+  \ichirangyou{\hyperlink{bt-m-067-classical}{4}}{L1・計算}{\hantei{◎}\hantei{○}\hantei{◎}}{A}{2026-11-10}{}{(2)単位 \saihatsu}
+  \ichirangyou[y]{\hyperlink{bt-m-020-gauss}{5}}{L2・計算}{\hantei{◎}\hantei{△}\hantei{○}}{B}{2026-10-18}{}{(2)計算 (3)計算 \saihatsu}
+  \ichirangyou[y]{\hyperlink{bt-m-021-reflect}{6}}{L2・計算}{\hantei{△}\hantei{○}\hantei{△}}{C}{2026-10-18}{}{(1)立式 (2)記述 (3)計算}
+  \ichirangyou{\hyperlink{bt-m-022-box}{7}}{L2・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-10-18}{}{}
+  \ichirangyou{8}{L2・計算}{}{未着手}{}{}{}
+  \ichirangyou[y]{\hyperlink{bt-m-070-anharm}{9}}{L2・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{△}}{B}{2026-11-11}{ヒント1}{(4)未着手 \saihatsu}
+  \ichirangyou{\hyperlink{bt-m-025-absorb}{10}}{L3・導出}{\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-10-29}{}{}
+  \ichirangyou{11}{L3・計算}{}{未着手}{}{}{}
+  \ichirangyou{12}{L3・導出}{}{未着手}{}{}{}
+  \ichirangyou{\hyperlink{bt-m-071-virial}{13}}{L3・導出}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{◎}}{B}{2026-11-11}{ヒント1}{}
+  \ichirangyou{14}{L4・導出}{}{未着手}{}{}{}
 \end{kirokuichiran}
 
 \mondaihen
@@ -255,7 +256,7 @@ $t=0$ で $\expval{x}=x_{0}$ より $C_{1}=-m\omega x_{0}$
 \end{kizuki}
 \begin{tadashii}
 \houshin Ehrenfest の定理の2式から $\expval{x}$ の2階の微分方程式を作る。$V$ が1次式・2次式なら $\expval{\dd V/\dd x}$ は $\expval{x}$ だけで書けるので，古典力学と同じ方程式になる。
-\keisan \shoumonkai{1} $\dd V/\dd x=mg$ は定数なので，$\expval{\dd V/\dd x}=mg$（$\psi$ は規格化されている）。よって
+\keisan \shoumonkai{1} \daiji{$\dd V/\dd x=mg$ は定数なので，$\expval{\dd V/\dd x}=mg$（$\psi$ は規格化されている）。}よって
 \[ \dv{\expval{p}}{t}=-mg\quad\Rightarrow\quad \expval{p}=p_{0}-mgt \]
 これを第1式に入れて積分する。
 \[ \dv{\expval{x}}{t}=\frac{p_{0}}{m}-gt\quad\Rightarrow\quad \expval{x}=x_{0}+\frac{p_{0}}{m}t-\frac{1}{2}gt^{2} \]
@@ -263,9 +264,9 @@ $t=0$ で $\expval{x}=x_{0}$ より $C_{1}=-m\omega x_{0}$
 \[ -\frac{1}{2}\times\qty{9.80}{\metre\per\second\squared}\times(\qty{0.200}{\second})^{2}=-\qty{0.196}{\metre} \]
 式に $m$ も $\hbar$ も入らないので，中性子の質量にも $\hbar$ にもよらない。
 
-\shoumonkai{3} $\dd V/\dd x=m\omega^{2}x$ なので $\expval{\dd V/\dd x}=m\omega^{2}\expval{x}$。第1式を $t$ で微分して第2式を使うと
+\shoumonkai{3} \daiji{$\dd V/\dd x=m\omega^{2}x$ は $x$ の1次式で，期待値は線形なので $\expval{\dd V/\dd x}=m\omega^{2}\expval{x}$。}第1式を $t$ で微分して第2式を使うと
 \[ \dv[2]{\expval{x}}{t}=\frac{1}{m}\dv{\expval{p}}{t}=-\omega^{2}\expval{x} \]
-一般解 $\expval{x}=A\cos\omega t+B\sin\omega t$ に，$t=0$ での $\expval{x}=x_{0}$ と $\dd\expval{x}/\dd t=p_{0}/m$ を課すと $A=x_{0}$，$B\omega=p_{0}/m$。よって
+一般解 $\expval{x}=A\cos\omega t+B\sin\omega t$ に，\daiji{$t=0$ での $\expval{x}=x_{0}$ と，Ehrenfest の定理の第1式から得られる $\dd\expval{x}/\dd t=p_{0}/m$} を課すと $A=x_{0}$，$B\omega=p_{0}/m$。よって
 \[ \expval{x}=x_{0}\cos\omega t+\frac{p_{0}}{m\omega}\sin\omega t,\qquad \expval{p}=m\dv{\expval{x}}{t}=p_{0}\cos\omega t-m\omega x_{0}\sin\omega t \]
 \kotae{\shoumonkai{1} $\expval{p}=p_{0}-mgt$，$\expval{x}=x_{0}+p_{0}t/m-gt^{2}/2$ \shoumonkai{2} $\qty{0.196}{\metre}$ 下がる（$\qty{-0.196}{\metre}$）。質量にも $\hbar$ にもよらない \shoumonkai{3} $\expval{x}=x_{0}\cos\omega t+\frac{p_{0}}{m\omega}\sin\omega t$，$\expval{p}=p_{0}\cos\omega t-m\omega x_{0}\sin\omega t$}
 \begin{ronten}
@@ -478,7 +479,7 @@ j&=0
   &=\ii k\abs{A}^{2}\left(\ee^{-\ii kx}+R^{*}\ee^{\ii kx}\right)\left(\ee^{\ii kx}-R\,\ee^{-\ii kx}\right)\\
   &=\ii k\abs{A}^{2}\left(1-\abs{R}^{2}-R\,\ee^{-2\ii kx}+R^{*}\ee^{2\ii kx}\right)
 \end{align*}
-である。$z=R\,\ee^{-2\ii kx}$ とおくと $R^{*}\ee^{2\ii kx}=z^{*}$ なので，交差項 $z^{*}-z=-2\ii\Im z$ は純虚数である。これに $\ii k\abs{A}^{2}$ を掛けると実数になり，虚部には寄与しない。よって
+である。$z=R\,\ee^{-2\ii kx}$ とおくと $R^{*}\ee^{2\ii kx}=z^{*}$ なので，\daiji{交差項 $z^{*}-z=-2\ii\Im z$ は純虚数である。これに $\ii k\abs{A}^{2}$ を掛けると実数になり，虚部には寄与しない。}よって
 \[
   \Im\left(\psi^{*}\pdv{\psi}{x}\right)=k\abs{A}^{2}\left(1-\abs{R}^{2}\right),\qquad
   j=\frac{\hbar k}{m}\abs{A}^{2}\left(1-\abs{R}^{2}\right)
@@ -491,17 +492,17 @@ j&=0
        =\abs{A}^{2}\left(1+\abs{R}^{2}+z+z^{*}\right)\\
       &=\abs{A}^{2}\left[1+\abs{R}^{2}+2\abs{R}\cos(2kx-\delta)\right]
 \end{align*}
-である（$z=\abs{R}\ee^{\ii(\delta-2kx)}$ より $2\Re z=2\abs{R}\cos(2kx-\delta)$）。$\rho$ は $x$ に依存するが $t$ にはよらないので，1次元の連続の式から
+である（$z=\abs{R}\ee^{\ii(\delta-2kx)}$ より $2\Re z=2\abs{R}\cos(2kx-\delta)$）。\daiji{$\rho$ は $x$ に依存するが $t$ にはよらないので，1次元の連続の式から}
 \[
   \pdv{j}{x}=-\pdv{\rho}{t}=0
 \]
-となる。連続の式が決めるのは $j$ の $x$ 微分と $\rho$ の $t$ 微分の関係であり，$\rho$ の $x$ 依存性は $j$ を制約しない。よって $j$ が $x$ によらないことは連続の式と矛盾しない。
+となる。\daiji{連続の式が決めるのは $j$ の $x$ 微分と $\rho$ の $t$ 微分の関係であり，$\rho$ の $x$ 依存性は $j$ を制約しない。}よって $j$ が $x$ によらないことは連続の式と矛盾しない。
 
 \shoumonkai{3} 平面波1つの確率流（$\ee^{\ii kx}$ 型は $+\hbar k\abs{\text{振幅}}^{2}/m$，$\ee^{-\ii kx}$ 型は $-\hbar k\abs{\text{振幅}}^{2}/m$）より
 \[
   j_{\mathrm{in}}=\frac{\hbar k}{m}\abs{A}^{2},\qquad j_{\mathrm{ref}}=-\frac{\hbar k}{m}\abs{A}^{2}\abs{R}^{2},\qquad j=j_{\mathrm{in}}+j_{\mathrm{ref}}
 \]
-である。正味の確率流は，$+x$ 向きの入射の流れから $-x$ 向きの反射の流れを引いたものであり，入射波と反射波の干渉（交差項）は $\rho$ には縞として現れるが，$j$ には寄与しない。$R=-1$ のとき $\psi=2\ii A\sin(kx)\,\ee^{-\ii\omega t}$ なので
+である。正味の確率流は，$+x$ 向きの入射の流れから $-x$ 向きの反射の流れを引いたものであり，\daiji{入射波と反射波の干渉（交差項）は $\rho$ には縞として現れるが，$j$ には寄与しない。}$R=-1$ のとき $\psi=2\ii A\sin(kx)\,\ee^{-\ii\omega t}$ なので
 \[
   \rho=4\abs{A}^{2}\sin^{2}kx,\qquad j=0
 \]
@@ -696,7 +697,7 @@ $V'(\expval{x})=\beta x_{0}^{3}$\quad $3\beta x_{0}s^{2}$ の項がない。
 \end{kizuki}
 \begin{tadashii}
 \houshin 期待値の線形性から，$V'$ が $x$ の1次式なら $\expval{V'(x)}=V'(\expval{x})$。3次式以上では $x$ の高次の積率が入り，波束の広がりの分だけずれる。一般の場合はテイラー展開でずれの主要項を求める。
-\keisan \shoumonkai{1} $V'(x)=c_{1}+2c_{2}x$。$\psi$ は規格化されているので $\expval{c_{1}}=c_{1}$，期待値は線形なので
+\keisan \shoumonkai{1} $V'(x)=c_{1}+2c_{2}x$。\daiji{$\psi$ は規格化されているので $\expval{c_{1}}=c_{1}$，期待値は線形なので}
 \[ \expval{V'(x)}=c_{1}+2c_{2}\expval{x}=V'(\expval{x}) \]
 Ehrenfest の定理の2式から
 \[ m\dv[2]{\expval{x}}{t}=\dv{\expval{p}}{t}=-\expval{V'(x)}=-V'(\expval{x}) \]
@@ -710,10 +711,10 @@ Ehrenfest の定理の2式から
 
 \shoumonkai{3} 相対的なずれは
 \[ \frac{3\beta x_{0}s^{2}}{\beta x_{0}^{3}}=3\Bigl(\frac{s}{x_{0}}\Bigr)^{2}=3\times(\num{0.100})^{2}=\num{3.00e-2} \]
-\shoumonkai{4} $V'(x)$ を $\expval{x}$ のまわりで2次まで展開し，期待値をとる。$\expval{x-\expval{x}}=0$，$\expval{(x-\expval{x})^{2}}=(\delta x)^{2}$ なので
+\shoumonkai{4} \daiji{$V'(x)$ を $\expval{x}$ のまわりで2次まで展開し（3次以上の項は無視する），期待値をとる。}\daiji{$\expval{x-\expval{x}}=0$ なので1次の項は消え}，$\expval{(x-\expval{x})^{2}}=(\delta x)^{2}$ なので
 \[ \expval{V'(x)}\approx V'(\expval{x})+\frac{1}{2}V'''(\expval{x})(\delta x)^{2} \]
 したがって $\expval{x}$ が $m\,\dd^{2}\expval{x}/\dd t^{2}\approx-V'(\expval{x})$ にほぼ従うのは，補正が力に比べて小さいとき，すなわち
-\[ \frac{1}{2}\abs{V'''(\expval{x})}(\delta x)^{2}\ll\abs{V'(\expval{x})} \]
+\[ \daiji{\frac{1}{2}\abs{V'''(\expval{x})}(\delta x)^{2}\ll\abs{V'(\expval{x})}} \]
 のときである。言いかえると，波束の広がり $\delta x$ の範囲で力 $-V'(x)$ がほぼ一定とみなせる（力の変化の尺度に比べて波束が十分狭い）ときに，期待値は古典的な軌道に近い運動をする。$V$ が2次式以下なら $V'''=0$ で，(1) のとおり正確に従う。
 \kotae{\shoumonkai{1} $\expval{V'(x)}=c_{1}+2c_{2}\expval{x}=V'(\expval{x})$ \shoumonkai{2} $\expval{x}=x_{0}$，$\expval{V'(x)}=\beta(x_{0}^{3}+3x_{0}s^{2})$，$V'(\expval{x})=\beta x_{0}^{3}$ \shoumonkai{3} $\num{3.00e-2}$ \shoumonkai{4} $\expval{V'(x)}-V'(\expval{x})\approx\frac{1}{2}V'''(\expval{x})(\delta x)^{2}$。$\frac{1}{2}\abs{V'''}(\delta x)^{2}\ll\abs{V'}$（波束の幅の範囲で力がほぼ一定）のとき古典的に運動する}
 \begin{ronten}

@@ -1,20 +1,21 @@
 \documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
 \input{../../../templates/note.tex}
-\noteprint{量子力学1　第4章「数学的準備：デルタ関数・フーリエ級数・フーリエ変換」}{2026-11-30}
+\noteprint{量子力学1　第4章「数学的準備：デルタ関数・フーリエ級数・フーリエ変換」}{2026-12-09}
 %% note-moto	problems\量子力学1\shou04\量子力学1-4.tex
 \begin{document}
 \begin{kirokuichiran}
-  \ichirangyou{\hyperlink{bt-m-019-fourier}{1}}{L1・計算}{◎◎}{S}{2026-10-18}
-  \ichirangyou{\hyperlink{bt-m-028-delta}{2}}{L1・計算}{◎○◎}{A}{2026-10-28 (2)記述}
-  \ichirangyou{3}{L1・計算}{}{未着手}{}
-  \ichirangyou{\hyperlink{bt-m-032-deltaprop}{4}}{L2・導出}{◎○◎◎}{A}{2026-11-30 2回目 (2)計算}
-  \ichirangyou{5}{L2・計算}{}{未着手}{}
-  \ichirangyou{6}{L2・計算}{}{未着手}{}
-  \ichirangyou{7}{L2・計算}{}{未着手}{}
-  \ichirangyou{8}{L3・導出}{}{未着手}{}
-  \ichirangyou{9}{L3・計算}{}{未着手}{}
-  \ichirangyou{10}{L3・計算}{}{未着手}{}
-  \ichirangyou{11}{L4・導出}{}{未着手}{}
+  \ichiranshuukei{1}{2}{0}{0}{8}{}
+  \ichirangyou{\hyperlink{bt-m-019-fourier}{1}}{L1・計算}{\hantei{◎}\hantei{◎}}{S}{2026-10-18}{}{}
+  \ichirangyou{\hyperlink{bt-m-028-delta}{2}}{L1・計算}{\hantei{◎}\hantei{○}\hantei{◎}}{A}{2026-10-28}{}{(2)記述}
+  \ichirangyou{3}{L1・計算}{}{未着手}{}{}{}
+  \ichirangyou{\hyperlink{bt-m-032-deltaprop}{4}}{L2・導出}{\hantei{◎}\hantei{○}\hantei{◎}\hantei{◎}}{A}{2026-11-30}{2回目}{(2)計算 \saihatsu}
+  \ichirangyou{5}{L2・計算}{}{未着手}{}{}{}
+  \ichirangyou{6}{L2・計算}{}{未着手}{}{}{}
+  \ichirangyou{7}{L2・計算}{}{未着手}{}{}{}
+  \ichirangyou{8}{L3・導出}{}{未着手}{}{}{}
+  \ichirangyou{9}{L3・計算}{}{未着手}{}{}{}
+  \ichirangyou{10}{L3・計算}{}{未着手}{}{}{}
+  \ichirangyou{11}{L4・導出}{}{未着手}{}{}{}
 \end{kirokuichiran}
 
 \mondaihen
@@ -104,13 +105,13 @@ $a$ を大きくすると，$k_{1}$ は小さくなるため，関数が鋭く�
 \keisan \shoumonkai{1} $x=2$ は積分区間に入っているので，$f(x)=x^{2}+3x$ の $x=2$ での値になる。
 \[ \int_{-\infty}^{\infty}(x^{2}+3x)\delta(x-2)\dd x=2^{2}+3\cdot 2=10 \]
 
-\shoumonkai{2} $\delta(x+1)=\delta(x-(-1))$ は $x=-1$ にだけ寄与をもつ。積分区間 $0\le x<\infty$ は $x=-1$ を含まないので，積分は 0 である。
+\shoumonkai{2} $\delta(x+1)=\delta(x-(-1))$ は $x=-1$ にだけ寄与をもつ。\daiji{積分区間 $0\le x<\infty$ は $x=-1$ を含まないので，積分は 0 である。}
 
 \shoumonkai{3} 部分積分で微分を $\ee^{-x^{2}}$ に移す。
 \begin{align*}
 \int_{-\infty}^{\infty}\ee^{-x^{2}}\dv{\theta(x-1)}{x}\dd x&=\Bigl[\ee^{-x^{2}}\theta(x-1)\Bigr]_{-\infty}^{\infty}-\int_{-\infty}^{\infty}\bigl(-2x\ee^{-x^{2}}\bigr)\theta(x-1)\dd x
 \end{align*}
-表面項は，$x\to\infty$ で $\ee^{-x^{2}}\to 0$，$x\to-\infty$ で $\theta(x-1)=0$ なので 0。第2項は $\theta(x-1)$ が $x\ge 1$ でだけ 1 なので，
+\daiji{表面項は，$x\to\infty$ で $\ee^{-x^{2}}\to 0$，$x\to-\infty$ で $\theta(x-1)=0$ なので 0。}\daiji{第2項は $\theta(x-1)$ が $x\ge 1$ でだけ 1 なので，積分区間は $x\ge 1$ に狭まり}，
 \[ \int_{1}^{\infty}2x\ee^{-x^{2}}\dd x=\Bigl[-\ee^{-x^{2}}\Bigr]_{1}^{\infty}=\ee^{-1} \]
 一方，$\dd \theta(x-1)/\dd x=\delta(x-1)$ を使えば，定義から $\ee^{-1^{2}}=\ee^{-1}$ となり，一致する。
 \kotae{\shoumonkai{1} $10$ \shoumonkai{2} $0$（$x=-1$ が積分区間の外） \shoumonkai{3} $\ee^{-1}$（$\delta(x-1)$ を使った値と一致）}
@@ -196,20 +197,20 @@ I_{2}&=\int_{-\infty}^{\infty}-3x^{2}\delta(x-2)\dd x\\
 \item (2) は (1) と同じ「置換して $\delta(y)$ の積分にし，$y=0$ での値を代入する」流れを，$x>0$ と $x<0$ の2つの範囲で1回ずつ行う。(3) は部分積分で微分を $\delta$ から $f$ に移し，表面項が消えることを使う。(4) は (2)(3) の結果に代入するだけなので，(2)(3) の導出で止まっても結果の式を使って先に解ける。
 \end{maekizuki}
 \begin{tadashii}
-\houshin デルタ関数を含む式の等号は「任意の $f$ を掛けて積分したものが等しい」という意味なので，積分の中で置換・部分積分をして，定義 $\int f(x)\delta(x-a)\dd x=f(a)$ の形に持ち込む。
+\houshin \daiji{デルタ関数を含む式の等号は「任意の $f$ を掛けて積分したものが等しい」という意味なので}，積分の中で置換・部分積分をして，定義 $\int f(x)\delta(x-a)\dd x=f(a)$ の形に持ち込む。
 \keisan \shoumonkai{1} $y=cx$ と置換する。$c>0$ では $\dd x=\dd y/c$ で積分の向きは変わらないので，
 \[ \int_{-\infty}^{\infty}f(x)\delta(cx)\dd x=\frac{1}{c}\int_{-\infty}^{\infty}f\Bigl(\frac{y}{c}\Bigr)\delta(y)\dd y=\frac{f(0)}{c} \]
-$c<0$ では $x\to+\infty$ のとき $y\to-\infty$ なので上端と下端が入れ替わり，
+\daiji{$c<0$ では $x\to+\infty$ のとき $y\to-\infty$ なので上端と下端が入れ替わり}，
 \[ \int_{-\infty}^{\infty}f(x)\delta(cx)\dd x=\frac{1}{c}\int_{\infty}^{-\infty}f\Bigl(\frac{y}{c}\Bigr)\delta(y)\dd y=-\frac{f(0)}{c} \]
 どちらも $f(0)/\abs{c}$ で，これは $\delta(x)/\abs{c}$ に $f$ を掛けて積分したものに等しい。
 
-\shoumonkai{2} 積分を $x>0$ と $x<0$ に分ける。$x>0$ では $y=x^{2}-a^{2}$ は単調増加で，$x=\sqrt{y+a^{2}}$，$\dd x=\dd y/(2\sqrt{y+a^{2}})$，$y$ は $-a^{2}$ から $\infty$ まで動き，$y=0$ を含む。
+\shoumonkai{2} 積分を $x>0$ と $x<0$ に分ける。\daiji{$x>0$ では $y=x^{2}-a^{2}$ は単調増加で，$x=\sqrt{y+a^{2}}$，$\dd x=\dd y/(2\sqrt{y+a^{2}})$，$y$ は $-a^{2}$ から $\infty$ まで動き，$y=0$ を含む。}
 \[ \int_{0}^{\infty}f(x)\delta(x^{2}-a^{2})\dd x=\int_{-a^{2}}^{\infty}\frac{f\bigl(\sqrt{y+a^{2}}\bigr)}{2\sqrt{y+a^{2}}}\delta(y)\dd y=\frac{f(a)}{2a} \]
-$x<0$ では $x=-\sqrt{y+a^{2}}$，$\dd x=-\dd y/(2\sqrt{y+a^{2}})$ で，$x$ が $-\infty$ から $0$ に動くとき $y$ は $\infty$ から $-a^{2}$ に動く。向きを直すと負号が消えて，
+$x<0$ では $x=-\sqrt{y+a^{2}}$，$\dd x=-\dd y/(2\sqrt{y+a^{2}})$ で，$x$ が $-\infty$ から $0$ に動くとき $y$ は $\infty$ から $-a^{2}$ に動く。\daiji{向きを直すと負号が消えて}，
 \[ \int_{-\infty}^{0}f(x)\delta(x^{2}-a^{2})\dd x=\int_{-a^{2}}^{\infty}\frac{f\bigl(-\sqrt{y+a^{2}}\bigr)}{2\sqrt{y+a^{2}}}\delta(y)\dd y=\frac{f(-a)}{2a} \]
 和は $[f(a)+f(-a)]/(2a)$ で，これは右辺 $[\delta(x-a)+\delta(x+a)]/(2a)$ に $f$ を掛けて積分したものに等しい。
 
-\shoumonkai{3} 部分積分をして，表面項が消えることを使う。
+\shoumonkai{3} \daiji{部分積分をして，表面項が消えること（問題の前提）を使う。}
 \[ \int_{-\infty}^{\infty}f(x)\delta'(x-b)\dd x=\Bigl[f(x)\delta(x-b)\Bigr]_{-\infty}^{\infty}-\int_{-\infty}^{\infty}f'(x)\delta(x-b)\dd x=-f'(b) \]
 
 \shoumonkai{4} $I_{1}$ は (2) で $a=2$ とした場合なので，$f(x)=x^{3}+1$ として

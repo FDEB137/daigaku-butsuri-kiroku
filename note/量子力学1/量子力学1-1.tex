@@ -1,22 +1,23 @@
 \documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
 \input{../../../templates/note.tex}
-\noteprint{量子力学1　第1章「量子論の誕生」}{2026-11-25}
+\noteprint{量子力学1　第1章「量子論の誕生」}{2026-12-09}
 %% note-moto	problems\量子力学1\shou01\量子力学1-1.tex
 \begin{document}
 \begin{kirokuichiran}
-  \ichirangyou{1}{L1・計算}{}{未着手}{}
-  \ichirangyou{2}{L1・計算}{}{未着手}{}
-  \ichirangyou{3}{L1・計算}{}{未着手}{}
-  \ichirangyou{4}{L2・計算}{}{未着手}{}
-  \ichirangyou{5}{L2・計算}{}{未着手}{}
-  \ichirangyou{6}{L2・計算}{}{未着手}{}
-  \ichirangyou{\hyperlink{bt-m-119-bohr}{7}}{L2・計算}{△△△△}{C}{2026-11-24 2回目 ヒント1 (1)計算 (2)計算 (3)計算 (4)計算}
-  \ichirangyou{8}{L2・計算}{}{未着手}{}
-  \ichirangyou{9}{L2・計算}{}{未着手}{}
-  \ichirangyou{10}{L3・導出}{}{未着手}{}
-  \ichirangyou{11}{L3・導出}{}{未着手}{}
-  \ichirangyou{12}{L3・導出}{}{未着手}{}
-  \ichirangyou{13}{L4・計算}{}{未着手}{}
+  \ichiranshuukei{0}{0}{0}{1}{12}{\fukushuu{bt-m-119-bohr}{7}}
+  \ichirangyou{1}{L1・計算}{}{未着手}{}{}{}
+  \ichirangyou{2}{L1・計算}{}{未着手}{}{}{}
+  \ichirangyou{3}{L1・計算}{}{未着手}{}{}{}
+  \ichirangyou{4}{L2・計算}{}{未着手}{}{}{}
+  \ichirangyou{5}{L2・計算}{}{未着手}{}{}{}
+  \ichirangyou{6}{L2・計算}{}{未着手}{}{}{}
+  \ichirangyou[y]{\hyperlink{bt-m-119-bohr}{7}}{L2・計算}{\hantei{△}\hantei{△}\hantei{△}\hantei{△}}{C}{2026-11-24}{ヒント1 2回目}{(1)計算 (2)計算 (3)計算 (4)計算 \saihatsu}
+  \ichirangyou{8}{L2・計算}{}{未着手}{}{}{}
+  \ichirangyou{9}{L2・計算}{}{未着手}{}{}{}
+  \ichirangyou{10}{L3・導出}{}{未着手}{}{}{}
+  \ichirangyou{11}{L3・導出}{}{未着手}{}{}{}
+  \ichirangyou{12}{L3・導出}{}{未着手}{}{}{}
+  \ichirangyou{13}{L4・計算}{}{未着手}{}{}{}
 \end{kirokuichiran}
 
 \mondaihen
@@ -92,7 +93,7 @@ E_{3}-E_{2}&=\ayamari{\frac{5}{36}E_{1}}{-\frac{5}{36}E_{1}}=\qty{3.78}{\electro
 \[ \frac{\melec v^{2}}{r}=\frac{e^{2}}{4\pi\varepsilon_{0}r^{2}},\qquad \melec vr=n\hbar \]
 である。第2式の $v=n\hbar/(\melec r)$ を第1式に代入すると
 \[ \frac{n^{2}\hbar^{2}}{\melec r^{3}}=\frac{e^{2}}{4\pi\varepsilon_{0}r^{2}}\quad\text{より}\quad r_{n}=\frac{4\pi\varepsilon_{0}\hbar^{2}}{\melec e^{2}}\,n^{2} \]
-運動方程式の両辺に $r/2$ をかけると，運動エネルギーは $\melec v^{2}/2=e^{2}/(8\pi\varepsilon_{0}r)$ で，位置エネルギー $-e^{2}/(4\pi\varepsilon_{0}r)$ の $-1/2$ 倍である。よって
+運動方程式の両辺に $r/2$ をかけると，\daiji{運動エネルギーは $\melec v^{2}/2=e^{2}/(8\pi\varepsilon_{0}r)$ で，位置エネルギー $-e^{2}/(4\pi\varepsilon_{0}r)$（無限遠を基準）の $-1/2$ 倍である。}よって
 \[ E_{n}=\frac{e^{2}}{8\pi\varepsilon_{0}r_{n}}-\frac{e^{2}}{4\pi\varepsilon_{0}r_{n}}=-\frac{e^{2}}{8\pi\varepsilon_{0}r_{n}}=-\frac{\melec e^{4}}{2(4\pi\varepsilon_{0})^{2}\hbar^{2}}\,\frac{1}{n^{2}} \]
 \shoumonkai{2} $\hbar=h/(2\pi)=\qty{1.0546e-34}{\joule\second}$ を使うと
 \begin{align*}
@@ -103,7 +104,7 @@ E_{3}-E_{2}&=\ayamari{\frac{5}{36}E_{1}}{-\frac{5}{36}E_{1}}=\qty{3.78}{\electro
 \[ h\nu=E_{3}-E_{2}=\abs{E_{1}}\left(\frac{1}{4}-\frac{1}{9}\right)=\frac{5}{36}\abs{E_{1}} \]
 で，波長は
 \[ \lambda_{32}=\frac{hc}{E_{3}-E_{2}}=\frac{36hc}{5\abs{E_{1}}}=\frac{36\times\num{6.626e-34}\times\num{2.998e8}}{5\times\num{2.179e-18}}\,\unit{\metre}=\qty{6.56e-7}{\metre}=\qty{656}{\nano\metre} \]
-\shoumonkai{4} $n$ が大きいほど $E_{n}-E_{2}$ は大きく，波長は短い。$n\to\infty$ で $E_{n}\to0$ なので，波長の下限は
+\shoumonkai{4} \daiji{$n$ が大きいほど $E_{n}-E_{2}$ は大きく，波長は短い。}\daiji{$n\to\infty$ で $E_{n}\to0$} なので，波長の下限は
 \[ \lambda_{\infty}=\frac{hc}{0-E_{2}}=\frac{4hc}{\abs{E_{1}}}=\frac{4\times\num{6.626e-34}\times\num{2.998e8}}{\num{2.179e-18}}\,\unit{\metre}=\qty{365}{\nano\metre} \]
 \zu[水素原子のエネルギー準位と，$n=2$ への遷移（矢印）]{\begin{tikzpicture}[x=1cm,y=0.22cm]
   \draw[jiku] (0,-14.8) -- (0,2.2) node[above]{$E$／\unit{\electronvolt}};

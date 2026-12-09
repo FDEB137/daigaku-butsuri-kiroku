@@ -1,23 +1,24 @@
 \documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
 \input{../../../templates/note.tex}
-\noteprint{統計力学1　第3章「統計力学の基礎：ミクロカノニカル集団」}{2026-11-25}
+\noteprint{統計力学1　第3章「統計力学の基礎：ミクロカノニカル集団」}{2026-12-09}
 %% note-moto	problems\統計力学1\shou03\統計力学1-3.tex
 \begin{document}
 \begin{kirokuichiran}
-  \ichirangyou{\hyperlink{bt-m-001-levels}{1}}{L1・計算}{○◎○}{B}{2026-11-24 2回目 (1)記述 (3)記述}
-  \ichirangyou{\hyperlink{bt-m-060-spin}{2}}{L1・計算}{◎◎◎◎}{S}{2026-11-24}
-  \ichirangyou{\hyperlink{bt-m-002-ratio}{3}}{L1・計算}{◎○◎△}{B}{2026-10-27 (2)単位 (4)記述}
-  \ichirangyou{\hyperlink{bt-m-092-shuuki}{4}}{L2・計算}{◎◎◎×}{C}{2026-11-24 (4)未着手}
-  \ichirangyou{\hyperlink{bt-m-007-rotor}{5}}{L2・計算}{◎◎◎◎×}{C}{2026-11-24 (5)未着手}
-  \ichirangyou{\hyperlink{bt-m-004-extensive}{6}}{L2・導出}{◎◎○◎}{A}{2026-11-24 2回目 (3)記述}
-  \ichirangyou{\hyperlink{bt-m-005-helium}{7}}{L2・計算}{◎○○○}{B}{2026-10-27 (2)単位 (3)単位 (4)計算}
-  \ichirangyou{\hyperlink{bt-m-006-2dgas}{8}}{L2・計算}{◎◎◎◎}{S}{2026-11-24 2回目}
-  \ichirangyou{9}{L3・導出}{}{未着手}{}
-  \ichirangyou{10}{L3・説明}{}{未着手}{}
-  \ichirangyou{11}{L3・導出}{}{未着手}{}
-  \ichirangyou{12}{L3・計算}{}{未着手}{}
-  \ichirangyou{13}{L4・導出}{}{未着手}{}
-  \ichirangyou{14}{L4・導出}{}{未着手}{}
+  \ichiranshuukei{2}{1}{3}{2}{6}{\fukushuu{bt-m-002-ratio}{3}\fukushuu{bt-m-092-shuuki}{4}\fukushuu{bt-m-007-rotor}{5}}
+  \ichirangyou{\hyperlink{bt-m-001-levels}{1}}{L1・計算}{\hantei{○}\hantei{◎}\hantei{○}}{B}{2026-11-24}{2回目}{(1)記述 (3)記述 \saihatsu}
+  \ichirangyou{\hyperlink{bt-m-060-spin}{2}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-11-24}{}{}
+  \ichirangyou[y]{\hyperlink{bt-m-002-ratio}{3}}{L1・計算}{\hantei{◎}\hantei{○}\hantei{◎}\hantei{△}}{B}{2026-10-27}{}{(2)単位 (4)記述}
+  \ichirangyou[y]{\hyperlink{bt-m-092-shuuki}{4}}{L2・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{×}}{C}{2026-11-24}{}{(4)未着手}
+  \ichirangyou[y]{\hyperlink{bt-m-007-rotor}{5}}{L2・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{◎}\hantei{×}}{C}{2026-11-24}{}{(5)未着手}
+  \ichirangyou{\hyperlink{bt-m-004-extensive}{6}}{L2・導出}{\hantei{◎}\hantei{◎}\hantei{○}\hantei{◎}}{A}{2026-11-24}{2回目}{(3)記述 \saihatsu}
+  \ichirangyou{\hyperlink{bt-m-005-helium}{7}}{L2・計算}{\hantei{◎}\hantei{○}\hantei{○}\hantei{○}}{B}{2026-10-27}{}{(2)単位 (3)単位 (4)計算}
+  \ichirangyou{\hyperlink{bt-m-006-2dgas}{8}}{L2・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-11-24}{2回目}{}
+  \ichirangyou{9}{L3・導出}{}{未着手}{}{}{}
+  \ichirangyou{10}{L3・説明}{}{未着手}{}{}{}
+  \ichirangyou{11}{L3・導出}{}{未着手}{}{}{}
+  \ichirangyou{12}{L3・計算}{}{未着手}{}{}{}
+  \ichirangyou{13}{L4・導出}{}{未着手}{}{}{}
+  \ichirangyou{14}{L4・導出}{}{未着手}{}{}{}
 \end{kirokuichiran}
 
 \youtenseiri
@@ -90,7 +91,7 @@ iv) $(3,1,1)$，$(1,3,1)$，$(1,1,3)$
 \houshin 量子数の組ごとに $n_{x}^{2}+n_{y}^{2}+n_{z}^{2}$ を計算し，同じ値を与える組を数える。(2)(3) は数値を代入する。
 \keisan
 \shoumonkai{1} $n_{i}\ge1$ なので，各 $n_{i}^{2}$ は $1,4,9,\dots$ をとる。和の小さい順に並べると次のようになる。
-$(1,1,1)$：和3，1通り。$(2,1,1)$ とその並べ替え：和6，3通り。$(2,2,1)$ とその並べ替え：和9，3通り。$(3,1,1)$ とその並べ替え：和11，3通り（次は $(2,2,2)$ の和12。和10は $1,4,9$ から3つ選んだ和では作れない）。
+$(1,1,1)$：和3，1通り。$(2,1,1)$ とその並べ替え：和6，3通り。$(2,2,1)$ とその並べ替え：和9，3通り。$(3,1,1)$ とその並べ替え：和11，3通り（次は $(2,2,2)$ の和12。\daiji{和10は $1,4,9$ から3つ選んだ和では作れない}）。
 
 \shoumonkai{2} 定義に数値を代入する。
 \[E_{0}=\frac{\pi^{2}\hbar^{2}}{2m_{\mathrm{He}}L^{2}}=\frac{\num{9.870}\times(\qty{1.055e-34}{\joule\second})^{2}}{2\times\qty{6.646e-27}{\kilogram}\times(\qty{1.00e-2}{\metre})^{2}}=\frac{\num{1.0985e-67}}{\num{1.3292e-30}}\,\unit{\joule}=\qty{8.26e-38}{\joule}\]
@@ -98,6 +99,7 @@ $(1,1,1)$：和3，1通り。$(2,1,1)$ とその並べ替え：和6，3通り。
 
 \shoumonkai{3} $\kB T=\num{1.381e-23}\times300=\qty{4.143e-21}{\joule}$ より，
 \[\frac{\Delta E}{\kB T}=\frac{\num{2.479e-37}}{\num{4.143e-21}}=\num{6.0e-17}\]
+\daiji{準位間隔は $\kB T$ より桁違いに小さいので，$\Delta E_{\mathrm{level}}\ll\delta U\ll U$ を満たす幅 $\delta U$ を選べる。}
 \kotae{\shoumonkai{1} $E/E_{0}=3$（縮退度1），6（縮退度3），9（縮退度3），11（縮退度3） \shoumonkai{2} $E_{0}=\qty{8.26e-38}{\joule}$，$\Delta E=\qty{2.48e-37}{\joule}$ \shoumonkai{3} $\num{6.0e-17}$。準位間隔は熱的なエネルギーの尺度より16桁以上も小さいので，$\Delta E_{\mathrm{level}}\ll\delta U\ll U$ を満たす幅 $\delta U$ を選べ，離散性が見えなくなる。}
 \begin{ronten}
   \item \shoumonkai{1} 和 $n_{x}^{2}+n_{y}^{2}+n_{z}^{2}$ の値を小さい順に漏れなく調べたこと（和10は $1,4,9$ から重複を許して3つ選んだ和では作れないので，4番目の準位は11）を示す。
@@ -240,7 +242,7 @@ x&=N\log_{10}2\\
 \begin{tadashii}
 \houshin Sackur--Tetrode の式で $U$ と $N$ を固定し，$V$ だけを変える。状態数の比はボルツマン公式 $W=\ee^{S/\kB}$ から求める。
 \keisan
-\shoumonkai{1} $V$ を含むのは第1項だけなので，
+\shoumonkai{1} \daiji{自由膨張は準静的過程ではないが，エントロピーは状態量なので，始状態と終状態の値の差で求めてよい。}\daiji{$U$ と $N$ は変わらず，$V$ を含むのは第1項だけなので，}
 \[\Delta S=N\kB\left[\log\frac{2V}{N}-\log\frac{V}{N}\right]=N\kB\log2\]
 
 \shoumonkai{2} $N\kB=nN_{\mathrm{A}}\kB=nR$ を用いる：$\Delta S=\num{1.00}\times\num{8.314}\times\num{0.6931}=\qty{5.76}{\joule\per\kelvin}$。
@@ -249,7 +251,7 @@ x&=N\log_{10}2\\
 \[\frac{W_{\text{後}}}{W_{\text{前}}}=\exp\frac{\Delta S}{\kB}=\exp(N\log2)=2^{N}\]
 両辺の常用対数をとると $x=N\log_{10}2=\num{6.022e23}\times\num{0.3010}=\num{1.81e23}$。
 
-\shoumonkai{4} 式\noteshiki{3-2}で $W\propto V^{N}$ であり，$V$ 以外の因子は $U,N,m$ だけで決まる。運動量側の自由度は $U$ が変わらないので変化せず，各粒子の位置の取り得る範囲だけが2倍になる。
+\shoumonkai{4} \daiji{粒子間に相互作用がないので，各粒子の位置は互いに独立に容器全体を動ける。}式\noteshiki{3-2}で $W\propto V^{N}$ であり，$V$ 以外の因子は $U,N,m$ だけで決まる。\daiji{運動量側の自由度は $U$ が変わらないので変化せず，各粒子の位置の取り得る範囲だけが2倍になる。}
 \kotae{\shoumonkai{1} $\Delta S=N\kB\log2$ \shoumonkai{2} $\qty{5.76}{\joule\per\kelvin}$ \shoumonkai{3} $2^{N}$，$x=\num{1.81e23}$ \shoumonkai{4} 各粒子が動ける範囲（配置空間の体積）が2倍になり，$U$ で決まる運動量側の数は変わらないので，粒子1個あたり2倍，全体で $2^{N}$ 倍になる。}
 \begin{ronten}
   \item \shoumonkai{1} 自由膨張は準静的過程ではないが，エントロピーは状態量なので始状態と終状態の Sackur--Tetrode の式の値の差で求めてよいことを述べる。
@@ -352,20 +354,20 @@ W(U)&=\frac{C(3N)R^{3N}}{N!\,2^{3N}}\\
 
 \shoumonkai{2} 固定端では $E_{0}n^{2}\le\epsilon$ を満たす正の整数の数で，約 $\sqrt{\epsilon/E_{0}}$。周期境界条件では $\abs{n}\le\sqrt{\epsilon/(4E_{0})}$ を満たす整数の数で
 \[ 2\sqrt{\frac{\epsilon}{4E_{0}}}+1\simeq\sqrt{\frac{\epsilon}{E_{0}}} \]
-となり，$\epsilon\gg E_{0}$ では一致する。周期境界条件ではエネルギーの係数が4倍なので $\abs{n}$ の上限は $1/2$ 倍になるが，正負の両方を数えるので数は2倍になり，打ち消し合う。
+となり，$\epsilon\gg E_{0}$ では一致する。\daiji{周期境界条件ではエネルギーの係数が4倍なので $\abs{n}$ の上限は $1/2$ 倍になるが，正負の両方を数えるので数は2倍になり，打ち消し合う。}
 
 \shoumonkai{3} 全エネルギーが $U$ 以下という条件は，周期境界条件では
 \[ 4E_{0}\sum_{i}n_{i}^{2}\le U \]
-なので，半径 $R_{\mathrm{p}}=\sqrt{U/(4E_{0})}$ の $3N$ 次元の球の中の格子点を，符号の制限なしに数える。
+なので，\daiji{半径 $R_{\mathrm{p}}=\sqrt{U/(4E_{0})}$ の $3N$ 次元の球の中の格子点を，符号の制限なしに数える。}
 \[ \Omega_{\mathrm{p}}(U)=\frac{1}{N!}C(3N)\left(\frac{U}{4E_{0}}\right)^{3N/2}=\frac{1}{N!}C(3N)\,2^{-3N}\left(\frac{U}{E_{0}}\right)^{3N/2} \]
 固定端では半径 $\sqrt{U/E_{0}}$ の球の正の象限で，$C(3N)(U/E_{0})^{3N/2}2^{-3N}/N!$ となり，一致する。$E_{0}=\pi^{2}\hbar^{2}/(2mL^{2})$ を代入すると
 \[ 2^{-3N}\left(\frac{U}{E_{0}}\right)^{3N/2}=\left(\frac{2mL^{2}U}{(2\pi\hbar)^{2}}\right)^{3N/2}=\frac{V^{N}(2mU)^{3N/2}}{h^{3N}} \]
 で，$C(3N)=\pi^{3N/2}/\Gamma(3N/2+1)$ より
 \[ \Omega(U)=\frac{V^{N}(2\pi mU)^{3N/2}}{N!\,h^{3N}\,\Gamma(3N/2+1)} \]
 
-\shoumonkai{4} 周期境界条件では，1方向の運動量は間隔 $h/L$ で $-\infty$ から $\infty$ まで並ぶので，位相空間の面積 $L\times(h/L)=h$ ごとに1つの状態がある。固定端の定常波は運動量 $\pm p$ の平面波の重ね合わせで，$\abs{p}$ の間隔 $h/(2L)$ で $p>0$ の側だけに並ぶが，$\pm p$ の両側に広げて数えると同じく面積 $h$ あたり1つになる。巨視的な熱力学量は，エネルギーの大きいところでの状態の数（状態密度）だけで決まり，それは位相空間の体積を $N!\,h^{3N}$ で割ったものでどちらも同じなので，Sackur--Tetrode の式は境界条件によらない。
+\shoumonkai{4} 周期境界条件では，1方向の運動量は間隔 $h/L$ で $-\infty$ から $\infty$ まで並ぶので，\daiji{位相空間の面積 $L\times(h/L)=h$ ごとに1つの状態がある}。固定端の定常波は運動量 $\pm p$ の平面波の重ね合わせで，$\abs{p}$ の間隔 $h/(2L)$ で $p>0$ の側だけに並ぶが，\daiji{$\pm p$ の両側に広げて数えると同じく面積 $h$ あたり1つになる}。巨視的な熱力学量は，エネルギーの大きいところでの状態の数（状態密度）だけで決まり，それは位相空間の体積を $N!\,h^{3N}$ で割ったものでどちらも同じなので，Sackur--Tetrode の式は境界条件によらない。
 
-境界条件の違いが効くのは，$\kB T$ が準位の間隔 $E_{0}$ と同程度以下になる場合（容器が非常に小さいか，温度が非常に低い場合）である。このときは基底状態のエネルギー（固定端 $3E_{0}$，周期境界条件 $0$）や縮退度の違いが熱力学量に直接現れる。また，壁の近くの補正は表面積に比例する量で，体積に比べた割合は熱的ド・ブロイ波長と $L$ の比（$\sim\sqrt{E_{0}/(\kB T)}$）程度なので，巨視系では無視できる。
+\daiji{境界条件の違いが効くのは，$\kB T$ が準位の間隔 $E_{0}$ と同程度以下になる場合（容器が非常に小さいか，温度が非常に低い場合）である。}このときは基底状態のエネルギー（固定端 $3E_{0}$，周期境界条件 $0$）や縮退度の違いが熱力学量に直接現れる。また，壁の近くの補正は表面積に比例する量で，体積に比べた割合は熱的ド・ブロイ波長と $L$ の比（$\sim\sqrt{E_{0}/(\kB T)}$）程度なので，巨視系では無視できる。
 \kotae{\shoumonkai{1} $p=hn/L$，準位 $4E_{0}n^{2}$（$n=0,\pm1,\dots$）。固定端は $E_{0}$，$4E_{0}$，$9E_{0}$（縮退なし），周期境界条件は $0$（縮退度1），$4E_{0}$，$16E_{0}$（縮退度2） \shoumonkai{2} どちらも約 $\sqrt{\epsilon/E_{0}}$ \shoumonkai{3} $\Omega(U)=\frac{V^{N}(2\pi mU)^{3N/2}}{N!\,h^{3N}\,\Gamma(3N/2+1)}$ で一致 \shoumonkai{4} どちらも位相空間の体積 $h$ あたり1状態で，高いエネルギーの状態密度が等しいため。$\kB T\lesssim E_{0}$ の小さな容器や極低温では違いが効く}
 \begin{ronten}
   \item \shoumonkai{2} 周期境界条件では準位の間隔が4倍だが，正負の両方を数えることで，状態の数が固定端と同じになることを書く。
@@ -455,11 +457,11 @@ $N$ に比例しない……
 \begin{tadashii}
 \houshin (1) 位相空間は $\phi$ 方向の長さが $2\pi$ の帯なので，$\abs{p}\le\sqrt{2IE}$ の長方形の面積を求める。(2) 角度の積分と運動量の積分に分け，運動量の積分を $N$ 次元の球の体積に帰着させる。(3) は Stirling の公式と熱力学関係式。(4)(5) は $\Omega\propto U^{N/2}$ を使う。
 \keisan
-\shoumonkai{1} $H=p^{2}/(2I)\le E$ は $\abs{p}\le\sqrt{2IE}$ と同じで，$\phi$ は $0$ から $2\pi$ まで動くので，
+\shoumonkai{1} $H=p^{2}/(2I)\le E$ は $\abs{p}\le\sqrt{2IE}$ と同じで，\daiji{$\phi$ は $0$ から $2\pi$ まで動くので，}
 \[A(E)=2\pi\cdot2\sqrt{2IE}=4\pi\sqrt{2IE}\]
 $E_{m}$ では $\sqrt{2IE_{m}}=\hbar m$ なので $A(E_{m})=4\pi\hbar m$ である。よって，
 \[A(E_{m+1})-A(E_{m})=4\pi\hbar=2h\]
-一方，$H\le E_{m}$ を満たす量子状態は $m'=0,\pm1,\dots,\pm m$ の $2m+1$ 個なので，$H\le E_{m+1}$ を満たす状態との差は $m'=\pm(m+1)$ の2個である。面積 $2h$ に2状態，すなわち1状態あたり $h$ となり，この数え方と整合する。
+一方，$H\le E_{m}$ を満たす量子状態は \daiji{$m'=0,\pm1,\dots,\pm m$ の $2m+1$ 個}なので，$H\le E_{m+1}$ を満たす状態との差は $m'=\pm(m+1)$ の2個である。面積 $2h$ に2状態，すなわち1状態あたり $h$ となり，この数え方と整合する。
 \zu{
 \begin{tikzpicture}[scale=0.9]
   \draw[jiku] (-0.3,0) -- (5.8,0) node[right] {$\phi$};
@@ -497,13 +499,13 @@ $E_{m}$ では $\sqrt{2IE_{m}}=\hbar m$ なので $A(E_{m})=4\pi\hbar m$ であ�
 \[g=\dv{\Omega}{U}=\frac{N}{2U}\,\Omega\]
 よって，
 \[\kB\log[g\,\delta U]-\kB\log \Omega=\kB\log\frac{N\,\delta U}{2U}=\kB\left[\log\frac{N}{2}+\log\frac{\delta U}{U}\right]\]
-これは $\log N$ と $\log(\delta U/U)$ の程度の量で，$N$ に比例しない。
+\daiji{これは $\log N$ と $\log(\delta U/U)$ の程度の量で，$N$ に比例しない。}
 
 \shoumonkai{5} $\Omega\propto U^{N/2}$ より，
 \[\frac{\Omega(U(1-\eta))}{\Omega(U)}=(1-\eta)^{N/2}\]
 常用対数をとり $\log(1-\eta)\simeq-\eta$ を用いると，
 \[y=\frac{N}{2}\log_{10}(1-\eta)\simeq-\frac{N\eta}{2}\log_{10}\ee=-\num{3.0e23}\times\num{1.0e-10}\times\num{0.4343}=-\num{1.3e13}\]
-エネルギーが $U(1-\eta)$ 以下の状態は，$U$ 以下の状態全体の $10^{y}$ 倍（$y=-\num{1.3e13}$）にすぎない。つまり，$U$ 以下の状態のほとんどすべては，上端のごく薄い殻 $U(1-\eta)<H\le U$ にある。$W=g\,\delta U$ は (4) より $\Omega$ に因子 $N\delta U/(2U)$ を掛けただけで，その対数は $N$ に比べて無視できる。状態がエネルギーの上端に集中しているので，殻の中だけを数えても $U$ 以下の全体を数えても，エントロピーの $N$ に比例する部分は変わらない。
+エネルギーが $U(1-\eta)$ 以下の状態は，$U$ 以下の状態全体の $10^{y}$ 倍（$y=-\num{1.3e13}$）にすぎない。つまり，$U$ 以下の状態のほとんどすべては，上端のごく薄い殻 $U(1-\eta)<H\le U$ にある。$W=g\,\delta U$ は (4) より $\Omega$ に因子 $N\delta U/(2U)$ を掛けただけで，その対数は $N$ に比べて無視できる。\daiji{状態がエネルギーの上端に集中しているので，殻の中だけを数えても $U$ 以下の全体を数えても，エントロピーの $N$ に比例する部分は変わらない。}
 \kotae{\shoumonkai{1} $A(E)=4\pi\sqrt{2IE}$。隣り合う準位の間の面積は $2h$ で2状態が加わり，1状態あたり $h$ と整合する \shoumonkai{2} 前段の導出のとおり \shoumonkai{3} $S=(N\kB/2)[\log\{4\pi IU/(N\hbar^{2})\}+1]$，$U=N\kB T/2$，$C=N\kB/2$ \shoumonkai{4} $g=N\Omega/(2U)$。差は $\kB\log\{N\delta U/(2U)\}$ で $N$ に比例しない \shoumonkai{5} 比は $(1-\eta)^{N/2}$，$y=-\num{1.3e13}$。状態のほとんどは $U$ のすぐ下の薄い殻にある}
 \begin{ronten}
   \item \shoumonkai{1} 角度 $\phi$ の範囲が $2\pi$ で有限であることと，$m$ と $-m$ を別の状態として数えることを述べる。
@@ -590,20 +592,20 @@ $N!$ で割らないと，状態の数を数えすぎている。
 \begin{tadashii}
 \houshin $\log W'=\log W+\log N!$ に Stirling の公式を使う。示量性は $U,V,N$ を同時に $\alpha$ 倍して調べる。(4) は仕切りを外す前後の $S'$ を比べる。
 \keisan
-\shoumonkai{1} Sackur--Tetrode の式は $\log W$ から $N$ に比例しない項を落としたものなので，それに $\log N!\simeq N\log N-N$ を加える。
+\shoumonkai{1} \daiji{Sackur--Tetrode の式は $\log W$ から $N$ に比例しない項を落としたものなので，それに $N\gg1$ での Stirling の公式 $\log N!\simeq N\log N-N$ を加える。}
 \[\log W'\simeq N\left[\log\frac{V}{N}+\frac{3}{2}\log\frac{4\pi mU}{3Nh^{2}}+\frac{5}{2}\right]+N\log N-N=N\left[\log V+\frac{3}{2}\log\frac{4\pi mU}{3Nh^{2}}+\frac{3}{2}\right]\]
 
-\shoumonkai{2} $S$ の中の $V/N$ と $U/N$ は，$U,V,N$ を同時に $\alpha$ 倍しても変わらない。
+\shoumonkai{2} \daiji{$S$ の中の $V/N$ と $U/N$ は，$U,V,N$ を同時に $\alpha$ 倍しても変わらず，前の係数 $N\kB$ だけが $\alpha$ 倍になる。}
 \[S(\alpha U,\alpha V,\alpha N)=\alpha N\kB\left[\log\frac{\alpha V}{\alpha N}+\frac{3}{2}\log\frac{4\pi m\alpha U}{3\alpha Nh^{2}}+\frac{5}{2}\right]=\alpha S(U,V,N)\]
 
-\shoumonkai{3} $S'$ では $\log V$ の中の $V$ が $N$ で割られていないので，
+\shoumonkai{3} \daiji{$S'$ では $\log V$ の中の $V$ が $N$ で割られていないので，}
 \begin{align*}
 S'(2U,2V,2N)&=2N\kB\left[\log2V+\frac{3}{2}\log\frac{4\pi mU}{3Nh^{2}}+\frac{3}{2}\right]\\
 &=2S'(U,V,N)+2N\kB\log2
 \end{align*}
 よって差は $2N\kB\log2\neq0$ であり，$S'$ は示量的でない。
 
-\shoumonkai{4} 仕切りを外す前のエントロピーは2つの部屋の和 $2S(U,V,N)$，外した後は $(2U,2V,2N)$ の1つの系なので $S(2U,2V,2N)$。$S'$ を用いると $\Delta S'=2N\kB\log2>0$ となる。$S$ を用いると (2) より $\Delta S=0$ である。仕切りを外しても（また戻しても）巨視的な状態は変わらないので，状態量であるエントロピーは変わってはならない。$N!$ で割らないと，同種粒子の入れ替えで得られる同じ状態を別々に数えてしまい，この矛盾が生じる。
+\shoumonkai{4} 仕切りを外す前のエントロピーは2つの部屋の和 $2S(U,V,N)$，外した後は $(2U,2V,2N)$ の1つの系なので $S(2U,2V,2N)$。$S'$ を用いると $\Delta S'=2N\kB\log2>0$ となる。$S$ を用いると (2) より $\Delta S=0$ である。\daiji{仕切りを外しても（また戻しても）巨視的な状態は変わらないので，状態量であるエントロピーは変わってはならない。}\daiji{$N!$ で割らないと，同種粒子の入れ替えで得られる同じ状態を別々に数えてしまい，この矛盾が生じる。}
 \kotae{\shoumonkai{1} $S'=N\kB[\log V+(3/2)\log\{4\pi mU/(3Nh^{2})\}+3/2]$ \shoumonkai{2} $V/N$，$U/N$ が不変なので $S(\alpha U,\alpha V,\alpha N)=\alpha S$ \shoumonkai{3} $2N\kB\log2$（$\neq0$） \shoumonkai{4} $S'$ では $\Delta S'=2N\kB\log2>0$，$S$ では $\Delta S=0$。何も変化しないのにエントロピーが増えるという矛盾を，$N!$ で割ることが解消する。}
 \begin{ronten}
   \item \shoumonkai{1} $N\gg1$ で Stirling の公式を使い，Sackur--Tetrode の式が $\log W$ から $N$ に比例しない項を落としたものであることを踏まえて $\log N!$ を加えたことを書く。

@@ -1,19 +1,20 @@
 \documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
 \input{../../../templates/note.tex}
-\noteprint{熱物理学　第8章「エントロピー（理想気体のエントロピー・$T\dd S$ 方程式）」}{2026-11-25}
+\noteprint{熱物理学　第8章「エントロピー（理想気体のエントロピー・$T\dd S$ 方程式）」}{2026-12-09}
 %% note-moto	problems\熱物理学\shou08\熱物理学-8.tex
 \begin{document}
 \begin{kirokuichiran}
-  \ichirangyou{\hyperlink{bt-m-059-ig-entropy}{1}}{L1・計算}{◎◎◎}{S}{2026-11-16}
-  \ichirangyou{\hyperlink{bt-m-060-cv-t3}{2}}{L1・計算}{◎◎○}{A}{2026-11-16 (3)記述}
-  \ichirangyou{\hyperlink{bt-m-061-energy-eq}{3}}{L1・計算}{◎◎◎}{S}{2026-11-16}
-  \ichirangyou{4}{L1・計算}{}{未着手}{}
-  \ichirangyou{\hyperlink{bt-m-063-suv-model}{5}}{L2・計算}{◎◎△}{B}{2026-11-16 (3)未着手}
-  \ichirangyou{\hyperlink{bt-m-064-tp-entropy}{6}}{L2・導出}{◎◎○○}{B}{2026-11-16 ヒント1 (3)立式 (4)記述}
-  \ichirangyou{\hyperlink{bt-m-065-ig-sref}{7}}{L2・導出}{◎◎○}{A}{2026-11-16 (3)記述}
-  \ichirangyou{8}{L3・計算}{}{未着手}{}
-  \ichirangyou{9}{L3・導出}{}{未着手}{}
-  \ichirangyou{10}{L4・導出}{}{未着手}{}
+  \ichiranshuukei{2}{2}{2}{0}{4}{\fukushuu{bt-m-063-suv-model}{5}}
+  \ichirangyou{\hyperlink{bt-m-059-ig-entropy}{1}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-11-16}{}{}
+  \ichirangyou{\hyperlink{bt-m-060-cv-t3}{2}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{○}}{A}{2026-11-16}{}{(3)記述 \saihatsu}
+  \ichirangyou{\hyperlink{bt-m-061-energy-eq}{3}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-11-16}{}{}
+  \ichirangyou{4}{L1・計算}{}{未着手}{}{}{}
+  \ichirangyou[y]{\hyperlink{bt-m-063-suv-model}{5}}{L2・計算}{\hantei{◎}\hantei{◎}\hantei{△}}{B}{2026-11-16}{}{(3)未着手 \saihatsu}
+  \ichirangyou{\hyperlink{bt-m-064-tp-entropy}{6}}{L2・導出}{\hantei{◎}\hantei{◎}\hantei{○}\hantei{○}}{B}{2026-11-16}{ヒント1}{(3)立式 (4)記述 \saihatsu}
+  \ichirangyou{\hyperlink{bt-m-065-ig-sref}{7}}{L2・導出}{\hantei{◎}\hantei{◎}\hantei{○}}{A}{2026-11-16}{}{(3)記述}
+  \ichirangyou{8}{L3・計算}{}{未着手}{}{}{}
+  \ichirangyou{9}{L3・導出}{}{未着手}{}{}{}
+  \ichirangyou{10}{L4・導出}{}{未着手}{}{}{}
 \end{kirokuichiran}
 
 \youtenseiri
@@ -124,7 +125,7 @@ T_{\mathrm{m}}&=\frac{\frac{1}{4}A(T_{2}^{4}-T_{1}^{4})}{\frac{1}{3}A(T_{2}^{3}-
 \[ Q = \int_{T_{1}}^{T_{2}} AT^{3}\,\dd T = \frac{A}{4}\left(T_{2}^{4} - T_{1}^{4}\right) \]
 \shoumonkai{3}
 \[ T_{\mathrm{m}} = \frac{Q}{\Delta S} = \frac{3}{4}\,\frac{T_{2}^{4} - T_{1}^{4}}{T_{2}^{3} - T_{1}^{3}} \longrightarrow \frac{3}{4}T_{2} \quad (T_{1} \to 0) \]
-このとき $\Delta S \to AT_{2}^{3}/3$ と有限に留まる。一方，理想気体のエントロピー \noteshiki{8.17} は温度について $nc_{V}\ln T$ の形で変わるので，同じ $T_{2}$ まで温める場合でも，$T_{1} \to 0$ で $nc_{V}\ln(T_{2}/T_{1})$ が限りなく大きくなる。$C_{V} = AT^{3}$ のように $T \to 0$ で比熱が十分速く0に近づく系では $C_{V}/T$ が積分でき，エントロピー差が有限になる。比熱が一定の理想気体の表式は絶対零度の近くでは使えない。
+このとき $\Delta S \to AT_{2}^{3}/3$ と有限に留まる。一方，理想気体のエントロピー \noteshiki{8.17} は温度について $nc_{V}\ln T$ の形で変わるので，同じ $T_{2}$ まで温める場合でも，\daiji{$T_{1} \to 0$ で $nc_{V}\ln(T_{2}/T_{1})$ が限りなく大きくなる。}\daiji{$C_{V} = AT^{3}$ のように $T \to 0$ で比熱が十分速く0に近づく系では $C_{V}/T$ が積分でき，エントロピー差が有限になる。}比熱が一定の理想気体の表式は絶対零度の近くでは使えない。
 \kotae{\shoumonkai{1} $\Delta S = A(T_{2}^{3} - T_{1}^{3})/3$ \shoumonkai{2} $Q = A(T_{2}^{4} - T_{1}^{4})/4$ \shoumonkai{3} $T_{\mathrm{m}} \to 3T_{2}/4$。$\Delta S \to AT_{2}^{3}/3$ は有限だが，比熱一定の理想気体では $nc_{V}\ln(T_{2}/T_{1})$ が発散する}
 \begin{ronten}
   \item \shoumonkai{3} $\Delta S$ が有限になる理由を，$C_{V}/T$ が $T \to 0$ で積分できること（$C_{V} \to 0$ が十分速い）として書く。
@@ -220,13 +221,13 @@ $A>0$，$n>0$，$U>0$，$V>0$ より $(\partial S/\partial U)_{V}>0$，$(\partia
 \end{kizuki}
 \begin{tadashii}
 \houshin $(U,V)$ 表示のエントロピーは完全な熱力学関数なので，\noteshiki{8.16} の偏微分から $T$ と $p$ が求まり，それを $(T,V)$ について解き直せば $U(T,V)$ と状態方程式が得られる。最後にエネルギー方程式で整合を確かめる。
-\keisan \shoumonkai{1} $n$ を固定して偏微分する。
+\keisan \shoumonkai{1} \daiji{$n$ を固定して \noteshiki{8.16} の偏微分をとる。}
 \[ \frac{1}{T} = \left(\pdv{S}{U}\right)_{V} = \frac{A}{4}n^{1/2}U^{-3/4}V^{1/4}, \qquad \frac{p}{T} = \left(\pdv{S}{V}\right)_{U} = \frac{A}{4}n^{1/2}U^{1/4}V^{-3/4} \]
 よって
 \[ T = \frac{4U^{3/4}}{An^{1/2}V^{1/4}} \]
 であり，2式の比をとると
 \[ p = \frac{(\partial S/\partial V)_{U}}{(\partial S/\partial U)_{V}} = \frac{U^{1/4}V^{-3/4}}{U^{-3/4}V^{1/4}} = \frac{U}{V} \]
-$A > 0$，$n > 0$，$U > 0$，$V > 0$ なので2つの偏微分はどちらも正であり，$S$ は $U$ と $V$ の増加関数である。
+\daiji{$A > 0$，$n > 0$，$U > 0$，$V > 0$ なので2つの偏微分はどちらも正であり，$S$ は $U$ と $V$ の増加関数である。}
 
 \shoumonkai{2} $1/T$ の式から $U^{3/4} = (A/4)n^{1/2}V^{1/4}T$ なので，両辺を $4/3$ 乗して
 \[ U(T,V) = \left(\frac{A}{4}\right)^{4/3}n^{2/3}V^{1/3}T^{4/3} \]
@@ -317,7 +318,7 @@ U(T,p)&=nbp+nc_{p}T+H_{0}\\
 \houshin $(T,p)$ 表示では，第二 $T\dd S$ 方程式 \noteshiki{8.13} を $T$ で割った式が全微分であることから $C_{p}$ と状態方程式の関係が出る。エンタルピー方程式 \noteshiki{8.12} で $H$ の圧力依存性を決め，$C_{p} = (\partial H/\partial T)_{p}$ と合わせて $H(T,p)$ を積分する。$S$ も同様に積分し，$U = H - pV$ から $C_{V}$ を求める。
 \keisan \shoumonkai{1} \noteshiki{8.13} を $T$ で割ると
 \[ \dd S = \frac{C_{p}}{T}\dd T - \left(\pdv{V}{T}\right)_{p}\dd p \]
-$S(T,p)$ は状態変数で $\dd S$ は全微分なので，2階偏微分は微分の順序によらない（第3章の全微分の条件）。
+\daiji{$S(T,p)$ は状態変数で $\dd S$ は全微分なので，2階偏微分は微分の順序によらない}（第3章の全微分の条件）。
 \[ \frac{\partial}{\partial p}\left(\frac{C_{p}}{T}\right)_{T} = -\frac{\partial}{\partial T}\left(\pdv{V}{T}\right)_{p} \]
 左辺では $T$ を固定しているので $1/T$ は外に出せて，
 \[ \left(\pdv{C_{p}}{p}\right)_{T} = -T\left(\pdv[2]{V}{T}\right)_{p} \]
@@ -325,9 +326,9 @@ $S(T,p)$ は状態変数で $\dd S$ は全微分なので，2階偏微分は微�
 
 \shoumonkai{2} \noteshiki{8.12} から
 \[ \left(\pdv{H}{p}\right)_{T} = V - T\cdot\frac{nR}{p} = \frac{nRT}{p} + nb - \frac{nRT}{p} = nb \]
-$(\partial H/\partial T)_{p} = C_{p} = nc_{p}$ と合わせて $\dd H = nc_{p}\,\dd T + nb\,\dd p$ であり，係数が定数なので
+\daiji{$(\partial H/\partial T)_{p} = C_{p} = nc_{p}$ と合わせて $\dd H = nc_{p}\,\dd T + nb\,\dd p$ であり}，係数が定数なので
 \[ H(T,p) = nc_{p}T + nbp + H_{0} \]
-（両方の偏微分を満たすことはすぐ確かめられる）。
+（\daiji{両方の偏微分を満たすことはすぐ確かめられ，付加定数 $H_{0}$ は $T$，$p$ によらない}）。
 
 \shoumonkai{3} (1) の $\dd S$ に $C_{p} = nc_{p}$，$(\partial V/\partial T)_{p} = nR/p$ を入れて
 \[ \dd S = nc_{p}\frac{\dd T}{T} - nR\frac{\dd p}{p} \]
@@ -336,7 +337,7 @@ $(T_{0},p_{0})$ から積分して
 
 \shoumonkai{4} $pV = nRT + nbp$ なので
 \[ U = H - pV = nc_{p}T + nbp + H_{0} - nRT - nbp = n(c_{p} - R)T + H_{0} \]
-$U$ は $T$ だけの関数なので，体積一定で温度を変えても $\dd U = n(c_{p} - R)\,\dd T$ であり，
+\daiji{$U$ は $T$ だけの関数なので，体積一定で温度を変えても $\dd U = n(c_{p} - R)\,\dd T$ であり}，
 \[ C_{V} = \left(\pdv{U}{T}\right)_{V} = n(c_{p} - R) \]
 したがって $C_{p} - C_{V} = nR$ である。一方，$\alpha = V^{-1}(\partial V/\partial T)_{p} = nR/(pV)$，$\kappa_{T} = -V^{-1}(\partial V/\partial p)_{T} = nRT/(p^{2}V)$ より
 \[ \frac{TV\alpha^{2}}{\kappa_{T}} = TV \cdot \frac{n^{2}R^{2}}{p^{2}V^{2}} \cdot \frac{p^{2}V}{nRT} = nR \]
@@ -404,7 +405,7 @@ S(\lambda U,\lambda V,\lambda n)&=\lambda nR\biggl(\tilde{c}_{V}\ln\frac{\lambda
 \end{kizuki}
 \begin{tadashii}
 \houshin \noteshiki{8.19} は完全な熱力学関数なので，\noteshiki{8.16} の偏微分から $1/T$ と $p/T$ が求まる。示量性は対数の引数が $\lambda$ によらないことで示す。基準状態の取り替えは，2つの式がすべての状態で等しいという条件から $s^{**}$ を決める。
-\keisan \shoumonkai{1} $n$ を固定して偏微分する。
+\keisan \shoumonkai{1} \daiji{$n$ を固定して \noteshiki{8.16} の偏微分をとる。}
 \[ \frac{1}{T} = \left(\pdv{S}{U}\right)_{V} = \frac{nR\tilde{c}_{V}}{U - nu^{*}} = \frac{nc_{V}}{U - nu^{*}} \]
 より $U(T,V,n) = nu^{*} + nc_{V}T$ である。また
 \[ \frac{p}{T} = \left(\pdv{S}{V}\right)_{U} = \frac{nR}{V} \]
@@ -414,15 +415,15 @@ S(\lambda U,\lambda V,\lambda n)&=\lambda nR\biggl(\tilde{c}_{V}\ln\frac{\lambda
 \[ \frac{\lambda U - \lambda nu^{*}}{\lambda n\tilde{c}_{V}} = \frac{U - nu^{*}}{n\tilde{c}_{V}}, \qquad \frac{\lambda V}{\lambda n} = \frac{V}{n} \]
 で変わらない。括弧の前の $nR$ だけが $\lambda nR$ になるので，$S(\lambda U,\lambda V,\lambda n) = \lambda S(U,V,n)$ である。
 
-\shoumonkai{3} 2つの式が任意の $(T,V,n)$ で等しいとして差をとる。$\ln(T/T^{*}) - \ln(T/T^{**}) = \ln(T^{**}/T^{*})$，$\ln(\rho^{*}V/n) - \ln(\rho^{**}V/n) = \ln(\rho^{*}/\rho^{**})$ なので
+\shoumonkai{3} \daiji{2つの式が任意の $(T,V,n)$ で等しいとして差をとる。}$\ln(T/T^{*}) - \ln(T/T^{**}) = \ln(T^{**}/T^{*})$，$\ln(\rho^{*}V/n) - \ln(\rho^{**}V/n) = \ln(\rho^{*}/\rho^{**})$ なので
 \[ n\left(c_{V}\ln\frac{T^{**}}{T^{*}} + R\ln\frac{\rho^{*}}{\rho^{**}} + s^{*} - s^{**}\right) = 0 \]
 よって
 \[ s^{**} = s^{*} + c_{V}\ln\frac{T^{**}}{T^{*}} + R\ln\frac{\rho^{*}}{\rho^{**}} \]
-これは元の式 \noteshiki{8.20} で $T = T^{**}$，$n/V = \rho^{**}$ とおいたときの $S/n$，すなわち新しい基準状態での単位物質量当たりのエントロピーである。
+\daiji{これは元の式 \noteshiki{8.20} で $T = T^{**}$，$n/V = \rho^{**}$ とおいたときの $S/n$，すなわち新しい基準状態での単位物質量当たりのエントロピーである。}
 
 物質量 $n$ が等しい2状態 $(T_{1},V_{1})$，$(T_{2},V_{2})$ の差は，どちらの基準状態の式でも
 \[ S(T_{2},V_{2},n) - S(T_{1},V_{1},n) = nc_{V}\ln\frac{T_{2}}{T_{1}} + nR\ln\frac{V_{2}}{V_{1}} \]
-となり，$T^{*}$，$\rho^{*}$，$s^{*}$（または $T^{**}$，$\rho^{**}$，$s^{**}$）を含まない。
+となり，\daiji{$T^{*}$，$\rho^{*}$，$s^{*}$（または $T^{**}$，$\rho^{**}$，$s^{**}$）を含まない。}
 \kotae{\shoumonkai{1} $U = nu^{*} + nc_{V}T$，$pV = nRT$ \shoumonkai{2} 対数の引数が $\lambda$ によらず，$S(\lambda U,\lambda V,\lambda n) = \lambda S$ \shoumonkai{3} $s^{**} = s^{*} + c_{V}\ln(T^{**}/T^{*}) + R\ln(\rho^{*}/\rho^{**})$（元の式で計算した新しい基準状態での $S/n$）。差は $nc_{V}\ln(T_{2}/T_{1}) + nR\ln(V_{2}/V_{1})$ で基準状態によらない}
 \begin{ronten}
   \item \shoumonkai{1} $1/T$ と $p/T$ を \noteshiki{8.16} の偏微分として与えることを述べる。

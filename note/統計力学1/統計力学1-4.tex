@@ -1,28 +1,29 @@
 \documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
 \input{../../../templates/note.tex}
-\noteprint{統計力学1　第4章「カノニカル集団」}{2026-11-25}
+\noteprint{統計力学1　第4章「カノニカル集団」}{2026-12-09}
 %% note-moto	problems\統計力学1\shou04\統計力学1-4.tex
 \begin{document}
 \begin{kirokuichiran}
-  \ichirangyou{\hyperlink{bt-m-017-micro}{1}}{L1・計算}{◎○◎}{A}{2026-11-25 (2)記述}
-  \ichirangyou{\hyperlink{bt-m-010-sumform}{2}}{L1・計算}{◎○◎◎}{A}{2026-11-24 (2)記述}
-  \ichirangyou{\hyperlink{bt-m-011-excluded}{3}}{L1・計算}{◎◎◎○}{A}{2026-11-24 (4)記述}
-  \ichirangyou{4}{L1・説明}{}{未着手}{}
-  \ichirangyou{5}{L1・計算}{}{未着手}{}
-  \ichirangyou{6}{L1・説明}{}{未着手}{}
-  \ichirangyou{7}{L1・計算}{}{未着手}{}
-  \ichirangyou{8}{L1・説明}{}{未着手}{}
-  \ichirangyou{\hyperlink{bt-m-064-nijun}{9}}{L2・計算}{◎◎◎◎}{S}{2026-11-25}
-  \ichirangyou{10}{L2・計算}{}{未着手}{}
-  \ichirangyou{11}{L2・計算}{}{未着手}{}
-  \ichirangyou{12}{L2・計算}{}{未着手}{}
-  \ichirangyou{13}{L2・計算}{}{未着手}{}
-  \ichirangyou{14}{L3・導出}{}{未着手}{}
-  \ichirangyou{15}{L3・計算}{}{未着手}{}
-  \ichirangyou{16}{L3・導出}{}{未着手}{}
-  \ichirangyou{17}{L3・計算}{}{未着手}{}
-  \ichirangyou{18}{L4・導出}{}{未着手}{}
-  \ichirangyou{19}{L4・計算}{}{未着手}{}
+  \ichiranshuukei{1}{3}{0}{0}{15}{}
+  \ichirangyou{\hyperlink{bt-m-017-micro}{1}}{L1・計算}{\hantei{◎}\hantei{○}\hantei{◎}}{A}{2026-11-25}{}{(2)記述 \saihatsu}
+  \ichirangyou{\hyperlink{bt-m-010-sumform}{2}}{L1・計算}{\hantei{◎}\hantei{○}\hantei{◎}\hantei{◎}}{A}{2026-11-24}{}{(2)記述 \saihatsu}
+  \ichirangyou{\hyperlink{bt-m-011-excluded}{3}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{○}}{A}{2026-11-24}{}{(4)記述 \saihatsu}
+  \ichirangyou{4}{L1・説明}{}{未着手}{}{}{}
+  \ichirangyou{5}{L1・計算}{}{未着手}{}{}{}
+  \ichirangyou{6}{L1・説明}{}{未着手}{}{}{}
+  \ichirangyou{7}{L1・計算}{}{未着手}{}{}{}
+  \ichirangyou{8}{L1・説明}{}{未着手}{}{}{}
+  \ichirangyou{\hyperlink{bt-m-064-nijun}{9}}{L2・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-11-25}{}{}
+  \ichirangyou{10}{L2・計算}{}{未着手}{}{}{}
+  \ichirangyou{11}{L2・計算}{}{未着手}{}{}{}
+  \ichirangyou{12}{L2・計算}{}{未着手}{}{}{}
+  \ichirangyou{13}{L2・計算}{}{未着手}{}{}{}
+  \ichirangyou{14}{L3・導出}{}{未着手}{}{}{}
+  \ichirangyou{15}{L3・計算}{}{未着手}{}{}{}
+  \ichirangyou{16}{L3・導出}{}{未着手}{}{}{}
+  \ichirangyou{17}{L3・計算}{}{未着手}{}{}{}
+  \ichirangyou{18}{L4・導出}{}{未着手}{}{}{}
+  \ichirangyou{19}{L4・計算}{}{未着手}{}{}{}
 \end{kirokuichiran}
 
 \youtenseiri
@@ -148,7 +149,7 @@ $x=1/2$ のとき
 \end{kizuki}
 \begin{tadashii}
 \houshin 力学的状態1つの確率は $\ee^{-\beta\mathcal{E}}/Z$（カノニカル分布）であり，エネルギーが $\mathcal{E}$ である確率は，それを状態の数 $W_{1}(\mathcal{E})$ だけ足した \noteshiki{4-14} である。内部エネルギーは \noteshiki{4-12} で分配関数から求め，\noteshiki{4-12} の最右辺（期待値の形）で確かめる。
-\keisan \shoumonkai{1} 各粒子の状態 $s$ に $t^{s}$ を対応させると，$(1+t+t^{2})^{3}$ を展開した各項が力学的状態1つに対応し，$t$ の指数が $s_{1}+s_{2}+s_{3}=n$ になる。展開すると
+\keisan \shoumonkai{1} \daiji{粒子は区別できるので，エネルギーが同じでも状態の組 $(s_{1},s_{2},s_{3})$ が違えば別の力学的状態として数える。}各粒子の状態 $s$ に $t^{s}$ を対応させると，$(1+t+t^{2})^{3}$ を展開した各項が力学的状態1つに対応し，$t$ の指数が $s_{1}+s_{2}+s_{3}=n$ になる。展開すると
 \[ (1+t+t^{2})^{3}=1+3t+6t^{2}+7t^{3}+6t^{4}+3t^{5}+t^{6} \]
 となるので，$W_{1}(n\epsilon)$ は $n=0,1,\dots,6$ の順に $1,3,6,7,6,3,1$ である。和は $1+3+6+7+6+3+1=27=3^{3}$ で，全状態数に一致する。
 
@@ -161,10 +162,10 @@ $x=1/2$ では
 (a) 状態 $(2,0,0)$ のエネルギーは $2\epsilon$ なので，その確率は次のとおりである。
 \[ \frac{x^{2}}{Z}=\frac{1}{4}\cdot\frac{64}{343}=\frac{16}{343}\simeq\num{0.0466} \]
 
-(b) エネルギーが $2\epsilon$ の状態は $W_{1}(2\epsilon)=6$ 個あり，どれも (a) と同じ確率なので
+(b) \daiji{エネルギーが $2\epsilon$ の状態は $W_{1}(2\epsilon)=6$ 個あり，どれも (a) と同じ確率なので}
 \[ P(2\epsilon)=\frac{6x^{2}}{Z}=\frac{96}{343}\simeq\num{0.280} \]
 
-(c) 力学的状態1つの確率 $x^{n}/Z$ は，$0<x<1$ なので $n$ について単調に減少する。よって最も実現しやすい状態はエネルギー0の $(0,0,0)$ で，確率は $1/Z=64/343\simeq\num{0.187}$ である。一方，エネルギーの確率の分子 $W_{1}(n\epsilon)x^{n}$ は $n=0,1,\dots,6$ の順に
+(c) \daiji{力学的状態1つの確率 $x^{n}/Z$ は，$0<x<1$ なので $n$ について単調に減少する。}よって最も実現しやすい状態はエネルギー0の $(0,0,0)$ で，確率は $1/Z=64/343\simeq\num{0.187}$ である。一方，エネルギーの確率の分子 $W_{1}(n\epsilon)x^{n}$ は $n=0,1,\dots,6$ の順に
 \[ 1,\quad\frac{3}{2},\quad\frac{3}{2},\quad\frac{7}{8},\quad\frac{3}{8},\quad\frac{3}{32},\quad\frac{1}{64} \]
 となる。よって最も実現しやすいエネルギーは $\epsilon$ と $2\epsilon$（同率）で，確率はどちらも $96/343\simeq\num{0.280}$ である。
 
@@ -283,12 +284,12 @@ $U\to2\varepsilon$　平均エネルギー
 \begin{tadashii}
 \houshin (1) 9通りの状態を全エネルギーで分類して $W_{1}(\mathcal{E})$ を数え，式\noteshiki{4-3} に代入する。(2) 2粒子が独立なので，式\noteshiki{4-4} の和は粒子ごとの和の積に分かれる。(3) $F=-\kB T\log Z$（式\noteshiki{4-2}）。(4) $U=-\partial\log Z/\partial\beta$。
 \keisan
-\shoumonkai{1} 状態 $(\epsilon_{\mathrm{A}},\epsilon_{\mathrm{B}})$ を全エネルギーで分けると次のようになる。
+\shoumonkai{1} \daiji{粒子 A，B は区別できるので，入れ替えた組（例えば $(\epsilon,0)$ と $(0,\epsilon)$）は別の力学的状態として数える。}状態 $(\epsilon_{\mathrm{A}},\epsilon_{\mathrm{B}})$ を全エネルギーで分けると次のようになる。
 $0$：$(0,0)$ → 1。$\epsilon$：$(\epsilon,0),(0,\epsilon)$ → 2。$2\epsilon$：$(2\epsilon,0),(\epsilon,\epsilon),(0,2\epsilon)$ → 3。$3\epsilon$：$(2\epsilon,\epsilon),(\epsilon,2\epsilon)$ → 2。$4\epsilon$：$(2\epsilon,2\epsilon)$ → 1。
 合計 9 で，$3\times3=9$ 通りと一致する。式\noteshiki{4-3} より，$\ee^{-\beta k\epsilon}=q^{k}$ を使って
 \[Z=1+2q+3q^{2}+2q^{3}+q^{4}\]
 
-\shoumonkai{2} 粒子 A，B の状態は独立に選べるので，指数関数を粒子ごとの因子の積に分けて和をとる。
+\shoumonkai{2} \daiji{粒子 A，B の状態は独立に選べるので，指数関数を粒子ごとの因子の積に分けて和をとる。}
 \[Z=\sum_{n_{\mathrm{A}}=0}^{2}\sum_{n_{\mathrm{B}}=0}^{2}q^{n_{\mathrm{A}}}q^{n_{\mathrm{B}}}=\left(\sum_{n_{\mathrm{A}}=0}^{2}q^{n_{\mathrm{A}}}\right)\left(\sum_{n_{\mathrm{B}}=0}^{2}q^{n_{\mathrm{B}}}\right)=\left(1+q+q^{2}\right)^{2}\]
 展開すると次のようになり，(1) と一致する。
 \[\left(1+q+q^{2}\right)^{2}=1+2q+3q^{2}+2q^{3}+q^{4}\]
@@ -305,7 +306,7 @@ U&=-\pdv{\log Z}{\beta}=-\frac{2(1+2q)}{1+q+q^{2}}\dv{q}{\beta}\\
 &=\frac{2\epsilon\left(q+2q^{2}\right)}{1+q+q^{2}}
 \end{align*}
 $q=1/2$ では分子が $2\epsilon(1/2+1/2)=2\epsilon$，分母が $7/4$ なので $U=8\epsilon/7=\num{1.14}\epsilon$。
-$T\to0$ では $q\to0$ で $U\to0$：重み $\ee^{-\beta\mathcal{E}}$ が基底状態 $(0,0)$ 以外で 0 に近づき，基底状態だけが寄与する。$T\to\infty$ では $q\to1$ で $U\to2\epsilon\cdot3/3=2\epsilon$：全ての状態の重みが1になり，$U$ は9状態のエネルギーの単純平均 $(0+2\cdot1+3\cdot2+2\cdot3+1\cdot4)\epsilon/9=2\epsilon$ に等しくなる。
+$T\to0$ では $q\to0$ で $U\to0$：\daiji{重み $\ee^{-\beta\mathcal{E}}$ が基底状態 $(0,0)$ 以外で 0 に近づき，基底状態だけが寄与する}。$T\to\infty$ では $q\to1$ で $U\to2\epsilon\cdot3/3=2\epsilon$：\daiji{全ての状態の重みが1になり，$U$ は9状態のエネルギーの単純平均} $(0+2\cdot1+3\cdot2+2\cdot3+1\cdot4)\epsilon/9=2\epsilon$ に等しくなる。
 \kotae{\shoumonkai{1} $W_{1}(0)=1$，$W_{1}(\epsilon)=2$，$W_{1}(2\epsilon)=3$，$W_{1}(3\epsilon)=2$，$W_{1}(4\epsilon)=1$；$Z=1+2q+3q^{2}+2q^{3}+q^{4}$ \shoumonkai{2} $Z=(1+q+q^{2})^{2}$（展開すると小問1の結果と一致） \shoumonkai{3} $\kB T=\epsilon/\log2=\num{1.44}\epsilon$，$F=-\num{1.61}\epsilon$ \shoumonkai{4} $U=\frac{2\epsilon(q+2q^{2})}{1+q+q^{2}}$；$q=1/2$ で $U=8\epsilon/7=\num{1.14}\epsilon$；$T\to0$ で $0$，$T\to\infty$ で $2\epsilon$}
 \begin{ronten}
   \item \shoumonkai{1} 粒子 A，B は区別できるので，粒子を入れ替えた組を別の力学的状態として数えることを書く。

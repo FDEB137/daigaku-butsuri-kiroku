@@ -1,24 +1,25 @@
 \documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
 \input{../../../templates/note.tex}
-\noteprint{量子力学1　第10章「エルミート演算子と固有値問題」}{2026-11-25}
+\noteprint{量子力学1　第10章「エルミート演算子と固有値問題」}{2026-12-09}
 %% note-moto	problems\量子力学1\shou10\量子力学1-10.tex
 \begin{document}
 \begin{kirokuichiran}
-  \ichirangyou{\hyperlink{bt-m-026-matrix}{1}}{L1・計算}{◎△◎○}{B}{2026-11-24 2回目 (2)計算 (4)記述}
-  \ichirangyou{\hyperlink{bt-m-027-ortho}{2}}{L1・計算}{◎◎◎}{S}{2026-10-28}
-  \ichirangyou{\hyperlink{bt-m-037-real}{3}}{L1・計算}{◎◎◎}{S}{2026-10-30}
-  \ichirangyou{\hyperlink{bt-m-029-adjoint}{4}}{L2・計算}{◎◎◎◎◎}{S}{2026-10-28}
-  \ichirangyou{\hyperlink{bt-m-030-param}{5}}{L2・計算}{◎◎◎○}{A}{2026-10-28 (4)記述}
-  \ichirangyou{\hyperlink{bt-m-031-expand}{6}}{L2・計算}{◎◎◎◎}{S}{2026-10-28}
-  \ichirangyou{\hyperlink{bt-m-041-ortho}{7}}{L2・導出}{◎○◎○}{A}{2026-10-30 (2)記述 (4)記述}
-  \ichirangyou{\hyperlink{bt-m-128-gram}{8}}{L2・計算}{◎○◎○}{A}{2026-10-30 (2)記述 (4)記述}
-  \ichirangyou{9}{L2・計算}{}{未着手}{}
-  \ichirangyou{10}{L3・導出}{}{未着手}{}
-  \ichirangyou{11}{L3・説明}{}{未着手}{}
-  \ichirangyou{12}{L3・導出}{}{未着手}{}
-  \ichirangyou{13}{L3・計算}{}{未着手}{}
-  \ichirangyou{14}{L3・計算}{}{未着手}{}
-  \ichirangyou{15}{L4・計算}{}{未着手}{}
+  \ichiranshuukei{4}{3}{1}{0}{7}{\fukushuu{bt-m-026-matrix}{1}}
+  \ichirangyou[y]{\hyperlink{bt-m-026-matrix}{1}}{L1・計算}{\hantei{◎}\hantei{△}\hantei{◎}\hantei{○}}{B}{2026-11-24}{2回目}{(2)計算 (4)記述 \saihatsu}
+  \ichirangyou{\hyperlink{bt-m-027-ortho}{2}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-10-28}{}{}
+  \ichirangyou{\hyperlink{bt-m-037-real}{3}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-10-30}{}{}
+  \ichirangyou{\hyperlink{bt-m-029-adjoint}{4}}{L2・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-10-28}{}{}
+  \ichirangyou{\hyperlink{bt-m-030-param}{5}}{L2・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{○}}{A}{2026-10-28}{}{(4)記述}
+  \ichirangyou{\hyperlink{bt-m-031-expand}{6}}{L2・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-10-28}{}{}
+  \ichirangyou{\hyperlink{bt-m-041-ortho}{7}}{L2・導出}{\hantei{◎}\hantei{○}\hantei{◎}\hantei{○}}{A}{2026-10-30}{}{(2)記述 (4)記述 \saihatsu}
+  \ichirangyou{\hyperlink{bt-m-128-gram}{8}}{L2・計算}{\hantei{◎}\hantei{○}\hantei{◎}\hantei{○}}{A}{2026-10-30}{}{(2)記述 (4)記述 \saihatsu}
+  \ichirangyou{9}{L2・計算}{}{未着手}{}{}{}
+  \ichirangyou{10}{L3・導出}{}{未着手}{}{}{}
+  \ichirangyou{11}{L3・説明}{}{未着手}{}{}{}
+  \ichirangyou{12}{L3・導出}{}{未着手}{}{}{}
+  \ichirangyou{13}{L3・計算}{}{未着手}{}{}{}
+  \ichirangyou{14}{L3・計算}{}{未着手}{}{}{}
+  \ichirangyou{15}{L4・計算}{}{未着手}{}{}{}
 \end{kirokuichiran}
 
 \mondaihen
@@ -98,11 +99,11 @@ $Q$ はエルミートでないので固有値は\ayamari{実数でない}{実�
 
 $\lambda=3$ のとき $-2a+(1+\ii)b=0$ なので，$b=2$ とすると $a=1+\ii$。大きさの2乗は $\abs{1+\ii}^{2}+2^{2}=2+4=6$ なので，
 \[ \vect{u}_{3}=\frac{1}{\sqrt{6}}\begin{pmatrix}1+\ii\\ 2\end{pmatrix} \]
-第2行 $(1-\ii)a+(2-3)b=(1-\ii)(1+\ii)-2=0$ も満たす。
+\daiji{第2行 $(1-\ii)a+(2-3)b=(1-\ii)(1+\ii)-2=0$ も満たす。}
 
 $\lambda=0$ のとき $a+(1+\ii)b=0$ なので，$b=1$ とすると $a=-1-\ii$。大きさの2乗は $2+1=3$ なので，
 \[ \vect{u}_{0}=\frac{1}{\sqrt{3}}\begin{pmatrix}-1-\ii\\ 1\end{pmatrix} \]
-第2行 $(1-\ii)a+2b=-(1-\ii)(1+\ii)+2=0$ も満たす。
+\daiji{第2行 $(1-\ii)a+2b=-(1-\ii)(1+\ii)+2=0$ も満たす。}
 
 \shoumonkai{3} 内積は左のベクトルの成分の複素共役をとって計算する。$(1+\ii)^{*}=1-\ii$ なので，
 \[ \vect{u}_{3}^{\dagger}\vect{u}_{0}=\frac{1}{\sqrt{18}}\Bigl[(1-\ii)(-1-\ii)+2\cdot 1\Bigr]=\frac{1}{\sqrt{18}}\bigl[-(1-\ii)(1+\ii)+2\bigr]=\frac{-2+2}{\sqrt{18}}=0 \]
@@ -110,7 +111,7 @@ $\lambda=0$ のとき $a+(1+\ii)b=0$ なので，$b=1$ とすると $a=-1-\ii$�
 
 \shoumonkai{4} 固有方程式は次のとおり。
 \[ \det(Q-\lambda I)=(1-\lambda)^{2}-\ii^{2}=(1-\lambda)^{2}+1=0 \]
-よって $1-\lambda=\pm\ii$，すなわち $\lambda=1\pm\ii$ で，固有値は実数でない。固有値が実数であると保証されるのはエルミート行列だけであり，(1) で $Q$ がエルミート行列でないことを確かめたので矛盾しない。
+よって $1-\lambda=\pm\ii$，すなわち $\lambda=1\pm\ii$ で，固有値は実数でない。\daiji{固有値が実数であると保証されるのはエルミート行列だけであり，(1) で $Q$ がエルミート行列でないことを確かめたので矛盾しない。}
 \kotae{\shoumonkai{1} $P^{\dagger}=P$（エルミート行列），$Q^{\dagger}=Q^{*}\neq Q$（エルミート行列でない） \shoumonkai{2} $\lambda=3$：$\frac{1}{\sqrt{6}}(1+\ii,\,2)^{\mathrm{T}}$，$\lambda=0$：$\frac{1}{\sqrt{3}}(-1-\ii,\,1)^{\mathrm{T}}$（位相因子は任意） \shoumonkai{3} $\vect{u}_{3}^{\dagger}\vect{u}_{0}=0$ \shoumonkai{4} $\lambda=1\pm\ii$（$Q$ はエルミートでないので実数とは限らない）}
 \begin{ronten}
   \item \shoumonkai{2} 第1行の式から決めた成分の比が，第2行の式も満たすことを確かめる。
@@ -395,15 +396,15 @@ $\mathrm{tr}(M)=0$ より，重ならない。
 \end{align*}
 同様に $(M^{2})_{21}=0$，$(M^{2})_{22}=1$ なので $M^{2}=I$。
 
-\shoumonkai{2} $M\vect{u}=\lambda\vect{u}$（$\vect{u}\neq\vect{0}$）に左から $M$ を掛けると $M^{2}\vect{u}=\lambda M\vect{u}=\lambda^{2}\vect{u}$。$M^{2}=I$ なので $\vect{u}=\lambda^{2}\vect{u}$，よって $\lambda^{2}=1$，$\lambda=\pm1$。2行2列の行列の2つの固有値の和は対角和 $\cos\alpha-\cos\alpha=0$ に等しいので，両方が $+1$（和 2）や両方が $-1$（和 $-2$）にはなれない。よって固有値は $+1$ と $-1$。
+\shoumonkai{2} $M\vect{u}=\lambda\vect{u}$（$\vect{u}\neq\vect{0}$）に左から $M$ を掛けると $M^{2}\vect{u}=\lambda M\vect{u}=\lambda^{2}\vect{u}$。$M^{2}=I$ なので $\vect{u}=\lambda^{2}\vect{u}$，\daiji{$\vect{u}\neq\vect{0}$ なので $\lambda^{2}=1$}，$\lambda=\pm1$。\daiji{2行2列の行列の2つの固有値の和は対角和 $\cos\alpha-\cos\alpha=0$ に等しいので，両方が $+1$（和 2）や両方が $-1$（和 $-2$）にはなれない。}よって固有値は $+1$ と $-1$。
 
 \shoumonkai{3} 固有ベクトルを $(a,b)^{\mathrm{T}}$ とおく。$\lambda=+1$ では第1行から $(\cos\alpha-1)a+\ee^{-\ii\beta}\sin\alpha\,b=0$。半角の公式で書くと
 \[ -2\sin^{2}\frac{\alpha}{2}\,a+2\sin\frac{\alpha}{2}\cos\frac{\alpha}{2}\,\ee^{-\ii\beta}b=0 \]
-$0<\alpha<\pi$ では $\sin(\alpha/2)\neq 0$ なので，割って $\sin(\alpha/2)\,a=\cos(\alpha/2)\,\ee^{-\ii\beta}b$。$a=\cos(\alpha/2)$，$b=\ee^{\ii\beta}\sin(\alpha/2)$ とすれば満たされ，$\abs{a}^{2}+\abs{b}^{2}=1$ で規格化されている。
+\daiji{$0<\alpha<\pi$ では $\sin(\alpha/2)\neq 0$ なので}，割って $\sin(\alpha/2)\,a=\cos(\alpha/2)\,\ee^{-\ii\beta}b$。$a=\cos(\alpha/2)$，$b=\ee^{\ii\beta}\sin(\alpha/2)$ とすれば満たされ，$\abs{a}^{2}+\abs{b}^{2}=1$ で規格化されている。
 
 $\lambda=-1$ では第1行から $(\cos\alpha+1)a+\ee^{-\ii\beta}\sin\alpha\,b=0$，すなわち
 \[ 2\cos^{2}\frac{\alpha}{2}\,a+2\sin\frac{\alpha}{2}\cos\frac{\alpha}{2}\,\ee^{-\ii\beta}b=0 \]
-$\cos(\alpha/2)\neq 0$ で割って $\cos(\alpha/2)\,a=-\sin(\alpha/2)\,\ee^{-\ii\beta}b$。$a=-\ee^{-\ii\beta}\sin(\alpha/2)$，$b=\cos(\alpha/2)$ とすれば満たされ，大きさも 1 である。
+\daiji{$\cos(\alpha/2)\neq 0$ で割って} $\cos(\alpha/2)\,a=-\sin(\alpha/2)\,\ee^{-\ii\beta}b$。$a=-\ee^{-\ii\beta}\sin(\alpha/2)$，$b=\cos(\alpha/2)$ とすれば満たされ，大きさも 1 である。
 \[ \vect{u}_{+}=\begin{pmatrix}\cos(\alpha/2)\\ \ee^{\ii\beta}\sin(\alpha/2)\end{pmatrix},\qquad \vect{u}_{-}=\begin{pmatrix}-\ee^{-\ii\beta}\sin(\alpha/2)\\ \cos(\alpha/2)\end{pmatrix} \]
 第2行も満たすことは，$\lambda$ が固有値で $\det(M-\lambda I)=0$（2つの行が比例する）であることから従うが，直接代入しても確かめられる（$\lambda=+1$ では $\ee^{\ii\beta}\sin\alpha\cos(\alpha/2)-(1+\cos\alpha)\ee^{\ii\beta}\sin(\alpha/2)=2\ee^{\ii\beta}\sin(\alpha/2)\cos^{2}(\alpha/2)-2\ee^{\ii\beta}\cos^{2}(\alpha/2)\sin(\alpha/2)=0$）。
 
@@ -566,19 +567,19 @@ $\lambda_{2}=2$
 \[
   I=\int_{-\infty}^{\infty}\bigl(\hat{A}\psi\bigr)^{*}\psi\dd x=\left[\int_{-\infty}^{\infty}\psi^{*}\bigl(\hat{A}\psi\bigr)\dd x\right]^{*}=I^{*}
 \]
-2つ目の等号は，被積分関数 $(\hat{A}\psi)^{*}\psi$ が $\psi^{*}(\hat{A}\psi)$ の複素共役であることによる。$I=I^{*}$ なので $I$ は実数である。この議論では $\psi$ が固有関数であることを使っていない。
+\daiji{2つ目の等号は，被積分関数 $(\hat{A}\psi)^{*}\psi$ が $\psi^{*}(\hat{A}\psi)$ の複素共役であることによる。}$I=I^{*}$ なので $I$ は実数である。\daiji{この議論では $\psi$ が固有関数であることを使っていない。}
 
 \shoumonkai{2} $\hat{A}\phi=a\phi$（$\phi\neq0$）とすると，(1) の $\psi$ に $\phi$ を使って
 \[
   \int_{-\infty}^{\infty}\phi^{*}\hat{A}\phi\dd x=a\int_{-\infty}^{\infty}\abs{\phi}^{2}\dd x
 \]
-左辺は (1) より実数，$\int\abs{\phi}^{2}\dd x$ は正の実数なので，$a$ は実数である。
+左辺は (1) より実数，\daiji{$\int\abs{\phi}^{2}\dd x$ は正の実数なので}，$a$ は実数である。
 
 \shoumonkai{3} $\hat{A}$ を右の $\phi_{n}$ に作用させると
 \[
   \int_{-\infty}^{\infty}\phi_{m}^{*}\bigl(\hat{A}\phi_{n}\bigr)\dd x=a_{n}\int_{-\infty}^{\infty}\phi_{m}^{*}\phi_{n}\dd x
 \]
-定義で $\hat{A}$ を左に移し，(2) の $a_{m}^{*}=a_{m}$ を使うと
+定義で $\hat{A}$ を左に移し，\daiji{(2) の $a_{m}^{*}=a_{m}$ を使う}と
 \[
   \int_{-\infty}^{\infty}\phi_{m}^{*}\bigl(\hat{A}\phi_{n}\bigr)\dd x=\int_{-\infty}^{\infty}\bigl(\hat{A}\phi_{m}\bigr)^{*}\phi_{n}\dd x=a_{m}^{*}\int_{-\infty}^{\infty}\phi_{m}^{*}\phi_{n}\dd x=a_{m}\int_{-\infty}^{\infty}\phi_{m}^{*}\phi_{n}\dd x
 \]
@@ -586,14 +587,14 @@ $\lambda_{2}=2$
 \[
   (a_{n}-a_{m})\int_{-\infty}^{\infty}\phi_{m}^{*}\phi_{n}\dd x=0
 \]
-$a_{n}\neq a_{m}$ なので $\int\phi_{m}^{*}\phi_{n}\dd x=0$，すなわち直交する。
+\daiji{$a_{n}\neq a_{m}$ なので $\int\phi_{m}^{*}\phi_{n}\dd x=0$，すなわち直交する。}
 
 \shoumonkai{4} $B$ は上三角行列なので固有値は対角成分の $1$ と $2$。
 \[
   (B-1\cdot I)\vect{u}=\begin{pmatrix}0&1\\0&1\end{pmatrix}\vect{u}=\vect{0}\ \Rightarrow\ \vect{u}=\begin{pmatrix}1\\0\end{pmatrix},\qquad
   (B-2I)\vect{v}=\begin{pmatrix}-1&1\\0&0\end{pmatrix}\vect{v}=\vect{0}\ \Rightarrow\ \vect{v}=\frac{1}{\sqrt{2}}\begin{pmatrix}1\\1\end{pmatrix}
 \]
-$\vect{u}^{\dagger}\vect{v}=1/\sqrt{2}\neq0$ なので直交しない。(3) を行列で書くと，$\vect{u}^{\dagger}B\vect{v}=2\,\vect{u}^{\dagger}\vect{v}$（右に作用）と，$\vect{u}^{\dagger}B\vect{v}=(B^{\dagger}\vect{u})^{\dagger}\vect{v}$ の2通りの計算になる。後者を $(B\vect{u})^{\dagger}\vect{v}=1\cdot\vect{u}^{\dagger}\vect{v}$ に置き換える段階で $B^{\dagger}=B$ を使うが，$B$ はエルミートでなく，実際
+$\vect{u}^{\dagger}\vect{v}=1/\sqrt{2}\neq0$ なので直交しない。(3) を行列で書くと，$\vect{u}^{\dagger}B\vect{v}=2\,\vect{u}^{\dagger}\vect{v}$（右に作用）と，$\vect{u}^{\dagger}B\vect{v}=(B^{\dagger}\vect{u})^{\dagger}\vect{v}$ の2通りの計算になる。\daiji{後者を $(B\vect{u})^{\dagger}\vect{v}=1\cdot\vect{u}^{\dagger}\vect{v}$ に置き換える段階で $B^{\dagger}=B$ を使うが，$B$ はエルミートでなく}，実際
 \[
   B^{\dagger}\vect{u}=\begin{pmatrix}1&0\\1&2\end{pmatrix}\begin{pmatrix}1\\0\end{pmatrix}=\begin{pmatrix}1\\1\end{pmatrix}
 \]
@@ -704,11 +705,11 @@ $\lambda=1$ のとき
   \vect{w}&=\vect{u}_{b}-(\vect{e}_{1}^{\dagger}\vect{u}_{b})\vect{e}_{1}=(1,0,-1)^{\mathrm{T}}-\frac{1}{\sqrt{2}}\cdot\frac{1}{\sqrt{2}}(1,-1,0)^{\mathrm{T}}=\left(\frac{1}{2},\frac{1}{2},-1\right)^{\mathrm{T}},\\
   \vect{e}_{2}&=\frac{\vect{w}}{\norm{\vect{w}}}=\frac{1}{\sqrt{6}}(1,1,-2)^{\mathrm{T}}.
 \end{align*}
-$\vect{w}$ は2つの固有ベクトルの1次結合なので同じ固有値 $1$ の固有ベクトルで，$\vect{e}_{1}^{\dagger}\vect{e}_{2}=0$ である。
+\daiji{$\vect{w}$ は2つの固有ベクトルの1次結合なので同じ固有値 $1$ の固有ベクトルで}，$\vect{e}_{1}^{\dagger}\vect{e}_{2}=0$ である。
 \shoumonkai{3} 係数は $c_{j}=\vect{e}_{j}^{\dagger}\vect{v}$（$\vect{v}$ の第1成分を取り出す）なので
 \[ c_{0}=\frac{1}{\sqrt{3}},\qquad c_{1}=\frac{1}{\sqrt{2}},\qquad c_{2}=\frac{1}{\sqrt{6}} \]
 $\abs{c_{0}}^{2}+\abs{c_{1}}^{2}+\abs{c_{2}}^{2}=1/3+1/2+1/6=1$ で，$\vect{v}$ の長さと合う。$\vect{v}^{\dagger}A\vect{v}=A_{11}=2$ で，固有値の重み付き平均は $4\times1/3+1\times(1/2+1/6)=2$ となり等しい。
-\shoumonkai{4} $\vect{f}_{1}$，$\vect{f}_{2}$ はどちらも成分の和が $0$ で，$\vect{f}_{1}^{\dagger}\vect{f}_{2}=(1+0-1)/\sqrt{12}=0$，長さ1なので，固有値 $1$ の規格直交基底である。係数は $\vect{f}_{1}^{\dagger}\vect{v}=1/\sqrt{2}$，$\vect{f}_{2}^{\dagger}\vect{v}=1/\sqrt{6}$ で，2乗の和は $1/2+1/6=2/3$ となり，(3) の $\abs{c_{1}}^{2}+\abs{c_{2}}^{2}=2/3$ と同じである。これは $\vect{v}$ の長さの2乗 $1$ から $\abs{c_{0}}^{2}=1/3$ を引いたもの（固有空間への射影の長さの2乗）で，基底の選び方によらない。
+\shoumonkai{4} $\vect{f}_{1}$，$\vect{f}_{2}$ はどちらも成分の和が $0$ で，$\vect{f}_{1}^{\dagger}\vect{f}_{2}=(1+0-1)/\sqrt{12}=0$，長さ1なので，固有値 $1$ の規格直交基底である。係数は $\vect{f}_{1}^{\dagger}\vect{v}=1/\sqrt{2}$，$\vect{f}_{2}^{\dagger}\vect{v}=1/\sqrt{6}$ で，2乗の和は $1/2+1/6=2/3$ となり，(3) の $\abs{c_{1}}^{2}+\abs{c_{2}}^{2}=2/3$ と同じである。\daiji{これは $\vect{v}$ の長さの2乗 $1$ から $\abs{c_{0}}^{2}=1/3$ を引いたもの（固有空間への射影の長さの2乗）で，基底の選び方によらない。}
 \kotae{\shoumonkai{1} 固有値 $4$ と $1$（2重），$\vect{e}_{0}=(1,1,1)^{\mathrm{T}}/\sqrt{3}$ \shoumonkai{2} $\vect{u}_{a}^{\dagger}\vect{u}_{b}=1$。$\vect{e}_{1}=(1,-1,0)^{\mathrm{T}}/\sqrt{2}$，$\vect{e}_{2}=(1,1,-2)^{\mathrm{T}}/\sqrt{6}$ \shoumonkai{3} $c_{0}=1/\sqrt{3}$，$c_{1}=1/\sqrt{2}$，$c_{2}=1/\sqrt{6}$。$\vect{v}^{\dagger}A\vect{v}=2=4/3+2/3$ \shoumonkai{4} 係数は $1/\sqrt{2}$，$1/\sqrt{6}$ で，2乗の和は同じ $2/3$}
 \begin{ronten}
   \item \shoumonkai{2} 縮退した固有値の固有ベクトルの1次結合も同じ固有値の固有ベクトルであること（だから直交化してよいこと）を述べる。

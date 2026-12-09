@@ -1,21 +1,22 @@
 \documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
 \input{../../../templates/note.tex}
-\noteprint{量子力学1　第17章「ブラ・ケットと表示」}{2026-11-30}
+\noteprint{量子力学1　第17章「ブラ・ケットと表示」}{2026-12-09}
 %% note-moto	problems\量子力学1\shou17\量子力学1-17.tex
 \begin{document}
 \begin{kirokuichiran}
-  \ichirangyou{\hyperlink{bt-m-065-matrix}{1}}{L1・計算}{◎◎◎}{S}{2026-11-08}
-  \ichirangyou{\hyperlink{bt-m-066-delta}{2}}{L1・計算}{◎◎◎○}{A}{2026-11-30 2回目 (4)記述}
-  \ichirangyou{\hyperlink{bt-m-176-transl}{3}}{L1・導出}{◎◎△}{B}{2026-11-30 (3)計算}
-  \ichirangyou{4}{L1・計算}{}{未着手}{}
-  \ichirangyou{5}{L1・導出}{}{未着手}{}
-  \ichirangyou{\hyperlink{bt-m-068-spectral}{6}}{L2・計算}{◎◎◎◎}{S}{2026-11-08}
-  \ichirangyou{\hyperlink{bt-m-069-momrep}{7}}{L2・計算}{◎◎◎◎◎}{S}{2026-11-08}
-  \ichirangyou{8}{L2・導出}{}{未着手}{}
-  \ichirangyou{9}{L2・計算}{}{未着手}{}
-  \ichirangyou{\hyperlink{bt-m-072-translation}{10}}{L3・導出}{◎◎◎△◎}{B}{2026-11-08 ヒント1 (4)方針}
-  \ichirangyou{11}{L3・計算}{}{未着手}{}
-  \ichirangyou{\hyperlink{bt-m-134-propagator}{12}}{L4・導出}{◎◎◎▲}{B}{2026-11-08 (4)方針}
+  \ichiranshuukei{3}{1}{3}{0}{5}{\fukushuu{bt-m-176-transl}{3}\fukushuu{bt-m-072-translation}{10}\fukushuu{bt-m-134-propagator}{12}}
+  \ichirangyou{\hyperlink{bt-m-065-matrix}{1}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-11-08}{}{}
+  \ichirangyou{\hyperlink{bt-m-066-delta}{2}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{○}}{A}{2026-11-30}{2回目}{(4)記述 \saihatsu}
+  \ichirangyou[y]{\hyperlink{bt-m-176-transl}{3}}{L1・導出}{\hantei{◎}\hantei{◎}\hantei{△}}{B}{2026-11-30}{}{(3)計算 \saihatsu}
+  \ichirangyou{4}{L1・計算}{}{未着手}{}{}{}
+  \ichirangyou{5}{L1・導出}{}{未着手}{}{}{}
+  \ichirangyou{\hyperlink{bt-m-068-spectral}{6}}{L2・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-11-08}{}{}
+  \ichirangyou{\hyperlink{bt-m-069-momrep}{7}}{L2・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-11-08}{}{}
+  \ichirangyou{8}{L2・導出}{}{未着手}{}{}{}
+  \ichirangyou{9}{L2・計算}{}{未着手}{}{}{}
+  \ichirangyou[y]{\hyperlink{bt-m-072-translation}{10}}{L3・導出}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{△}\hantei{◎}}{B}{2026-11-08}{ヒント1}{(4)方針 \saihatsu}
+  \ichirangyou{11}{L3・計算}{}{未着手}{}{}{}
+  \ichirangyou[y]{\hyperlink{bt-m-134-propagator}{12}}{L4・導出}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{▲}}{B}{2026-11-08}{}{(4)方針 \saihatsu}
 \end{kirokuichiran}
 
 \mondaihen
@@ -136,7 +137,7 @@ $\ket{u_{1}},\ket{u_{2}}$ を2次元の空間の完全系をなす規格直交�
 \item \mae{第4章 問題7 (1)・10-28，第7章 問題8 (2)・11-07} デルタ関数や微分を含む積分の変形の根拠が無い。積分の中の微分を動かすときは，「どの変数での微分か」「積分の外に出すのか，部分積分なのか」を毎回書く。積分変数でない変数での微分は $\int\partial_{x}F(x,x')\dd x'=\partial_{x}\int F(x,x')\dd x'$ と外に出せる。
 \end{maekizuki}
 \begin{tadashii}
-\houshin 固有ケットの性質と規格化 $\braket{x}{x'}=\delta(x-x')$ で行列要素を書く。$\hat{p}$ の位置表示の式は任意の $\ket{\psi}$ で成り立つので，$\ket{x'}$ や $\ket{k}$ を代入できる。
+\houshin 固有ケットの性質と規格化 $\braket{x}{x'}=\delta(x-x')$ で行列要素を書く。\daiji{$\hat{p}$ の位置表示の式は任意の $\ket{\psi}$ で成り立つので，$\ket{x'}$ や $\ket{k}$ を代入できる。}
 \keisan \shoumonkai{1} $\hat{x}\ket{x'}=x'\ket{x'}$ なので
 \[ \matrixel{x}{\hat{x}}{x'}=x'\braket{x}{x'}=x'\delta(x-x') \]
 $(x-x')\delta(x-x')=0$ なので，これは $x\,\delta(x-x')$ と書いても同じである。
@@ -149,13 +150,13 @@ $(x-x')\delta(x-x')=0$ なので，これは $x\,\delta(x-x')$ と書いても�
 \[ \matrixel{x}{\hat{p}}{k}=-\ii\hbar\pdv{}{x}\Bigl(\frac{\ee^{\ii kx}}{\sqrt{2\pi}}\Bigr)=-\ii\hbar\cdot\ii k\frac{\ee^{\ii kx}}{\sqrt{2\pi}}=\frac{\hbar k}{\sqrt{2\pi}}\ee^{\ii kx} \]
 両者は一致する。
 
-\shoumonkai{4} (2) を代入する。$x$ での微分は積分変数 $x'$ に関係しないので，積分の外に出せる。
+\shoumonkai{4} (2) を代入する。\daiji{$x$ での微分は積分変数 $x'$ に関係しないので，積分の外に出せる。}
 \begin{align*}
 \int_{-\infty}^{\infty}\matrixel{x}{\hat{p}}{x'}\psi(x')\dd x'
 &=\int_{-\infty}^{\infty}\Bigl(-\ii\hbar\pdv{\delta(x-x')}{x}\Bigr)\psi(x')\dd x'\\
 &=-\ii\hbar\pdv{}{x}\int_{-\infty}^{\infty}\delta(x-x')\psi(x')\dd x'=-\ii\hbar\dv{\psi}{x}
 \end{align*}
-一方，位置の完全性を $\hat{p}$ と $\ket{\psi}$ の間に挟むと，左辺はちょうど $\matrixel{x}{\hat{p}}{\psi}$ であり，与えた式 $-\ii\hbar\,\dd\psi/\dd x$ と一致する。これは，離散の場合の $A_{nm}c_{m}$ の $m$ についての和を，連続な添字 $x'$ についての積分に置きかえたものである。
+一方，\daiji{位置の完全性を $\hat{p}$ と $\ket{\psi}$ の間に挟むと，左辺はちょうど $\matrixel{x}{\hat{p}}{\psi}$ であり}，与えた式 $-\ii\hbar\,\dd\psi/\dd x$ と一致する。これは，離散の場合の $A_{nm}c_{m}$ の $m$ についての和を，連続な添字 $x'$ についての積分に置きかえたものである。
 \kotae{\shoumonkai{1} $x'\delta(x-x')$（$=x\,\delta(x-x')$） \shoumonkai{2} $-\ii\hbar\,\partial\delta(x-x')/\partial x$ \shoumonkai{3} どちらも $\hbar k\,\ee^{\ii kx}/\sqrt{2\pi}$ \shoumonkai{4} $-\ii\hbar\,\dd\psi/\dd x$（$=\matrixel{x}{\hat{p}}{\psi}$）}
 \begin{ronten}
   \item \shoumonkai{2} 与えた式が任意の $\ket{\psi}$ で成り立つことを根拠に，$\ket{\psi}=\ket{x'}$ を代入することを述べる。
@@ -614,27 +615,27 @@ $x-a=x'$
 \end{kizuki}
 \begin{tadashii}
 \houshin $\hat{p}$ の固有ケットによる完全性を使って，$\hat{p}$ の関数を固有値 $\hbar k$ の関数に直す（離散の場合のスペクトル分解の連続版）。その後は $\braket{k}{x}$ の形を使って $\ket{x+a}$ を作り，エルミート共役で位置表示に移る。
-\keisan \shoumonkai{1} $\hat{p}\ket{k}=\hbar k\ket{k}$ を $n$ 回使うと $\hat{p}^{n}\ket{k}=(\hbar k)^{n}\ket{k}$。運動量の完全性を右から掛けて
+\keisan \shoumonkai{1} $\hat{p}\ket{k}=\hbar k\ket{k}$ を $n$ 回使うと $\hat{p}^{n}\ket{k}=(\hbar k)^{n}\ket{k}$。\daiji{運動量の完全性を右から掛けて}
 \[ \hat{p}^{n}=\hat{p}^{n}\int_{-\infty}^{\infty}\ket{k}\bra{k}\dd k=\int_{-\infty}^{\infty}(\hbar k)^{n}\ket{k}\bra{k}\dd k \]
-べき級数に入れ，和と積分を入れかえると，$(-\ii a/\hbar)^{n}(\hbar k)^{n}=(-\ii ka)^{n}$ より
+\daiji{べき級数に入れ，和と積分を入れかえる}と，$(-\ii a/\hbar)^{n}(\hbar k)^{n}=(-\ii ka)^{n}$ より
 \[ \hat{T}(a)=\int_{-\infty}^{\infty}\Bigl[\sum_{n=0}^{\infty}\frac{(-\ii ka)^{n}}{n!}\Bigr]\ket{k}\bra{k}\dd k=\int_{-\infty}^{\infty}\ee^{-\ii ka}\ket{k}\bra{k}\dd k \]
-\shoumonkai{2} $\braket{k}{x}=\braket{x}{k}^{*}=\ee^{-\ii kx}/\sqrt{2\pi}$ なので
+\shoumonkai{2} \daiji{$\braket{k}{x}=\braket{x}{k}^{*}=\ee^{-\ii kx}/\sqrt{2\pi}$ なので}
 \[ \hat{T}(a)\ket{x}=\int_{-\infty}^{\infty}\ket{k}\,\ee^{-\ii ka}\frac{\ee^{-\ii kx}}{\sqrt{2\pi}}\dd k=\int_{-\infty}^{\infty}\ket{k}\frac{\ee^{-\ii k(x+a)}}{\sqrt{2\pi}}\dd k=\int_{-\infty}^{\infty}\ket{k}\braket{k}{x+a}\dd k=\ket{x+a} \]
-最後は運動量の完全性を使った。
+\daiji{最後は運動量の完全性を使った。}
 
-\shoumonkai{3} $(c\ket{k}\bra{k})^{\dagger}=c^{*}\ket{k}\bra{k}$ を被積分関数に使うと
+\shoumonkai{3} \daiji{$(c\ket{k}\bra{k})^{\dagger}=c^{*}\ket{k}\bra{k}$ を被積分関数に使うと}
 \[ \hat{T}(a)^{\dagger}=\int_{-\infty}^{\infty}\ee^{\ii ka}\ket{k}\bra{k}\dd k=\hat{T}(-a) \]
 積は，$\braket{k'}{k}=\delta(k-k')$ で $k'$ の積分を実行して
 \[ \hat{T}(a)^{\dagger}\hat{T}(a)=\int_{-\infty}^{\infty}\!\!\int_{-\infty}^{\infty}\ee^{\ii k'a}\ee^{-\ii ka}\ket{k'}\braket{k'}{k}\bra{k}\dd k\,\dd k'=\int_{-\infty}^{\infty}\ket{k}\bra{k}\dd k=\hat{1} \]
-ブラ $\bra{x}\hat{T}(a)$ はケット $\hat{T}(a)^{\dagger}\ket{x}=\hat{T}(-a)\ket{x}=\ket{x-a}$（(2) で $a\to-a$）のエルミート共役なので $\bra{x}\hat{T}(a)=\bra{x-a}$。よって
+\daiji{ブラ $\bra{x}\hat{T}(a)$ はケット $\hat{T}(a)^{\dagger}\ket{x}=\hat{T}(-a)\ket{x}=\ket{x-a}$（(2) で $a\to-a$）のエルミート共役なので} $\bra{x}\hat{T}(a)=\bra{x-a}$。よって
 \[ \matrixel{x}{\hat{T}(a)}{\psi}=\braket{x-a}{\psi}=\psi(x-a) \]
-\shoumonkai{4} $\matrixel{x}{\hat{p}^{n}}{\psi}$ は $\psi$ に $-\ii\hbar\,\dd/\dd x$ を $n$ 回作用させたもの $(-\ii\hbar)^{n}\psi^{(n)}(x)$ である。べき級数の各項に左から $\bra{x}$ を掛けると
+\shoumonkai{4} $\matrixel{x}{\hat{p}^{n}}{\psi}$ は $\psi$ に $-\ii\hbar\,\dd/\dd x$ を $n$ 回作用させたもの $(-\ii\hbar)^{n}\psi^{(n)}(x)$ である。\daiji{べき級数の各項に左から $\bra{x}$ を掛けると}
 \[ \matrixel{x}{\hat{T}(a)}{\psi}=\sum_{n=0}^{\infty}\frac{1}{n!}\Bigl(-\frac{\ii a}{\hbar}\Bigr)^{n}(-\ii\hbar)^{n}\psi^{(n)}(x)=\sum_{n=0}^{\infty}\frac{(-a)^{n}}{n!}\psi^{(n)}(x) \]
-（$(-\ii a/\hbar)(-\ii\hbar)=\ii^{2}a=-a$。）右辺は $\psi(x-a)$ を $x$ のまわりでテイラー展開したものそのものであり，(3) と一致する。
+（$(-\ii a/\hbar)(-\ii\hbar)=\ii^{2}a=-a$。）\daiji{右辺は，$\psi$ がテイラー展開できるとすれば，$\psi(x-a)$ を $x$ のまわりでテイラー展開したものそのものであり}，(3) と一致する。
 
 \shoumonkai{5} $\braket{x}{\psi_{a}}=\psi(x-a)$ なので，位置の完全性を挟み $y=x-a$ と置換して
 \[ \matrixel{\psi_{a}}{\hat{x}}{\psi_{a}}=\int_{-\infty}^{\infty}x\abs{\psi(x-a)}^{2}\dd x=\int_{-\infty}^{\infty}(y+a)\abs{\psi(y)}^{2}\dd y=\matrixel{\psi}{\hat{x}}{\psi}+a \]
-（$\ket{\psi}$ の規格化 $\int\abs{\psi(y)}^{2}\dd y=1$ を使った。）$\hat{T}(a)$ は $\hat{p}$ のべき級数なので $\hat{p}$ と交換する。(3) の $\hat{T}^{\dagger}\hat{T}=\hat{1}$ と合わせて
+（\daiji{$\ket{\psi}$ の規格化 $\int\abs{\psi(y)}^{2}\dd y=1$ を使った。}）\daiji{$\hat{T}(a)$ は $\hat{p}$ のべき級数なので $\hat{p}$ と交換する。(3) の $\hat{T}^{\dagger}\hat{T}=\hat{1}$} と合わせて
 \[ \matrixel{\psi_{a}}{\hat{p}}{\psi_{a}}=\matrixel{\psi}{\hat{T}(a)^{\dagger}\hat{p}\hat{T}(a)}{\psi}=\matrixel{\psi}{\hat{T}(a)^{\dagger}\hat{T}(a)\hat{p}}{\psi}=\matrixel{\psi}{\hat{p}}{\psi} \]
 \kotae{\shoumonkai{1} 示した \shoumonkai{2} 示した \shoumonkai{3} $\hat{T}(a)^{\dagger}=\hat{T}(-a)$，$\hat{T}^{\dagger}\hat{T}=\hat{1}$，$\matrixel{x}{\hat{T}(a)}{\psi}=\psi(x-a)$ \shoumonkai{4} 係数が $(-a)^{n}/n!$ となり $\psi(x-a)$ のテイラー展開に一致 \shoumonkai{5} $\expval{x}$ は $a$ だけ増え，$\expval{p}$ は変わらない}
 \begin{ronten}
@@ -763,12 +764,12 @@ $x$ によらない。
 \begin{tadashii}
 \houshin 運動量の固有ケットの完全性を挟んで $\hat{H}$ を固有値に置き換え，$k$ についての（複素数の係数の）ガウス積分を公式で計算する。時間発展は $\ket{x'}$ の完全性で位置表示に直す。
 \keisan
-\shoumonkai{1} $\hat{H}\ket{k}=(\hbar^{2}k^{2}/(2m))\ket{k}$ なので，演算子の関数として $\ee^{-\ii\hat{H}t/\hbar}\ket{k}=\ee^{-\ii\hbar k^{2}t/(2m)}\ket{k}$。完全性 $\int\ket{k}\bra{k}\dd k=\hat{1}$ を挟むと
+\shoumonkai{1} $\hat{H}\ket{k}=(\hbar^{2}k^{2}/(2m))\ket{k}$ なので，演算子の関数として $\ee^{-\ii\hat{H}t/\hbar}\ket{k}=\ee^{-\ii\hbar k^{2}t/(2m)}\ket{k}$。\daiji{完全性 $\int\ket{k}\bra{k}\dd k=\hat{1}$ を挟む}と
 \[ K=\int_{-\infty}^{\infty}\braket{x}{k}\,\ee^{-\ii\hbar k^{2}t/(2m)}\braket{k}{x'}\dd k=\frac{1}{2\pi}\int_{-\infty}^{\infty}\exp\left[-\frac{\ii\hbar t}{2m}k^{2}+\ii(x-x')k\right]\dd k \]
-公式で $a=\ii\hbar t/(2m)$（$\Re a=0$），$b=\ii(x-x')$ とすると
+\daiji{公式で $a=\ii\hbar t/(2m)$（$\Re a=0$），$b=\ii(x-x')$ とする}と
 \[ \frac{b^{2}}{4a}=\frac{-(x-x')^{2}}{4\ii\hbar t/(2m)}=\frac{\ii m(x-x')^{2}}{2\hbar t},\qquad \frac{1}{2\pi}\sqrt{\frac{\pi}{a}}=\frac{1}{2\pi}\sqrt{\frac{2\pi m}{\ii\hbar t}}=\sqrt{\frac{m}{2\pi\ii\hbar t}} \]
 よって示された形になる。
-\shoumonkai{2} $\ket{\psi(t)}=\ee^{-\ii\hat{H}t/\hbar}\ket{\psi(0)}$ に左から $\bra{x}$ をかけ，$\ket{\psi(0)}$ の前に完全性 $\int\ket{x'}\bra{x'}\dd x'=\hat{1}$ を挟むと
+\shoumonkai{2} \daiji{$\ket{\psi(t)}=\ee^{-\ii\hat{H}t/\hbar}\ket{\psi(0)}$ に左から $\bra{x}$ をかけ，$\ket{\psi(0)}$ の前に完全性 $\int\ket{x'}\bra{x'}\dd x'=\hat{1}$ を挟む}と
 \[ \psi(x,t)=\int_{-\infty}^{\infty}\matrixel{x}{\ee^{-\ii\hat{H}t/\hbar}}{x'}\braket{x'}{\psi(0)}\dd x'=\int_{-\infty}^{\infty}K(x,t;x')\psi(x',0)\dd x' \]
 次に $D=x-x'$，$K=Ct^{-1/2}\ee^{\ii mD^{2}/(2\hbar t)}$（$C$ は定数）として微分すると
 \begin{align*}
@@ -781,7 +782,7 @@ $x$ によらない。
 最後の項は定数項と打ち消し合い，係数は $\sqrt{m/(2\pi\ii\hbar t)}\sqrt{\pi/a}=\sqrt{m/(2\pi\ii\hbar t)}\sqrt{2\pi\hbar t/(-\ii m)}=1$（$\ii(-\ii)=1$）である。よって
 \[ \psi(x,t)=\exp\left[\ii\left(k_{0}x-\frac{\hbar k_{0}^{2}}{2m}t\right)\right] \]
 で，$\ee^{\ii k_{0}x}$ に $\ee^{-\ii Et/\hbar}$（$E=\hbar^{2}k_{0}^{2}/(2m)$）がかかった定常状態になる。これは $\ket{k_{0}}$ に $\ee^{-\ii\hat{H}t/\hbar}$ を直接作用させた結果と一致する。
-\shoumonkai{4} $\abs{\ee^{\ii\theta}}=1$（$\theta$ は実数）なので $\abs{K}^{2}=m/(2\pi\hbar t)$ で，$x$ によらない。時刻 $0$ の状態 $\ket{x'}$ は位置が確定した状態で，運動量表示は $\braket{k}{x'}=\ee^{-\ii kx'}/\sqrt{2\pi}$，すなわち運動量の分布は $\abs{\braket{k}{x'}}^{2}=1/(2\pi)$ で一様である。どれほど大きな運動量の成分も同じ重みで含まれ，運動量が大きい成分ほど速く遠くへ進むので，どれほど短い時間の後にも確率密度は全空間に一様に広がる。（位置の不確定さが $0$ の極限では，運動量の不確定さは無限大になる。）
+\shoumonkai{4} $\abs{\ee^{\ii\theta}}=1$（$\theta$ は実数）なので $\abs{K}^{2}=m/(2\pi\hbar t)$ で，$x$ によらない。時刻 $0$ の状態 $\ket{x'}$ は位置が確定した状態で，運動量表示は $\braket{k}{x'}=\ee^{-\ii kx'}/\sqrt{2\pi}$，すなわち\daiji{運動量の分布は $\abs{\braket{k}{x'}}^{2}=1/(2\pi)$ で一様である}。どれほど大きな運動量の成分も同じ重みで含まれ，運動量が大きい成分ほど速く遠くへ進むので，どれほど短い時間の後にも確率密度は全空間に一様に広がる。（位置の不確定さが $0$ の極限では，運動量の不確定さは無限大になる。）
 \kotae{\shoumonkai{1} $K=(1/2\pi)\int\exp\bigl[\ii k(x-x')-\ii\hbar tk^{2}/(2m)\bigr]\dd k=\sqrt{m/(2\pi\ii\hbar t)}\,\exp\bigl[\ii m(x-x')^{2}/(2\hbar t)\bigr]$ \shoumonkai{2} 完全性 $\int\ket{x'}\bra{x'}\dd x'=\hat{1}$ を挟む。$K$ はシュレーディンガー方程式を満たす（計算は本文） \shoumonkai{3} $\psi(x,t)=\exp[\ii(k_{0}x-\hbar k_{0}^{2}t/(2m))]$ \shoumonkai{4} $\abs{K}^{2}=m/(2\pi\hbar t)$。位置が確定した状態は運動量の分布が一様で，大きな運動量の成分がいくらでも速く広がるため}
 \begin{ronten}
   \item \shoumonkai{1} 完全性を挟んで $\hat{H}$ を固有値に置き換えたことと，公式を $\Re a=0$ の場合に使ったこと（係数の平方根の分枝）を書く。

@@ -1,22 +1,23 @@
 \documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
 \input{../../../templates/note.tex}
-\noteprint{量子力学1　第7章「反射・透過とトンネル効果」}{2026-11-25}
+\noteprint{量子力学1　第7章「反射・透過とトンネル効果」}{2026-12-09}
 %% note-moto	problems\量子力学1\shou07\量子力学1-7.tex
 \begin{document}
 \begin{kirokuichiran}
-  \ichirangyou{\hyperlink{bt-m-089-step}{1}}{L1・計算}{○◎◎△}{B}{2026-11-21 (1)記述 (4)方針}
-  \ichirangyou{\hyperlink{bt-m-090-wall}{2}}{L1・計算}{◎○◎}{A}{2026-11-21 (2)記述}
-  \ichirangyou{\hyperlink{bt-m-091-delta}{3}}{L1・計算}{◎○○◎}{A}{2026-11-21 (2)記述 (3)記述}
-  \ichirangyou{4}{L1・計算}{}{未着手}{}
-  \ichirangyou{\hyperlink{bt-m-101-barrier}{5}}{L2・導出}{◎◎◎○}{A}{2026-11-21 (4)記述}
-  \ichirangyou{6}{L2・計算}{}{未着手}{}
-  \ichirangyou{7}{L2・計算}{}{未着手}{}
-  \ichirangyou{8}{L2・計算}{}{未着手}{}
-  \ichirangyou{9}{L3・導出}{}{未着手}{}
-  \ichirangyou{10}{L3・計算}{}{未着手}{}
-  \ichirangyou{11}{L3・計算}{}{未着手}{}
-  \ichirangyou{12}{L3・計算}{}{未着手}{}
-  \ichirangyou{13}{L4・計算}{}{未着手}{}
+  \ichiranshuukei{0}{3}{1}{0}{9}{\fukushuu{bt-m-089-step}{1}}
+  \ichirangyou[y]{\hyperlink{bt-m-089-step}{1}}{L1・計算}{\hantei{○}\hantei{◎}\hantei{◎}\hantei{△}}{B}{2026-11-21}{}{(1)記述 (4)方針 \saihatsu}
+  \ichirangyou{\hyperlink{bt-m-090-wall}{2}}{L1・計算}{\hantei{◎}\hantei{○}\hantei{◎}}{A}{2026-11-21}{}{(2)記述 \saihatsu}
+  \ichirangyou{\hyperlink{bt-m-091-delta}{3}}{L1・計算}{\hantei{◎}\hantei{○}\hantei{○}\hantei{◎}}{A}{2026-11-21}{}{(2)記述 (3)記述 \saihatsu}
+  \ichirangyou{4}{L1・計算}{}{未着手}{}{}{}
+  \ichirangyou{\hyperlink{bt-m-101-barrier}{5}}{L2・導出}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{○}}{A}{2026-11-21}{}{(4)記述}
+  \ichirangyou{6}{L2・計算}{}{未着手}{}{}{}
+  \ichirangyou{7}{L2・計算}{}{未着手}{}{}{}
+  \ichirangyou{8}{L2・計算}{}{未着手}{}{}{}
+  \ichirangyou{9}{L3・導出}{}{未着手}{}{}{}
+  \ichirangyou{10}{L3・計算}{}{未着手}{}{}{}
+  \ichirangyou{11}{L3・計算}{}{未着手}{}{}{}
+  \ichirangyou{12}{L3・計算}{}{未着手}{}{}{}
+  \ichirangyou{13}{L4・計算}{}{未着手}{}{}{}
 \end{kirokuichiran}
 
 \mondaihen
@@ -127,7 +128,7 @@ R&=\frac{k^{2}+q^{2}-2kq}{k^{2}+q^{2}+2kq}\\
 \item 有効数字は次の桁で四捨五入し，$R+T=1$ で検算する。
 \end{kizuki}
 \begin{tadashii}
-\houshin 確率流の定義に代入して，入射・反射・透過の流れを分ける。段差は有限なので $x=0$ で $\phi$ と $\phi'$ を連続にして $r$ と $t$ を決め，確率流の比から $R$ と $T$ を求める。
+\houshin 確率流の定義に代入して，入射・反射・透過の流れを分ける。\daiji{段差は有限なので $x=0$ で $\phi$ と $\phi'$ を連続にして} $r$ と $t$ を決め，確率流の比から $R$ と $T$ を求める。
 \keisan
 \shoumonkai{1} $x<0$ では $V=0$ なので $E=\hbar^{2}k^{2}/(2m)$，$x>0$ では $E-V_{1}=\hbar^{2}q^{2}/(2m)$ である。
 \[ k=\frac{\sqrt{2mE}}{\hbar},\qquad q=\frac{\sqrt{2m(E-V_{1})}}{\hbar} \]
@@ -136,7 +137,7 @@ R&=\frac{k^{2}+q^{2}-2kq}{k^{2}+q^{2}+2kq}\\
 \phi^{*}\phi'&=\ii k\left(\ee^{-\ii kx}+r^{*}\ee^{\ii kx}\right)\left(\ee^{\ii kx}-r\ee^{-\ii kx}\right)\\
 &=\ii k\left[1-\abs{r}^{2}+\left(r^{*}\ee^{2\ii kx}-r\ee^{-2\ii kx}\right)\right]
 \end{align*}
-括弧の中の最後の2項は，$z=r^{*}\ee^{2\ii kx}$ とおくと $z-z^{*}$ の形なので純虚数である。$\ii k$ を掛けると実数になり，虚部に寄与しない。これが干渉の項が $j$ に残らない理由である。$x>0$ では $\phi^{*}\phi'=\ii q\abs{t}^{2}$ である。よって次のようになる。
+\daiji{括弧の中の最後の2項は，$z=r^{*}\ee^{2\ii kx}$ とおくと $z-z^{*}$ の形なので純虚数である。$\ii k$ を掛けると実数になり，虚部に寄与しない。}これが干渉の項が $j$ に残らない理由である。$x>0$ では $\phi^{*}\phi'=\ii q\abs{t}^{2}$ である。よって次のようになる。
 \[ j=\frac{\hbar k}{m}\left(1-\abs{r}^{2}\right)\quad(x<0),\qquad j=\frac{\hbar q}{m}\abs{t}^{2}\quad(x>0) \]
 \shoumonkai{2} $\phi$ の連続から $1+r=t$，$\phi'$ の連続から $\ii k(1-r)=\ii qt$ である。第2式に第1式を入れると $k(1-r)=q(1+r)$ となるので，次のようになる。
 \[ r=\frac{k-q}{k+q},\qquad t=1+r=\frac{2k}{k+q} \]
@@ -144,7 +145,7 @@ R&=\frac{k^{2}+q^{2}-2kq}{k^{2}+q^{2}+2kq}\\
 \[ R=\abs{r}^{2}=\frac{(k-q)^{2}}{(k+q)^{2}},\qquad T=\frac{q}{k}\abs{t}^{2}=\frac{4kq}{(k+q)^{2}} \]
 和をとると次のようになる。
 \[ R+T=\frac{k^{2}-2kq+q^{2}+4kq}{(k+q)^{2}}=\frac{(k+q)^{2}}{(k+q)^{2}}=1 \]
-これは，(1) の $j$ が $x<0$ と $x>0$ で等しいこと（$k(1-\abs{r}^{2})=q\abs{t}^{2}$）と同じ内容である。$T\ne\abs{t}^{2}$ となるのは，確率流が「確率密度×速さ」であり，透過側の速さ $\hbar q/m$ が入射側の速さ $\hbar k/m$ と違うためである。
+これは，(1) の $j$ が $x<0$ と $x>0$ で等しいこと（$k(1-\abs{r}^{2})=q\abs{t}^{2}$）と同じ内容である。\daiji{$T\ne\abs{t}^{2}$ となるのは，確率流が「確率密度×速さ」であり，透過側の速さ $\hbar q/m$ が入射側の速さ $\hbar k/m$ と違うためである。}
 \shoumonkai{4} $q/k=\sqrt{(E-V_{1})/E}=\sqrt{1.00/5.00}=\num{0.4472}$ である。
 \[ R=\left(\frac{1-\num{0.4472}}{1+\num{0.4472}}\right)^{2}=\num{0.1459},\qquad T=\frac{4\times\num{0.4472}}{(1+\num{0.4472})^{2}}=\num{0.8541} \]
 古典力学では，$E>V_{1}$ の粒子は必ず段差を越えるので $R=0$，$T=1$ である。量子力学では，段差を越えられるエネルギーでも $\num{0.146}$ の割合で反射される。
@@ -245,18 +246,18 @@ r&=-\frac{\kappa+\ii k}{\kappa-\ii k}=\ee^{-2\ii\theta}\\
 \begin{tadashii}
 \houshin 無限の壁では $\phi(0)=0$，有限の段差では $\phi$ と $\phi'$ の連続を課して $r$ を決める。確率流は $\phi^{*}\phi'$ の虚部から求め，反射率・透過率を確率流の比で出す。
 \keisan
-\shoumonkai{1} 壁の中では $\phi=0$ なので，$\phi$ の連続から $\phi(0)=1+r=0$，すなわち $r=-1$ である。$x<0$ の波動関数は $\phi=\ee^{\ii kx}-\ee^{-\ii kx}=2\ii\sin kx$ で，次のようになる。
+\shoumonkai{1} \daiji{壁の中では $\phi=0$ なので，$\phi$ の連続から $\phi(0)=1+r=0$}，すなわち $r=-1$ である。$x<0$ の波動関数は $\phi=\ee^{\ii kx}-\ee^{-\ii kx}=2\ii\sin kx$ で，次のようになる。
 \[ \abs{\phi}^{2}=4\sin^{2}kx,\qquad \phi^{*}\phi'=(-2\ii\sin kx)(2\ii k\cos kx)=4k\sin kx\cos kx \]
 後者は実数なので $j=0$ である。反射波の確率流の大きさは $\hbar k\abs{r}^{2}/m=\hbar k/m=j_{\mathrm{in}}$ なので $R=1$，$x>0$ には波が無いので $T=0$ である。
 \shoumonkai{2} $x=0$ での $\phi$ の連続から $1+r=C$，$\phi'$ の連続から $\ii k(1-r)=-\kappa C$ である。$C$ を消去すると $\ii k(1-r)=-\kappa(1+r)$，すなわち $r(\kappa-\ii k)=-(\kappa+\ii k)$ となる。分子と分母に $\ii$ を掛けて整理すると次のようになる。
 \[ r=-\frac{\kappa+\ii k}{\kappa-\ii k}=\frac{k-\ii\kappa}{k+\ii\kappa} \]
 分子と分母は互いに複素共役で絶対値が等しいので，$\abs{r}=1$ である。$x>0$ では次のようになる。
 \[ \phi^{*}\phi'=C^{*}\ee^{-\kappa x}\cdot\left(-\kappa C\ee^{-\kappa x}\right)=-\kappa\abs{C}^{2}\ee^{-2\kappa x} \]
-これは実数なので $j=0$ で，$T=0$ である。また $R=\abs{r}^{2}=1$ である。
-\shoumonkai{3} $k>0$，$\kappa>0$ なので，$k+\ii\kappa=\sqrt{k^{2}+\kappa^{2}}\,\ee^{\ii\theta}$，$\tan\theta=\kappa/k$（$0<\theta<\pi/2$）と書ける。$k-\ii\kappa$ はその複素共役なので，次のようになる。
+\daiji{これは実数なので $j=0$ で，$T=0$ である。}また $R=\abs{r}^{2}=1$ である。
+\shoumonkai{3} \daiji{$k>0$，$\kappa>0$ なので，$k+\ii\kappa=\sqrt{k^{2}+\kappa^{2}}\,\ee^{\ii\theta}$，$\tan\theta=\kappa/k$（$0<\theta<\pi/2$）と書ける。}$k-\ii\kappa$ はその複素共役なので，次のようになる。
 \[ r=\frac{\sqrt{k^{2}+\kappa^{2}}\,\ee^{-\ii\theta}}{\sqrt{k^{2}+\kappa^{2}}\,\ee^{\ii\theta}}=\ee^{-2\ii\theta} \]
 $E$ を一定にして $V_{1}\to\infty$ とすると $\kappa\to\infty$ で $\theta\to\pi/2$ となり，$r\to\ee^{-\ii\pi}=-1$，$C=1+r\to 0$ となる。しみ込みの深さ $1/\kappa$ も0に近づき，(1) の無限の壁の結果に一致する。$E\to V_{1}-0$ では $\kappa\to 0$ で $\theta\to 0$ となり，$r\to 1$，$C\to 2$ となる。このとき $x<0$ の波は $2\cos kx$ で，$x=0$ で傾き0でつながる。
-(1) と (2) の関係：どちらも $R=1$，$T=0$ の全反射である。有限の段差では波が $x>0$ に $\ee^{-\kappa x}$ の形でしみ込むが，確率流は運ばない。違いは反射波の位相 $-2\theta$ で，段差が高いほど $\theta$ は $\pi/2$ に近づき，無限の壁の $r=-1$（$\phi(0)=0$ の条件）になる。
+(1) と (2) の関係：\daiji{どちらも $R=1$，$T=0$ の全反射である。}有限の段差では波が $x>0$ に $\ee^{-\kappa x}$ の形でしみ込むが，確率流は運ばない。\daiji{違いは反射波の位相 $-2\theta$ で，段差が高いほど $\theta$ は $\pi/2$ に近づき，無限の壁の $r=-1$（$\phi(0)=0$ の条件）になる。}
 \kotae{\shoumonkai{1} $r=-1$，$R=1$，$T=0$，$\abs{\phi}^{2}=4\sin^{2}kx$，$j=0$ \shoumonkai{2} $r=(k-\ii\kappa)/(k+\ii\kappa)$，$\abs{r}=1$，$x>0$ で $j=0$，$R=1$，$T=0$ \shoumonkai{3} $\tan\theta=\kappa/k$。$V_{1}\to\infty$ で $r\to-1$，$C\to 0$（(1) と一致），$E\to V_{1}-0$ で $r\to 1$，$C\to 2$}
 \begin{ronten}
   \item \shoumonkai{1} 壁の中で $\phi=0$ であることから，$x=0$ の条件として $\phi(0)=0$ を課すことを述べる。
@@ -350,14 +351,14 @@ k&=\frac{\sqrt{2mE}}{\hbar}=5.121\times10^{9}\\
 \keisan
 \shoumonkai{1} $x=0$ の両側での値と傾きは次のとおり。
 \[ \phi(0-0)=1+r,\quad \phi(0+0)=t,\qquad \phi'(0-0)=\ii k(1-r),\quad \phi'(0+0)=\ii kt \]
-要点整理の跳びの式（$x_{0}=0$）で $2mg/\hbar^{2}=2\beta$ なので，接続条件は次のようになる。
+要点整理の跳びの式（$x_{0}=0$）で $2mg/\hbar^{2}=2\beta$ なので，\daiji{$\phi$ は連続で，$\phi'$ は $2\beta\phi(0)$ だけ跳ぶ}。接続条件は次のようになる。
 \[ 1+r=t,\qquad \ii kt-\ii k(1-r)=2\beta t \]
 第2式の左辺に $t=1+r$ を入れると $\ii k(1+r)-\ii k+\ii kr=2\ii kr$ なので，$2\ii kr=2\beta t$，すなわち $r=-\ii\beta t/k$ である。これを $t=1+r$ に入れると次のようになる。
 \[ t\left(1+\frac{\ii\beta}{k}\right)=1,\qquad t=\frac{k}{k+\ii\beta},\qquad r=-\frac{\ii\beta}{k+\ii\beta} \]
-\shoumonkai{2} 入射波と透過波は同じ波数 $k$ を持つので速さが等しく，$T=\abs{t}^{2}$，$R=\abs{r}^{2}$ である。
+\shoumonkai{2} \daiji{入射波と透過波は同じ波数 $k$ を持つので速さが等しく，$T=\abs{t}^{2}$，$R=\abs{r}^{2}$ である。}
 \[ T=\frac{k^{2}}{k^{2}+\beta^{2}},\qquad R=\frac{\beta^{2}}{k^{2}+\beta^{2}},\qquad R+T=1 \]
-$T$ は $\beta^{2}=m^{2}g^{2}/\hbar^{4}$ を通してだけ $g$ によるので，$g$ の符号を変えても同じである。
-\shoumonkai{3} $\beta/k=mg/(\hbar\sqrt{2mE})$ である。$E\to 0$ では $\beta/k\to\infty$ なので $R\to 1$，$T\to 0$，$E\to\infty$ では $\beta/k\to 0$ なので $R\to 0$，$T\to 1$ となる。古典力学では，障壁（$g>0$）は幅0でも高さが無限なのでどんなエネルギーの粒子も跳ね返し，井戸（$g<0$）はどんな粒子も通り抜ける。量子力学では，低いエネルギーでは井戸でもほとんど反射し，高いエネルギーでは障壁でもほとんど透過する。
+\daiji{$T$ は $\beta^{2}=m^{2}g^{2}/\hbar^{4}$ を通してだけ $g$ によるので，$g$ の符号を変えても同じである。}
+\shoumonkai{3} $\beta/k=mg/(\hbar\sqrt{2mE})$ である。$E\to 0$ では $\beta/k\to\infty$ なので $R\to 1$，$T\to 0$，$E\to\infty$ では $\beta/k\to 0$ なので $R\to 0$，$T\to 1$ となる。\daiji{古典力学では，障壁（$g>0$）は幅0でも高さが無限なのでどんなエネルギーの粒子も跳ね返し，井戸（$g<0$）はどんな粒子も通り抜ける。}量子力学では，低いエネルギーでは井戸でもほとんど反射し，高いエネルギーでは障壁でもほとんど透過する。
 \shoumonkai{4} $g$ を SI 単位に直すと次のようになる。
 \[ g=\num{0.300}\times\num{1.602e-19}\times\num{1e-9}\,\unit{\joule\metre}=\qty{4.806e-29}{\joule\metre} \]
 $\beta$ と $k$ は次のとおり。
@@ -494,7 +495,7 @@ B&=\frac{(\kappa+\ii k_{1})(\ii k_{1}-\kappa)}{4\ii k_{1}\kappa}\ee^{\ii k_{1}a}
 \item $T=\abs{F}^{2}/\abs{A}^{2}$ が使えるのは両側の波数が同じときだけである。使う前に「両側とも $k_{1}$」と1行書く。
 \end{kizuki}
 \begin{tadashii}
-\houshin ポテンシャルの跳びは有限なので，$x=0$ と $x=a$ で $\phi$ と $\phi'$ が連続。$x=a$ の2本で $C,D$ を，$x=0$ の2本で $A,B$ を出す。最後に $\abs{A}^{2}$・$\abs{B}^{2}$ を比べる。
+\houshin \daiji{ポテンシャルの跳びは有限なので，$x=0$ と $x=a$ で $\phi$ と $\phi'$ が連続。}$x=a$ の2本で $C,D$ を，$x=0$ の2本で $A,B$ を出す。最後に $\abs{A}^{2}$・$\abs{B}^{2}$ を比べる。
 \keisan \shoumonkai{1} $\phi_{1}'=\ii k_{1}(A\ee^{\ii k_{1}x}-B\ee^{-\ii k_{1}x})$，$\phi_{2}'=\kappa(C\ee^{\kappa x}-D\ee^{-\kappa x})$，$\phi_{3}'=\ii k_{1}F\ee^{\ii k_{1}x}$ だから，
 \begin{align*}
   x=0:&\quad A+B=C+D, \qquad \ii k_{1}(A-B)=\kappa(C-D),\\
@@ -530,9 +531,9 @@ $x=0$ の第2式を $\ii k_{1}$ で割ると $A-B=\kappa(C-D)/(\ii k_{1})$ と�
    =1+\frac{4k_{1}^{2}\kappa^{2}+(k_{1}^{2}-\kappa^{2})^{2}}{4k_{1}^{2}\kappa^{2}}\sinh^{2}(\kappa a)\\
   &=1+\left(\frac{k_{1}^{2}+\kappa^{2}}{2k_{1}\kappa}\right)^{2}\sinh^{2}(\kappa a) .
 \end{align*}
-ここで $\cosh^{2}=1+\sinh^{2}$ と $(k_{1}^{2}-\kappa^{2})^{2}+4k_{1}^{2}\kappa^{2}=(k_{1}^{2}+\kappa^{2})^{2}$ を使った。$T=\abs{F}^{2}/\abs{A}^{2}$ はこの逆数である。また
+ここで $\cosh^{2}=1+\sinh^{2}$ と $(k_{1}^{2}-\kappa^{2})^{2}+4k_{1}^{2}\kappa^{2}=(k_{1}^{2}+\kappa^{2})^{2}$ を使った。\daiji{入射側と透過側の波数はどちらも $k_{1}$ で速さが等しいので，$T=\abs{F}^{2}/\abs{A}^{2}$ である。}$T$ は上の式の逆数である。また
 \[ \frac{\abs{B}^{2}}{\abs{F}^{2}}=\left(\frac{k_{1}^{2}+\kappa^{2}}{2k_{1}\kappa}\right)^{2}\sinh^{2}(\kappa a)=\frac{\abs{A}^{2}}{\abs{F}^{2}}-1 \]
-なので $\abs{A}^{2}=\abs{B}^{2}+\abs{F}^{2}$，両辺を $\abs{A}^{2}$ で割って $R+T=1$。
+なので \daiji{$\abs{A}^{2}=\abs{B}^{2}+\abs{F}^{2}$，両辺を $\abs{A}^{2}$ で割って $R+T=1$}。
 \kotae{\shoumonkai{1} $A+B=C+D$，$\ii k_{1}(A-B)=\kappa(C-D)$，$C\ee^{\kappa a}+D\ee^{-\kappa a}=F\ee^{\ii k_{1}a}$，$\kappa(C\ee^{\kappa a}-D\ee^{-\kappa a})=\ii k_{1}F\ee^{\ii k_{1}a}$ \shoumonkai{2} $C=\frac{\kappa+\ii k_{1}}{2\kappa}F\ee^{(\ii k_{1}-\kappa)a}$，$D=\frac{\kappa-\ii k_{1}}{2\kappa}F\ee^{(\ii k_{1}+\kappa)a}$ \shoumonkai{3} 要点整理の $A$・$B$ の式（導出は本文） \shoumonkai{4} $\abs{A}^{2}=\abs{B}^{2}+\abs{F}^{2}$ より $R+T=1$}
 \begin{ronten}
   \item \shoumonkai{1} ポテンシャルの跳びが有限なので，$x=0$ と $x=a$ の両方で $\phi$ と $\phi'$ が連続であることを述べる。

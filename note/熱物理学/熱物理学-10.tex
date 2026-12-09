@@ -1,17 +1,18 @@
 \documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
 \input{../../../templates/note.tex}
-\noteprint{熱物理学　第10章「完全な熱力学関数と Legendre 変換」}{2026-11-25}
+\noteprint{熱物理学　第10章「完全な熱力学関数と Legendre 変換」}{2026-12-09}
 %% note-moto	problems\熱物理学\shou10\熱物理学-10.tex
 \begin{document}
 \begin{kirokuichiran}
-  \ichirangyou{\hyperlink{bt-m-076-u-model}{1}}{L1・計算}{◎◎◎}{S}{2026-11-20}
-  \ichirangyou{\hyperlink{bt-m-077-u-tv}{2}}{L1・説明}{○◎○}{B}{2026-11-20 (1)記述 (3)記述}
-  \ichirangyou{\hyperlink{bt-m-078-legendre}{3}}{L1・計算}{◎◎◎△}{A}{2026-11-20 (4)計算}
-  \ichirangyou{\hyperlink{bt-m-079-power-law}{4}}{L2・導出}{◎◎○◎}{A}{2026-11-20 (3)記述}
-  \ichirangyou{\hyperlink{bt-m-080-gibbs-duhem}{5}}{L2・計算}{◎○◎}{A}{2026-11-20 (2)記述}
-  \ichirangyou{6}{L3・導出}{}{未着手}{}
-  \ichirangyou{7}{L3・導出}{}{未着手}{}
-  \ichirangyou{8}{L4・導出}{}{未着手}{}
+  \ichiranshuukei{1}{3}{1}{0}{3}{\fukushuu{bt-m-078-legendre}{3}}
+  \ichirangyou{\hyperlink{bt-m-076-u-model}{1}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-11-20}{}{}
+  \ichirangyou{\hyperlink{bt-m-077-u-tv}{2}}{L1・説明}{\hantei{○}\hantei{◎}\hantei{○}}{B}{2026-11-20}{}{(1)記述 (3)記述 \saihatsu}
+  \ichirangyou[y]{\hyperlink{bt-m-078-legendre}{3}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{△}}{A}{2026-11-20}{}{(4)計算 \saihatsu}
+  \ichirangyou{\hyperlink{bt-m-079-power-law}{4}}{L2・導出}{\hantei{◎}\hantei{◎}\hantei{○}\hantei{◎}}{A}{2026-11-20}{}{(3)記述 \saihatsu}
+  \ichirangyou{\hyperlink{bt-m-080-gibbs-duhem}{5}}{L2・計算}{\hantei{◎}\hantei{○}\hantei{◎}}{A}{2026-11-20}{}{(2)記述 \saihatsu}
+  \ichirangyou{6}{L3・導出}{}{未着手}{}{}{}
+  \ichirangyou{7}{L3・導出}{}{未着手}{}{}{}
+  \ichirangyou{8}{L4・導出}{}{未着手}{}{}{}
 \end{kirokuichiran}
 
 \youtenseiri
@@ -151,12 +152,12 @@ p&=T\left(\pdv{p}{T}\right)_{V,n}=T\left(\frac{nR}{V}+\frac{bn^{2}}{V^{2}}\right
 \begin{tadashii}
 \houshin $U$ が $V$ によらないので，エネルギー方程式から $p$ の満たす偏微分方程式が得られる。それを解くと任意関数が残ることから，$U(T,V)$ が完全でないことが分かる。$U(S,V)$ では偏微分係数が直接 $T$ と $p$ を与えることと対比する。
 \keisan \shoumonkai{1} $(\partial U/\partial V)_{T} = 0$ なので，\noteshiki{10.3} から $T(\partial p/\partial T)_{V,n} = p$。$V$，$n$ を固定すると
-\[ \frac{\partial}{\partial T}\left(\frac{p}{T}\right) =\frac{1}{T}\left(\pdv{p}{T}\right)_{V,n} - \frac{p}{T^{2}} = 0 \]
-なので，$p/T$ は $V$ と $n$ だけの関数 $f(V,n)$ であり，$p = Tf(V,n)$ となる。$p = nRT/V$ は $f = nR/V$，$p = nRT/V + bn^{2}T/V^{2}$ は $f = nR/V + bn^{2}/V^{2}$ の場合で，どちらも $T(\partial p/\partial T)_{V,n} = p$ を満たし，$U = ncT$ と矛盾しない。
+\[ \daiji{\frac{\partial}{\partial T}\left(\frac{p}{T}\right) =\frac{1}{T}\left(\pdv{p}{T}\right)_{V,n} - \frac{p}{T^{2}} = 0} \]
+なので，\daiji{$p/T$ は $V$ と $n$ だけの任意関数 $f(V,n)$ であり}，$p = Tf(V,n)$ となる。$p = nRT/V$ は $f = nR/V$，$p = nRT/V + bn^{2}T/V^{2}$ は $f = nR/V + bn^{2}/V^{2}$ の場合で，どちらも $T(\partial p/\partial T)_{V,n} = p$ を満たし，$U = ncT$ と矛盾しない。
 
-\shoumonkai{2} $U(T,V)$ から状態方程式を求めるには，\noteshiki{10.3} を $p(T,V)$ についての微分方程式として解く必要があり，(1) のように任意関数（ここでは $Tf(V,n)$ の形の項）が残る。一方，$U(S,V)$ の偏微分は \noteshiki{10.2} で $T(S,V)$ と $p(S,V)$ そのものを与え，偏微分係数を含まない。2式から $S$ を消去すれば $p(T,V)$ が一意に決まる。熱力学関数が完全かどうかは変数の選び方に依存し，$U$ の自然な変数の組は $(S,V)$ である。
+\shoumonkai{2} $U(T,V)$ から状態方程式を求めるには，\daiji{\noteshiki{10.3} を $p(T,V)$ についての微分方程式として解く必要があり}，(1) のように任意関数（ここでは $Tf(V,n)$ の形の項）が残る。一方，\daiji{$U(S,V)$ の偏微分は \noteshiki{10.2} で $T(S,V)$ と $p(S,V)$ そのものを与え，偏微分係数を含まない}。2式から $S$ を消去すれば $p(T,V)$ が一意に決まる。熱力学関数が完全かどうかは変数の選び方に依存し，$U$ の自然な変数の組は $(S,V)$ である。
 
-\shoumonkai{3} 物質の出入りがある準静的過程では $\delta W = -p\dd V + \mu\dd n$（\noteshiki{10.5}）であり，$\dd U = T\dd S - p\dd V + \mu\dd n$ に現れる共役な変数の組は $(T,S)$，$(p,V)$，$(\mu,n)$ である。化学ポテンシャルは，物質量を $\dd n$ だけ増やすときに（エントロピーと体積を一定に保って）系に与えられる仕事（化学的仕事）の係数である。
+\shoumonkai{3} 物質の出入りがある準静的過程では $\delta W = -p\dd V + \mu\dd n$（\noteshiki{10.5}）であり，$\dd U = T\dd S - p\dd V + \mu\dd n$ に現れる共役な変数の組は $(T,S)$，$(p,V)$，$(\mu,n)$ である。化学ポテンシャルは，\daiji{物質量を $\dd n$ だけ増やすときに（エントロピーと体積を一定に保って）系に与えられる仕事（化学的仕事）の係数である}。
 \kotae{\shoumonkai{1} $p = Tf(V,n)$。2つの状態方程式はどちらも $T(\partial p/\partial T)_{V,n} = p$ を満たす \shoumonkai{2} $U(S,V)$ の偏微分は $T$ と $p$ を直接与え，$S$ を消去して $p(T,V)$ が一意に決まる（$U$ の自然な変数は $(S,V)$） \shoumonkai{3} $\delta W = -p\dd V + \mu\dd n$。$(T,S)$，$(p,V)$，$(\mu,n)$。$\mu$ は化学的仕事 $\mu\dd n$ の係数}
 \begin{ronten}
   \item \shoumonkai{1} $p/T$ の温度微分が0になることを示し，任意関数が残ることを述べる。
@@ -306,7 +307,7 @@ U&=TS-pV+\mu n\\
 \end{kizuki}
 \begin{tadashii}
 \houshin 示量性は $\lambda$ 倍したときの指数の比較で，$T$，$p$，$\mu$ は \noteshiki{10.4} の偏微分で求める。$C_{V}$ と $\kappa_{S}$ は \noteshiki{10.9}，\noteshiki{10.10} の右側の形で計算し，正であるための条件を出す。
-\keisan \shoumonkai{1} $U(\lambda S,\lambda V,\lambda n) = \lambda^{a+b+c}U(S,V,n)$ が任意の $\lambda > 0$ で $\lambda U$ に等しいので，$a + b + c = 1$。
+\keisan \shoumonkai{1} \daiji{$U(\lambda S,\lambda V,\lambda n) = \lambda^{a+b+c}U(S,V,n)$ が任意の $\lambda > 0$ で $\lambda U$ に等しいので，$a + b + c = 1$}。
 
 \shoumonkai{2} べき関数なので
 \[ T = \left(\pdv{U}{S}\right)_{V,n} = \frac{aU}{S}, \qquad p = -\left(\pdv{U}{V}\right)_{S,n} = -\frac{bU}{V}, \qquad \mu = \left(\pdv{U}{n}\right)_{S,V} = \frac{cU}{n} \]
@@ -316,11 +317,11 @@ $U > 0$，$S > 0$，$V > 0$ なので，$T > 0$ から $a > 0$，$p > 0$ から 
 \[ C_{V} = T\Big/\left(\pdv{T}{S}\right)_{V,n} = \frac{aU}{S}\cdot\frac{S^{2}}{a(a-1)U} = \frac{S}{a-1} \]
 $C_{V} > 0$ には $a > 1$ が必要である。また $(\partial p/\partial V)_{S,n} = -b(b-1)U/V^{2}$ なので
 \[ \kappa_{S} = -1\Big/V\left(\pdv{p}{V}\right)_{S,n} = \frac{V}{b(b-1)U} \]
-$\kappa_{S} > 0$ には $b(b-1) > 0$，すなわち $b < 0$ または $b > 1$ が必要で，(2) の $b < 0$ ならば満たされる。
+$\kappa_{S} > 0$ には $b(b-1) > 0$，すなわち $b < 0$ または $b > 1$ が必要で，(2) の $b < 0$ ならば満たされる。\daiji{どちらの条件も，$U$ が $S$ と $V$ について下に凸である（$T$ が $S$ の非減少関数，$p$ が $V$ の非増加関数である）ことから来る。}
 
 \shoumonkai{4} (2) の結果から
 \[ TS - pV + \mu n = aU + bU + cU = (a + b + c)U = U \]
-で，(1) の条件のもとで Euler の関係式が成り立つ。Level 1 の $U = KS^{3}/(nV)$ は $a = 3$，$b = -1$，$c = -1$ の場合で，$a + b + c = 1$，$a = 3 > 1$，$b = -1 < 0$ をすべて満たす。このとき $C_{V} = S/2$ で，Level 1 で求めた $C_{V} = 3U/(2T) = 3S/6 = S/2$（$U = TS/3$）と一致する。
+で，\daiji{(1) の条件，すなわち示量性（1次の同次性）のもとで Euler の関係式が成り立つ}。Level 1 の $U = KS^{3}/(nV)$ は $a = 3$，$b = -1$，$c = -1$ の場合で，$a + b + c = 1$，$a = 3 > 1$，$b = -1 < 0$ をすべて満たす。このとき $C_{V} = S/2$ で，Level 1 で求めた $C_{V} = 3U/(2T) = 3S/6 = S/2$（$U = TS/3$）と一致する。
 \kotae{\shoumonkai{1} $a + b + c = 1$ \shoumonkai{2} $a > 0$，$b < 0$。$T = aU/S$，$p = -bU/V$，$\mu = cU/n$ \shoumonkai{3} $C_{V} = S/(a-1)$，$\kappa_{S} = V/(b(b-1)U)$。$a > 1$（$b < 0$ なら $\kappa_{S} > 0$ は自動的） \shoumonkai{4} $TS - pV + \mu n = (a + b + c)U = U$。$a = 3$，$b = c = -1$ は条件を満たす}
 \begin{ronten}
   \item \shoumonkai{1} 示量性を任意の $\lambda > 0$ について要求し，指数を比べることを書く。
@@ -388,11 +389,11 @@ $b$ による部分 \qty{317}{\joule\per\mole}
 \end{kizuki}
 \begin{tadashii}
 \houshin 温度一定では Gibbs-Duhem の式 \noteshiki{10.13} から $n\dd\mu = V\dd p$ となるので，状態方程式の $V/n$ を圧力で積分すれば $\mu$ の圧力依存性が求まる。等温圧縮率は定義と \noteshiki{10.15} の両方で計算して比べる。
-\keisan \shoumonkai{1} $\dd T = 0$ では $\dd\mu = (V/n)\dd p$ で，$V/n = RT/p + b$ なので
+\keisan \shoumonkai{1} \daiji{$\dd T = 0$ では Gibbs-Duhem の式の $S\dd T$ の項が消えて $\dd\mu = (V/n)\dd p$} で，$V/n = RT/p + b$ なので
 \[ \mu(T,p) - \mu(T,p_{0}) = \int_{p_{0}}^{p}\left(\frac{RT}{p'} + b\right)\dd p' = RT\ln\frac{p}{p_{0}} + b(p - p_{0}) \]
 \shoumonkai{2} 定義から，$(\partial V/\partial p)_{T,n} = -nRT/p^{2}$ なので
 \[ \kappa_{T} = \frac{1}{V}\cdot\frac{nRT}{p^{2}} = \frac{nRT}{p^{2}}\cdot\frac{p}{n(RT + bp)} = \frac{RT}{p(RT + bp)} \]
-一方，$\rho = n/V = p/(RT + bp)$ なので
+一方，\daiji{密度 $\rho = n/V$ は示強変数で $n$ によらないので，$n$ 固定の条件を外して密度の圧力微分で書ける}。$\rho = n/V = p/(RT + bp)$ なので
 \[ \left(\pdv{\rho}{p}\right)_{T} = \frac{(RT + bp) - bp}{(RT + bp)^{2}} = \frac{RT}{(RT + bp)^{2}}, \qquad \frac{1}{\rho}\left(\pdv{\rho}{p}\right)_{T} = \frac{RT}{p(RT + bp)} \]
 で，両者は一致する。
 

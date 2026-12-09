@@ -1,21 +1,22 @@
 \documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
 \input{../../../templates/note.tex}
-\noteprint{量子力学1　第18章「時間発展：シュレーディンガー像とハイゼンベルク像・自由粒子の波束」}{2026-11-30}
+\noteprint{量子力学1　第18章「時間発展：シュレーディンガー像とハイゼンベルク像・自由粒子の波束」}{2026-12-09}
 %% note-moto	problems\量子力学1\shou18\量子力学1-18.tex
 \begin{document}
 \begin{kirokuichiran}
-  \ichirangyou{\hyperlink{bt-m-073-unitary}{1}}{L1・計算}{◎◎◎}{S}{2026-11-30 2回目}
-  \ichirangyou{\hyperlink{bt-m-074-heisfree}{2}}{L1・計算}{◎◎◎○}{A}{2026-11-30 2回目 (4)計算}
-  \ichirangyou{3}{L1・計算}{}{未着手}{}
-  \ichirangyou{\hyperlink{bt-m-077-oscillator}{4}}{L2・計算}{◎◎○◎}{A}{2026-11-11 (3)計算}
-  \ichirangyou{5}{L2・導出}{}{未着手}{}
-  \ichirangyou{6}{L2・計算}{}{未着手}{}
-  \ichirangyou{7}{L2・計算}{}{未着手}{}
-  \ichirangyou{\hyperlink{bt-m-080-conserved}{8}}{L3・導出}{◎◎△○}{B}{2026-11-11 (3)未着手 (4)記述}
-  \ichirangyou{9}{L3・計算}{}{未着手}{}
-  \ichirangyou{10}{L3・導出}{}{未着手}{}
-  \ichirangyou{11}{L4・計算}{}{未着手}{}
-  \ichirangyou{12}{L4・計算}{}{未着手}{}
+  \ichiranshuukei{1}{2}{1}{0}{8}{\fukushuu{bt-m-080-conserved}{8}}
+  \ichirangyou{\hyperlink{bt-m-073-unitary}{1}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-11-30}{2回目}{}
+  \ichirangyou{\hyperlink{bt-m-074-heisfree}{2}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{○}}{A}{2026-11-30}{2回目}{(4)計算 \saihatsu}
+  \ichirangyou{3}{L1・計算}{}{未着手}{}{}{}
+  \ichirangyou{\hyperlink{bt-m-077-oscillator}{4}}{L2・計算}{\hantei{◎}\hantei{◎}\hantei{○}\hantei{◎}}{A}{2026-11-11}{}{(3)計算 \saihatsu}
+  \ichirangyou{5}{L2・導出}{}{未着手}{}{}{}
+  \ichirangyou{6}{L2・計算}{}{未着手}{}{}{}
+  \ichirangyou{7}{L2・計算}{}{未着手}{}{}{}
+  \ichirangyou[y]{\hyperlink{bt-m-080-conserved}{8}}{L3・導出}{\hantei{◎}\hantei{◎}\hantei{△}\hantei{○}}{B}{2026-11-11}{}{(3)未着手 (4)記述 \saihatsu}
+  \ichirangyou{9}{L3・計算}{}{未着手}{}{}{}
+  \ichirangyou{10}{L3・導出}{}{未着手}{}{}{}
+  \ichirangyou{11}{L4・計算}{}{未着手}{}{}{}
+  \ichirangyou{12}{L4・計算}{}{未着手}{}{}{}
 \end{kirokuichiran}
 
 \mondaihen
@@ -183,9 +184,9 @@ $\ket{\psi(t)}$ に $t=0$ を代入すると $\hat{U}(0)\ket{\psi(0)}=\hat{1}\ke
 \[ \comm{\hat{x}}{\hat{H}}=\frac{1}{2m}\left(\comm{\hat{x}}{\hat{p}}\hat{p}+\hat{p}\comm{\hat{x}}{\hat{p}}\right)=\frac{1}{2m}\cdot2\ii\hbar\hat{p}=\frac{\ii\hbar}{m}\hat{p} \]
 である。$\hat{p}$ は自分自身と交換するので $\comm{\hat{p}}{\hat{H}}=\comm{\hat{p}}{\hat{p}^{2}}/(2m)=0$ である。
 
-\shoumonkai{2} 要点整理より $\comm{\hat{x}_{\mathrm{H}}}{\hat{H}}=\ee^{\ii\hat{H}t/\hbar}\comm{\hat{x}}{\hat{H}}\ee^{-\ii\hat{H}t/\hbar}=(\ii\hbar/m)\hat{p}_{\mathrm{H}}$，同様に $\comm{\hat{p}_{\mathrm{H}}}{\hat{H}}=0$ である。運動方程式は
+\shoumonkai{2} \daiji{$\hat{H}$ は $\ee^{\pm\ii\hat{H}t/\hbar}$ と交換するので，ハイゼンベルク表示の交換子はシュレーディンガー表示の交換子から求められる。}要点整理より $\comm{\hat{x}_{\mathrm{H}}}{\hat{H}}=\ee^{\ii\hat{H}t/\hbar}\comm{\hat{x}}{\hat{H}}\ee^{-\ii\hat{H}t/\hbar}=(\ii\hbar/m)\hat{p}_{\mathrm{H}}$，同様に $\comm{\hat{p}_{\mathrm{H}}}{\hat{H}}=0$ である。運動方程式は
 \[ \dv{\hat{x}_{\mathrm{H}}}{t}=-\frac{\ii}{\hbar}\cdot\frac{\ii\hbar}{m}\hat{p}_{\mathrm{H}}=\frac{\hat{p}_{\mathrm{H}}}{m},\qquad \dv{\hat{p}_{\mathrm{H}}}{t}=0 \]
-となる。第2式と初期条件から $\hat{p}_{\mathrm{H}}(t)=\hat{p}$ である。これを第1式に入れると右辺は $t$ によらない演算子 $\hat{p}/m$ なので，$0$ から $t$ まで積分して
+となる。\daiji{第2式と初期条件から $\hat{p}_{\mathrm{H}}(t)=\hat{p}$ である}。これを第1式に入れると\daiji{右辺は $t$ によらない演算子 $\hat{p}/m$ なので}，$0$ から $t$ まで積分して
 \[ \hat{x}_{\mathrm{H}}(t)=\hat{x}+\frac{\hat{p}}{m}t \]
 を得る。
 
@@ -368,31 +369,31 @@ $b=\sqrt{m\omega/\hbar}$ のとき $\delta x(t)$ は $t$ によらない。
 \houshin 交換子から運動方程式を立て，古典の調和振動子と同じ形の方程式を演算子の初期条件で解く。標準偏差は $\hat{x}_{\mathrm{H}}(t)^{2}$ の期待値から求め，そのとき $\hat{x}$ と $\hat{p}$ の順序を保つ。
 \keisan \shoumonkai{1} Level 1 の自由粒子のハイゼンベルク表示の問題 (1) と同じく $\comm{\hat{x}}{\hat{p}^{2}/(2m)}=\ii\hbar\hat{p}/m$ で，$\hat{x}$ は $\hat{x}^{2}$ と交換するので $\comm{\hat{x}}{\hat{H}}=\ii\hbar\hat{p}/m$ である。また
 \[ \comm{\hat{p}}{\hat{H}}=\frac{K}{2}\comm{\hat{p}}{\hat{x}^{2}}=\frac{K}{2}\left(\comm{\hat{p}}{\hat{x}}\hat{x}+\hat{x}\comm{\hat{p}}{\hat{x}}\right)=\frac{K}{2}(-2\ii\hbar\hat{x})=-\ii\hbar K\hat{x} \]
-である。ハイゼンベルク表示にして運動方程式に入れると
+である。\daiji{$\hat{H}$ は $\ee^{\pm\ii\hat{H}t/\hbar}$ と交換するので，運動方程式の交換子はこれらの交換子のハイゼンベルク表示になる。}ハイゼンベルク表示にして運動方程式に入れると
 \[ \dv{\hat{x}_{\mathrm{H}}}{t}=\frac{\hat{p}_{\mathrm{H}}}{m},\qquad \dv{\hat{p}_{\mathrm{H}}}{t}=-\frac{\ii}{\hbar}(-\ii\hbar K\hat{x}_{\mathrm{H}})=-K\hat{x}_{\mathrm{H}} \]
 となる。
 
-\shoumonkai{2} 第1式をもう一度微分して第2式を使うと $\dd^{2}\hat{x}_{\mathrm{H}}/\dd t^{2}=-(K/m)\hat{x}_{\mathrm{H}}=-\omega^{2}\hat{x}_{\mathrm{H}}$ である。一般解は $\hat{x}_{\mathrm{H}}=\hat{C}_{1}\cos\omega t+\hat{C}_{2}\sin\omega t$（$\hat{C}_{1}$，$\hat{C}_{2}$ は時間によらない演算子）で，$\hat{x}_{\mathrm{H}}(0)=\hat{x}$ から $\hat{C}_{1}=\hat{x}$，$t=0$ での時間微分が $\hat{p}/m$ であることから $\omega\hat{C}_{2}=\hat{p}/m$ となる。よって
+\shoumonkai{2} 第1式をもう一度微分して第2式を使うと $\dd^{2}\hat{x}_{\mathrm{H}}/\dd t^{2}=-(K/m)\hat{x}_{\mathrm{H}}=-\omega^{2}\hat{x}_{\mathrm{H}}$ である。一般解は $\hat{x}_{\mathrm{H}}=\hat{C}_{1}\cos\omega t+\hat{C}_{2}\sin\omega t$（\daiji{$\hat{C}_{1}$，$\hat{C}_{2}$ は時間によらない演算子}）で，\daiji{$\hat{x}_{\mathrm{H}}(0)=\hat{x}$ から $\hat{C}_{1}=\hat{x}$，$t=0$ での時間微分が $\hat{p}/m$ であることから $\omega\hat{C}_{2}=\hat{p}/m$ となる}。よって
 \[ \hat{x}_{\mathrm{H}}(t)=\hat{x}\cos\omega t+\frac{\hat{p}}{m\omega}\sin\omega t,\qquad \hat{p}_{\mathrm{H}}(t)=m\dv{\hat{x}_{\mathrm{H}}}{t}=\hat{p}\cos\omega t-m\omega\hat{x}\sin\omega t \]
 である。第2式を微分すると $-\omega\hat{p}\sin\omega t-m\omega^{2}\hat{x}\cos\omega t=-K\hat{x}_{\mathrm{H}}$（$m\omega^{2}=K$）となり，運動方程式を満たす。
 
-\shoumonkai{3} $\varphi$ は偶関数なので $\abs{\varphi}^{2}x$ は奇関数で，$\expval{\hat{x}}_{0}=0$ である。$\varphi$ は実数で無限遠で $0$ になるので
+\shoumonkai{3} \daiji{$\varphi$ は偶関数なので $\abs{\varphi}^{2}x$ は奇関数で，$\expval{\hat{x}}_{0}=0$ である}。\daiji{$\varphi$ は実数で無限遠で $0$ になるので}
 \[ \expval{\hat{p}}_{0}=-\ii\hbar\int_{-\infty}^{\infty}\varphi\varphi'\dd x=-\ii\hbar\left[\frac{\varphi^{2}}{2}\right]_{-\infty}^{\infty}=0 \]
 である。部分積分と規格化から
 \[ \expval{\hat{x}\hat{p}}_{0}=-\ii\hbar\int_{-\infty}^{\infty}x\varphi\varphi'\dd x=-\ii\hbar\int_{-\infty}^{\infty}x\frac{(\varphi^{2})'}{2}\dd x=\frac{\ii\hbar}{2}\int_{-\infty}^{\infty}\varphi^{2}\dd x=\frac{\ii\hbar}{2} \]
 となる。$\hat{p}\hat{x}=\hat{x}\hat{p}-\ii\hbar$ より $\expval{\hat{p}\hat{x}}_{0}=-\ii\hbar/2$ で，$\expval{\hat{x}\hat{p}+\hat{p}\hat{x}}_{0}=0$ である。
 
-(2) より $\expval{\hat{x}}_{t}=\expval{\hat{x}}_{0}\cos\omega t+\expval{\hat{p}}_{0}\sin\omega t/(m\omega)=0$ である。順序を保って2乗すると
+(2) より $\expval{\hat{x}}_{t}=\expval{\hat{x}}_{0}\cos\omega t+\expval{\hat{p}}_{0}\sin\omega t/(m\omega)=0$ である。\daiji{$\hat{x}$ と $\hat{p}$ は交換しないので，順序を保って}2乗すると
 \[ \hat{x}_{\mathrm{H}}(t)^{2}=\hat{x}^{2}\cos^{2}\omega t+(\hat{x}\hat{p}+\hat{p}\hat{x})\frac{\sin\omega t\cos\omega t}{m\omega}+\hat{p}^{2}\frac{\sin^{2}\omega t}{m^{2}\omega^{2}} \]
-で，$\expval{\hat{x}^{2}}_{0}=\delta x(0)^{2}$，$\expval{\hat{p}^{2}}_{0}=\delta p(0)^{2}$（期待値が0のため）だから
+で，\daiji{$\expval{\hat{x}^{2}}_{0}=\delta x(0)^{2}$，$\expval{\hat{p}^{2}}_{0}=\delta p(0)^{2}$（期待値が0のため）}だから
 \[ \delta x(t)^{2}=\expval{\hat{x}_{\mathrm{H}}(t)^{2}}-\expval{\hat{x}}_{t}^{2}=\delta x(0)^{2}\cos^{2}\omega t+\frac{\delta p(0)^{2}}{m^{2}\omega^{2}}\sin^{2}\omega t \]
 である。
 
 \shoumonkai{4} $\abs{\varphi}^{2}=(b^{2}/\pi)^{1/2}\ee^{-b^{2}x^{2}}$ とガウス積分から $\delta x(0)^{2}=1/(2b^{2})$ である。$\varphi'=-b^{2}x\varphi$ と部分積分から
 \[ \delta p(0)^{2}=\hbar^{2}\int_{-\infty}^{\infty}\varphi'^{2}\dd x=\hbar^{2}b^{4}\expval{\hat{x}^{2}}_{0}=\frac{\hbar^{2}b^{2}}{2} \]
-である。$\delta x(t)$ が時間によらないのは $\cos^{2}\omega t$ と $\sin^{2}\omega t$ の係数が等しいとき（$\cos^{2}+\sin^{2}=1$）で，
+である。\daiji{$\delta x(t)$ が時間によらないのは $\cos^{2}\omega t$ と $\sin^{2}\omega t$ の係数が等しいとき（$\cos^{2}+\sin^{2}=1$）}で，
 \[ \frac{1}{2b^{2}}=\frac{\hbar^{2}b^{2}}{2m^{2}\omega^{2}}\iff b^{4}=\frac{m^{2}\omega^{2}}{\hbar^{2}}\iff b=\sqrt{\frac{m\omega}{\hbar}} \]
-である。それ以外では，$\delta x(0)^{2}=A$，$\delta p(0)^{2}/(m\omega)^{2}=B$ として
+である\daiji{（$b>0$ の根を選ぶ）}。それ以外では，$\delta x(0)^{2}=A$，$\delta p(0)^{2}/(m\omega)^{2}=B$ として
 \[ \delta x(t)^{2}=\frac{A+B}{2}+\frac{A-B}{2}\cos2\omega t \]
 となるので，角振動数 $2\omega$，周期 $\pi/\omega$ で変化する。
 \kotae{\shoumonkai{1} $\comm{\hat{x}}{\hat{H}}=\ii\hbar\hat{p}/m$，$\comm{\hat{p}}{\hat{H}}=-\ii\hbar K\hat{x}$；$\dd\hat{x}_{\mathrm{H}}/\dd t=\hat{p}_{\mathrm{H}}/m$，$\dd\hat{p}_{\mathrm{H}}/\dd t=-K\hat{x}_{\mathrm{H}}$ \shoumonkai{2} $\hat{x}_{\mathrm{H}}=\hat{x}\cos\omega t+\frac{\hat{p}}{m\omega}\sin\omega t$，$\hat{p}_{\mathrm{H}}=\hat{p}\cos\omega t-m\omega\hat{x}\sin\omega t$ \shoumonkai{3} $\delta x(t)^{2}=\delta x(0)^{2}\cos^{2}\omega t+\delta p(0)^{2}\sin^{2}\omega t/(m\omega)^{2}$ \shoumonkai{4} $b=\sqrt{m\omega/\hbar}$，周期 $\pi/\omega$}
@@ -561,20 +562,20 @@ $\hat{R}_{\mathrm{H}}$ は時間によらない。
 \end{kizuki}
 \begin{tadashii}
 \houshin (1) は $\ket{\psi(t)}$ のブラを $\ee^{\ii\hat{H}t/\hbar}$ で書き，運動方程式と交換子のハイゼンベルク表示を使う。(2) は3つの因子の積の微分。(3)(4) は (2) の右辺の2項を計算して和が $0$ になることを示し，保存量の値を $t=0$ で決める。
-\keisan \shoumonkai{1} Level 1 のユニタリー性の問題 (3) より $(\ee^{-\ii\hat{H}t/\hbar})^{\dagger}=\ee^{\ii\hat{H}t/\hbar}$ なので，$\ket{\psi(t)}$ に対応するブラは $\bra{\psi(0)}\ee^{\ii\hat{H}t/\hbar}$ である。よって
+\keisan \shoumonkai{1} Level 1 のユニタリー性の問題 (3) より \daiji{$(\ee^{-\ii\hat{H}t/\hbar})^{\dagger}=\ee^{\ii\hat{H}t/\hbar}$（$\hat{H}$ のエルミート性による）なので，$\ket{\psi(t)}$ に対応するブラは $\bra{\psi(0)}\ee^{\ii\hat{H}t/\hbar}$ である}。よって
 \[ \matrixel{\psi(t)}{\hat{A}_{\mathrm{S}}}{\psi(t)}=\matrixel{\psi(0)}{\ee^{\ii\hat{H}t/\hbar}\hat{A}_{\mathrm{S}}\ee^{-\ii\hat{H}t/\hbar}}{\psi(0)}=\matrixel{\psi(0)}{\hat{A}_{\mathrm{H}}(t)}{\psi(0)} \]
-である。$\ket{\psi(0)}$ は時間によらないので，運動方程式と要点整理の交換子のハイゼンベルク表示から
+である。\daiji{$\ket{\psi(0)}$ は時間によらないので微分は $\hat{A}_{\mathrm{H}}$ にだけかかり，$\hat{A}_{\mathrm{S}}$ が時間をあらわに含まないときの}運動方程式と要点整理の交換子のハイゼンベルク表示から
 \begin{align*}
 \dv{\expval{\hat{A}}_{t}}{t}&=\matrixel{\psi(0)}{\dv{\hat{A}_{\mathrm{H}}}{t}}{\psi(0)}=-\frac{\ii}{\hbar}\matrixel{\psi(0)}{\ee^{\ii\hat{H}t/\hbar}\comm{\hat{A}_{\mathrm{S}}}{\hat{H}}\ee^{-\ii\hat{H}t/\hbar}}{\psi(0)}\\
 &=-\frac{\ii}{\hbar}\matrixel{\psi(t)}{\comm{\hat{A}_{\mathrm{S}}}{\hat{H}}}{\psi(t)}=\frac{\ii}{\hbar}\matrixel{\psi(t)}{\comm{\hat{H}}{\hat{A}_{\mathrm{S}}}}{\psi(t)}
 \end{align*}
-となる。$\comm{\hat{A}_{\mathrm{S}}}{\hat{H}}=0$ なら，$\hat{A}_{\mathrm{S}}\hat{H}^{n}=\hat{H}\hat{A}_{\mathrm{S}}\hat{H}^{n-1}=\cdots=\hat{H}^{n}\hat{A}_{\mathrm{S}}$ なので $\hat{A}_{\mathrm{S}}$ は級数 $\ee^{\ii\hat{H}t/\hbar}$ の各項と交換し，
+となる。$\comm{\hat{A}_{\mathrm{S}}}{\hat{H}}=0$ なら，\daiji{$\hat{A}_{\mathrm{S}}\hat{H}^{n}=\hat{H}\hat{A}_{\mathrm{S}}\hat{H}^{n-1}=\cdots=\hat{H}^{n}\hat{A}_{\mathrm{S}}$ なので $\hat{A}_{\mathrm{S}}$ は級数 $\ee^{\ii\hat{H}t/\hbar}$ の各項と交換し}，
 \[ \hat{A}_{\mathrm{H}}(t)=\ee^{\ii\hat{H}t/\hbar}\ee^{-\ii\hat{H}t/\hbar}\hat{A}_{\mathrm{S}}=\hat{A}_{\mathrm{S}} \]
 である（$\ee^{\ii\hat{H}t/\hbar}\ee^{-\ii\hat{H}t/\hbar}=\hat{1}$ は Level 1 のユニタリー性の問題 (3)）。
 
 \shoumonkai{2} Level 1 のユニタリー性の問題 (1) と同じ項別微分（$t\to-t$）で
 \[ \frac{\dd}{\dd t}\ee^{\ii\hat{H}t/\hbar}=\frac{\ii}{\hbar}\hat{H}\ee^{\ii\hat{H}t/\hbar}=\ee^{\ii\hat{H}t/\hbar}\frac{\ii}{\hbar}\hat{H},\qquad \frac{\dd}{\dd t}\ee^{-\ii\hat{H}t/\hbar}=-\ee^{-\ii\hat{H}t/\hbar}\frac{\ii}{\hbar}\hat{H} \]
-である（$\hat{H}$ は自分の指数関数と交換する）。積の微分で因子の順序を保つと
+である（\daiji{$\hat{H}$ は自分の指数関数と交換する}）。\daiji{積の微分で因子の順序を保つ}と
 \begin{align*}
 \dv{\hat{A}_{\mathrm{H}}}{t}&=\frac{\ii}{\hbar}\hat{H}\ee^{\ii\hat{H}t/\hbar}\hat{A}_{\mathrm{S}}\ee^{-\ii\hat{H}t/\hbar}+\ee^{\ii\hat{H}t/\hbar}\pdv{\hat{A}_{\mathrm{S}}}{t}\ee^{-\ii\hat{H}t/\hbar}-\ee^{\ii\hat{H}t/\hbar}\hat{A}_{\mathrm{S}}\ee^{-\ii\hat{H}t/\hbar}\frac{\ii}{\hbar}\hat{H}\\
 &=\frac{\ii}{\hbar}\left(\hat{H}\hat{A}_{\mathrm{H}}-\hat{A}_{\mathrm{H}}\hat{H}\right)+\ee^{\ii\hat{H}t/\hbar}\pdv{\hat{A}_{\mathrm{S}}}{t}\ee^{-\ii\hat{H}t/\hbar}\\
@@ -584,7 +585,7 @@ $\hat{R}_{\mathrm{H}}$ は時間によらない。
 
 \shoumonkai{3} Level 1 の自由粒子のハイゼンベルク表示の問題 (1) より
 \[ \comm{\hat{G}_{\mathrm{S}}}{\hat{H}}=\comm{\hat{x}}{\hat{H}}-\frac{t}{m}\comm{\hat{p}}{\hat{H}}=\frac{\ii\hbar}{m}\hat{p} \]
-なので，(2) の第1項は $-(\ii/\hbar)(\ii\hbar/m)\hat{p}_{\mathrm{H}}=\hat{p}_{\mathrm{H}}/m$ である。$\partial\hat{G}_{\mathrm{S}}/\partial t=-\hat{p}/m$ なので第2項は $-\hat{p}_{\mathrm{H}}/m$ である。和は $0$ で，$\hat{G}_{\mathrm{H}}(t)$ は時間によらない。その値は $\hat{G}_{\mathrm{H}}(0)=\hat{G}_{\mathrm{S}}(0)=\hat{x}$ である。$\hat{G}_{\mathrm{H}}(t)=\hat{x}_{\mathrm{H}}(t)-\hat{p}_{\mathrm{H}}(t)t/m$ なので，期待値をとると
+なので，(2) の第1項は $-(\ii/\hbar)(\ii\hbar/m)\hat{p}_{\mathrm{H}}=\hat{p}_{\mathrm{H}}/m$ である。$\partial\hat{G}_{\mathrm{S}}/\partial t=-\hat{p}/m$ なので第2項は $-\hat{p}_{\mathrm{H}}/m$ である。和は $0$ で，$\hat{G}_{\mathrm{H}}(t)$ は時間によらない。\daiji{その値は $\hat{G}_{\mathrm{H}}(0)=\hat{G}_{\mathrm{S}}(0)=\hat{x}$ である。}$\hat{G}_{\mathrm{H}}(t)=\hat{x}_{\mathrm{H}}(t)-\hat{p}_{\mathrm{H}}(t)t/m$ なので，期待値をとると
 \[ \expval{\hat{x}}_{t}-\frac{t}{m}\expval{\hat{p}}_{t}=\expval{\hat{x}}_{0} \]
 がどの状態でも成り立つ。時刻 $t$ の中心の位置から，平均の速さ $\expval{\hat{p}}_{t}/m$ で時間を逆にたどると，いつでも同じ初期位置に戻る，という意味の保存量である。
 
@@ -594,7 +595,7 @@ $\hat{R}_{\mathrm{H}}$ は時間によらない。
 \[ \comm{\hat{R}_{\mathrm{S}}}{\hat{H}}=\frac{\ii\hbar}{m}\hat{p}-\frac{t}{m}\ii\hbar F=\frac{\ii\hbar}{m}(\hat{p}-Ft),\qquad \pdv{\hat{R}_{\mathrm{S}}}{t}=-\frac{\hat{p}}{m}+\frac{Ft}{m} \]
 なので
 \[ \dv{\hat{R}_{\mathrm{H}}}{t}=\frac{\hat{p}_{\mathrm{H}}-Ft}{m}+\frac{-\hat{p}_{\mathrm{H}}+Ft}{m}=0 \]
-である。値は $t=0$ で決まり，$\hat{Q}_{\mathrm{H}}(t)=\hat{p}$，$\hat{R}_{\mathrm{H}}(t)=\hat{x}$ である。前者から $\hat{p}_{\mathrm{H}}(t)=\hat{p}+Ft$，これを後者 $\hat{x}_{\mathrm{H}}-\hat{p}_{\mathrm{H}}t/m+Ft^{2}/(2m)=\hat{x}$ に入れて
+である。\daiji{値は $t=0$ で決まり}，$\hat{Q}_{\mathrm{H}}(t)=\hat{p}$，$\hat{R}_{\mathrm{H}}(t)=\hat{x}$ である。前者から $\hat{p}_{\mathrm{H}}(t)=\hat{p}+Ft$，これを後者 $\hat{x}_{\mathrm{H}}-\hat{p}_{\mathrm{H}}t/m+Ft^{2}/(2m)=\hat{x}$ に入れて
 \[ \hat{x}_{\mathrm{H}}(t)=\hat{x}+\frac{(\hat{p}+Ft)t}{m}-\frac{Ft^{2}}{2m}=\hat{x}+\frac{\hat{p}}{m}t+\frac{F}{2m}t^{2} \]
 を得る。
 \kotae{\shoumonkai{1} $\dd\expval{\hat{A}}_{t}/\dd t=(\ii/\hbar)\matrixel{\psi(t)}{\comm{\hat{H}}{\hat{A}_{\mathrm{S}}}}{\psi(t)}$，可換なら $\hat{A}_{\mathrm{H}}=\hat{A}_{\mathrm{S}}$ \shoumonkai{2} 上の式 \shoumonkai{3} $\hat{G}_{\mathrm{H}}(t)=\hat{x}$；$\expval{\hat{x}}_{t}-\expval{\hat{p}}_{t}t/m=\expval{\hat{x}}_{0}$ \shoumonkai{4} $\hat{x}_{\mathrm{H}}(t)=\hat{x}+\hat{p}t/m+Ft^{2}/(2m)$}

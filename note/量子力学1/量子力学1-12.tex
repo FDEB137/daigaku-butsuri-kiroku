@@ -1,20 +1,21 @@
 \documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
 \input{../../../templates/note.tex}
-\noteprint{量子力学1　第12章「交換子・同時固有状態・演算子の関数」}{2026-12-01}
+\noteprint{量子力学1　第12章「交換子・同時固有状態・演算子の関数」}{2026-12-09}
 %% note-moto	problems\量子力学1\shou12\量子力学1-12.tex
 \begin{document}
 \begin{kirokuichiran}
-  \ichirangyou{\hyperlink{bt-m-046-comm}{1}}{L1・計算}{◎◎◎△}{A}{2026-11-01 (4)計算}
-  \ichirangyou{\hyperlink{bt-m-048-free}{2}}{L1・計算}{◎◎○}{A}{2026-11-01 (3)記述}
-  \ichirangyou{\hyperlink{bt-m-047-shift}{3}}{L1・計算}{◎◎○}{A}{2026-11-08 (3)記述}
-  \ichirangyou{\hyperlink{bt-m-167-dagger}{4}}{L1・計算}{◎◎○◎}{A}{2026-11-30 (3)記述}
-  \ichirangyou{\hyperlink{bt-m-168-comm}{5}}{L1・計算}{◎◎◎◎}{S}{2026-11-30}
-  \ichirangyou{6}{L2・説明}{}{未着手}{}
-  \ichirangyou{\hyperlink{bt-m-052-transl}{7}}{L2・計算}{◎◎◎◎}{S}{2026-12-02 2回目}
-  \ichirangyou{\hyperlink{bt-m-172-bch}{8}}{L2・導出}{◎◎○◎◎}{A}{2026-12-02 (3)記述}
-  \ichirangyou{9}{L3・導出}{}{未着手}{}
-  \ichirangyou{10}{L3・導出}{}{未着手}{}
-  \ichirangyou{11}{L4・導出}{}{未着手}{}
+  \ichiranshuukei{2}{5}{0}{0}{4}{\fukushuu{bt-m-046-comm}{1}}
+  \ichirangyou[y]{\hyperlink{bt-m-046-comm}{1}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{△}}{A}{2026-11-01}{}{(4)計算 \saihatsu}
+  \ichirangyou{\hyperlink{bt-m-048-free}{2}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{○}}{A}{2026-11-01}{}{(3)記述 \saihatsu}
+  \ichirangyou{\hyperlink{bt-m-047-shift}{3}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{○}}{A}{2026-11-08}{}{(3)記述 \saihatsu}
+  \ichirangyou{\hyperlink{bt-m-167-dagger}{4}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{○}\hantei{◎}}{A}{2026-11-30}{}{(3)記述 \saihatsu}
+  \ichirangyou{\hyperlink{bt-m-168-comm}{5}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-11-30}{}{}
+  \ichirangyou{6}{L2・説明}{}{未着手}{}{}{}
+  \ichirangyou{\hyperlink{bt-m-052-transl}{7}}{L2・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-12-02}{2回目}{}
+  \ichirangyou{\hyperlink{bt-m-172-bch}{8}}{L2・導出}{\hantei{◎}\hantei{◎}\hantei{○}\hantei{◎}\hantei{◎}}{A}{2026-12-02}{}{(3)記述 \saihatsu}
+  \ichirangyou{9}{L3・導出}{}{未着手}{}{}{}
+  \ichirangyou{10}{L3・導出}{}{未着手}{}{}{}
+  \ichirangyou{11}{L4・導出}{}{未着手}{}{}{}
 \end{kirokuichiran}
 
 \mondaihen
@@ -133,16 +134,16 @@ $V=0$ なら $\comm{\hat{H}}{\hat{p}}=0$ より同時に観測可能。
 \end{kizuki}
 \begin{tadashii}
 \houshin (1) は関数に作用させて交換子を計算する。(2)(3) は要点整理の「同時測定」を使い，交換すれば同時固有関数があり，交換子が $0$ でない数なら同時固有関数が無いことを示す。
-\keisan \shoumonkai{1} 任意の $\psi$ に作用させ，積の微分を使う。
+\keisan \shoumonkai{1} \daiji{任意の $\psi$ に作用させ，積の微分を使う。}
 \[ V\hat{p}\psi-\hat{p}(V\psi)=-\ii\hbar V\psi'+\ii\hbar\left(V'\psi+V\psi'\right)=\ii\hbar V'\psi \]
-よって $\comm{V}{\hat{p}}=\ii\hbar V'(x)$ である。$\comm{\hat{p}^{2}}{\hat{p}}=\hat{p}^{3}-\hat{p}^{3}=0$ なので
+よって $\comm{V}{\hat{p}}=\ii\hbar V'(x)$ である。\daiji{$\comm{\hat{p}^{2}}{\hat{p}}=\hat{p}^{3}-\hat{p}^{3}=0$ なので}
 \[ \comm{\hat{H}}{\hat{p}}=\frac{1}{2m}\comm{\hat{p}^{2}}{\hat{p}}+\comm{V}{\hat{p}}=\ii\hbar V'(x) \]
-\shoumonkai{2} $V=0$ なら $\comm{\hat{H}}{\hat{p}}=0$ で交換するので，同時固有関数系がとれ，$E$ と $p$ を同時に正確に定められる。実際，$\phi=\ee^{\ii kx}$ について
+\shoumonkai{2} \daiji{$V=0$ なら $\comm{\hat{H}}{\hat{p}}=0$ で交換するので，同時固有関数系がとれ，}$E$ と $p$ を同時に正確に定められる。実際，$\phi=\ee^{\ii kx}$ について
 \[ \hat{p}\phi=-\ii\hbar(\ii k)\ee^{\ii kx}=\hbar k\phi,\qquad \hat{H}\phi=\frac{(-\ii\hbar)^{2}(\ii k)^{2}}{2m}\ee^{\ii kx}=\frac{\hbar^{2}k^{2}}{2m}\phi \]
-で，両方の固有関数になっている。
-\shoumonkai{3} $V'=-F$ なので $\comm{\hat{H}}{\hat{p}}=-\ii\hbar F$ である。同時固有関数 $\phi$（$\hat{H}\phi=E\phi$，$\hat{p}\phi=p\phi$）があったとすると
+で，\daiji{両方の固有関数になっている。}
+\shoumonkai{3} $V'=-F$ なので $\comm{\hat{H}}{\hat{p}}=-\ii\hbar F$ である。\daiji{同時固有関数 $\phi$（$\hat{H}\phi=E\phi$，$\hat{p}\phi=p\phi$）があったとすると}
 \[ \comm{\hat{H}}{\hat{p}}\phi=\hat{H}(p\phi)-\hat{p}(E\phi)=pE\phi-Ep\phi=0 \]
-となるが，左辺は $-\ii\hbar F\phi$ で，$F\ne 0$ だから $\phi=0$ でなければならない。これは固有関数であることに反する。よって同時固有関数は無く，$E$ と $p$ を同時に正確に定めることはできない。古典的にも，力 $F$ を受けると運動量は時間とともに変わり，一定の値をとらない。
+となるが，\daiji{左辺は $-\ii\hbar F\phi$ で，$F\ne 0$ だから $\phi=0$ でなければならない。これは固有関数であることに反する。}よって同時固有関数は無く，$E$ と $p$ を同時に正確に定めることはできない。古典的にも，力 $F$ を受けると運動量は時間とともに変わり，一定の値をとらない。
 \kotae{\shoumonkai{1} $\comm{\hat{H}}{\hat{p}}=\ii\hbar V'(x)$ \shoumonkai{2} できる（交換する）。例 $\ee^{\ii kx}$，$p=\hbar k$，$E=\hbar^{2}k^{2}/(2m)$ \shoumonkai{3} できない（$\comm{\hat{H}}{\hat{p}}=-\ii\hbar F\ne 0$）}
 \begin{ronten}
   \item \shoumonkai{1} 演算子の等式を任意の関数 $\psi$ に作用させて示し，$\hat{p}^{2}$ と $\hat{p}$ が交換することを述べる。
@@ -201,14 +202,14 @@ f(x+a)&\ayamari{\simeq}{=}\sum_{n=0}^{\infty}\frac{a^{n}}{n!}\frac{\dd^{n}f}{\dd
 \end{kizuki}
 \begin{tadashii}
 \houshin 級数の定義に従って $\hat{D}^{n}f$ を計算し，足し合わせる。(3) は定義の級数がテイラー展開と同じ形であることを使う。
-\keisan \shoumonkai{1} $\hat{D}x^{2}=2x$，$\hat{D}^{2}x^{2}=2$ で，$n\ge 3$ では $\hat{D}^{n}x^{2}=0$ だから，級数は3項で終わる。
+\keisan \shoumonkai{1} $\hat{D}x^{2}=2x$，$\hat{D}^{2}x^{2}=2$ で，\daiji{$n\ge 3$ では $\hat{D}^{n}x^{2}=0$ だから，級数は3項で終わる。}
 \[ \exp(a\hat{D})x^{2}=x^{2}+a\cdot 2x+\frac{a^{2}}{2!}\cdot 2=x^{2}+2ax+a^{2}=(x+a)^{2} \]
 \shoumonkai{2} $\hat{D}^{n}\ee^{\ii kx}=(\ii k)^{n}\ee^{\ii kx}$ だから，複素数の指数関数の級数を使って
 \[ \exp(a\hat{D})\ee^{\ii kx}=\sum_{n=0}^{\infty}\frac{(\ii ka)^{n}}{n!}\ee^{\ii kx}=\ee^{\ii ka}\ee^{\ii kx} \]
-となる。結果が $\ee^{\ii kx}$ の定数倍なので $\ee^{\ii kx}$ は固有関数で，固有値は $\ee^{\ii ka}$ である。
+となる。\daiji{結果が $\ee^{\ii kx}$ の定数倍なので $\ee^{\ii kx}$ は固有関数で，}固有値は $\ee^{\ii ka}$ である。
 \shoumonkai{3} $\hat{p}=-\ii\hbar\hat{D}$ より $\hat{D}=\ii\hat{p}/\hbar$ なので，$\exp(a\hat{D})=\exp(\ii a\hat{p}/\hbar)$ である。また，$f(x+a)$ を $x$ のまわりでテイラー展開すると
 \[ f(x+a)=\sum_{n=0}^{\infty}\frac{a^{n}}{n!}\dv[n]{f}{x}=\sum_{n=0}^{\infty}\frac{a^{n}}{n!}\hat{D}^{n}f \]
-で，これは $\exp(a\hat{D})f$ の定義の級数そのものである。よって，テイラー展開が収束する関数について $\exp(a\hat{D})f(x)=f(x+a)$ となる。(1) の $(x+a)^{2}$，(2) の $\ee^{\ii k(x+a)}$ はその例である。
+で，\daiji{これは $\exp(a\hat{D})f$ の定義の級数そのものである。よって，テイラー展開が収束する関数について $\exp(a\hat{D})f(x)=f(x+a)$ となる。}(1) の $(x+a)^{2}$，(2) の $\ee^{\ii k(x+a)}$ はその例である。
 \kotae{\shoumonkai{1} $(x+a)^{2}$ \shoumonkai{2} $\ee^{\ii k(x+a)}$，固有値 $\ee^{\ii ka}$ \shoumonkai{3} $\exp(\ii a\hat{p}/\hbar)$，$f(x)$ が $f(x+a)$ になる（グラフを $x$ の負の向きに $a$ だけずらす）}
 \begin{ronten}
   \item \shoumonkai{1} $n\ge 3$ で $\hat{D}^{n}x^{2}=0$ となり，級数が有限個の項で終わることを述べる。

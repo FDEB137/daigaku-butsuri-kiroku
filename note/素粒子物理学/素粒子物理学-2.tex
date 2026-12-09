@@ -1,17 +1,18 @@
 \documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
 \input{../../../templates/note.tex}
-\noteprint{素粒子物理学　第2回「素粒子物理の世界観2」}{2026-11-25}
+\noteprint{素粒子物理学　第2回「素粒子物理の世界観2」}{2026-12-09}
 %% note-moto	problems\素粒子物理学\kai02\素粒子物理学-2.tex
 \begin{document}
 \begin{kirokuichiran}
-  \ichirangyou{\hyperlink{bt-m-011-fourvector}{1}}{L1・計算}{○○△}{C}{2026-10-28 (1)単位 (2)単位 (3)方針}
-  \ichirangyou{\hyperlink{bt-m-012-nonrel}{2}}{L1・計算}{◎○△}{B}{2026-10-28 (2)単位 (3)立式}
-  \ichirangyou{\hyperlink{bt-m-013-thomson}{3}}{L1・計算}{◎◎◎◎}{S}{2026-10-28}
-  \ichirangyou{\hyperlink{bt-m-014-kosei}{4}}{L1・説明}{○◎◎}{A}{2026-10-28 (1)記述}
-  \ichirangyou{5}{L2・計算}{}{未着手}{}
-  \ichirangyou{6}{L2・計算}{}{未着手}{}
-  \ichirangyou{7}{L2・計算}{}{未着手}{}
-  \ichirangyou{8}{L3・導出}{}{未着手}{}
+  \ichiranshuukei{1}{1}{1}{1}{4}{\fukushuu{bt-m-011-fourvector}{1}\fukushuu{bt-m-012-nonrel}{2}}
+  \ichirangyou[y]{\hyperlink{bt-m-011-fourvector}{1}}{L1・計算}{\hantei{○}\hantei{○}\hantei{△}}{C}{2026-10-28}{}{(1)単位 (2)単位 (3)方針 \saihatsu}
+  \ichirangyou[y]{\hyperlink{bt-m-012-nonrel}{2}}{L1・計算}{\hantei{◎}\hantei{○}\hantei{△}}{B}{2026-10-28}{}{(2)単位 (3)立式 \saihatsu}
+  \ichirangyou{\hyperlink{bt-m-013-thomson}{3}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-10-28}{}{}
+  \ichirangyou{\hyperlink{bt-m-014-kosei}{4}}{L1・説明}{\hantei{○}\hantei{◎}\hantei{◎}}{A}{2026-10-28}{}{(1)記述 \saihatsu}
+  \ichirangyou{5}{L2・計算}{}{未着手}{}{}{}
+  \ichirangyou{6}{L2・計算}{}{未着手}{}{}{}
+  \ichirangyou{7}{L2・計算}{}{未着手}{}{}{}
+  \ichirangyou{8}{L3・導出}{}{未着手}{}{}{}
 \end{kirokuichiran}
 
 \mondaihen
@@ -37,7 +38,7 @@
   答えは有効数字3桁とする。
   \begin{shoumon}
     \item 共変ベクトル $p_{A\mu}$，$p_{B\mu}$ の成分を書け。また $p_A^\mu p_{A\mu}$，$p_B^\mu p_{B\mu}$，$p_A^\mu p_{B\mu}$ を求め，A，B の質量を答えよ。
-    \item $x$ 方向に $-\beta$ で動く系から見る。前問で使ったブースト $E'=\gamma E+\gamma\beta p_x$，$p_x'=\gamma\beta E+\gamma p_x$（$p_y$，$p_z$ は変わらない）を $\beta=0.600$ で使い，$p_A'^\mu$，$p_B'^\mu$ を求めよ。さらに，前の小問の3つの量がこの系でも同じ値になることを確かめよ。
+    \item $x$ 方向に $-\beta$ で動く系から見る。要点整理のブースト $E'=\gamma E+\gamma\beta p_x$，$p_x'=\gamma\beta E+\gamma p_x$（$p_y$，$p_z$ は変わらない）を $\beta=0.600$ で使い，$p_A'^\mu$，$p_B'^\mu$ を求めよ。さらに，前の小問の3つの量がこの系でも同じ値になることを確かめよ。
     \item 時空座標 $x^\mu=(t,x,y,z)$ について，$\partial_\mu x^\mu$ を求めよ。また $p_{A\nu}x^\nu$ を $t,x,y,z$ で書き，$\partial_\mu(p_{A\nu}x^\nu)$ の4成分を求めて，$p_{A\mu}$ と一致することを確かめよ。
   \end{shoumon}
 \notekiroku{2026-10-28 C ○○△}
@@ -241,11 +242,15 @@ B について（$p_x=0$，$p_y$ は変わらない）
 （途中の値は丸めずに使った。）(a)(c) は $K\ll m$ で非相対論的，(b) は $K/m$ が1に近くどちらの近似も使えない中間の領域，(d) は $K\gg m$ で相対論的である。
 
 \shoumonkai{3} 誤差が1\%未満になる条件は
-\[ \sqrt{1+\frac{K}{2m}}<1.01\quad\Longleftrightarrow\quad \frac{K}{m}<2\times(1.01^2-1)=0.0402 \]
+\[ \daiji{\sqrt{1+\frac{K}{2m}}<1.01\quad\Longleftrightarrow\quad \frac{K}{m}<2\times(1.01^2-1)=0.0402} \]
 これを満たすのは (a)（比 1.0005）と (c)（比 1.0005）である。(b) では比が $\sqrt{1.196}=1.09$ で約9\%ずれる。(d) では
 \[ \frac{p}{p_{\mathrm{nr}}}=\sqrt{1+\frac{200}{2\times0.511}}=\sqrt{196.7}=14.0 \]
-なので，$p_{\mathrm{nr}}$ を使うと運動量を $1/14.0$ に過小評価し，$\lambda\propto1/p$ は14.0倍（約 \qty{86.6}{\femto\metre}）に見積もられてしまう。$K\gg m$ では $p^2=K^2+2mK\simeq K^2$，さらに $E=K+m\simeq K$ なので $p\simeq E$ となり（(d) では $pc=\qty{200.5}{\mega\electronvolt}$ と $E=\qty{200.5}{\mega\electronvolt}$ の差は0.1\%未満），$p\sim E$ とおける。
+なので，$p_{\mathrm{nr}}$ を使うと運動量を $1/14.0$ に過小評価し，$\lambda\propto1/p$ は14.0倍（約 \qty{86.6}{\femto\metre}）に見積もられてしまう。\daiji{$K\gg m$ では $p^2=K^2+2mK\simeq K^2$，さらに $E=K+m\simeq K$ なので $p\simeq E$ となり}（(d) では $pc=\qty{200.5}{\mega\electronvolt}$ と $E=\qty{200.5}{\mega\electronvolt}$ の差は0.1\%未満），$p\sim E$ とおける。
 \kotae{\shoumonkai{1} $p^2=K^2+2mK$，$p/p_{\mathrm{nr}}=\sqrt{1+K/(2m)}$ \shoumonkai{2} (a) $K/m=\num{1.96e-3}$，$pc=\qty{32.0}{\kilo\electronvolt}$，$\lambda=\qty{38.7}{\pico\metre}$。(b) $0.391$，\qty{494}{\kilo\electronvolt}，\qty{2.50}{\pico\metre}。(c) \num{2.14e-3}，\qty{244}{\mega\electronvolt}，\qty{5.06}{\femto\metre}。(d) 391，\qty{201}{\mega\electronvolt}，\qty{6.17}{\femto\metre} \shoumonkai{3} 1\%未満は (a) と (c)。(d) では $\lambda$ を14.0倍に見積もる。$K\gg m$ では $p^2\simeq K^2$，$E\simeq K$ なので $p\sim E$}
+\begin{ronten}
+  \item \shoumonkai{3} 「誤差1\%未満」を比 $p/p_{\mathrm{nr}}<1.01$（$K/m<0.04$ と同じ）という基準で表し，各場合をその基準と比べて判定することを書く。
+  \item \shoumonkai{3} $K\gg m$ では $p^2=K^2+2mK$ の $2mK$ と，$E=K+m$ の $m$ がともに無視できるので，$p\simeq K\simeq E$ となることを述べる。
+\end{ronten}
 \kenzan 次元：$(pc)^2$ と $K^2$，$mK$ はどれも（エネルギー）$^2$。極限：$K\to0$ で比は1（非相対論の極限），$m\to0$ では $p=K=E$（質量0の粒子）。(a) と (d) の波長は講義で挙げられた約 \qty{40}{\pico\metre}，約 \qty{6}{\femto\metre} と合う。
 \tsumazuki 「電子は軽いから常に相対論的」ではない。判定は粒子の種類ではなく $K/m$ で行う（(a) の電子は非相対論的，(c) の重い $\alpha$ 粒子も非相対論的）。\unit{\kilo\electronvolt} と \unit{\mega\electronvolt} を混ぜて代入しないこと。
 \end{tadashii}
@@ -350,17 +355,22 @@ $\pi$中間子，アルファ粒子
 \end{kizuki}
 \begin{tadashii}
 \houshin 素粒子の個性と，相対論的量子力学とスピンの歴史の内容をまとめる。
-\keisan \shoumonkai{1} 素粒子の個性を決めるのは，スピン・charge・質量の3つである。スピンが0，1/2，1の素粒子は，それぞれクライン・ゴルドン方程式，ディラック方程式，プロカ方程式に従う。スピンは粒子固有の角運動量で，角運動量の保存は軌道角運動量とスピンの合計で考えなければならない。空間を回転したときに波動関数がどう変換されるか（空間回転に対する性質）はスピンで決まるので，スピンが違えば従う波動方程式も異なり，性質の異なる粒子になる。 % 出典: p.19・p.20
+\keisan \shoumonkai{1} 素粒子の個性を決めるのは，スピン・charge・質量の3つである。スピンが0，1/2，1の素粒子は，それぞれクライン・ゴルドン方程式，ディラック方程式，プロカ方程式に従う。スピンは粒子固有の角運動量で，\daiji{角運動量の保存は軌道角運動量とスピンの合計で考えなければならない}。\daiji{空間を回転したときに波動関数がどう変換されるか（空間回転に対する性質）はスピンで決まるので，スピンが違えば従う波動方程式も異なり}，性質の異なる粒子になる。 % 出典: p.19・p.20
 
-\shoumonkai{2} charge は「その力にどのくらい敏感か」，すなわち力を伝えるボソンとどのくらい強く結合するか（反応するか）を表す量である。力はボソンとの反応として扱われる。 % 出典: p.20
+\shoumonkai{2} charge は「その力にどのくらい敏感か」，すなわち\daiji{力を伝えるボソンとどのくらい強く結合するか（反応するか）を表す量}である。力はボソンとの反応として扱われる。 % 出典: p.20
 \begin{itemize}
   \item 電磁気力：光子（質量0），charge は電荷
   \item 弱い力：質量をもつボソン（\hanigai W ボソン・Z ボソン），charge は2種類の弱荷
   \item 強い力：グルオン（質量0），charge はカラー荷
 \end{itemize}
 
-\shoumonkai{3} クライン・ゴルドン方程式は電子（スピン1/2）の方程式ではなく，結果的にスピン0の粒子の方程式であった。そのため，スピン0の粒子を記述する方程式として重要である。例は，ヒッグス粒子と，1934年に湯川が提唱し1947年に発見されたパイ中間子。また，パウリ（1934年）によって場の量子論の中で正しい方程式として扱えることが示された。 % 出典: p.24・p.24--25・p.25
+\shoumonkai{3} \daiji{クライン・ゴルドン方程式は電子（スピン1/2）の方程式ではなく，結果的にスピン0の粒子の方程式であった}。そのため，スピン0の粒子を記述する方程式として重要である。例は，ヒッグス粒子と，1934年に湯川が提唱し1947年に発見されたパイ中間子。また，パウリ（1934年）によって場の量子論の中で正しい方程式として扱えることが示された。 % 出典: p.24・p.24--25・p.25
 \kotae{\shoumonkai{1} スピン・charge・質量。スピン0：クライン・ゴルドン方程式，1/2：ディラック方程式，1：プロカ方程式。角運動量の保存は軌道とスピンの合計で考える必要があり，空間回転に対する性質がスピンで決まるため \shoumonkai{2} charge はボソンとの結合の強さ。電磁気力は光子（質量0）と電荷，弱い力は質量をもつボソンと2種類の弱荷，強い力はグルオン（質量0）とカラー荷 \shoumonkai{3} スピン0の粒子の方程式だから。例：ヒッグス粒子，パイ中間子}
+\begin{ronten}
+  \item \shoumonkai{1} 角運動量の保存は軌道角運動量とスピンの合計で成り立ち，空間回転に対する波動関数の変換のしかたがスピンで決まるので，スピンごとに波動方程式が異なることを述べる。
+  \item \shoumonkai{2} この講義の charge は電荷に限らず，力を伝えるボソンとどのくらい強く結合するかを表す量の総称であることを述べる。
+  \item \shoumonkai{3} 原子スペクトルを再現できなかったのは電子のスピンが1/2だからであり，クライン・ゴルドン方程式はスピン0の粒子の方程式として正しいことを述べる。
+\end{ronten}
 \kenzan 素粒子の個性の表（スピン0／1/2／1 と方程式の対応，3つの力とボソン・charge の対応）とすべて一致する。電子はスピン1/2なので，スピン0の方程式で原子スペクトルが再現できなかったことと矛盾しない。
 \tsumazuki 「charge＝電荷」だけではない。この講義の charge は，弱荷・カラー荷も含めた「ボソンとの結合の強さ」の総称である。質量もボソンとの相互作用で作り出せる点にも注意する。 % 出典: p.20
 \end{tadashii}

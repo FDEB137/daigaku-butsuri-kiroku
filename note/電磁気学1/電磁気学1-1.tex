@@ -1,25 +1,26 @@
 \documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
 \input{../../../templates/note.tex}
-\noteprint{電磁気学1　第1章「ベクトル解析（ベクトルの代数・微分と積分・曲線座標・デルタ関数）」}{2026-12-03}
+\noteprint{電磁気学1　第1章「ベクトル解析（ベクトルの代数・微分と積分・曲線座標・デルタ関数）」}{2026-12-09}
 %% note-moto	problems\電磁気学1\shou01\電磁気学1-1.tex
 \begin{document}
 \begin{kirokuichiran}
-  \ichirangyou{\hyperlink{bt-m-002-bunkai}{1}}{L1・計算}{◎◎◎}{S}{2026-10-11}
-  \ichirangyou{\hyperlink{bt-m-003-bibun}{2}}{L1・計算}{◎◎◎◎}{S}{2026-10-11}
-  \ichirangyou{\hyperlink{bt-m-006-kitei}{3}}{L1・計算}{◎◎◎}{S}{2026-10-20 2回目}
-  \ichirangyou{\hyperlink{bt-m-004-koubai}{4}}{L1・計算}{◎◎◎◎}{S}{2026-10-11}
-  \ichirangyou{\hyperlink{bt-m-005-delta}{5}}{L1・計算}{×△◎◎◎}{C}{2026-10-11 (1)立式 (2)立式}
-  \ichirangyou{\hyperlink{bt-m-007-shisuu}{6}}{L2・導出}{△◎}{C}{2026-10-11 ヒント2 (1)記述}
-  \ichirangyou{\hyperlink{bt-m-008-kyoku}{7}}{L2・計算}{◎△◎◎×}{C}{2026-10-11 (2)計算 (5)立式}
-  \ichirangyou{\hyperlink{bt-m-009-ensui}{8}}{L2・計算}{×◎△×}{D}{2026-10-11 ヒント2 (1)方針 (3)計算 (4)立式}
-  \ichirangyou{\hyperlink{bt-m-010-stokes}{9}}{L2・計算}{◎◎◎△}{A}{2026-10-11 (4)記述}
-  \ichirangyou{10}{L3・導出}{}{未着手}{}
-  \ichirangyou{11}{L3・計算}{}{未着手}{}
-  \ichirangyou{12}{L3・導出}{}{未着手}{}
-  \ichirangyou{13}{L3・導出}{}{未着手}{}
-  \ichirangyou{14}{L3・計算}{}{未着手}{}
-  \ichirangyou{15}{L4・導出}{}{未着手}{}
-  \ichirangyou{16}{L4・導出}{}{未着手}{}
+  \ichiranshuukei{4}{1}{0}{4}{7}{\fukushuu{bt-m-005-delta}{5}\fukushuu{bt-m-007-shisuu}{6}\fukushuu{bt-m-008-kyoku}{7}\fukushuu{bt-m-009-ensui}{8}\fukushuu{bt-m-010-stokes}{9}}
+  \ichirangyou{\hyperlink{bt-m-002-bunkai}{1}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-10-11}{}{}
+  \ichirangyou{\hyperlink{bt-m-003-bibun}{2}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-10-11}{}{}
+  \ichirangyou{\hyperlink{bt-m-006-kitei}{3}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-10-20}{2回目}{}
+  \ichirangyou{\hyperlink{bt-m-004-koubai}{4}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-10-11}{}{}
+  \ichirangyou[y]{\hyperlink{bt-m-005-delta}{5}}{L1・計算}{\hantei{×}\hantei{△}\hantei{◎}\hantei{◎}\hantei{◎}}{C}{2026-10-11}{}{(1)立式 (2)立式}
+  \ichirangyou[y]{\hyperlink{bt-m-007-shisuu}{6}}{L2・導出}{\hantei{△}\hantei{◎}}{C}{2026-10-11}{ヒント2}{(1)記述}
+  \ichirangyou[y]{\hyperlink{bt-m-008-kyoku}{7}}{L2・計算}{\hantei{◎}\hantei{△}\hantei{◎}\hantei{◎}\hantei{×}}{C}{2026-10-11}{}{(2)計算 (5)立式}
+  \ichirangyou[y]{\hyperlink{bt-m-009-ensui}{8}}{L2・計算}{\hantei{×}\hantei{◎}\hantei{△}\hantei{×}}{D}{2026-10-11}{ヒント2}{(1)方針 (3)計算 (4)立式}
+  \ichirangyou[y]{\hyperlink{bt-m-010-stokes}{9}}{L2・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{△}}{A}{2026-10-11}{}{(4)記述}
+  \ichirangyou{10}{L3・導出}{}{未着手}{}{}{}
+  \ichirangyou{11}{L3・計算}{}{未着手}{}{}{}
+  \ichirangyou{12}{L3・導出}{}{未着手}{}{}{}
+  \ichirangyou{13}{L3・導出}{}{未着手}{}{}{}
+  \ichirangyou{14}{L3・計算}{}{未着手}{}{}{}
+  \ichirangyou{15}{L4・導出}{}{未着手}{}{}{}
+  \ichirangyou{16}{L4・導出}{}{未着手}{}{}{}
 \end{kirokuichiran}
 
 \youtenseiri
@@ -266,13 +267,13 @@ $f(0,0,0)=C=0$ より $f=xyz+y^{2}$
 \end{kizuki}
 \begin{tadashii}
 \houshin 引数がゼロになる点を求め，それが積分範囲に入るかを \noteshiki{1.25} で判定する。引数が1次式なら \noteshiki{1.26}，2次式なら \noteshiki{1.27} で通常のデルタ関数に直す。
-\keisan \shoumonkai{1} $g(x) = x^2 - 4$ の零点は $x = \pm 2$，$g'(x) = 2x$ より $\abs{g'(\pm 2)} = 4$。\noteshiki{1.27} から
+\keisan \shoumonkai{1} $g(x) = x^2 - 4$ の零点は $x = \pm 2$，\daiji{$g'(x) = 2x$ より $\abs{g'(\pm 2)} = 4$（$0$ でない）}。\noteshiki{1.27} から
 \[ \delta(x^2 - 4) = \frac{1}{4}\delta(x - 2) + \frac{1}{4}\delta(x + 2) \]
 なので，積分は $(4 + 1)/4 + (4 + 1)/4 = 5/2$。
 
-\shoumonkai{2} 零点 $x = \pm 2$ はどちらも区間 $[-1, 1]$ に入らないので，積分は $0$。
+\shoumonkai{2} \daiji{零点 $x = \pm 2$ はどちらも区間 $[-1, 1]$ に入らないので，積分は $0$。}
 
-\shoumonkai{3} $x^2 - 3x + 2 = (x - 1)(x - 2)$ の零点は $x = 1, 2$ で，どちらも区間 $[0, 3]$ の内部にある。$g'(x) = 2x - 3$ より $\abs{g'(1)} = \abs{g'(2)} = 1$。よって積分は $\ee^{1} + \ee^{2} = \ee + \ee^2$。
+\shoumonkai{3} $x^2 - 3x + 2 = (x - 1)(x - 2)$ の零点は $x = 1, 2$ で，\daiji{どちらも区間 $[0, 3]$ の内部にある。}$g'(x) = 2x - 3$ より $\abs{g'(1)} = \abs{g'(2)} = 1$。よって積分は $\ee^{1} + \ee^{2} = \ee + \ee^2$。
 
 \shoumonkai{4} $\delta(3x + 6) = \delta(3(x + 2))$ に \noteshiki{1.26}（$a = 3$，変数を $x + 2$ とみる）を使うと $\delta(x + 2)/3$。よって積分は $(-2)^2/3 = 4/3$。
 
@@ -320,19 +321,19 @@ $\therefore$（\nuke{4項の対応}
 \item 成分で示した式は，最後に各項を $[(\vect{B}\cdot\nabla)\vect{A}]_{i}=B_{j}\partial_{j}A_{i}$ などと対応させ，「すべての $i$ で成り立つのでベクトルの等式になる」まで書いて終わる。$(\vect{B}\cdot\nabla)\vect{A}$ の $i$ 成分が $B_{j}\partial_{j}A_{i}$ になることを自分で書けるようにする。
 \end{kizuki}
 \begin{tadashii}
-\houshin 直交座標の基底は定数なので，回転の成分は $(\nabla\times\vect{V})_i = \epsilon_{ijk}\partial_jV_k$（\noteshiki{1.5} の $\vect{a}$ を $\nabla$ に置き換えた形）と書ける。$\epsilon$ が2つ並んだら \noteshiki{1.6} の第3式で $\delta$ に直す。
+\houshin \daiji{直交座標の基底は定数なので，回転の成分は $(\nabla\times\vect{V})_i = \epsilon_{ijk}\partial_jV_k$（\noteshiki{1.5} の $\vect{a}$ を $\nabla$ に置き換えた形）と書ける。}$\epsilon$ が2つ並んだら \noteshiki{1.6} の第3式で $\delta$ に直す。
 \keisan \shoumonkai{1} $(\vect{A}\times\vect{B})_k = \epsilon_{klm}A_lB_m$ なので
 \[ [\nabla\times(\vect{A}\times\vect{B})]_i = \epsilon_{ijk}\partial_j(\epsilon_{klm}A_lB_m) = \epsilon_{kij}\epsilon_{klm}\,\partial_j(A_lB_m) \]
-ここで $\epsilon_{ijk} = \epsilon_{kij}$（巡回的な入れ替え）を使った。\noteshiki{1.6} の第3式で添字の名前を付け替えると $\epsilon_{kij}\epsilon_{klm} = \delta_{il}\delta_{jm} - \delta_{im}\delta_{jl}$ なので
+\daiji{ここで $\epsilon_{ijk} = \epsilon_{kij}$（巡回的な入れ替えでは符号が変わらない）を使った。}\noteshiki{1.6} の第3式で添字の名前を付け替えると $\epsilon_{kij}\epsilon_{klm} = \delta_{il}\delta_{jm} - \delta_{im}\delta_{jl}$ なので
 \begin{align*}
   [\nabla\times(\vect{A}\times\vect{B})]_i &= \partial_j(A_iB_j) - \partial_j(A_jB_i) \\
   &= B_j\partial_jA_i + A_i\partial_jB_j - B_i\partial_jA_j - A_j\partial_jB_i
 \end{align*}
-4つの項はそれぞれ $[(\vect{B}\cdot\nabla)\vect{A}]_i$，$[\vect{A}(\nabla\cdot\vect{B})]_i$，$[\vect{B}(\nabla\cdot\vect{A})]_i$，$[(\vect{A}\cdot\nabla)\vect{B}]_i$ なので，\noteshiki{1.16} が示された。
+\daiji{$\partial_j$ は $A$ と $B$ の両方の成分にかかるので，積の微分で4項になる。}4つの項はそれぞれ $[(\vect{B}\cdot\nabla)\vect{A}]_i$，$[\vect{A}(\nabla\cdot\vect{B})]_i$，$[\vect{B}(\nabla\cdot\vect{A})]_i$，$[(\vect{A}\cdot\nabla)\vect{B}]_i$ で，\daiji{これがすべての $i$ で成り立つので，ベクトルの等式 \noteshiki{1.16} が示された。}
 
 \shoumonkai{2} \noteshiki{1.15} で $\vect{A}\to\nabla f$，$\vect{B}\to\nabla g$ とすると
 \[ \nabla\cdot(\nabla f\times\nabla g) = \nabla g\cdot(\nabla\times\nabla f) - \nabla f\cdot(\nabla\times\nabla g) \]
-右辺の2つの回転は \noteshiki{1.3} よりどちらも $\vect{0}$ なので，全体は $0$ である。
+\daiji{右辺の2つの回転はどちらも勾配の回転で，$f$，$g$ が滑らかなので \noteshiki{1.3} よりどちらも $\vect{0}$ である。}よって全体は $0$ である。
 \kotae{\shoumonkai{1} $\nabla\times(\vect{A}\times\vect{B}) = (\vect{B}\cdot\nabla)\vect{A} - \vect{B}(\nabla\cdot\vect{A}) + \vect{A}(\nabla\cdot\vect{B}) - (\vect{A}\cdot\nabla)\vect{B}$ \shoumonkai{2} $\nabla\cdot(\nabla f\times\nabla g) = 0$}
 \begin{ronten}
   \item \shoumonkai{1} 直交座標では基底ベクトルが定数なので，回転を成分 $\epsilon_{ijk}\partial_jV_k$ で書いてよいことを述べる。
@@ -511,7 +512,7 @@ $R$，$h$ を正の定数，$k \equiv h/R$ とし，円錐の内部の領域
 \[ \pdv{\vect{r}}{\rho} = \hat{\vect{\rho}} + k\,\hat{\vect{z}}, \qquad \pdv{\vect{r}}{\varphi} = \rho\,\hat{\vect{\varphi}} \]
 $\hat{\vect{\rho}}\times\hat{\vect{\varphi}} = \hat{\vect{z}}$，$\hat{\vect{z}}\times\hat{\vect{\varphi}} = -\hat{\vect{\rho}}$ より
 \[ \pdv{\vect{r}}{\rho}\times\pdv{\vect{r}}{\varphi} = \rho\,\hat{\vect{z}} - k\rho\,\hat{\vect{\rho}} \]
-大きさは $\rho\sqrt{1 + k^2}$ なので $\dd S = \rho\sqrt{1 + k^2}\,\dd\rho\,\dd\varphi$。この外積は $\hat{\vect{z}}$ 成分が正で $\hat{\vect{\rho}}$ 成分が負なので，円錐の内側（軸の側・上向き）を向く。$V$ の外側は $\rho$ が大きく $z$ が小さい側だから，符号を反転して
+大きさは $\rho\sqrt{1 + k^2}$ なので $\dd S = \rho\sqrt{1 + k^2}\,\dd\rho\,\dd\varphi$。\daiji{この外積は $\hat{\vect{z}}$ 成分が正で $\hat{\vect{\rho}}$ 成分が負なので，円錐の内側（軸の側・上向き）を向く。$V$ の外側は $\rho$ が大きく $z$ が小さい側だから，外向きの法線にするために符号を反転して}（\noteshiki{1.20}）
 \[ \hat{\vect{n}} = \frac{k\,\hat{\vect{\rho}} - \hat{\vect{z}}}{\sqrt{1 + k^2}}, \qquad \dd\vect{S} = (k\,\hat{\vect{\rho}} - \hat{\vect{z}})\,\rho\,\dd\rho\,\dd\varphi \]
 
 \shoumonkai{2} 面積は
@@ -521,11 +522,11 @@ $\hat{\vect{\rho}}\times\hat{\vect{\varphi}} = \hat{\vect{z}}$，$\hat{\vect{z}}
 \[ \vect{F}\cdot\dd\vect{S} = z\rho\,\hat{\vect{\rho}}\cdot(k\,\hat{\vect{\rho}} - \hat{\vect{z}})\,\rho\,\dd\rho\,\dd\varphi = k^2\rho^3\,\dd\rho\,\dd\varphi \]
 となり
 \[ \int_{S_1}\dd\vect{S}\cdot\vect{F} = k^2\int_0^{2\pi}\dd\varphi\int_0^R\rho^3\,\dd\rho = \frac{\pi k^2R^4}{2} = \frac{\pi R^2h^2}{2} \]
-上面 $S_2$ では $\hat{\vect{n}} = \hat{\vect{z}}$ で $\vect{F}\cdot\hat{\vect{z}} = 0$ なので寄与は $0$。合計は $\pi R^2h^2/2$。
+\daiji{上面 $S_2$ では外向きの法線が $\hat{\vect{n}} = \hat{\vect{z}}$ で，$\vect{F}$ に $z$ 成分が無いので $\vect{F}\cdot\hat{\vect{z}} = 0$ となり，寄与は $0$。}合計は $\pi R^2h^2/2$。
 
 \shoumonkai{4} \noteshiki{1.7} で $F_\rho = z\rho$，$F_\varphi = F_z = 0$ だから
 \[ \nabla\cdot\vect{F} = \frac{1}{\rho}\pdv{}{\rho}(\rho\cdot z\rho) = 2z \]
-高さ $z$ での断面は $\rho \le z/k$ なので，\noteshiki{1.13} を使って
+\daiji{高さ $z$ での断面は $\rho \le z/k$ なので，これで体積積分の範囲を決め，}\noteshiki{1.13} を使って
 \[ \int_V\dd V\,\nabla\cdot\vect{F} = \int_0^h\dd z\,2z\int_0^{2\pi}\dd\varphi\int_0^{z/k}\rho\,\dd\rho = \int_0^h\dd z\,\frac{2\pi z^3}{k^2} = \frac{\pi h^4}{2k^2} = \frac{\pi R^2h^2}{2} \]
 となり，第3問と一致する（ガウスの定理 \noteshiki{1.21}）。
 \kotae{\shoumonkai{1} $\dd S = \rho\sqrt{1 + k^2}\,\dd\rho\,\dd\varphi$，$\hat{\vect{n}} = (k\hat{\vect{\rho}} - \hat{\vect{z}})/\sqrt{1 + k^2}$ \shoumonkai{2} $\pi R\sqrt{R^2 + h^2}$ \shoumonkai{3} $\pi R^2h^2/2$ \shoumonkai{4} $\nabla\cdot\vect{F} = 2z$，体積積分も $\pi R^2h^2/2$}
@@ -622,11 +623,11 @@ $x=r\cos\theta$，$y=r\sin\theta$，$z=0$
 
 \shoumonkai{3} $C$ 上では $x = R\cos t$，$y = R\sin t$，$z = 0$ なので $\vect{F} = R\cos t\,\hat{\vect{y}} + R\sin t\,\hat{\vect{z}}$，$\dd\vect{r} = R(-\sin t\,\hat{\vect{x}} + \cos t\,\hat{\vect{y}})\,\dd t$。よって
 \[ \oint_C\dd\vect{r}\cdot\vect{F} = \int_0^{2\pi}\dd t\,R^2\cos^2t = \pi R^2 \]
-となり，第2問と一致する。$C$ を $z$ 軸正の側から見て反時計回りに回ると $\hat{\vect{n}} = \hat{\vect{r}}$ は手前（上）を向くので，\noteshiki{1.22} の向きの約束とも合っている。
+となり，第2問と一致する。\daiji{$C$ を $z$ 軸正の側から見て反時計回りに回ると $\hat{\vect{n}} = \hat{\vect{r}}$ は手前（上）を向くので，\noteshiki{1.22} の向きの約束とも合っている。}
 
-\shoumonkai{4} 上半球面 $S$ と，下から閉じる円板 $S'$ で囲まれた半球の領域を $V'$ とする。$V'$ の外向きの法線は，$S$ 上では $\hat{\vect{r}}$，$S'$ 上では $-\hat{\vect{z}}$ である。ガウスの定理と \noteshiki{1.4} から
+\shoumonkai{4} 上半球面 $S$ と，下から閉じる円板 $S'$ で囲まれた半球の領域を $V'$ とする。\daiji{$V'$ の外向きの法線は，$S$ 上では $\hat{\vect{r}}$，$S'$ 上では $-\hat{\vect{z}}$ である。}\daiji{$V'$ にガウスの定理を使い，回転の発散が $0$ であること（\noteshiki{1.4}）を使うと}
 \[ 0 = \int_{V'}\dd V\,\nabla\cdot(\nabla\times\vect{F}) = \int_S\dd S\,\hat{\vect{r}}\cdot(\nabla\times\vect{F}) + \int_{S'}\dd S\,(-\hat{\vect{z}})\cdot(\nabla\times\vect{F}) \]
-$C$ の向きに合わせた $S'$ の法線は $+\hat{\vect{z}}$ なので，この式は「$S$ についての面積分 $=$ $S'$ についての面積分（法線 $+\hat{\vect{z}}$）」を意味する。同じ議論は $C$ を縁とする任意の曲面について成り立つ。円板で実際に計算すると，$(\nabla\times\vect{F})\cdot\hat{\vect{z}} = 1$ なので面積分は円板の面積 $\pi R^2$ となり，第2問と同じである。
+\daiji{$C$ の向きに合わせた $S'$ の法線は $+\hat{\vect{z}}$ で，外向きの法線と逆向きなので，}この式は「$S$ についての面積分 $=$ $S'$ についての面積分（法線 $+\hat{\vect{z}}$）」を意味する。同じ議論は $C$ を縁とする任意の曲面について成り立つ。円板で実際に計算すると，$(\nabla\times\vect{F})\cdot\hat{\vect{z}} = 1$ なので面積分は円板の面積 $\pi R^2$ となり，第2問と同じである。
 \kotae{\shoumonkai{1} $\hat{\vect{x}} + \hat{\vect{y}} + \hat{\vect{z}}$ \shoumonkai{2} $\pi R^2$ \shoumonkai{3} $\pi R^2$（第2問と一致） \shoumonkai{4} $\nabla\cdot(\nabla\times\vect{F}) = 0$ とガウスの定理から曲面によらない。円板でも $\pi R^2$}
 \begin{ronten}
   \item \shoumonkai{3} $C$ の回る向きと $\hat{\vect{n}}=\hat{\vect{r}}$ の組合せが，\noteshiki{1.22} の向きの約束（反時計回りに回る側から見て法線が手前を向く）に合っていることを述べる。

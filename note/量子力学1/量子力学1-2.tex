@@ -1,18 +1,19 @@
 \documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
 \input{../../../templates/note.tex}
-\noteprint{量子力学1　第2章「波束とシュレーディンガー方程式・定常状態」}{2026-11-25}
+\noteprint{量子力学1　第2章「波束とシュレーディンガー方程式・定常状態」}{2026-12-09}
 %% note-moto	problems\量子力学1\shou02\量子力学1-2.tex
 \begin{document}
 \begin{kirokuichiran}
-  \ichirangyou{\hyperlink{bt-m-009-phase}{1}}{L1・計算}{○△}{C}{2026-10-14 (1)記述 (2)計算}
-  \ichirangyou{2}{L1・計算}{}{未着手}{}
-  \ichirangyou{\hyperlink{bt-m-011-operator}{3}}{L1・計算}{◎◎◎}{S}{2026-10-14}
-  \ichirangyou{\hyperlink{bt-m-075-dispersion}{4}}{L1・計算}{◎◎○}{A}{2026-11-21 (3)記述}
-  \ichirangyou{\hyperlink{bt-m-012-order}{5}}{L2・計算}{◎◎◎}{S}{2026-10-19 2回目}
-  \ichirangyou{6}{L2・計算}{}{未着手}{}
-  \ichirangyou{\hyperlink{bt-m-016-stationary}{7}}{L3・導出}{◎△◎}{B}{2026-10-29 (2)方針}
-  \ichirangyou{8}{L3・導出}{}{未着手}{}
-  \ichirangyou{9}{L4・導出}{}{未着手}{}
+  \ichiranshuukei{2}{1}{1}{1}{4}{\fukushuu{bt-m-009-phase}{1}\fukushuu{bt-m-016-stationary}{7}}
+  \ichirangyou[y]{\hyperlink{bt-m-009-phase}{1}}{L1・計算}{\hantei{○}\hantei{△}}{C}{2026-10-14}{}{(1)記述 (2)計算}
+  \ichirangyou{2}{L1・計算}{}{未着手}{}{}{}
+  \ichirangyou{\hyperlink{bt-m-011-operator}{3}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-10-14}{}{}
+  \ichirangyou{\hyperlink{bt-m-075-dispersion}{4}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{○}}{A}{2026-11-21}{}{(3)記述 \saihatsu}
+  \ichirangyou{\hyperlink{bt-m-012-order}{5}}{L2・計算}{\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-10-19}{2回目}{}
+  \ichirangyou{6}{L2・計算}{}{未着手}{}{}{}
+  \ichirangyou[y]{\hyperlink{bt-m-016-stationary}{7}}{L3・導出}{\hantei{◎}\hantei{△}\hantei{◎}}{B}{2026-10-29}{}{(2)方針 \saihatsu}
+  \ichirangyou{8}{L3・導出}{}{未着手}{}{}{}
+  \ichirangyou{9}{L4・導出}{}{未着手}{}{}{}
 \end{kirokuichiran}
 
 \mondaihen
@@ -60,7 +61,7 @@ $0$ になる点が $t$ に依存しないため，定常波。
 \item $\cos$ の引数は無次元なので，$\cos x$ や $x=\pi/2+n\pi$ のように $x$ が $k$ を伴わずに出てきたら $k$ の書き落としを疑う。零点の答えに $k$ が入っているかで検算する。
 \end{kizuki}
 \begin{tadashii}
-\houshin 位相 $\theta(x,t)$ が一定の点が時間とともにどう動くかを追う。位相が $\theta=\alpha x+\beta t+\text{定数}$ の形なら，$\theta$ が一定の点では $\alpha\,\dd x/\dd t+\beta=0$ なので，速度は $-\beta/\alpha$ であり，その符号で向きが決まる。
+\houshin 位相 $\theta(x,t)$ が一定の点が時間とともにどう動くかを追う。位相が $\theta=\alpha x+\beta t+\text{定数}$ の形なら，$\theta$ が一定の点では $\alpha\,\dd x/\dd t+\beta=0$ なので，\daiji{速度は $-\beta/\alpha$ であり，その符号で向きが決まる}。
 \keisan
 \shoumonkai{1} 各波の位相の $\alpha$，$\beta$ を読み取る。
 \begin{align*}
@@ -72,9 +73,9 @@ $0$ になる点が $t$ に依存しないため，定常波。
 
 \shoumonkai{2} 共通な因子 $\ee^{-\ii\omega t}$ をくくり出し，Euler の公式を使う。
 \[ \psi_{d}=\ee^{-\ii\omega t}\left(\ee^{\ii kx}+\ee^{-\ii kx}\right)=2\cos(kx)\,\ee^{-\ii\omega t} \]
-$\abs{\ee^{-\ii\omega t}}=1$ なので $\abs{\psi_{d}}=2\abs{\cos kx}$ である。これが0になるのは $kx=(j+1/2)\pi$（$j$ は整数），すなわち
+\daiji{$\abs{\ee^{-\ii\omega t}}=1$ なので $\abs{\psi_{d}}=2\abs{\cos kx}$ である}。これが0になるのは $kx=(j+1/2)\pi$（$j$ は整数），すなわち
 \[ x=\frac{(2j+1)\pi}{2k} \]
-のときで，この位置は $t$ によらない。$\abs{\psi_{d}}$ の形全体が時間とともに動かないので，$\psi_{d}$ は進む波ではなく定在波である（右向きと左向きの同じ振幅の波の重ね合わせ）。
+のときで，\daiji{この位置は $t$ によらない}。$\abs{\psi_{d}}$ の形全体が時間とともに動かないので，$\psi_{d}$ は進む波ではなく定在波である（右向きと左向きの同じ振幅の波の重ね合わせ）。
 \kotae{\shoumonkai{1} $\psi_{a}$：$x$ の正の向き，$\omega/k$；$\psi_{b}$：$x$ の負の向き，$\omega/k$；$\psi_{c}$：$x$ の負の向き，$\omega/(2k)$ \shoumonkai{2} $\psi_{d}=2\cos(kx)\,\ee^{-\ii\omega t}$，$\abs{\psi_{d}}=0$ は $x=(2j+1)\pi/(2k)$（$j$ は整数）で時間によらない（定在波）}
 \begin{ronten}
   \item \shoumonkai{1} 位相が一定の点の速度を位相の中の $x$ と $t$ の係数の比から求め，その符号で向きを決めたことを書く（位相全体の符号は向きを変えない）。
@@ -183,7 +184,7 @@ $v_{\mathrm{g}}$ が一致。$v_{\mathrm{p}}$ は静止エネルギーの分ず�
 \[ v_{\mathrm{p}}=\frac{\omega}{k}=\frac{c\sqrt{k^{2}+\mu^{2}}}{k}=c\sqrt{1+\frac{\mu^{2}}{k^{2}}}>c \]
 である。合成関数の微分で
 \[ v_{\mathrm{g}}=\dv{\omega}{k}=c\cdot\frac{2k}{2\sqrt{k^{2}+\mu^{2}}}=\frac{ck}{\sqrt{k^{2}+\mu^{2}}}<c \]
-となる（$\mu>0$ なので分母は $k$ より大きい）。積は
+となる（\daiji{$\mu>0$ なので分母は $k$ より大きい}）。積は
 \[ v_{\mathrm{p}}v_{\mathrm{g}}=\frac{c\sqrt{k^{2}+\mu^{2}}}{k}\cdot\frac{ck}{\sqrt{k^{2}+\mu^{2}}}=c^{2} \]
 である。別解として，$\omega^{2}=c^{2}(k^{2}+\mu^{2})$ を $k$ で微分すると $2\omega\,\dd\omega/\dd k=2c^{2}k$ で，両辺を $2k$ で割ると $(\omega/k)(\dd\omega/\dd k)=c^{2}$ となる。
 
@@ -191,11 +192,11 @@ $v_{\mathrm{g}}$ が一致。$v_{\mathrm{p}}$ は静止エネルギーの分ず�
 \[ v=\frac{\hbar kc^{2}}{\hbar\omega}=\frac{kc^{2}}{c\sqrt{k^{2}+\mu^{2}}}=\frac{ck}{\sqrt{k^{2}+\mu^{2}}}=v_{\mathrm{g}} \]
 となる。
 
-\shoumonkai{3} $k\ll\mu$ では $\sqrt{k^{2}+\mu^{2}}=\mu\sqrt{1+k^{2}/\mu^{2}}\approx\mu(1+k^{2}/(2\mu^{2}))$ なので，$\mu=mc/\hbar$ を戻すと
+\shoumonkai{3} \daiji{$k\ll\mu$ では $\sqrt{k^{2}+\mu^{2}}=\mu\sqrt{1+k^{2}/\mu^{2}}\approx\mu(1+k^{2}/(2\mu^{2}))$ なので}，$\mu=mc/\hbar$ を戻すと
 \[ \omega(k)\approx c\mu+\frac{ck^{2}}{2\mu}=\frac{mc^{2}}{\hbar}+\frac{\hbar k^{2}}{2m} \]
 である。これから
 \[ v_{\mathrm{g}}\approx\frac{\hbar k}{m},\qquad v_{\mathrm{p}}\approx\frac{mc^{2}}{\hbar k}+\frac{\hbar k}{2m} \]
-となる。非相対論の $\omega=\hbar k^{2}/(2m)$ からは $v_{\mathrm{g}}=\hbar k/m$，$v_{\mathrm{p}}=\hbar k/(2m)$ なので，$v_{\mathrm{g}}$ は一致するが $v_{\mathrm{p}}$ は一致しない。違いは定数項 $\omega_{0}=mc^{2}/\hbar$（静止エネルギー，すなわちエネルギーの原点の取り方）だけから来る。定数は $k$ で微分すると消えるので $v_{\mathrm{g}}$ には効かないが，$\omega/k$ には $\omega_{0}/k$ として残る。定数項は波動関数全体に共通の位相 $\ee^{-\ii\omega_{0}t}$ をかけるだけで $\abs{\psi}^{2}$ を変えないので，観測される粒子の運動（包絡の速さ $v_{\mathrm{g}}$）は変わらない。$v_{\mathrm{p}}$ はエネルギーの原点に依存し，粒子の速さを表す量ではない。
+となる。非相対論の $\omega=\hbar k^{2}/(2m)$ からは $v_{\mathrm{g}}=\hbar k/m$，$v_{\mathrm{p}}=\hbar k/(2m)$ なので，$v_{\mathrm{g}}$ は一致するが $v_{\mathrm{p}}$ は一致しない。違いは定数項 $\omega_{0}=mc^{2}/\hbar$（静止エネルギー，すなわちエネルギーの原点の取り方）だけから来る。\daiji{定数は $k$ で微分すると消えるので $v_{\mathrm{g}}$ には効かないが，$\omega/k$ には $\omega_{0}/k$ として残る}。\daiji{定数項は波動関数全体に共通の位相 $\ee^{-\ii\omega_{0}t}$ をかけるだけで $\abs{\psi}^{2}$ を変えないので，観測される粒子の運動（包絡の速さ $v_{\mathrm{g}}$）は変わらない}。$v_{\mathrm{p}}$ はエネルギーの原点に依存し，粒子の速さを表す量ではない。
 \kotae{\shoumonkai{1} $v_{\mathrm{p}}=c\sqrt{k^{2}+\mu^{2}}/k>c$，$v_{\mathrm{g}}=ck/\sqrt{k^{2}+\mu^{2}}<c$，$v_{\mathrm{p}}v_{\mathrm{g}}=c^{2}$ \shoumonkai{2} $v=pc^{2}/E=ck/\sqrt{k^{2}+\mu^{2}}=v_{\mathrm{g}}$ \shoumonkai{3} $v_{\mathrm{g}}\approx\hbar k/m$（一致する），$v_{\mathrm{p}}\approx mc^{2}/(\hbar k)+\hbar k/(2m)$（静止エネルギーの分だけ一致しない）}
 \begin{ronten}
   \item \shoumonkai{1} $\mu>0$ なので $\sqrt{k^{2}+\mu^{2}}>k$ であることを，$v_{\mathrm{p}}>c$，$v_{\mathrm{g}}<c$ の根拠として書く。
@@ -377,20 +378,20 @@ $\hbar k_{1}/m$ と $\hbar k_{2}/m$ の平均。$k_{1}=k_{2}$ のとき $v_{\mat
   \text{左辺}&=\ii\hbar\pdv{\psi_{k}}{t}=\ii\hbar(-\ii\omega)\psi_{k}=\hbar\omega\,\psi_{k},\\
   \text{右辺}&=-\frac{\hbar^{2}}{2m}\pdv[2]{\psi_{k}}{x}=\frac{\hbar^{2}k^{2}}{2m}\psi_{k}.
 \end{align*}
-$\psi_{k}\neq0$ なので $\hbar\omega=\hbar^{2}k^{2}/(2m)$，すなわち $\omega=\hbar k^{2}/(2m)$。$E=\hbar\omega$，$p=\hbar k$ を使うと $E=p^{2}/(2m)$ で，自由粒子のエネルギーと運動量の関係を表す。
+\daiji{$\psi_{k}\neq0$ なので $\hbar\omega=\hbar^{2}k^{2}/(2m)$}，すなわち $\omega=\hbar k^{2}/(2m)$。\daiji{$E=\hbar\omega$，$p=\hbar k$ を使うと $E=p^{2}/(2m)$ で，自由粒子のエネルギーと運動量の関係を表す}。
 
 \shoumonkai{2} $\theta_{j}=k_{j}x-\omega_{j}t$ とおくと $\psi=\ee^{\ii\theta_{1}}+\ee^{\ii\theta_{2}}$ で，
 \[ \abs{\psi}^{2}=1+1+\ee^{\ii(\theta_{2}-\theta_{1})}+\ee^{-\ii(\theta_{2}-\theta_{1})}=2+2\cos\left[(k_{2}-k_{1})x-(\omega_{2}-\omega_{1})t\right] \]
-山は位相の差 $\theta_{2}-\theta_{1}$ が $2\pi$ の整数倍の点で，その点は $x=(\omega_{2}-\omega_{1})t/(k_{2}-k_{1})+\text{定数}$ と動く。(1) の関係を使うと
+\daiji{山は位相の差 $\theta_{2}-\theta_{1}$ が $2\pi$ の整数倍の点で，その点は $x=(\omega_{2}-\omega_{1})t/(k_{2}-k_{1})+\text{定数}$ と動く}。(1) の関係を使うと
 \[ v_{\mathrm{g}}=\frac{\omega_{2}-\omega_{1}}{k_{2}-k_{1}}=\frac{\hbar(k_{2}^{2}-k_{1}^{2})}{2m(k_{2}-k_{1})}=\frac{\hbar(k_{1}+k_{2})}{2m} \]
 これは2つの粒子の速さ $\hbar k_{1}/m$ と $\hbar k_{2}/m$ の平均である。$k_{1}\approx k_{2}\approx k$ のとき $v_{\mathrm{g}}\approx\hbar k/m$ で，これは要点整理の群速度 $\dv{\omega}{k}=\hbar k/m$ に当たる。平面波1つの位相速度は $\omega/k=\hbar k/(2m)$ なので，$v_{\mathrm{g}}$ はその約2倍である。
 
-\shoumonkai{3} $\theta$ が実数なら $\abs{\ee^{-\ii\theta}}=1$ なので，$\abs{\psi_{n}}^{2}=\phi_{n}^{2}=\sin^{2}(n\pi x/L)$ で時間によらない。$\psi=\psi_{1}+\psi_{2}$ では，$\phi_{n}$ が実数であることを使って
+\shoumonkai{3} \daiji{$\theta$ が実数なら $\abs{\ee^{-\ii\theta}}=1$ なので}，$\abs{\psi_{n}}^{2}=\phi_{n}^{2}=\sin^{2}(n\pi x/L)$ で時間によらない。$\psi=\psi_{1}+\psi_{2}$ では，\daiji{$\phi_{n}$ が実数であることを使って}
 \begin{align*}
   \abs{\psi}^{2}&=\phi_{1}^{2}+\phi_{2}^{2}+\phi_{1}\phi_{2}\left(\ee^{-\ii(E_{2}-E_{1})t/\hbar}+\ee^{\ii(E_{2}-E_{1})t/\hbar}\right)\\
   &=\sin^{2}\frac{\pi x}{L}+\sin^{2}\frac{2\pi x}{L}+2\sin\frac{\pi x}{L}\sin\frac{2\pi x}{L}\cos\frac{(E_{2}-E_{1})t}{\hbar}.
 \end{align*}
-$\abs{\psi}^{2}$ は角振動数 $\Omega=(E_{2}-E_{1})/\hbar$ で時間変化する。振動数は $\Omega/(2\pi)=(E_{2}-E_{1})/h$ で，$n=2$ から $n=1$ への遷移で放出される光子の振動数 $\nu$（$h\nu=E_{2}-E_{1}$）と一致する。
+$\abs{\psi}^{2}$ は角振動数 $\Omega=(E_{2}-E_{1})/\hbar$ で時間変化する。振動数は $\Omega/(2\pi)=(E_{2}-E_{1})/h$ で，\daiji{$n=2$ から $n=1$ への遷移で放出される光子の振動数 $\nu$（エネルギー保存より $h\nu=E_{2}-E_{1}$）と一致する}。
 \kotae{\shoumonkai{1} $\omega=\frac{\hbar k^{2}}{2m}$（$E=p^{2}/(2m)$ を表す） \shoumonkai{2} $\abs{\psi}^{2}=2+2\cos[(k_{2}-k_{1})x-(\omega_{2}-\omega_{1})t]$，$v_{\mathrm{g}}=\frac{\hbar(k_{1}+k_{2})}{2m}$（2つの粒子の速さの平均），位相速度の約2倍 \shoumonkai{3} $\abs{\psi_{n}}^{2}=\sin^{2}(n\pi x/L)$；$\abs{\psi}^{2}=\sin^{2}(\pi x/L)+\sin^{2}(2\pi x/L)+2\sin(\pi x/L)\sin(2\pi x/L)\cos[(E_{2}-E_{1})t/\hbar]$，角振動数 $(E_{2}-E_{1})/\hbar$，振動数は光子の振動数 $(E_{2}-E_{1})/h$ に等しい}
 \begin{ronten}
   \item \shoumonkai{1} $\psi_{k}\neq0$ なので両辺の係数を比べてよいことと，得た関係を $E=\hbar\omega$，$p=\hbar k$ で書き直すと自由粒子のエネルギーと運動量の関係になることを述べる。

@@ -1,19 +1,20 @@
 \documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
 \input{../../../templates/note.tex}
-\noteprint{素粒子物理学　第1回「素粒子物理の世界観1」}{2026-11-25}
+\noteprint{素粒子物理学　第1回「素粒子物理の世界観1」}{2026-12-09}
 %% note-moto	problems\素粒子物理学\kai01\素粒子物理学-1.tex
 \begin{document}
 \begin{kirokuichiran}
-  \ichirangyou{\hyperlink{bt-m-001-units}{1}}{L1・計算}{○△△◎}{C}{2026-10-23 (1)単位 (2)計算 (3)計算}
-  \ichirangyou{\hyperlink{bt-m-002-fourmomentum}{2}}{L1・計算}{◎○◎○}{A}{2026-10-23 (2)単位 (4)記述}
-  \ichirangyou{\hyperlink{bt-m-003-debroglie}{3}}{L1・計算}{◎▲▲}{C}{2026-10-23 (2)立式 (3)立式}
-  \ichirangyou{\hyperlink{bt-m-004-uncertainty}{4}}{L1・計算}{◎◎○△}{B}{2026-10-23 (3)記述 (4)未着手}
-  \ichirangyou{\hyperlink{bt-m-005-muon}{5}}{L2・計算}{◎◎◎○○}{C}{2026-10-25 ヒント2 (4)単位 (5)単位}
-  \ichirangyou{6}{L2・計算}{}{未着手}{}
-  \ichirangyou{7}{L2・計算}{}{未着手}{}
-  \ichirangyou{8}{L2・説明}{}{未着手}{}
-  \ichirangyou{9}{L3・導出}{}{未着手}{}
-  \ichirangyou{10}{L3・導出}{}{未着手}{}
+  \ichiranshuukei{0}{1}{1}{3}{5}{\fukushuu{bt-m-001-units}{1}\fukushuu{bt-m-003-debroglie}{3}\fukushuu{bt-m-004-uncertainty}{4}\fukushuu{bt-m-005-muon}{5}}
+  \ichirangyou[y]{\hyperlink{bt-m-001-units}{1}}{L1・計算}{\hantei{○}\hantei{△}\hantei{△}\hantei{◎}}{C}{2026-10-23}{}{(1)単位 (2)計算 (3)計算}
+  \ichirangyou{\hyperlink{bt-m-002-fourmomentum}{2}}{L1・計算}{\hantei{◎}\hantei{○}\hantei{◎}\hantei{○}}{A}{2026-10-23}{}{(2)単位 (4)記述}
+  \ichirangyou[y]{\hyperlink{bt-m-003-debroglie}{3}}{L1・計算}{\hantei{◎}\hantei{▲}\hantei{▲}}{C}{2026-10-23}{}{(2)立式 (3)立式}
+  \ichirangyou[y]{\hyperlink{bt-m-004-uncertainty}{4}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{○}\hantei{△}}{B}{2026-10-23}{}{(3)記述 (4)未着手}
+  \ichirangyou[y]{\hyperlink{bt-m-005-muon}{5}}{L2・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{○}\hantei{○}}{C}{2026-10-25}{ヒント2}{(4)単位 (5)単位 \saihatsu}
+  \ichirangyou{6}{L2・計算}{}{未着手}{}{}{}
+  \ichirangyou{7}{L2・計算}{}{未着手}{}{}{}
+  \ichirangyou{8}{L2・説明}{}{未着手}{}{}{}
+  \ichirangyou{9}{L3・導出}{}{未着手}{}{}{}
+  \ichirangyou{10}{L3・導出}{}{未着手}{}{}{}
 \end{kirokuichiran}
 
 \mondaihen
@@ -23,7 +24,7 @@
 \begin{mondai}{001-units}{計算}{eV の定義と，自然単位系でのエネルギー・長さ・時間・温度の換算}
 \begin{teisuu}
   光速 & $c$ & \qty{3.00e8}{\metre\per\second}\\
-  素電荷 & $e$ & \qty{1.60e-19}{\coulomb}\\
+  電気素量 & $e$ & \qty{1.60e-19}{\coulomb}\\
   換算プランク定数×光速 & $\hbar c$ & \qty{197}{\mega\electronvolt\femto\metre}（$=\qty{197}{\electronvolt\nano\metre}$）\\
   微細構造定数 & $\alpha$ & $1/137$\\
   ボルツマン定数 & $\kB$ & \qty{8.62e-5}{\electronvolt\per\kelvin}\\
@@ -98,7 +99,7 @@
 \begin{mondai}{002-fourmomentum}{計算}{4元運動量と不変質量，ブーストの関係 $E=\gamma m$・$p=\gamma\beta m$}
 \begin{teisuu}
   光速 & $c$ & \qty{3.00e8}{\metre\per\second}\\
-  素電荷 & $e$ & \qty{1.60e-19}{\coulomb}\\
+  電気素量 & $e$ & \qty{1.60e-19}{\coulomb}\\
   換算プランク定数×光速 & $\hbar c$ & \qty{197}{\mega\electronvolt\femto\metre}（$=\qty{197}{\electronvolt\nano\metre}$）\\
   微細構造定数 & $\alpha$ & $1/137$\\
   ボルツマン定数 & $\kB$ & \qty{8.62e-5}{\electronvolt\per\kelvin}\\
@@ -179,7 +180,7 @@
 \begin{mondai}{003-debroglie}{計算}{ド・ブロイ波長 $\lambda=2\pi\hbar c/pc$ と，非相対論的・相対論的な運動量の求め方}
 \begin{teisuu}
   光速 & $c$ & \qty{3.00e8}{\metre\per\second}\\
-  素電荷 & $e$ & \qty{1.60e-19}{\coulomb}\\
+  電気素量 & $e$ & \qty{1.60e-19}{\coulomb}\\
   換算プランク定数×光速 & $\hbar c$ & \qty{197}{\mega\electronvolt\femto\metre}（$=\qty{197}{\electronvolt\nano\metre}$）\\
   微細構造定数 & $\alpha$ & $1/137$\\
   ボルツマン定数 & $\kB$ & \qty{8.62e-5}{\electronvolt\per\kelvin}\\
@@ -251,22 +252,27 @@ $E\gg m$ とは言えない $\to$ 非相対論
 \end{kizuki}
 \begin{tadashii}
 \houshin $\lambda=2\pi\hbar c/pc$ を使う。$pc$ は，$K\ll m$ なら非相対論の式 $\sqrt{2mK}$，そうでなければ $E=K+m$ から $\sqrt{E^2-m^2}$ で求める。
-\keisan \shoumonkai{1} $K=\qty{0.0250}{\electronvolt}$ は $m_{\mathrm{n}}c^2=\qty{940}{\mega\electronvolt}$ よりはるかに小さいので，非相対論の式が使える。
+\keisan \shoumonkai{1} \daiji{$K=\qty{0.0250}{\electronvolt}$ は $m_{\mathrm{n}}c^2=\qty{940}{\mega\electronvolt}$ よりはるかに小さいので，非相対論の式が使える。}
 \[ pc=\sqrt{2m_{\mathrm{n}}c^2K}=\sqrt{2\times\qty{940e6}{\electronvolt}\times\qty{0.0250}{\electronvolt}}=\sqrt{\qty{4.70e7}{\electronvolt\squared}}=\qty{6.86e3}{\electronvolt} \]
 \[ \lambda=\frac{2\pi\hbar c}{pc}=\frac{2\pi\times\qty{197}{\electronvolt\nano\metre}}{\qty{6.86e3}{\electronvolt}}=\frac{\qty{1238}{\electronvolt\nano\metre}}{\qty{6856}{\electronvolt}}=\qty{0.181}{\nano\metre} \]
 原子のサイズ（\qty{0.1}{\nano\metre}--\qty{1}{\nano\metre}）と同程度なので，熱中性子は結晶の原子の並びで回折を起こし，原子の配列を調べるのに使える。
 
 \shoumonkai{2} 非相対論の式では
 \[ pc=\sqrt{2\melec c^2K}=\sqrt{2\times\qty{0.511}{\mega\electronvolt}\times\qty{1.00}{\mega\electronvolt}}=\qty{1.01}{\mega\electronvolt} \]
-相対論の式では，$E=K+\melec$ を $pc=\sqrt{E^2-m^2}$ に入れて
+相対論の式では，\daiji{全エネルギー $E=K+\melec$ を $pc=\sqrt{E^2-m^2}$ に入れて}
 \[ pc=\sqrt{(K+m)^2-m^2}=\sqrt{K(K+2m)}=\sqrt{\qty{1.00}{\mega\electronvolt}\times\qty{2.022}{\mega\electronvolt}}=\qty{1.42}{\mega\electronvolt} \]
-$K$ が $\melec$ の約2倍で $K\ll m$ が成り立たないので，相対論の値が正しい（非相対論の値は約 \qty{29}{\percent} 小さい）。波長は
+\daiji{$K$ が $\melec$ の約2倍で $K\ll m$ が成り立たないので，相対論の値が正しい}（非相対論の値は約 \qty{29}{\percent} 小さい）。波長は
 \[ \lambda=\frac{2\pi\hbar c}{pc}=\frac{\qty{1238}{\mega\electronvolt\femto\metre}}{\qty{1.422}{\mega\electronvolt}}=\qty{870}{\femto\metre} \]
 \shoumonkai{3} 波長から運動量を出す。
 \[ pc=\frac{2\pi\hbar c}{\lambda}=\frac{\qty{1238}{\mega\electronvolt\femto\metre}}{\qty{0.500}{\femto\metre}}=\qty{2476}{\mega\electronvolt} \]
-$pc\gg\melec c^2$ なので
+\daiji{$pc\gg\melec c^2$ なので}
 \[ E=\sqrt{(pc)^2+(\melec c^2)^2}=\qty{2476}{\mega\electronvolt}\times\left(1+\num{2e-8}\right)\simeq\qty{2.48}{\giga\electronvolt} \]
 \kotae{\shoumonkai{1} \qty{0.181}{\nano\metre}（原子のサイズと同程度） \shoumonkai{2} 非相対論 \qty{1.01}{\mega\electronvolt}，相対論 \qty{1.42}{\mega\electronvolt}，$\lambda=\qty{870}{\femto\metre}$ \shoumonkai{3} \qty{2.48}{\giga\electronvolt}}
+\begin{ronten}
+  \item \shoumonkai{1} 中性子の運動エネルギー $K$ が静止エネルギー $m_{\mathrm{n}}c^2$ よりはるかに小さいことを数値で示し，非相対論の式 $pc=\sqrt{2m_{\mathrm{n}}c^2K}$ を使ってよい根拠として書く。
+  \item \shoumonkai{2} $K$ が $\melec c^2$ と同程度で $K\ll m$ が成り立たないことを述べ，相対論の値を正しいとする理由を書く。その際，$\sqrt{E^2-m^2}$ の $E$ には全エネルギー $K+m$ を入れることを明記する。
+  \item \shoumonkai{3} 求めた $pc$ が $\melec c^2$ よりはるかに大きいことを示して，$E\simeq pc$ としてよい理由を書く。
+\end{ronten}
 \kenzan \shoumonkai{2} $K\ll m$ の極限では $\sqrt{K(K+2m)}\to\sqrt{2mK}$ となり，非相対論の式に戻る。\shoumonkai{3} 「\qty{200}{\mega\electronvolt} で \qty{6}{\femto\metre}」から $\lambda\propto1/E$ で比例させると，$\qty{6}{\femto\metre}\times200/2476=\qty{0.48}{\femto\metre}$ でほぼ一致する（\qty{6}{\femto\metre} は丸めた値）。単位は $\unit{\electronvolt\nano\metre}/\unit{\electronvolt}=\unit{\nano\metre}$ で正しい。 % 出典: p.39
 \tsumazuki $\sqrt{E^2-m^2}$ の $E$ は全エネルギー（$K+m$）であり，運動エネルギー $K$ を入れない。
 \end{tadashii}
@@ -277,7 +283,7 @@ $pc\gg\melec c^2$ なので
 \begin{mondai}{004-uncertainty}{計算}{不確定性関係 $\Delta p_x\Delta x>\hbar/2$・$\Delta E\Delta t>\hbar/2$ と，原子（\unit{\electronvolt}）・原子核（\unit{\mega\electronvolt}）のエネルギースケール}
 \begin{teisuu}
   光速 & $c$ & \qty{3.00e8}{\metre\per\second}\\
-  素電荷 & $e$ & \qty{1.60e-19}{\coulomb}\\
+  電気素量 & $e$ & \qty{1.60e-19}{\coulomb}\\
   換算プランク定数×光速 & $\hbar c$ & \qty{197}{\mega\electronvolt\femto\metre}（$=\qty{197}{\electronvolt\nano\metre}$）\\
   微細構造定数 & $\alpha$ & $1/137$\\
   ボルツマン定数 & $\kB$ & \qty{8.62e-5}{\electronvolt\per\kelvin}\\
@@ -349,21 +355,26 @@ $\Delta pc\sim E$ となる。\nuke{陽子との比較}
 \houshin $\Delta p_x\Delta x=\hbar/2$（下限）から $\Delta p\,c=\hbar c/(2\Delta x)$ を求め，運動エネルギーは $\Delta p\,c$ と $mc^2$ の大小で非相対論か相対論の式を選ぶ。時間の不確定さは $\Delta E=\hbar/(2\Delta t)$ で，$\hbar c$ を使うために $c\Delta t$ に直す。
 \keisan \shoumonkai{1} 下限は
 \[ \Delta p\,c=\frac{\hbar c}{2\Delta x}=\frac{\qty{197}{\electronvolt\nano\metre}}{2\times\qty{0.100}{\nano\metre}}=\qty{985}{\electronvolt} \]
-$\Delta p\,c\ll\melec c^2$ なので非相対論でよい。
+\daiji{$\Delta p\,c\ll\melec c^2$ なので非相対論でよい。}
 \[ K=\frac{(\Delta p\,c)^2}{2\melec c^2}=\frac{(\qty{985}{\electronvolt})^2}{2\times\qty{0.511e6}{\electronvolt}}=\qty{0.949}{\electronvolt} \]
 \shoumonkai{2} 同様に
 \[ \Delta p\,c=\frac{\qty{197}{\mega\electronvolt\femto\metre}}{2\times\qty{1.00}{\femto\metre}}=\qty{98.5}{\mega\electronvolt} \]
-$\Delta p\,c\ll\mprot c^2=\qty{938}{\mega\electronvolt}$ なので非相対論でよい。
+\daiji{$\Delta p\,c\ll\mprot c^2=\qty{938}{\mega\electronvolt}$ なので非相対論でよい。}
 \[ K=\frac{(\qty{98.5}{\mega\electronvolt})^2}{2\times\qty{938}{\mega\electronvolt}}=\qty{5.17}{\mega\electronvolt} \]
-\shoumonkai{3} $\Delta p\,c=\qty{98.5}{\mega\electronvolt}$ は $\melec c^2=\qty{0.511}{\mega\electronvolt}$ の約200倍なので，$p\ll m$ を前提とする非相対論の式は使えない。
+\shoumonkai{3} \daiji{$\Delta p\,c=\qty{98.5}{\mega\electronvolt}$ は $\melec c^2=\qty{0.511}{\mega\electronvolt}$ の約200倍なので，$p\ll m$ を前提とする非相対論の式は使えない。}
 \[ E=\sqrt{(\qty{98.5}{\mega\electronvolt})^2+(\qty{0.511}{\mega\electronvolt})^2}=\qty{98.5}{\mega\electronvolt} \]
-陽子を同じ大きさに閉じ込めたときの運動エネルギー（\qty{5.17}{\mega\electronvolt}）や，原子核で発現するエネルギー（\unit{\mega\electronvolt} 程度）より1桁以上大きい。電子を原子核の大きさに閉じ込めるには非常に大きなエネルギーがいるので，電子が原子核の中に閉じ込められているとは考えにくい。 % 出典: p.12
+\daiji{陽子を同じ大きさに閉じ込めたときの運動エネルギー（\qty{5.17}{\mega\electronvolt}）や，原子核で発現するエネルギー（\unit{\mega\electronvolt} 程度）より1桁以上大きい。}電子を原子核の大きさに閉じ込めるには非常に大きなエネルギーがいるので，\daiji{電子が原子核の中に閉じ込められているとは考えにくい。} % 出典: p.12
 
 \shoumonkai{4} $\Delta E\Delta t=\hbar/2$ で $\Delta t=\tau$ とし，分母と分子に $c$ を掛ける。$\hbar c=\qty{197e6}{\electronvolt}\times\qty{e-15}{\metre}=\qty{1.97e-7}{\electronvolt\metre}$，$c\tau=\qty{3.00e8}{\metre\per\second}\times\qty{2.20e-6}{\second}=\qty{660}{\metre}$ なので
 \[ \Delta E=\frac{\hbar c}{2c\tau}=\frac{\qty{1.97e-7}{\electronvolt\metre}}{2\times\qty{660}{\metre}}=\qty{1.49e-10}{\electronvolt} \]
 質量との比は
 \[ \frac{\Delta E}{m_\mu c^2}=\frac{\qty{1.49e-10}{\electronvolt}}{\qty{106e6}{\electronvolt}}=\num{1.41e-18} \]
 \kotae{\shoumonkai{1} $\Delta p\,c=\qty{985}{\electronvolt}$，$K=\qty{0.949}{\electronvolt}$ \shoumonkai{2} $\Delta p\,c=\qty{98.5}{\mega\electronvolt}$，$K=\qty{5.17}{\mega\electronvolt}$ \shoumonkai{3} $E=\qty{98.5}{\mega\electronvolt}$（$\Delta p\,c\gg\melec c^2$。原子核のエネルギースケールより1桁以上大きい） \shoumonkai{4} $\Delta E=\qty{1.49e-10}{\electronvolt}$，比 \num{1.41e-18}}
+\begin{ronten}
+  \item \shoumonkai{1} と \shoumonkai{2} で，$\Delta p\,c$ が $mc^2$ よりはるかに小さいことを数値で示し，非相対論の式 $K=(\Delta p)^2/(2m)$ を使う根拠として書く。
+  \item \shoumonkai{3} $\Delta p\,c$ が $\melec c^2$ の約200倍であり $p\ll m$ が成り立たないことを，非相対論の式が使えない理由として書く。
+  \item \shoumonkai{3} 陽子との比較では，$E$ が陽子の運動エネルギーや原子核で発現するエネルギー（\unit{\mega\electronvolt} 程度）より1桁以上大きいことを示し，それを根拠に，電子が原子核の中に閉じ込められているとは考えにくいと結論する。
+\end{ronten}
 \kenzan \shoumonkai{1} $K=\qty{0.949}{\electronvolt}$ は，原子で発現するエネルギー（\unit{\electronvolt}）とオーダーが合う。 % 出典: p.12
 \shoumonkai{2} $K=\qty{5.17}{\mega\electronvolt}$ は，原子核で発現するエネルギー（\unit{\mega\electronvolt}）とオーダーが合う。電子を原子に閉じ込めた値との比で確かめると，$K\propto1/(m\Delta x^2)$ より % 出典: p.12
 \[ \frac{K_{\mathrm{p}}}{K_{\mathrm{e}}}=\frac{\melec}{\mprot}\left(\frac{\qty{0.100}{\nano\metre}}{\qty{1.00}{\femto\metre}}\right)^2=\num{5.45e-4}\times\num{e10}=\num{5.45e6} \]
@@ -378,7 +389,7 @@ $\Delta p\,c\ll\mprot c^2=\qty{938}{\mega\electronvolt}$ なので非相対論�
 \begin{mondai}{005-muon}{計算}{ローレンツブーストを時空の4元ベクトルに使った時間の遅れと，寿命・飛行距離・ローレンツ収縮}
 \begin{teisuu}
   光速 & $c$ & \qty{3.00e8}{\metre\per\second}\\
-  素電荷 & $e$ & \qty{1.60e-19}{\coulomb}\\
+  電気素量 & $e$ & \qty{1.60e-19}{\coulomb}\\
   換算プランク定数×光速 & $\hbar c$ & \qty{197}{\mega\electronvolt\femto\metre}（$=\qty{197}{\electronvolt\nano\metre}$）\\
   微細構造定数 & $\alpha$ & $1/137$\\
   ボルツマン定数 & $\kB$ & \qty{8.62e-5}{\electronvolt\per\kelvin}\\
@@ -448,23 +459,30 @@ $\Delta p\,c\ll\mprot c^2=\qty{938}{\mega\electronvolt}$ なので非相対論�
 \end{kizuki}
 \begin{tadashii}
 \houshin 時空の4元ベクトルの差にブースト行列を作用させて，地上の系での時間と距離を求める。ブーストの関係 $\gamma\beta=p/m$ で運動量に結びつける。
-\keisan \shoumonkai{1} 静止系での差 $(c\tau,0)$ にブースト行列を作用させる。
+\keisan \shoumonkai{1} \daiji{地上の系ではミューオンが $x$ の正の向きに動いて見えるので，静止した粒子を $x$ の正の向きにブーストするときと同じ，非対角成分が $+\gamma\beta$ の行列}を，静止系での差 $(c\tau,0)$ に作用させる。
 \[ \begin{pmatrix} c\Delta t'\\ \Delta x'\end{pmatrix}=\begin{pmatrix}\gamma&\gamma\beta\\ \gamma\beta&\gamma\end{pmatrix}\begin{pmatrix} c\tau\\ 0\end{pmatrix}=\begin{pmatrix}\gamma c\tau\\ \gamma\beta c\tau\end{pmatrix} \]
-よって地上の系での寿命と平均飛行距離は $\tau'=\gamma\tau$，$L'=\gamma\beta c\tau$。ブーストの関係 $E=\gamma m_\mu$，$p=\gamma\beta m_\mu$ から $\gamma\beta=p/m_\mu$ なので
+よって地上の系での寿命と平均飛行距離は $\tau'=\gamma\tau$，$L'=\gamma\beta c\tau$。ブーストの関係 $E=\gamma m_\mu$，\daiji{$p=\gamma\beta m_\mu$ から $\gamma\beta=p/m_\mu$} なので
 \[ L'=\frac{p}{m_\mu}\,c\tau \]
-\shoumonkai{2} 時間の遅れが無ければ，速さは $c$ を超えないので進める距離は $c\tau$ 以下である。
+\shoumonkai{2} \daiji{時間の遅れが無ければ，速さは $c$ を超えないので進める距離は $c\tau$ 以下である。}
 \[ c\tau=\qty{3.00e8}{\metre\per\second}\times\qty{2.20e-6}{\second}=\qty{660}{\metre} \]
-\shoumonkai{3} $L'\ge L$ を $p$ について解く。
+\shoumonkai{3} \daiji{$L'\ge L$ を $p$ について解く}。
 \[ p\ge m_\mu\frac{L}{c\tau}=\qty{106}{\mega\electronvolt}\times\frac{\qty{15.0e3}{\metre}}{\qty{660}{\metre}}=\qty{2409}{\mega\electronvolt}=\qty{2.41}{\giga\electronvolt} \]
 \shoumonkai{4} $E=\sqrt{p^2+m_\mu^2}$ から $\gamma=E/m_\mu$ を求める。
 \[ E=\sqrt{(\qty{2409}{\mega\electronvolt})^2+(\qty{106}{\mega\electronvolt})^2}=\qty{2411}{\mega\electronvolt},\qquad \gamma=\frac{2411}{106}=22.7 \]
 \[ \tau'=\gamma\tau=22.75\times\qty{2.20}{\micro\second}=\qty{50.0}{\micro\second} \]
 \shoumonkai{5} 収縮した距離は
 \[ \frac{L}{\gamma}=\frac{\qty{15.0e3}{\metre}}{22.75}=\qty{659}{\metre} \]
-一方，静止系では地面が速さ $\beta=p/E=2409/2411=0.99903$ で近づき，寿命 $\tau$ の間に進む距離は
+一方，\daiji{静止系では地面が速さ $\beta=p/E=\gamma\beta/\gamma=22.727/22.749=0.99903$ で近づき，寿命 $\tau$ の間に進む距離は}
 \[ \beta c\tau=0.99903\times\qty{660}{\metre}=\qty{659}{\metre} \]
-で，$L/\gamma$ と等しい。$L=L'=\gamma\beta c\tau$ のとき $L/\gamma=\beta c\tau$ が恒等的に成り立つ。地上の系では「時間が遅れて寿命が延びるので \qty{15.0}{\kilo\metre} 進める」，ミューオンの静止系では「寿命は $\tau$ のままだが距離が縮んでいるので届く」と見え，平均してちょうど地上に届くという結論は一致する。
+で，$L/\gamma$ と等しい。\daiji{$L=L'=\gamma\beta c\tau$ のとき $L/\gamma=\beta c\tau$ が恒等的に成り立つ。}地上の系では「時間が遅れて寿命が延びるので \qty{15.0}{\kilo\metre} 進める」，ミューオンの静止系では「寿命は $\tau$ のままだが距離が縮んでいるので届く」と見え，\daiji{平均してちょうど地上に届くという結論は一致する}。
 \kotae{\shoumonkai{1} $\tau'=\gamma\tau$，$L'=\gamma\beta c\tau=(p/m_\mu)\,c\tau$ \shoumonkai{2} \qty{660}{\metre} \shoumonkai{3} \qty{2.41}{\giga\electronvolt} \shoumonkai{4} $\gamma=22.7$，$\tau'=\qty{50.0}{\micro\second}$ \shoumonkai{5} $L/\gamma=\beta c\tau=\qty{659}{\metre}$ で一致し，矛盾しない}
+\begin{ronten}
+  \item \shoumonkai{1} 地上の系ではミューオンが $x$ の正の向きに動いて見えるので，静止した粒子を $x$ の正の向きにブーストするときと同じ，非対角成分が $+\gamma\beta$ の行列を使うことを述べる。
+  \item \shoumonkai{1} ブーストの関係 $p=\gamma\beta m_\mu$ から $\gamma\beta=p/m_\mu$ を得て，$L'$ を $p$ で書き換えることを示す。
+  \item \shoumonkai{2} 速さが光速を超えないので，時間の遅れが無ければ進める距離は $c\tau$ を超えないことを述べる。
+  \item \shoumonkai{3} 条件を不等式 $L'\ge L$ として立て，それを満たす $p$ の範囲の下端を最小値とすることを書く。
+  \item \shoumonkai{5} ミューオンの静止系では寿命が $\tau$ のまま地面が速さ $\beta$ で近づくので，届くかどうかは $L/\gamma$ と $\beta c\tau$ の比較になることを述べ，$L=\gamma\beta c\tau$ のとき $L/\gamma=\beta c\tau$ が恒等的に成り立つので，地上の系（時間の遅れ）と静止系（ローレンツ収縮）で結論が一致すると説明する。
+\end{ronten}
 \kenzan $L'$ は $(p/m)$（無次元）$\times c\tau$（長さ）で長さの次元をもつ。$p\to0$ で $L'\to0$（止まった粒子は進まない）。$p\gg m$ では $\gamma\simeq p/m=22.7$ で，上で求めた $\gamma=22.7$ と合う。また $\beta c\tau'=0.99903\times\qty{3.00e8}{\metre\per\second}\times\qty{50.05e-6}{\second}=\qty{1.50e4}{\metre}$ で $L$ に戻る。
 \tsumazuki 動いている粒子の寿命は $\gamma\tau$ で延びる（$\tau/\gamma$ ではない）。また，飛行距離の係数は $\gamma\beta=p/m$ であり，$\gamma=E/m$ ではない（$\gamma\gg1$ ではほぼ等しいが，$p\lesssim m$ では大きく違う）。
 \end{tadashii}

@@ -1,20 +1,21 @@
 \documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
 \input{../../../templates/note.tex}
-\noteprint{量子力学1　第16章「測定と不確定性関係」}{2026-11-25}
+\noteprint{量子力学1　第16章「測定と不確定性関係」}{2026-12-09}
 %% note-moto	problems\量子力学1\shou16\量子力学1-16.tex
 \begin{document}
 \begin{kirokuichiran}
-  \ichirangyou{\hyperlink{bt-m-038-well}{1}}{L1・計算}{○◎◎○}{A}{2026-11-01 (1)記述 (4)記述}
-  \ichirangyou{\hyperlink{bt-m-049-expo}{2}}{L1・計算}{◎◎◎◎}{C}{2026-11-01 ヒント2}
-  \ichirangyou{\hyperlink{bt-m-042-matrix}{3}}{L2・計算}{◎◎◎○}{A}{2026-11-01 (4)計算}
-  \ichirangyou{\hyperlink{bt-m-050-gauss}{4}}{L2・計算}{◎◎◎◎○}{A}{2026-11-01 (5)単位}
-  \ichirangyou{5}{L2・導出}{}{未着手}{}
-  \ichirangyou{6}{L2・導出}{}{未着手}{}
-  \ichirangyou{7}{L3・導出}{}{未着手}{}
-  \ichirangyou{8}{L3・導出}{}{未着手}{}
-  \ichirangyou{9}{L3・計算}{}{未着手}{}
-  \ichirangyou{\hyperlink{bt-m-135-timeenergy}{10}}{L3・導出}{◎○◎◎}{C}{2026-11-11 ヒント2 (2)記述}
-  \ichirangyou{11}{L4・計算}{}{未着手}{}
+  \ichiranshuukei{0}{3}{0}{2}{6}{\fukushuu{bt-m-049-expo}{2}\fukushuu{bt-m-135-timeenergy}{10}}
+  \ichirangyou{\hyperlink{bt-m-038-well}{1}}{L1・計算}{\hantei{○}\hantei{◎}\hantei{◎}\hantei{○}}{A}{2026-11-01}{}{(1)記述 (4)記述}
+  \ichirangyou[y]{\hyperlink{bt-m-049-expo}{2}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{◎}}{C}{2026-11-01}{ヒント2}{}
+  \ichirangyou{\hyperlink{bt-m-042-matrix}{3}}{L2・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{○}}{A}{2026-11-01}{}{(4)計算}
+  \ichirangyou{\hyperlink{bt-m-050-gauss}{4}}{L2・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{◎}\hantei{○}}{A}{2026-11-01}{}{(5)単位}
+  \ichirangyou{5}{L2・導出}{}{未着手}{}{}{}
+  \ichirangyou{6}{L2・導出}{}{未着手}{}{}{}
+  \ichirangyou{7}{L3・導出}{}{未着手}{}{}{}
+  \ichirangyou{8}{L3・導出}{}{未着手}{}{}{}
+  \ichirangyou{9}{L3・計算}{}{未着手}{}{}{}
+  \ichirangyou[y]{\hyperlink{bt-m-135-timeenergy}{10}}{L3・導出}{\hantei{◎}\hantei{○}\hantei{◎}\hantei{◎}}{C}{2026-11-11}{ヒント2}{(2)記述}
+  \ichirangyou{11}{L4・計算}{}{未着手}{}{}{}
 \end{kirokuichiran}
 
 \mondaihen
@@ -102,7 +103,7 @@ $\phi_{2}$。確率 $1$ で $E_{2}$。
 \begin{tadashii}
 \houshin 展開係数 $c_{1}=3/5$，$c_{2}=4\ii/5$ を読み取り，測定の規則で確率を出す。期待値と標準偏差は確率の重み付きの和で求める。$\expval{x}$ は展開を代入して，交差項が $c_{1}^{*}c_{2}$ の実部で決まることを使う。
 \keisan
-\shoumonkai{1} $\phi_{1}$，$\phi_{2}$ は規格直交なので，$\int\abs{\psi}^{2}\dd x=\abs{c_{1}}^{2}+\abs{c_{2}}^{2}$ である。
+\shoumonkai{1} \daiji{$\phi_{1}$，$\phi_{2}$ は規格直交なので，$\int\abs{\psi}^{2}\dd x=\abs{c_{1}}^{2}+\abs{c_{2}}^{2}$ である。}
 \[ \abs{c_{1}}^{2}+\abs{c_{2}}^{2}=\frac{9}{25}+\frac{16}{25}=1 \]
 よって規格化されている。得られる値は $E_{1}$ と $E_{2}=4E_{1}$ だけで，確率は $\abs{c_{1}}^{2}=9/25=\num{0.36}$ と $\abs{c_{2}}^{2}=16/25=\num{0.64}$ である。
 \shoumonkai{2} 期待値は確率の重み付きの和である。
@@ -111,13 +112,13 @@ $\hat{H}^{2}\phi_{n}=E_{n}^{2}\phi_{n}$ なので，$\expval{E^{2}}$ も同じ�
 \[ \expval{E^{2}}=\frac{9}{25}E_{1}^{2}+\frac{16}{25}\cdot 16E_{1}^{2}=\frac{265}{25}E_{1}^{2}=\num{10.6}E_{1}^{2} \]
 よって次のようになる。
 \[ \delta E^{2}=\expval{E^{2}}-\expval{E}^{2}=\left(\frac{265}{25}-\frac{5329}{625}\right)E_{1}^{2}=\frac{1296}{625}E_{1}^{2},\qquad \delta E=\frac{36}{25}E_{1}=\num{1.44}E_{1} \]
-$\expval{E}=\num{2.92}E_{1}$ は $E_{1}$ とも $4E_{1}$ とも違うので，1回の測定で得られる値ではない。同じ状態を多数用意して測ったときの測定値の平均である。
-\shoumonkai{3} 測定の規則から，直後の状態は $\phi_{2}$ である（$\ii\phi_{2}$ などの絶対値1の定数倍は区別しない）。$\phi_{2}$ を $\phi_{n}$ で展開すると $c_{2}=1$，ほかは $0$ なので，もう一度測ると $E_{2}=4E_{1}$ が確率1で得られる。
+\daiji{$\expval{E}=\num{2.92}E_{1}$ は $E_{1}$ とも $4E_{1}$ とも違うので，1回の測定で得られる値ではない。同じ状態を多数用意して測ったときの測定値の平均である。}
+\shoumonkai{3} \daiji{測定の規則から，直後の状態は $\phi_{2}$ である}（$\ii\phi_{2}$ などの絶対値1の定数倍は区別しない）。$\phi_{2}$ を $\phi_{n}$ で展開すると $c_{2}=1$，ほかは $0$ なので，もう一度測ると $E_{2}=4E_{1}$ が確率1で得られる。
 \shoumonkai{4} $\chi$ の係数は $3/5$，$4/5$ で，絶対値は $\psi$ と同じなので，エネルギーの確率（$E_{1}$ が $\num{0.36}$，$4E_{1}$ が $\num{0.64}$）は $\psi$ と同じである。$\expval{x}$ は展開を代入して次のようになる。
 \[ \expval{x}=\abs{c_{1}}^{2}X_{11}+\abs{c_{2}}^{2}X_{22}+2\Re\left(c_{1}^{*}c_{2}\right)X_{12} \]
-ここで $X_{mn}$ は次の積分で，$\phi_{n}$ は実数なので $X_{21}=X_{12}$ である。
+ここで $X_{mn}$ は次の積分で，\daiji{$\phi_{n}$ は実数なので $X_{21}=X_{12}$ である。}
 \[ X_{mn}=\int_{0}^{L}\phi_{m}(x)\,x\,\phi_{n}(x)\dd x \]
-$\abs{\phi_{n}(L-x)}^{2}=\abs{\phi_{n}(x)}^{2}$ で $\abs{\phi_{n}}^{2}$ は $x=L/2$ について対称なので，$X_{11}=X_{22}=L/2$ である。よって最初の2項の和は $L/2$ になる。$\psi$ では $c_{1}^{*}c_{2}=12\ii/25$ で実部が $0$ なので，$\expval{x}=L/2$ である。$\chi$ では $c_{1}^{*}c_{2}=12/25$ なので次のようになる。
+$\abs{\phi_{n}(L-x)}^{2}=\abs{\phi_{n}(x)}^{2}$ で \daiji{$\abs{\phi_{n}}^{2}$ は $x=L/2$ について対称なので，$X_{11}=X_{22}=L/2$ である。}よって最初の2項の和は $L/2$ になる。$\psi$ では $c_{1}^{*}c_{2}=12\ii/25$ で実部が $0$ なので，$\expval{x}=L/2$ である。$\chi$ では $c_{1}^{*}c_{2}=12/25$ なので次のようになる。
 \[ \expval{x}=\frac{L}{2}+2\cdot\frac{12}{25}\cdot\left(-\frac{16L}{9\pi^{2}}\right)=\frac{L}{2}-\frac{128L}{75\pi^{2}}\approx\num{0.327}L \]
 \kotae{\shoumonkai{1} $\abs{c_{1}}^{2}+\abs{c_{2}}^{2}=1$。$E_{1}$（確率 $\num{0.36}$），$4E_{1}$（確率 $\num{0.64}$） \shoumonkai{2} $\expval{E}=\num{2.92}E_{1}$，$\delta E=\num{1.44}E_{1}$。$\expval{E}$ は測定で得られる値ではない（測定値の平均） \shoumonkai{3} 直後は $\phi_{2}$。再測定で $4E_{1}$ が確率1 \shoumonkai{4} エネルギーの確率は同じ。$\expval{x}$ は $\psi$ で $L/2$，$\chi$ で $L/2-128L/(75\pi^{2})\approx\num{0.327}L$}
 \begin{ronten}
@@ -280,19 +281,19 @@ $1/2$ で $-1$，$1/2$ で $1$。
 \shoumonkai{1} $A$ は対角行列なので，固有値 $1$ の固有ベクトルが $\vect{e}_{1}=(1,0,0)^{\mathrm{T}}$，$\vect{e}_{2}=(0,1,0)^{\mathrm{T}}$（縮退），固有値 $-1$ の固有ベクトルが $\vect{e}_{3}=(0,0,1)^{\mathrm{T}}$ である。$B$ は $B\vect{e}_{1}=\vect{e}_{1}$ で，第2・第3成分では2成分を入れ替える。次の $\vect{f}_{\pm}$ について $B\vect{f}_{\pm}=\pm\vect{f}_{\pm}$ である。
 \[ \vect{f}_{+}=\frac{1}{\sqrt{2}}\begin{pmatrix}0\\1\\1\end{pmatrix},\qquad \vect{f}_{-}=\frac{1}{\sqrt{2}}\begin{pmatrix}0\\1\\-1\end{pmatrix} \]
 よって $B$ の固有値は $1$（固有ベクトル $\vect{e}_{1}$，$\vect{f}_{+}$。縮退）と $-1$（固有ベクトル $\vect{f}_{-}$）である。$\vect{e}_{1}$，$\vect{f}_{+}$，$\vect{f}_{-}$ は互いに直交し，長さが1である。
-\shoumonkai{2} $\vect{e}_{1}^{\dagger}\vect{u}=1/3$，$\vect{e}_{2}^{\dagger}\vect{u}=2\ii/3$，$\vect{e}_{3}^{\dagger}\vect{u}=2/3$ である。$A=1$ の確率は縮退した2つの成分の和で，$A=-1$ の確率は第3成分である。
+\shoumonkai{2} $\vect{e}_{1}^{\dagger}\vect{u}=1/3$，$\vect{e}_{2}^{\dagger}\vect{u}=2\ii/3$，$\vect{e}_{3}^{\dagger}\vect{u}=2/3$ である。\daiji{$A=1$ の確率は縮退した2つの成分の和で}，$A=-1$ の確率は第3成分である。
 \[ P(A=1)=\frac{1}{9}+\frac{4}{9}=\frac{5}{9},\qquad P(A=-1)=\frac{4}{9} \]
-$A=1$ の直後の状態は，$\vect{u}$ の $\vect{e}_{1}$，$\vect{e}_{2}$ の成分だけを残して規格化したものである。残した成分 $(1,2\ii,0)^{\mathrm{T}}/3$ の長さの2乗は $5/9$ なので，次のようになる。
+\daiji{$A=1$ の直後の状態は，$\vect{u}$ の $\vect{e}_{1}$，$\vect{e}_{2}$ の成分だけを残して規格化したものである。}残した成分 $(1,2\ii,0)^{\mathrm{T}}/3$ の長さの2乗は $5/9$ なので，次のようになる。
 \[ \vect{v}=\frac{1}{\sqrt{5}}\begin{pmatrix}1\\2\ii\\0\end{pmatrix} \]
 \shoumonkai{3} $\vect{v}$ と $B$ の固有ベクトルの内積は次のとおり。
 \[ \vect{e}_{1}^{\dagger}\vect{v}=\frac{1}{\sqrt{5}},\qquad \vect{f}_{+}^{\dagger}\vect{v}=\frac{2\ii}{\sqrt{10}},\qquad \vect{f}_{-}^{\dagger}\vect{v}=\frac{2\ii}{\sqrt{10}} \]
-$B=1$ は縮退しているので2つの和をとる。
+\daiji{$B=1$ は縮退しているので2つの和をとる。}
 \[ P(B=1)=\frac{1}{5}+\frac{4}{10}=\frac{3}{5},\qquad P(B=-1)=\frac{4}{10}=\frac{2}{5} \]
-$B=-1$ の直後の状態は，$\vect{v}$ の $\vect{f}_{-}$ の成分 $(2\ii/\sqrt{10})\vect{f}_{-}$ を規格化したもので，絶対値1の定数を除いて $\vect{w}=\vect{f}_{-}$ である。$\vect{w}$ の $A$ の固有ベクトルの成分は $\vect{e}_{1}^{\dagger}\vect{w}=0$，$\vect{e}_{2}^{\dagger}\vect{w}=1/\sqrt{2}$，$\vect{e}_{3}^{\dagger}\vect{w}=-1/\sqrt{2}$ なので，次のようになる。
+$B=-1$ の直後の状態は，$\vect{v}$ の $\vect{f}_{-}$ の成分 $(2\ii/\sqrt{10})\vect{f}_{-}$ を規格化したもので，絶対値1の定数を除いて $\vect{w}=\vect{f}_{-}$ である。\daiji{$\vect{w}$ の $A$ の固有ベクトルの成分は} $\vect{e}_{1}^{\dagger}\vect{w}=0$，$\vect{e}_{2}^{\dagger}\vect{w}=1/\sqrt{2}$，$\vect{e}_{3}^{\dagger}\vect{w}=-1/\sqrt{2}$ なので，次のようになる。
 \[ P(A=1)=0+\frac{1}{2}=\frac{1}{2},\qquad P(A=-1)=\frac{1}{2} \]
 \shoumonkai{4} $A$ は各行を $1,1,-1$ 倍し，右からかけると各列を $1,1,-1$ 倍するので，次のようになる。
 \[ AB=\begin{pmatrix}1&0&0\\0&0&1\\0&-1&0\end{pmatrix},\qquad BA=\begin{pmatrix}1&0&0\\0&0&-1\\0&1&0\end{pmatrix},\qquad AB-BA=\begin{pmatrix}0&0&0\\0&0&2\\0&-2&0\end{pmatrix} \]
-もし $A$ と $B$ の両方の固有ベクトルだけで規格直交な3本の組をつくれれば，その各ベクトル $\vect{y}$ で $AB\vect{y}=BA\vect{y}$（どちらも固有値の積倍）となり，任意のベクトルをその組で展開して $AB=BA$ になる。$AB\ne BA$ なのでそのような組はつくれず，実際 $B$ の固有ベクトル $\vect{f}_{-}$ は $A\vect{f}_{-}=(0,1,1)^{\mathrm{T}}/\sqrt{2}$ で $A$ の固有ベクトルではない。$B$ を測ると状態が $\vect{f}_{-}$ に変わり，$\vect{f}_{-}$ は $A=-1$ の成分 $\vect{e}_{3}$ を含むので，最初の $A=1$ の結果は保たれない。
+もし $A$ と $B$ の両方の固有ベクトルだけで規格直交な3本の組をつくれれば，その各ベクトル $\vect{y}$ で $AB\vect{y}=BA\vect{y}$（どちらも固有値の積倍）となり，任意のベクトルをその組で展開して $AB=BA$ になる。\daiji{$AB\ne BA$ なのでそのような組はつくれず}，実際 $B$ の固有ベクトル $\vect{f}_{-}$ は $A\vect{f}_{-}=(0,1,1)^{\mathrm{T}}/\sqrt{2}$ で $A$ の固有ベクトルではない。\daiji{$B$ を測ると状態が $\vect{f}_{-}$ に変わり，$\vect{f}_{-}$ は $A=-1$ の成分 $\vect{e}_{3}$ を含むので，最初の $A=1$ の結果は保たれない。}
 \kotae{\shoumonkai{1} $A$：$1$（$\vect{e}_{1}$，$\vect{e}_{2}$），$-1$（$\vect{e}_{3}$）。$B$：$1$（$\vect{e}_{1}$，$(0,1,1)^{\mathrm{T}}/\sqrt{2}$），$-1$（$(0,1,-1)^{\mathrm{T}}/\sqrt{2}$） \shoumonkai{2} $A=1$ が $5/9$，$A=-1$ が $4/9$。$\vect{v}=(1,2\ii,0)^{\mathrm{T}}/\sqrt{5}$ \shoumonkai{3} $B=1$ が $3/5$，$B=-1$ が $2/5$。$\vect{w}=(0,1,-1)^{\mathrm{T}}/\sqrt{2}$。2回目の $A$ は $1$，$-1$ がそれぞれ $1/2$ \shoumonkai{4} $AB-BA\ne 0$（$(2,3)$ 成分が $2$，$(3,2)$ 成分が $-2$）。$B$ の測定で状態が $A=-1$ の成分を含む $\vect{w}$ に変わるため}
 \begin{ronten}
   \item \shoumonkai{2} 固有値 $1$ が縮退しているので，確率は2本の規格直交な固有ベクトルの成分の絶対値の2乗の和で，直後の状態はその2本の成分を全部残して規格化したものであることを述べる。
@@ -552,15 +553,15 @@ $\hat{H}$ が時間によらないので $\expval{\hat{H}^{2}}$ も $\expval{\ha
 \begin{tadashii}
 \houshin 一般の不確定性関係で $\hat{B}=\hat{H}$ とし，交換子の期待値を期待値の時間変化で置き換える。具体例では，$\delta E$ と $\expval{\hat{A}}$ の変化の速さを別々に計算して不等式を確かめる。
 \keisan
-\shoumonkai{1} 一般の不確定性関係で $\hat{B}=\hat{H}$ とすると $\delta A\,\delta E\ge\abs{\expval{\comm{\hat{A}}{\hat{H}}}}/2$。$\comm{\hat{A}}{\hat{H}}=-\comm{\hat{H}}{\hat{A}}$ と与えられた式から
+\shoumonkai{1} \daiji{一般の不確定性関係で $\hat{B}=\hat{H}$ とすると} $\delta A\,\delta E\ge\abs{\expval{\comm{\hat{A}}{\hat{H}}}}/2$。\daiji{$\comm{\hat{A}}{\hat{H}}=-\comm{\hat{H}}{\hat{A}}$ と与えられた式から}
 \[ \abs{\expval{\comm{\hat{A}}{\hat{H}}}}=\abs{\expval{\comm{\hat{H}}{\hat{A}}}}=\left|\frac{\hbar}{\ii}\dv{\expval{\hat{A}}}{t}\right|=\hbar\left|\dv{\expval{\hat{A}}}{t}\right| \]
-なので示された不等式が成り立つ。また，与えられた式で $\hat{A}=\hat{H}$，$\hat{H}^{2}$ とすると，どちらも $\hat{H}$ と交換するので $\expval{\hat{H}}$，$\expval{\hat{H}^{2}}$ は時間によらず，$\delta E=\sqrt{\expval{\hat{H}^{2}}-\expval{\hat{H}}^{2}}$ も時間によらない。
+なので示された不等式が成り立つ。また，与えられた式で $\hat{A}=\hat{H}$，$\hat{H}^{2}$ とすると，\daiji{どちらも $\hat{H}$ と交換するので $\expval{\hat{H}}$，$\expval{\hat{H}^{2}}$ は時間によらず}，$\delta E=\sqrt{\expval{\hat{H}^{2}}-\expval{\hat{H}}^{2}}$ も時間によらない。
 \shoumonkai{2} $\tau_{A}$ は，$\expval{\hat{A}}$ がその時刻の変化の速さで変わり続けたとき，標準偏差 $\delta A$ だけ変わるのにかかる時間で，$A$ の分布が目に見えて変わる時間の尺度である。(1) の両辺を $\abs{\dd\expval{\hat{A}}/\dd t}$（$\neq0$）で割ると $\delta E\,\tau_{A}\ge\hbar/2$ となる。
 \shoumonkai{3} 時刻 $0$ で $\abs{\psi}^{2}\propto\exp(-x^{2}/(2\sigma^{2}))$ なので $\delta x=\sigma$。$\dd\expval{x}/\dd t=\expval{p}/m=\hbar k_{0}/m$ なので
 \[ \tau_{x}=\frac{\sigma}{\hbar k_{0}/m}=\frac{m\sigma}{\hbar k_{0}} \]
 $k=k_{0}+q$ とおくと，$q$ の奇数乗の平均は $0$ なので
 \[ \expval{k^{2}}=k_{0}^{2}+s^{2},\qquad \expval{k^{4}}=k_{0}^{4}+6k_{0}^{2}s^{2}+3s^{4},\qquad \expval{k^{4}}-\expval{k^{2}}^{2}=4k_{0}^{2}s^{2}+2s^{4} \]
-自由粒子では $\hat{H}=\hbar^{2}\hat{k}^{2}/(2m)$ で，運動量の分布は時間によらないので
+自由粒子では $\hat{H}=\hbar^{2}\hat{k}^{2}/(2m)$ で，\daiji{運動量の分布は時間によらないので，時刻 $0$ の分布で求めてよい}。よって
 \[ \delta E=\frac{\hbar^{2}}{2m}\sqrt{4k_{0}^{2}s^{2}+2s^{4}}=\frac{\hbar^{2}k_{0}s}{m}\sqrt{1+\frac{s^{2}}{2k_{0}^{2}}} \]
 よって，$s\sigma=1/2$ を使うと
 \[ \delta E\,\tau_{x}=\frac{\hbar^{2}k_{0}s}{m}\cdot\frac{m\sigma}{\hbar k_{0}}\sqrt{1+\frac{s^{2}}{2k_{0}^{2}}}=\frac{\hbar}{2}\sqrt{1+\frac{1}{8k_{0}^{2}\sigma^{2}}}\ \ge\ \frac{\hbar}{2} \]

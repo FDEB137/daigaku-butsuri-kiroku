@@ -1,22 +1,23 @@
 \documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
 \input{../../../templates/note.tex}
-\noteprint{量子力学1　第5章「1次元系の一般的性質と束縛状態（無限に深い井戸・デルタ関数ポテンシャル・パリティ）」}{2026-12-01}
+\noteprint{量子力学1　第5章「1次元系の一般的性質と束縛状態（無限に深い井戸・デルタ関数ポテンシャル・パリティ）」}{2026-12-09}
 %% note-moto	problems\量子力学1\shou05\量子力学1-5.tex
 \begin{document}
 \begin{kirokuichiran}
-  \ichirangyou{\hyperlink{bt-m-081-box}{1}}{L1・計算}{◎△◎}{B}{2026-11-20 (2)未着手}
-  \ichirangyou{\hyperlink{bt-m-082-step}{2}}{L1・計算}{◎◎○◎}{A}{2026-11-20 (3)計算}
-  \ichirangyou{\hyperlink{bt-m-083-jump}{3}}{L1・計算}{◎○○◎}{A}{2026-11-20 (2)記述 (3)記述}
-  \ichirangyou{\hyperlink{bt-m-014-box}{4}}{L2・計算}{○◎◎}{A}{2026-11-20 (1)記述}
-  \ichirangyou{\hyperlink{bt-m-084-junction}{5}}{L2・導出}{◎○×△}{C}{2026-11-20 (2)記述 (3)未着手 (4)記述}
-  \ichirangyou{\hyperlink{bt-m-085-delta}{6}}{L2・計算}{▲◎◎◎}{B}{2026-11-20 (1)立式}
-  \ichirangyou{\hyperlink{bt-m-086-symwell}{7}}{L2・計算}{○◎△}{B}{2026-11-20 (1)記述 (3)計算}
-  \ichirangyou{\hyperlink{bt-m-139-parity}{8}}{L2・計算}{◎◎○○}{A}{2026-12-02 2回目 (3)計算 (4)記述}
-  \ichirangyou{9}{L3・導出}{}{未着手}{}
-  \ichirangyou{10}{L3・導出}{}{未着手}{}
-  \ichirangyou{11}{L3・計算}{}{未着手}{}
-  \ichirangyou{12}{L4・導出}{}{未着手}{}
-  \ichirangyou{\hyperlink{bt-m-136-powerlaw}{13}}{L4・導出}{○◎×}{C}{2026-11-11 (1)記述 (3)未着手}
+  \ichiranshuukei{0}{4}{3}{2}{4}{\fukushuu{bt-m-081-box}{1}\fukushuu{bt-m-084-junction}{5}\fukushuu{bt-m-085-delta}{6}\fukushuu{bt-m-086-symwell}{7}\fukushuu{bt-m-136-powerlaw}{13}}
+  \ichirangyou[y]{\hyperlink{bt-m-081-box}{1}}{L1・計算}{\hantei{◎}\hantei{△}\hantei{◎}}{B}{2026-11-20}{}{(2)未着手 \saihatsu}
+  \ichirangyou{\hyperlink{bt-m-082-step}{2}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{○}\hantei{◎}}{A}{2026-11-20}{}{(3)計算 \saihatsu}
+  \ichirangyou{\hyperlink{bt-m-083-jump}{3}}{L1・計算}{\hantei{◎}\hantei{○}\hantei{○}\hantei{◎}}{A}{2026-11-20}{}{(2)記述 (3)記述 \saihatsu}
+  \ichirangyou{\hyperlink{bt-m-014-box}{4}}{L2・計算}{\hantei{○}\hantei{◎}\hantei{◎}}{A}{2026-11-20}{}{(1)記述 \saihatsu}
+  \ichirangyou[y]{\hyperlink{bt-m-084-junction}{5}}{L2・導出}{\hantei{◎}\hantei{○}\hantei{×}\hantei{△}}{C}{2026-11-20}{}{(2)記述 (3)未着手 (4)記述 \saihatsu}
+  \ichirangyou[y]{\hyperlink{bt-m-085-delta}{6}}{L2・計算}{\hantei{▲}\hantei{◎}\hantei{◎}\hantei{◎}}{B}{2026-11-20}{}{(1)立式 \saihatsu}
+  \ichirangyou[y]{\hyperlink{bt-m-086-symwell}{7}}{L2・計算}{\hantei{○}\hantei{◎}\hantei{△}}{B}{2026-11-20}{}{(1)記述 (3)計算 \saihatsu}
+  \ichirangyou{\hyperlink{bt-m-139-parity}{8}}{L2・計算}{\hantei{◎}\hantei{◎}\hantei{○}\hantei{○}}{A}{2026-12-02}{2回目}{(3)計算 (4)記述 \saihatsu}
+  \ichirangyou{9}{L3・導出}{}{未着手}{}{}{}
+  \ichirangyou{10}{L3・導出}{}{未着手}{}{}{}
+  \ichirangyou{11}{L3・計算}{}{未着手}{}{}{}
+  \ichirangyou{12}{L4・導出}{}{未着手}{}{}{}
+  \ichirangyou[y]{\hyperlink{bt-m-136-powerlaw}{13}}{L4・導出}{\hantei{○}\hantei{◎}\hantei{×}}{C}{2026-11-11}{}{(1)記述 (3)未着手 \saihatsu}
 \end{kirokuichiran}
 
 \mondaihen
@@ -192,13 +193,13 @@ x&=-\frac{3\pi}{4k}\\
 \item \mae{第4章 問題3・10-28} 方程式の解が無数にあるときは，一般形（$l$ を整数として）を書いてから，問題の条件（$x<0$，$x=0$ に最も近い）で1つを選ぶ。選んだ根拠を1行で書く。
 \end{kizuki}
 \begin{tadashii}
-\houshin 各領域でシュレーディンガー方程式を解き，$x\to+\infty$ で発散しない解を選ぶ。段差は有限なので，$x=0$ で $\phi$ と $\phi'$ の両方を連続にする。
+\houshin 各領域でシュレーディンガー方程式を解き，$x\to+\infty$ で発散しない解を選ぶ。\daiji{段差は有限なので，$x=0$ で $\phi$ と $\phi'$ の両方を連続にする。}
 \keisan
 \shoumonkai{1} $x<0$ では $V=0$ なので，方程式は次の形になる。
 \[ \phi''=-\frac{2mE}{\hbar^{2}}\phi \]
 $E>0$ なので解は振動し，$k=\sqrt{2mE}/\hbar$ である。$x>0$ では次の形になる。
 \[ \phi''=\frac{2m(V_{1}-E)}{\hbar^{2}}\phi \]
-$V_{1}-E>0$ なので一般解は $C\ee^{-\kappa x}+D\ee^{\kappa x}$，$\kappa=\sqrt{2m(V_{1}-E)}/\hbar$ である。$\ee^{\kappa x}$ は $x\to+\infty$ で発散し，確率密度が際限なく大きくなるので，$D=0$ として除く。
+$V_{1}-E>0$ なので一般解は $C\ee^{-\kappa x}+D\ee^{\kappa x}$，$\kappa=\sqrt{2m(V_{1}-E)}/\hbar$ である。\daiji{$\ee^{\kappa x}$ は $x\to+\infty$ で発散し，確率密度が際限なく大きくなるので，$D=0$ として除く。}
 \shoumonkai{2} $x=0$ の両側での値と傾きは次のとおり。
 \[ \phi(0-0)=A,\quad \phi(0+0)=C,\qquad \phi'(0-0)=kB,\quad \phi'(0+0)=-\kappa C \]
 $\phi$ と $\phi'$ の連続から $A=C$，$kB=-\kappa C$ である。よって $B=-\kappa C/k$ となる。
@@ -208,7 +209,7 @@ $\phi$ と $\phi'$ の連続から $A=C$，$kB=-\kappa C$ である。よって 
 \[ \phi(x)=C(\cos kx-\sin kx)=\sqrt{2}\,C\cos\left(kx+\frac{\pi}{4}\right) \]
 $\phi=0$ となるのは，$l$ を整数として次が成り立つときである。
 \[ kx+\frac{\pi}{4}=\frac{\pi}{2}+l\pi \]
-$x<0$ のうち最大のもの（$x=0$ に最も近いもの）は $l=-1$ のときで，次のようになる。
+\daiji{$x<0$ のうち最大のもの（$x=0$ に最も近いもの）は $l=-1$ のとき}で，次のようになる。
 \[ x=-\frac{3\pi}{4k}=-\frac{3\pi\hbar}{4\sqrt{mV_{1}}} \]
 \shoumonkai{4} (2) より $A=-kB/\kappa$ なので，次のようになる。
 \[ \phi(0)=A=-\frac{k}{\kappa}B \]
@@ -301,10 +302,10 @@ $\phi(x)$ は $x=0$ で連続
 \[ \phi'(0+0)=-k\sin\alpha,\qquad \phi'(0-0)=k\sin\alpha \]
 接続条件に入れると次のようになる。
 \[ -2k\sin\alpha=\frac{2mg}{\hbar^{2}}\cos\alpha \]
-$-\pi/2<\alpha$ より $\cos\alpha\ne 0$ なので，両辺を $-2k\cos\alpha$ で割って次を得る。
+\daiji{$-\pi/2<\alpha$ より $\cos\alpha\ne 0$ なので，両辺を $-2k\cos\alpha$ で割って}次を得る。
 \[ \tan\alpha=-\frac{mg}{\hbar^{2}k} \]
-\shoumonkai{3} $g\to 0$ では $\tan\alpha\to 0$ より $\alpha\to 0$ で，$\phi=\cos kx$ となる。デルタ関数が無くなった自由粒子の偶関数の解である。$g\to\infty$ では $\tan\alpha\to-\infty$ より $\alpha\to-\pi/2$ で，$\phi=\cos(k\abs{x}-\pi/2)=\sin k\abs{x}$ となる。$\phi(0)=0$ なので，原点が無限に高い壁になり，$x>0$ と $x<0$ が切り離されて，それぞれが無限井戸の壁のそばと同じふるまいをする。
-\shoumonkai{4} $\phi=\sin kx$ は $x\ne 0$ で $\phi''=-k^{2}\phi$ を満たす。$\phi(0)=0$ で連続であり，$\phi'(0+0)=\phi'(0-0)=k$ なので跳びは0である。接続条件の右辺も $\phi(0)=0$ より0なので，$g$ によらず条件を満たす。
+\shoumonkai{3} \daiji{$-\pi/2<\alpha\le 0$ の範囲では $\tan\alpha$ は単調なので，$\tan\alpha$ の極限から $\alpha$ の極限が1つに決まる。}$g\to 0$ では $\tan\alpha\to 0$ より $\alpha\to 0$ で，$\phi=\cos kx$ となる。デルタ関数が無くなった自由粒子の偶関数の解である。$g\to\infty$ では $\tan\alpha\to-\infty$ より $\alpha\to-\pi/2$ で，$\phi=\cos(k\abs{x}-\pi/2)=\sin k\abs{x}$ となる。$\phi(0)=0$ なので，原点が無限に高い壁になり，$x>0$ と $x<0$ が切り離されて，それぞれが無限井戸の壁のそばと同じふるまいをする。
+\shoumonkai{4} $\phi=\sin kx$ は $x\ne 0$ で $\phi''=-k^{2}\phi$ を満たす。$\phi(0)=0$ で連続であり，\daiji{$\phi'(0+0)=\phi'(0-0)=k$ なので跳びは0である}。\daiji{接続条件の右辺も $\phi(0)=0$ より0なので，$g$ によらず条件を満たす}。
 \kotae{\shoumonkai{1} 満たす（$\phi(0+0)=\phi(0-0)=\cos\alpha$） \shoumonkai{2} $\tan\alpha=-mg/(\hbar^{2}k)$ \shoumonkai{3} $g\to 0$：$\phi=\cos kx$（自由粒子），$g\to\infty$：$\phi=\sin k\abs{x}$（$\phi(0)=0$ の無限に高い壁） \shoumonkai{4} $\phi(0)=0$ なので $\phi'$ の跳びも右辺も0で，条件を満たす}
 \begin{ronten}
   \item \shoumonkai{2} 両辺を $\cos\alpha$ で割ってよい理由（$-\pi/2<\alpha\le 0$ では $\cos\alpha\ne 0$）を書く。
@@ -387,7 +388,7 @@ $L\to2$ 倍\qquad $\lambda_{21}\to4$ 倍
 \keisan
 \shoumonkai{1} $0<x<L$ で
 \[ -\frac{\hbar^{2}}{2m}\dv[2]{\phi}{x}=E\phi \]
-である。$k=\sqrt{2mE}/\hbar>0$ とおくと $\phi''=-k^{2}\phi$ で，一般解は $\phi=c_{1}\cos kx+c_{2}\sin kx$。$\phi(0)=c_{1}=0$，$\phi(L)=c_{2}\sin kL=0$ である。0でない解には $c_{2}\neq0$ が必要なので $\sin kL=0$，すなわち $kL=n\pi$（$k>0$ より $n=1,2,3,\dots$）。したがって
+である。$k=\sqrt{2mE}/\hbar>0$ とおくと $\phi''=-k^{2}\phi$ で，一般解は $\phi=c_{1}\cos kx+c_{2}\sin kx$。$\phi(0)=c_{1}=0$，$\phi(L)=c_{2}\sin kL=0$ である。\daiji{0でない解には $c_{2}\neq0$ が必要なので $\sin kL=0$}，すなわち $kL=n\pi$（\daiji{$k>0$ より $n=1,2,3,\dots$}）。したがって
 \[ E_{n}=\frac{\hbar^{2}k^{2}}{2m}=\frac{n^{2}\pi^{2}\hbar^{2}}{2mL^{2}},\qquad \phi_{n}(x)=C\sin\frac{n\pi x}{L} \]
 
 \shoumonkai{2} 分母と分子を計算する。
@@ -472,14 +473,14 @@ $g=0$ のとき、$\phi'(a+0)-\phi'(a-0)=0$
 \keisan
 \shoumonkai{1} 方程式を次の形に書く。
 \[ \phi''(x)=\frac{2m}{\hbar^{2}}\bigl[U(x)+g\delta(x-a)-E\bigr]\phi(x) \]
-$a-\varepsilon$ から $a+\varepsilon$ まで積分すると，左辺は $\phi'$ の差になり，デルタ関数の項は $\phi$ が連続なので $g\phi(a)$ になる。
+$a-\varepsilon$ から $a+\varepsilon$ まで積分すると，左辺は $\phi'$ の差になり，\daiji{デルタ関数の項は $\phi$ が連続なので $g\phi(a)$ になる}。
 \[ \phi'(a+\varepsilon)-\phi'(a-\varepsilon)=\frac{2m}{\hbar^{2}}\int_{a-\varepsilon}^{a+\varepsilon}\bigl[U(x)-E\bigr]\phi(x)\dd x+\frac{2mg}{\hbar^{2}}\phi(a) \]
-$\abs{U-E}\le M_{U}$，$\abs{\phi}\le M$（どちらも有限）とすると，右辺第1項の大きさは $2\varepsilon M_{U}M$ 以下で，$\varepsilon\to+0$ で0になる。よって次を得る。
+\daiji{$\abs{U-E}\le M_{U}$，$\abs{\phi}\le M$（どちらも有限）とすると，右辺第1項の大きさは $2\varepsilon M_{U}M$ 以下で，$\varepsilon\to+0$ で0になる。}よって次を得る。
 \[ \phi'(a+0)-\phi'(a-0)=\frac{2mg}{\hbar^{2}}\phi(a) \]
-\shoumonkai{2} $g=0$ なら右辺は0で，$\phi'(a+0)=\phi'(a-0)$ である。段差は (1) の第1項にしか入らず，その積分は $U$ が有限である限り区間の幅 $2\varepsilon$ とともに0になる。したがって，$V_{2}-V_{1}$ がどれだけ大きくても有限なら結論は変わらない（$V_{2}\to\infty$ では $M_{U}$ が有限でなくなり，この議論は使えない。無限井戸の壁で $\phi'$ の連続を課さないのはこのためである）。
+\shoumonkai{2} $g=0$ なら右辺は0で，$\phi'(a+0)=\phi'(a-0)$ である。段差は (1) の第1項にしか入らず，\daiji{その積分は $U$ が有限である限り区間の幅 $2\varepsilon$ とともに0になる}。したがって，$V_{2}-V_{1}$ がどれだけ大きくても有限なら結論は変わらない（\daiji{$V_{2}\to\infty$ では $M_{U}$ が有限でなくなり，この議論は使えない}。無限井戸の壁で $\phi'$ の連続を課さないのはこのためである）。
 \shoumonkai{3} $x_{0}<a$ を固定し，方程式を $x_{0}$ から $x$ まで積分する。
 \[ \phi'(x)=\phi'(x_{0})+\frac{2m}{\hbar^{2}}\int_{x_{0}}^{x}\bigl[U(x')-E\bigr]\phi(x')\dd x'+\frac{2mg}{\hbar^{2}}\phi(a)\,\theta(x-a) \]
-ここで $\theta$ は階段関数で，デルタ関数の部分は $x$ が $a$ を越えると定数 $g\phi(a)$ になることを表す。右辺の第2項は $\abs{x-x_{0}}M_{U}M$ 以下，第3項も有限なので，$x=a$ の近くで $\abs{\phi'}\le M'$（有限）である。したがって次が成り立つ。
+ここで $\theta$ は階段関数で，デルタ関数の部分は $x$ が $a$ を越えると定数 $g\phi(a)$ になることを表す。右辺の第2項は $\abs{x-x_{0}}M_{U}M$ 以下，第3項も有限なので，\daiji{$x=a$ の近くで $\abs{\phi'}\le M'$（有限）である}。したがって次が成り立つ。
 \[ \abs{\phi(a+\varepsilon)-\phi(a-\varepsilon)}=\abs{\int_{a-\varepsilon}^{a+\varepsilon}\phi'(x)\dd x}\le 2\varepsilon M' \]
 $\varepsilon\to+0$ で右辺は0になるので，$\phi(a+0)=\phi(a-0)$，すなわち $\phi$ は $x=a$ で連続である。
 \shoumonkai{4} $g<0$，$\phi(a)>0$ なら (1) の右辺は負で，$\phi'(a+0)<\phi'(a-0)$ である。傾きが $x=a$ で急に減るので，グラフは $x=a$ で上に尖った折れ目（$\wedge$ 形）を持つ。
@@ -582,11 +583,11 @@ $x\to\infty$ で $\phi(x)\to0$ より、
 \keisan
 \shoumonkai{1} $x\ne 0$ では $V=0$ で，$E<0$ なので次の形になる。
 \[ \phi''=-\frac{2mE}{\hbar^{2}}\phi=\kappa^{2}\phi \]
-$\abs{x}\to\infty$ で0になる解は，$x<0$ で $A\ee^{\kappa x}$，$x>0$ で $B\ee^{-\kappa x}$ である。$x=0$ での連続から $A=B$ となる。$\phi'$ の跳び（要点整理の式で $g\to-g$，$a=0$）は次のとおり。
+\daiji{$\abs{x}\to\infty$ で増大する項は規格化できないので捨てる。}$\abs{x}\to\infty$ で0になる解は，$x<0$ で $A\ee^{\kappa x}$，$x>0$ で $B\ee^{-\kappa x}$ である。$x=0$ での連続から $A=B$ となる。$\phi'$ の跳び（要点整理の式で $g\to-g$，$a=0$）は次のとおり。
 \[ \phi'(0+0)-\phi'(0-0)=-\kappa B-\kappa A=-2\kappa A=-\frac{2mg}{\hbar^{2}}A \]
-$A\ne 0$ なので $\kappa=mg/\hbar^{2}$ で，エネルギーは次のようになる。
+\daiji{$A\ne 0$ なので} $\kappa=mg/\hbar^{2}$ で，エネルギーは次のようになる。
 \[ E=-\frac{\hbar^{2}\kappa^{2}}{2m}=-\frac{mg^{2}}{2\hbar^{2}} \]
-$\kappa$ はただ1つに決まり，連続の条件から解は必ず偶関数（$A=B$）になって奇関数の解は無い。よって束縛状態は1つだけである。
+\daiji{$\kappa$ はただ1つに決まり，連続の条件から解は必ず偶関数（$A=B$）になって奇関数の解は無い。よって束縛状態は1つだけである。}
 \shoumonkai{2} 規格化の条件は次のとおり。
 \[ \int_{-\infty}^{\infty}\abs{\phi}^{2}\dd x=2A^{2}\int_{0}^{\infty}\ee^{-2\kappa x}\dd x=\frac{A^{2}}{\kappa}=1 \]
 よって $A=\sqrt{\kappa}$，$\phi(x)=\sqrt{\kappa}\,\ee^{-\kappa\abs{x}}$ である。$\abs{x}\ge 1/\kappa$ に見いだす確率は，左右の対称性から次のようになる。
@@ -738,9 +739,9 @@ ii) $n$ が偶数のとき、
 \[ A\cos\frac{ka}{2}+B\sin\frac{ka}{2}=0,\qquad A\cos\frac{ka}{2}-B\sin\frac{ka}{2}=0 \]
 和と差をとると次のようになる。
 \[ A\cos\frac{ka}{2}=0,\qquad B\sin\frac{ka}{2}=0 \]
-$\cos(ka/2)$ と $\sin(ka/2)$ は同時に0にならないので，$A$ と $B$ が両方0でない解は無い（$A=B=0$ は $\phi=0$ で除く）。よって次の2通りに分かれる。
+\daiji{$\cos(ka/2)$ と $\sin(ka/2)$ は同時に0にならないので，$A$ と $B$ が両方0でない解は無い}（\daiji{$A=B=0$ は $\phi=0$ で除く}）。よって次の2通りに分かれる。
 (i) $B=0$，$\cos(ka/2)=0$：$ka=\pi,3\pi,5\pi,\dots$。
-(ii) $A=0$，$\sin(ka/2)=0$：$k>0$ より $ka=2\pi,4\pi,\dots$。
+(ii) $A=0$，$\sin(ka/2)=0$：\daiji{$k>0$ より $ka=2\pi,4\pi,\dots$}。
 まとめると $ka=n\pi$（$n=1,2,3,\dots$）で，$n$ が奇数なら $\cos$，偶数なら $\sin$ の解になる。エネルギーは次のとおり。
 \[ E_{n}=\frac{\hbar^{2}k^{2}}{2m}=\frac{n^{2}\pi^{2}\hbar^{2}}{2ma^{2}} \]
 規格化は，半角の公式を使うと $\cos(2n\pi x/a)$ の項の積分が0になるので，次のようになる。
@@ -751,7 +752,7 @@ $n$ が奇数のものは偶パリティ，偶数のものは奇パリティで�
 \shoumonkai{2} 要点整理の $\phi_{n}$ で $L=a$ とし，ずらすと次のようになる。
 \[ \phi_{n}\left(x+\frac{a}{2}\right)=\sqrt{\frac{2}{a}}\sin\left(\frac{n\pi x}{a}+\frac{n\pi}{2}\right) \]
 $\theta=n\pi x/a$ として加法定理で展開すると，$\sin(\theta+n\pi/2)=\sin\theta\cos(n\pi/2)+\cos\theta\sin(n\pi/2)$ である。$n$ が奇数なら $\cos(n\pi/2)=0$，$\sin(n\pi/2)=\pm 1$ なので $\pm\cos\theta$，$n$ が偶数なら $\sin(n\pi/2)=0$，$\cos(n\pi/2)=\pm 1$ なので $\pm\sin\theta$ になる。よって $\phi_{n}(x+a/2)=\pm\chi_{n}(x)$ で，符号を除いて一致する。井戸を平行移動しても方程式の形は変わらないので，固有関数も平行移動したものになり，エネルギーも変わらない。
-\shoumonkai{3} $\abs{\chi_{n}}^{2}$ は偶関数なので，$x\abs{\chi_{n}}^{2}$ は奇関数で，対称な区間での積分は0である。よって $\expval{x}=0$ である。次に，半角の公式から次の形になる（複号は $n$ が奇数のとき $+$，偶数のとき $-$）。
+\shoumonkai{3} \daiji{$\abs{\chi_{n}}^{2}$ は偶関数なので，$x\abs{\chi_{n}}^{2}$ は奇関数で，対称な区間での積分は0である。}よって $\expval{x}=0$ である。次に，半角の公式から次の形になる（複号は $n$ が奇数のとき $+$，偶数のとき $-$）。
 \[ \abs{\chi_{n}(x)}^{2}=\frac{1}{a}\left(1\pm\cos\frac{2n\pi x}{a}\right) \]
 \[ \expval{x^{2}}=\frac{1}{a}\int_{-a/2}^{a/2}x^{2}\dd x\pm\frac{1}{a}\int_{-a/2}^{a/2}x^{2}\cos\frac{2n\pi x}{a}\dd x \]
 第1項の積分は $a^{3}/12$ である。第2項は $q=2n\pi/a$ として，部分積分による次の原始関数を使う。
@@ -886,16 +887,16 @@ $x=-z$ とする。
 \begin{tadashii}
 \houshin 定義 $(\hat{P}\psi)(x)=\psi(-x)$ に従って計算する。エルミート性は積分変数の変換で，交換関係は合成関数の微分で示す。期待値と確率は，偶・奇への分解（$\hat{P}$ の固有関数による展開）で求める。
 \keisan
-\shoumonkai{1} $(\hat{P}^{2}\psi)(x)=(\hat{P}\psi)(-x)=\psi(x)$ なので $\hat{P}^{2}=\hat{1}$。$\hat{P}\psi=c\psi$（$\psi\neq0$）なら $\psi=\hat{P}^{2}\psi=c^{2}\psi$ より $c^{2}=1$，$c=\pm1$。固有値 $+1$ の固有関数は $\psi(-x)=\psi(x)$ の偶関数，$-1$ の固有関数は $\psi(-x)=-\psi(x)$ の奇関数である。
+\shoumonkai{1} $(\hat{P}^{2}\psi)(x)=(\hat{P}\psi)(-x)=\psi(x)$ なので $\hat{P}^{2}=\hat{1}$。$\hat{P}\psi=c\psi$（$\psi\neq0$）なら \daiji{$\psi=\hat{P}^{2}\psi=c^{2}\psi$ より $c^{2}=1$，$c=\pm1$}。固有値 $+1$ の固有関数は $\psi(-x)=\psi(x)$ の偶関数，$-1$ の固有関数は $\psi(-x)=-\psi(x)$ の奇関数である。
 \shoumonkai{2} $x=-y$ と変数変換すると
 \[ \int_{-\infty}^{\infty}\phi^{*}(x)\psi(-x)\dd x=\int_{-\infty}^{\infty}\phi^{*}(-y)\psi(y)\dd y=\int_{-\infty}^{\infty}(\hat{P}\phi)^{*}(y)\psi(y)\dd y \]
 で，$\int\phi^{*}\hat{P}\psi\dd x=\int(\hat{P}\phi)^{*}\psi\dd x$ がすべての $\phi$，$\psi$ で成り立つ。よって $\hat{P}$ はエルミートである。
 \shoumonkai{3} $(\hat{P}\hat{x}\psi)(x)=(-x)\psi(-x)=-x(\hat{P}\psi)(x)$ より $\hat{P}\hat{x}=-\hat{x}\hat{P}$。また $(\hat{P}\hat{p}\psi)(x)=-\ii\hbar\psi'(-x)$，一方 $\hat{p}\hat{P}\psi=-\ii\hbar\,\dd[\psi(-x)]/\dd x=\ii\hbar\psi'(-x)$ なので $\hat{P}\hat{p}=-\hat{p}\hat{P}$。これを2回使うと $\hat{P}\hat{p}^{2}=\hat{p}^{2}\hat{P}$ で，また $(\hat{P}V\psi)(x)=V(-x)\psi(-x)$ なので
 \[ \comm{\hat{P}}{\hat{H}}\psi=\left[V(-x)-V(x)\right](\hat{P}\psi)(x) \]
-これがすべての $\psi$ で $0$ になるのは，$V(-x)=V(x)$ がすべての $x$ で成り立つときに限る（$\hat{P}\psi$ は任意の関数をとれる）。
+\daiji{これがすべての $\psi$ で $0$ になるのは，$V(-x)=V(x)$ がすべての $x$ で成り立つときに限る（$\hat{P}\psi$ は任意の関数をとれる）。}
 \shoumonkai{4} $\psi$ は実数なので
 \[ \expval{\hat{P}}=\int_{-\infty}^{\infty}\psi(x)\psi(-x)\dd x=\frac{1}{\sqrt{\pi}\sigma}\int_{-\infty}^{\infty}\exp\left(-\frac{2x^{2}+2x_{0}^{2}}{2\sigma^{2}}\right)\dd x=\frac{1}{\sqrt{\pi}\sigma}\ee^{-x_{0}^{2}/\sigma^{2}}\sqrt{\pi}\sigma=\ee^{-x_{0}^{2}/\sigma^{2}} \]
-$\psi_{\pm}=(1\pm\hat{P})\psi/2$ とおくと，$\psi=\psi_{+}+\psi_{-}$ で，$\psi_{+}$ は偶関数，$\psi_{-}$ は奇関数（$\hat{P}\psi_{\pm}=\pm\psi_{\pm}$）である。$\hat{P}$ はエルミートなので偶関数と奇関数は直交し，パリティ $\pm1$ が得られる確率は
+$\psi_{\pm}=(1\pm\hat{P})\psi/2$ とおくと，$\psi=\psi_{+}+\psi_{-}$ で，$\psi_{+}$ は偶関数，$\psi_{-}$ は奇関数（$\hat{P}\psi_{\pm}=\pm\psi_{\pm}$）である。\daiji{$\hat{P}$ はエルミートなので偶関数と奇関数は直交し}，パリティ $\pm1$ が得られる確率は
 \[ P_{\pm}=\int_{-\infty}^{\infty}\abs{\psi_{\pm}}^{2}\dd x=\frac{1}{4}\int\left(\psi^{2}\pm2\psi(x)\psi(-x)+\psi(-x)^{2}\right)\dd x=\frac{1\pm\expval{\hat{P}}}{2}=\frac{1\pm\ee^{-x_{0}^{2}/\sigma^{2}}}{2} \]
 \kotae{\shoumonkai{1} 固有値は $\pm1$。$+1$ は偶関数，$-1$ は奇関数 \shoumonkai{2} 変数変換 $x\to-x$ で示せる（本文） \shoumonkai{3} 交換関係は本文。$\comm{\hat{P}}{\hat{H}}=0\iff V(-x)=V(x)$ \shoumonkai{4} $\expval{\hat{P}}=\ee^{-x_{0}^{2}/\sigma^{2}}$，$P_{\pm}=(1\pm\ee^{-x_{0}^{2}/\sigma^{2}})/2$}
 \begin{ronten}
@@ -970,13 +971,13 @@ $\nu\to\infty$ のとき
 \begin{tadashii}
 \houshin ポテンシャルが同次関数なら $xV'$ は $V$ の定数倍になり，ビリアル定理と $E=\expval{\hat{T}}+\expval{V}$ から $\expval{\hat{T}}$ と $\expval{V}$ が $E$ だけで決まる。デルタ関数も $x\delta'=-\delta$ で同じ形になる。エネルギーの $\lambda$ 依存性は，使える定数が $\hbar^{2}/m$ と $\lambda$ だけであることから次元で決める。
 \keisan
-\shoumonkai{1} $x\neq0$ で $V'=\nu\lambda\abs{x}^{\nu-1}\sgn x$ なので $xV'=\nu\lambda\abs{x}^{\nu}=\nu V$。ビリアル定理から $2\expval{\hat{T}}=\nu\expval{V}$ で，$E=\expval{\hat{T}}+\expval{V}$ と連立して
+\shoumonkai{1} \daiji{$x\neq0$ で $V'=\nu\lambda\abs{x}^{\nu-1}\sgn x$ なので $xV'=\nu\lambda\abs{x}^{\nu}=\nu V$}。ビリアル定理から $2\expval{\hat{T}}=\nu\expval{V}$ で，$E=\expval{\hat{T}}+\expval{V}$ と連立して
 \[ \expval{\hat{T}}=\frac{\nu}{\nu+2}E,\qquad \expval{V}=\frac{2}{\nu+2}E \]
 $\nu=2$ では $\expval{\hat{T}}=\expval{V}=E/2$ で，調和振動子で運動エネルギーとポテンシャルエネルギーの期待値が等しいことと合う。$\nu\to\infty$ では $\abs{x}<1$ で $V\to0$，$\abs{x}>1$ で $V\to\infty$ となり，（長さをある単位で測ったとき）幅 $2$ の無限に深い井戸に近づく。このとき $\expval{V}\to0$，$\expval{\hat{T}}\to E$ で，井戸の中ではエネルギーがすべて運動エネルギーであることと合う。
-\shoumonkai{2} $V=-g\delta(x)$ では $xV'=-gx\delta'(x)=-g\cdot(-\delta(x))=g\delta(x)=-V$。ビリアル定理から $2\expval{\hat{T}}=-\expval{V}$ で，$E=\expval{\hat{T}}+\expval{V}$ と連立して
+\shoumonkai{2} \daiji{ビリアル定理はなめらかな $V$ を仮定して導いたので，ここでは形式的に使い，$x\delta'(x)=-\delta(x)$ を根拠にする。}$V=-g\delta(x)$ では $xV'=-gx\delta'(x)=-g\cdot(-\delta(x))=g\delta(x)=-V$。ビリアル定理から $2\expval{\hat{T}}=-\expval{V}$ で，$E=\expval{\hat{T}}+\expval{V}$ と連立して
 \[ \expval{V}=2E,\qquad \expval{\hat{T}}=-E \]
 Level 2 のデルタ関数井戸の問題の束縛状態（$\phi=\sqrt{\beta}\,\ee^{-\beta\abs{x}}$）では $\expval{V}=-g\abs{\phi(0)}^{2}=-g\beta$ で，$\beta=mg/\hbar^{2}$，$E=-\hbar^{2}\beta^{2}/(2m)=-mg^{2}/(2\hbar^{2})$ なので $\expval{V}=-mg^{2}/\hbar^{2}=2E$ となり，ビリアル定理の結果と一致する。これは $\nu=-1$ の場合（$\delta(x)$ は長さの $-1$ 乗の次元をもち，$\delta(cx)=\delta(x)/\abs{c}$ という $-1$ 次の同次性をもつ）に当たり，(1) の式で $\nu=-1$ とした $\expval{\hat{T}}=-E$，$\expval{V}=2E$ とも合う。
-\shoumonkai{3} $E=C(\hbar^{2}/m)^{\alpha}\lambda^{\gamma}$（$C$ は無次元の数）とおく。エネルギーの次元から $\alpha+\gamma=1$，長さの次元が消える条件から $2\alpha-\nu\gamma=0$。よって
+\shoumonkai{3} $E=C(\hbar^{2}/m)^{\alpha}\lambda^{\gamma}$（\daiji{$C$ は無次元の数で，次元解析では決まらない}）とおく。エネルギーの次元から $\alpha+\gamma=1$，長さの次元が消える条件から $2\alpha-\nu\gamma=0$。よって
 \[ \gamma=\frac{2}{\nu+2},\qquad \alpha=\frac{\nu}{\nu+2},\qquad E\propto\left(\frac{\hbar^{2}}{m}\right)^{\nu/(\nu+2)}\lambda^{2/(\nu+2)} \]
 $\nu=1$（$\lambda=F$）では $E\propto(\hbar^{2}F^{2}/m)^{1/3}$。$\nu=2$（$\lambda=m\omega^{2}/2$）では $E\propto(\hbar^{2}/m)^{1/2}(m\omega^{2})^{1/2}=\hbar\omega$ で，調和振動子のエネルギーが $\hbar\omega$ に比例することと合う。
 \kotae{\shoumonkai{1} $\expval{\hat{T}}=\frac{\nu}{\nu+2}E$，$\expval{V}=\frac{2}{\nu+2}E$。$\nu=2$ で $E/2$ ずつ，$\nu\to\infty$ で $\expval{V}\to0$（無限に深い井戸） \shoumonkai{2} $\expval{\hat{T}}=-E$，$\expval{V}=2E$ で，Level 2 のデルタ関数井戸の問題の結果（$\expval{V}=-mg^{2}/\hbar^{2}=2E$）と一致 \shoumonkai{3} $E\propto(\hbar^{2}/m)^{\nu/(\nu+2)}\lambda^{2/(\nu+2)}$。$\nu=1$ で $(\hbar^{2}F^{2}/m)^{1/3}$，$\nu=2$ で $\hbar\omega$}

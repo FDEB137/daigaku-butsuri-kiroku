@@ -1,33 +1,34 @@
 \documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
 \input{../../../templates/note.tex}
-\noteprint{電磁気学2　第8章「保存則（エネルギー保存とポインティングベクトル・マックスウェル応力と運動量保存）」}{2026-12-03}
+\noteprint{電磁気学2　第8章「保存則（エネルギー保存とポインティングベクトル・マックスウェル応力と運動量保存）」}{2026-12-09}
 %% note-moto	problems\電磁気学2\shou08\電磁気学2-8.tex
 \begin{document}
 \begin{kirokuichiran}
-  \ichirangyou{\hyperlink{bt-m-001-nabla}{1}}{L1・計算}{◎◎◎○}{A}{2026-10-19 2回目 (4)記述}
-  \ichirangyou{\hyperlink{bt-m-002-theorems}{2}}{L1・計算}{◎◎}{S}{2026-10-20 2回目}
-  \ichirangyou{3}{L1・計算}{}{未着手}{}
-  \ichirangyou{4}{L1・計算}{}{未着手}{}
-  \ichirangyou{5}{L1・計算}{}{未着手}{}
-  \ichirangyou{6}{L1・計算}{}{未着手}{}
-  \ichirangyou{7}{L1・計算}{}{未着手}{}
-  \ichirangyou{8}{L2・導出}{}{未着手}{}
-  \ichirangyou{9}{L2・計算}{}{未着手}{}
-  \ichirangyou{10}{L2・計算}{}{未着手}{}
-  \ichirangyou{11}{L2・計算}{}{未着手}{}
-  \ichirangyou{12}{L2・説明}{}{未着手}{}
-  \ichirangyou{13}{L2・導出}{}{未着手}{}
-  \ichirangyou{14}{L2・計算}{}{未着手}{}
-  \ichirangyou{15}{L2・計算}{}{未着手}{}
-  \ichirangyou{16}{L2・計算}{}{未着手}{}
-  \ichirangyou{17}{L2・計算}{}{未着手}{}
-  \ichirangyou{18}{L3・計算}{}{未着手}{}
-  \ichirangyou{19}{L3・導出}{}{未着手}{}
-  \ichirangyou{20}{L3・導出}{}{未着手}{}
-  \ichirangyou{21}{L3・計算}{}{未着手}{}
-  \ichirangyou{22}{L3・導出}{}{未着手}{}
-  \ichirangyou{23}{L4・導出}{}{未着手}{}
-  \ichirangyou{24}{L4・導出}{}{未着手}{}
+  \ichiranshuukei{1}{1}{0}{0}{22}{}
+  \ichirangyou{\hyperlink{bt-m-001-nabla}{1}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{○}}{A}{2026-10-19}{2回目}{(4)記述 \saihatsu}
+  \ichirangyou{\hyperlink{bt-m-002-theorems}{2}}{L1・計算}{\hantei{◎}\hantei{◎}}{S}{2026-10-20}{2回目}{}
+  \ichirangyou{3}{L1・計算}{}{未着手}{}{}{}
+  \ichirangyou{4}{L1・計算}{}{未着手}{}{}{}
+  \ichirangyou{5}{L1・計算}{}{未着手}{}{}{}
+  \ichirangyou{6}{L1・計算}{}{未着手}{}{}{}
+  \ichirangyou{7}{L1・計算}{}{未着手}{}{}{}
+  \ichirangyou{8}{L2・導出}{}{未着手}{}{}{}
+  \ichirangyou{9}{L2・計算}{}{未着手}{}{}{}
+  \ichirangyou{10}{L2・計算}{}{未着手}{}{}{}
+  \ichirangyou{11}{L2・計算}{}{未着手}{}{}{}
+  \ichirangyou{12}{L2・説明}{}{未着手}{}{}{}
+  \ichirangyou{13}{L2・導出}{}{未着手}{}{}{}
+  \ichirangyou{14}{L2・計算}{}{未着手}{}{}{}
+  \ichirangyou{15}{L2・計算}{}{未着手}{}{}{}
+  \ichirangyou{16}{L2・計算}{}{未着手}{}{}{}
+  \ichirangyou{17}{L2・計算}{}{未着手}{}{}{}
+  \ichirangyou{18}{L2・計算}{}{未着手}{}{}{}
+  \ichirangyou{19}{L3・導出}{}{未着手}{}{}{}
+  \ichirangyou{20}{L3・導出}{}{未着手}{}{}{}
+  \ichirangyou{21}{L3・計算}{}{未着手}{}{}{}
+  \ichirangyou{22}{L3・導出}{}{未着手}{}{}{}
+  \ichirangyou{23}{L4・導出}{}{未着手}{}{}{}
+  \ichirangyou{24}{L4・導出}{}{未着手}{}{}{}
 \end{kirokuichiran}
 
 \mondaihen
@@ -138,11 +139,11 @@ $\nabla\phi=(2xyz,\ x^2z,\ x^2y)$。
 \[
 \nabla\cdot(\nabla\times\vect{A})=\pdv{}{x}\left(\pdv{A_z}{y}-\pdv{A_y}{z}\right)+\pdv{}{y}\left(\pdv{A_x}{z}-\pdv{A_z}{x}\right)+\pdv{}{z}\left(\pdv{A_y}{x}-\pdv{A_x}{y}\right)
 \]
-2階偏導関数が連続なので微分の順序を交換でき，
+\daiji{2階偏導関数が連続なので微分の順序を交換でき}，
 \[
 \frac{\partial^2A_z}{\partial x\,\partial y}=\frac{\partial^2A_z}{\partial y\,\partial x}\quad\text{など}
 \]
-$A_x,A_y,A_z$ の項がそれぞれ正負で打ち消し合って0になる。
+\daiji{$A_x,A_y,A_z$ の項がそれぞれ正負で打ち消し合って0になる}。
 \kotae{\shoumonkai{1} $\nabla\cdot\vect{A}=2(xy+yz+zx)$，$\nabla\times\vect{A}=(-y^2,-z^2,-x^2)$ \shoumonkai{2} 0になる \shoumonkai{3} $\nabla\phi=(2xyz,x^2z,x^2y)$，$\Delta\phi=2yz$，$\nabla\times\nabla\phi=\vect{0}$ \shoumonkai{4} 混合偏微分の順序交換により各項が相殺する}
 \begin{ronten}
   \item \shoumonkai{4} 混合偏微分の順序を交換できる根拠として，2階偏導関数が連続であることを述べる。

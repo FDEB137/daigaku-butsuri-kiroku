@@ -1,19 +1,20 @@
 \documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
 \input{../../../templates/note.tex}
-\noteprint{熱物理学　第3章「熱力学で使う数学（偏微分・全微分・線積分）」}{2026-11-25}
+\noteprint{熱物理学　第3章「熱力学で使う数学（偏微分・全微分・線積分）」}{2026-12-09}
 %% note-moto	problems\熱物理学\shou03\熱物理学-3.tex
 \begin{document}
 \begin{kirokuichiran}
-  \ichirangyou{\hyperlink{bt-m-016-zenbibun}{1}}{L1・計算}{◎◎◎}{S}{2026-11-24 2回目}
-  \ichirangyou{\hyperlink{bt-m-017-pfaff}{2}}{L1・計算}{▲◎△}{C}{2026-11-12 (1)方針 (3)未着手}
-  \ichirangyou{3}{L1・計算}{}{未着手}{}
-  \ichirangyou{\hyperlink{bt-m-019-joutai}{4}}{L2・計算}{◎◎◎◎△}{A}{2026-11-12 (5)計算}
-  \ichirangyou{\hyperlink{bt-m-020-henkan}{5}}{L2・導出}{○○◎}{B}{2026-11-12 (1)記述 (2)記述}
-  \ichirangyou{\hyperlink{bt-m-021-setsumei}{6}}{L2・説明}{△△}{C}{2026-11-12 (1)記述 (2)記述}
-  \ichirangyou{\hyperlink{bt-m-022-genshi}{7}}{L2・計算}{◎◎○}{A}{2026-11-12 (3)記述}
-  \ichirangyou{8}{L3・導出}{}{未着手}{}
-  \ichirangyou{9}{L3・計算}{}{未着手}{}
-  \ichirangyou{10}{L4・導出}{}{未着手}{}
+  \ichiranshuukei{1}{2}{1}{2}{4}{\fukushuu{bt-m-017-pfaff}{2}\fukushuu{bt-m-019-joutai}{4}\fukushuu{bt-m-021-setsumei}{6}}
+  \ichirangyou{\hyperlink{bt-m-016-zenbibun}{1}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-11-24}{2回目}{}
+  \ichirangyou[y]{\hyperlink{bt-m-017-pfaff}{2}}{L1・計算}{\hantei{▲}\hantei{◎}\hantei{△}}{C}{2026-11-12}{}{(1)方針 (3)未着手}
+  \ichirangyou{3}{L1・計算}{}{未着手}{}{}{}
+  \ichirangyou[y]{\hyperlink{bt-m-019-joutai}{4}}{L2・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{◎}\hantei{△}}{A}{2026-11-12}{}{(5)計算}
+  \ichirangyou{\hyperlink{bt-m-020-henkan}{5}}{L2・導出}{\hantei{○}\hantei{○}\hantei{◎}}{B}{2026-11-12}{}{(1)記述 (2)記述}
+  \ichirangyou[y]{\hyperlink{bt-m-021-setsumei}{6}}{L2・説明}{\hantei{△}\hantei{△}}{C}{2026-11-12}{}{(1)記述 (2)記述}
+  \ichirangyou{\hyperlink{bt-m-022-genshi}{7}}{L2・計算}{\hantei{◎}\hantei{◎}\hantei{○}}{A}{2026-11-12}{}{(3)記述}
+  \ichirangyou{8}{L3・導出}{}{未着手}{}{}{}
+  \ichirangyou{9}{L3・計算}{}{未着手}{}{}{}
+  \ichirangyou{10}{L4・導出}{}{未着手}{}{}{}
 \end{kirokuichiran}
 
 \youtenseiri
@@ -122,23 +123,23 @@ F(T,V)&=\int(2TV^{2}+b)\,\dd T\\
 \houshin 条件2（\noteshiki{3.9}，3変数では一般形）で判定し，全微分なら $(\partial F/\partial T)_{V} = A$ を $T$ で不定積分して，積分定数を残りの変数の関数とおく。それをもう一方の条件と見比べて決める。
 \keisan \shoumonkai{1} $A = 2TV^{2} + b$，$B = 2T^{2}V - c/V^{2}$ とおくと
 \[ \left(\pdv{A}{V}\right)_{T} = 4TV, \qquad \left(\pdv{B}{T}\right)_{V} = 4TV \]
-で恒等的に等しいので，$\omega_{1}$ は全微分である。$(\partial F/\partial T)_{V} = 2TV^{2} + b$ を $T$ で不定積分すると，$g$ を $V$ だけの関数として
+で\daiji{恒等的に等しいので，三条件の同値性により $\omega_{1}$ は全微分である}。$(\partial F/\partial T)_{V} = 2TV^{2} + b$ を $T$ で不定積分すると，\daiji{$V$ を固定した積分なので積分定数は $V$ によってよく}，$g$ を $V$ だけの関数として
 \[ F = T^{2}V^{2} + bT + g(V) \]
 これを $V$ で微分して $B$ と比べる。
 \[ \left(\pdv{F}{V}\right)_{T} = 2T^{2}V + g'(V) = 2T^{2}V - \frac{c}{V^{2}} \]
 よって $g'(V) = -c/V^{2}$，$g(V) = c/V + (\text{定数})$。
 \shoumonkai{2} $A = V$，$B = -T$ なので
 \[ \left(\pdv{A}{V}\right)_{T} = 1, \qquad \left(\pdv{B}{T}\right)_{V} = -1 \]
-どの点でも等しくないので条件2が成り立たず，$\omega_{2}$ は全微分でない（不完全微分。原始関数を持たない）。
-\shoumonkai{3} $X_{1} = T$，$X_{2} = V$，$X_{3} = n$ とし，$A_{1} = nV$，$A_{2} = nT$，$A_{3} = TV + 2n$ とおく。3つの組を調べる（偏微分は残りの2変数を固定したもの）。
+\daiji{どの点でも等しくないので条件2が成り立たず，三条件の同値性により $\omega_{2}$ は全微分でない（不完全微分。原始関数を持たない）}。
+\shoumonkai{3} $X_{1} = T$，$X_{2} = V$，$X_{3} = n$ とし，$A_{1} = nV$，$A_{2} = nT$，$A_{3} = TV + 2n$ とおく。\daiji{3変数では3つの組すべてで条件2を調べる必要がある}（偏微分は残りの2変数を固定したもの）。
 \begin{align*}
 &(T,V)\text{ の組：} \pdv{A_{1}}{V} = n, \quad \pdv{A_{2}}{T} = n,\\
 &(T,n)\text{ の組：} \pdv{A_{1}}{n} = V, \quad \pdv{A_{3}}{T} = V,\\
 &(V,n)\text{ の組：} \pdv{A_{2}}{n} = T, \quad \pdv{A_{3}}{V} = T
 \end{align*}
-すべて等しいので全微分である。$\partial F/\partial T = nV$ を $T$ で不定積分すると，$h$ を $(V,n)$ の関数として $F = nTV + h(V,n)$。$V$ で微分して $A_{2}$ と比べると
+すべて等しいので全微分である。$\partial F/\partial T = nV$ を $T$ で不定積分すると，\daiji{$h$ を $(V,n)$ の関数として} $F = nTV + h(V,n)$。$V$ で微分して $A_{2}$ と比べると
 \[ \pdv{F}{V} = nT + \pdv{h}{V} = nT \]
-より $h$ は $n$ だけの関数 $h(n)$。$n$ で微分して $A_{3}$ と比べると
+より \daiji{$h$ は $n$ だけの関数 $h(n)$}。$n$ で微分して $A_{3}$ と比べると
 \[ \pdv{F}{n} = TV + h'(n) = TV + 2n \]
 より $h(n) = n^{2} + (\text{定数})$。
 \kotae{\shoumonkai{1} 全微分。$F = T^{2}V^{2} + bT + c/V + (\text{定数})$ \shoumonkai{2} 不完全微分（$(\partial A/\partial V)_{T} = 1 \neq -1 = (\partial B/\partial T)_{V}$） \shoumonkai{3} $F = nTV + n^{2} + (\text{定数})$}
@@ -312,15 +313,15 @@ c-\frac{k(V-nb)}{TV^{2}}&=c-\frac{k\frac{nRT}{p}}{T\left(\frac{nRT}{p}+nb\right)
 \item 割り算をしたら，割った量が0でないこと（ここでは $\alpha\neq0$）を書く。$\alpha=0$ の状態（水の \qty{4}{\degreeCelsius} 付近）では $(V,p)$ を独立変数に選べない。
 \end{kizuki}
 \begin{tadashii}
-\houshin 変数を切り替えるには，一方の組の全微分にもう一方の組の全微分を代入し，独立に動かせる微小量の係数を比べる。$\dd T$ と $\dd p$（または $\dd V$ と $\dd p$）は独立に選べるので，係数が一致しなければならない。
-\keisan \shoumonkai{1} $V$ を $(T,p)$ の関数とみた全微分に，$\alpha$，$\kappa_{T}$ の定義を入れる。
+\houshin 変数を切り替えるには，一方の組の全微分にもう一方の組の全微分を代入し，独立に動かせる微小量の係数を比べる。\daiji{$\dd T$ と $\dd p$（または $\dd V$ と $\dd p$）は独立に選べるので，係数が一致しなければならない}。
+\keisan \shoumonkai{1} \daiji{$V$ を $(T,p)$ の関数とみた全微分に，$\alpha$，$\kappa_{T}$ の定義を入れる}。
 \[ \dd V = \left(\pdv{V}{T}\right)_{p}\dd T + \left(\pdv{V}{p}\right)_{T}\dd p = \alpha V\,\dd T - \kappa_{T}V\,\dd p \]
 これを \noteshiki{3.1} の $\dd V$ に代入すると
 \[ \dd X = \left[\left(\pdv{X}{T}\right)_{V} + \alpha V\left(\pdv{X}{V}\right)_{T}\right]\dd T - \kappa_{T}V\left(\pdv{X}{V}\right)_{T}\dd p \]
 一方，$X$ を $(T,p)$ の関数とみると
 \[ \dd X = \left(\pdv{X}{T}\right)_{p}\dd T + \left(\pdv{X}{p}\right)_{T}\dd p \]
 $\dd p = 0$ とおけば $\dd T$ の係数，$\dd T = 0$ とおけば $\dd p$ の係数が等しくなるので，\noteshiki{3.5}・\noteshiki{3.6} が得られる。
-\shoumonkai{2} $\dd V = \alpha V\,\dd T - \kappa_{T}V\,\dd p$ を $\dd T$ について解く（$\alpha \neq 0$）。
+\shoumonkai{2} $\dd V = \alpha V\,\dd T - \kappa_{T}V\,\dd p$ を \daiji{$\dd T$ について解く（$\alpha \neq 0$ を使う）}。
 \[ \dd T = \frac{1}{\alpha V}\dd V + \frac{\kappa_{T}}{\alpha}\dd p \]
 これを \noteshiki{3.1} の $\dd T$ に代入すると
 \[ \dd X = \left[\left(\pdv{X}{V}\right)_{T} + \frac{1}{\alpha V}\left(\pdv{X}{T}\right)_{V}\right]\dd V + \frac{\kappa_{T}}{\alpha}\left(\pdv{X}{T}\right)_{V}\dd p \]
@@ -388,14 +389,14 @@ $X = T$ とおくと $(\partial T/\partial T)_{V} = 1$，$(\partial T/\partial V
 \end{kizuki}
 \begin{tadashii}
 \houshin 偏微分係数は「どの変数を固定した変化に沿った比か」で決まる。各因子を $\alpha$，$\kappa_{T}$，$V$ で表して符号を読み，(2) は \noteshiki{3.5} の右辺第2項を調べる。
-\keisan \shoumonkai{1} $(\partial p/\partial T)_{V}$ は等積変化，$(\partial T/\partial V)_{p}$ は等圧変化，$(\partial V/\partial p)_{T}$ は等温変化に沿った無限小変化の比である。第1因子の分母の $\partial T$ と第2因子の分子の $\partial T$ は，違う過程に沿った温度変化なので同じ量ではなく，約分できない。各因子は，\noteshiki{3.4}，定義と \noteshiki{3.2}，定義から
+\keisan \shoumonkai{1} $(\partial p/\partial T)_{V}$ は等積変化，$(\partial T/\partial V)_{p}$ は等圧変化，$(\partial V/\partial p)_{T}$ は等温変化に沿った無限小変化の比である。\daiji{第1因子の分母の $\partial T$ と第2因子の分子の $\partial T$ は，違う過程に沿った温度変化なので同じ量ではなく，約分できない}。\daiji{各因子は，\noteshiki{3.4}，定義と \noteshiki{3.2}，定義から}
 \[ \left(\pdv{p}{T}\right)_{V} = \frac{\alpha}{\kappa_{T}}, \qquad \left(\pdv{T}{V}\right)_{p} = \frac{1}{\alpha V}, \qquad \left(\pdv{V}{p}\right)_{T} = -\kappa_{T}V \]
 となり，積は
 \[ \frac{\alpha}{\kappa_{T}}\cdot\frac{1}{\alpha V}\cdot(-\kappa_{T}V) = -1 \]
-通常の物質では，定圧で温めると膨張する（$\alpha > 0$）ので第2因子は正，等温で圧縮すると体積が減る（$\kappa_{T} > 0$）ので第3因子は負，その結果，体積を一定に保って温めると圧力が上がり第1因子は正になる。正・正・負の積なので負であり，$-1$ の符号と整合する。
+通常の物質では，定圧で温めると膨張する（$\alpha > 0$）ので第2因子は正，等温で圧縮すると体積が減る（$\kappa_{T} > 0$）ので第3因子は負，その結果，体積を一定に保って温めると圧力が上がり第1因子は正になる。\daiji{正・正・負の積なので負であり，$-1$ の符号と整合する}。
 \shoumonkai{2} \noteshiki{3.5} から
 \[ \left(\pdv{X}{T}\right)_{p} - \left(\pdv{X}{T}\right)_{V} = \alpha V\left(\pdv{X}{V}\right)_{T} \]
-両者が等しいのは，その状態で $\alpha = 0$ か $(\partial X/\partial V)_{T} = 0$ のときである。$(T,V)$ 平面で，等積線は $V$ 一定の直線，等圧線は傾き $(\partial V/\partial T)_{p} = \alpha V$ の曲線である。定圧で温度を $\dd T$ 上げると，等積の変化に加えて体積が $\alpha V\,\dd T$ だけ変わり，そのぶん $X$ が $(\partial X/\partial V)_{T}\,\alpha V\,\dd T$ だけ余分に変わる。$\alpha = 0$ なら等圧線がその点で等積線に接し，2つの変化が1次の範囲で同じになる。$(\partial X/\partial V)_{T} = 0$ なら等圧線と等積線がずれても $X$ が $V$ 方向に変わらないので，差が出ない（例：理想気体で $X$ が $T$ だけの関数のとき）。Level 1 の最初の問題（理想気体で $X = T^{2}/V$）では $\alpha = 1/T \neq 0$，$(\partial X/\partial V)_{T} = -T^{2}/V^{2} \neq 0$ なので，2つの微分が違った（$T/V$ と $2T/V$）。
+\daiji{$V > 0$ なので，両者が等しいのは，その状態で $\alpha = 0$ か $(\partial X/\partial V)_{T} = 0$ のときである}。\daiji{$(T,V)$ 平面で，等積線は $V$ 一定の直線，等圧線は傾き $(\partial V/\partial T)_{p} = \alpha V$ の曲線である}。定圧で温度を $\dd T$ 上げると，等積の変化に加えて体積が $\alpha V\,\dd T$ だけ変わり，そのぶん $X$ が $(\partial X/\partial V)_{T}\,\alpha V\,\dd T$ だけ余分に変わる。$\alpha = 0$ なら等圧線がその点で等積線に接し，2つの変化が1次の範囲で同じになる。$(\partial X/\partial V)_{T} = 0$ なら等圧線と等積線がずれても $X$ が $V$ 方向に変わらないので，差が出ない（例：理想気体で $X$ が $T$ だけの関数のとき）。Level 1 の最初の問題（理想気体で $X = T^{2}/V$）では $\alpha = 1/T \neq 0$，$(\partial X/\partial V)_{T} = -T^{2}/V^{2} \neq 0$ なので，2つの微分が違った（$T/V$ と $2T/V$）。
 \kotae{\shoumonkai{1} 3つの因子は等積・等圧・等温という別々の変化に沿った比なので約分できない。$(\alpha/\kappa_{T})\cdot(1/(\alpha V))\cdot(-\kappa_{T}V) = -1$ で，$\alpha > 0$，$\kappa_{T} > 0$ から符号は正・正・負となり整合する \shoumonkai{2} $\alpha = 0$（等圧線が等積線に接する）か $(\partial X/\partial V)_{T} = 0$（$X$ が体積方向に変わらない）のとき}
 \begin{ronten}
   \item \shoumonkai{1} 3つの因子が等積・等圧・等温という別々の変化に沿った比で，分母と分子に現れる同じ文字の微小量が同じ量ではないので約分できないことを述べる。
@@ -461,7 +462,7 @@ F(\mathrm{Q})-F(\mathrm{P})&=2T_{0}\left(\frac{V_{0}}{2}\right)^{2}-T_{0}V_{0}^{
 \keisan \shoumonkai{1} $A = V^{2}$，$B = 2TV$ より
 \[ \left(\pdv{A}{V}\right)_{T} = 2V, \qquad \left(\pdv{B}{T}\right)_{V} = 2V \]
 で恒等的に等しい。
-\shoumonkai{2} \noteshiki{3.10} より
+\shoumonkai{2} \daiji{\noteshiki{3.10} の第2項では，$T$ を終点の値に固定したまま $V'$ について積分する}。\noteshiki{3.10} より
 \[ F(T,V) = \int_{T^{*}}^{T} V^{*2}\,\dd T' + \int_{V^{*}}^{V} 2TV'\,\dd V' = V^{*2}(T - T^{*}) + T(V^{2} - V^{*2}) = TV^{2} - T^{*}V^{*2} \]
 これを微分すると $(\partial F/\partial T)_{V} = V^{2}$，$(\partial F/\partial V)_{T} = 2TV$ で，$A$，$B$ に一致する。
 \shoumonkai{3} $T = T_{0}(1+s)$，$V = V_{0}(1 - s/2)$ より $\dd T/\dd s = T_{0}$，$\dd V/\dd s = -V_{0}/2$。被積分関数は
@@ -474,7 +475,7 @@ A\dv{T}{s} + B\dv{V}{s} &= V_{0}^{2}\left(1 - \frac{s}{2}\right)^{2}T_{0} + 2T_{
 \[ \int_{C}\omega = -\frac{3}{2}T_{0}V_{0}^{2}\left[\frac{s^{2}}{2} - \frac{s^{3}}{6}\right]_{0}^{1} = -\frac{3}{2}T_{0}V_{0}^{2}\cdot\frac{1}{3} = -\frac{1}{2}T_{0}V_{0}^{2} \]
 一方，(2) の $F$ では
 \[ F(\mathrm{Q}) - F(\mathrm{P}) = 2T_{0}\cdot\frac{V_{0}^{2}}{4} - T_{0}V_{0}^{2} = -\frac{1}{2}T_{0}V_{0}^{2} \]
-（定数 $T^{*}V^{*2}$ は差で消える）で一致する。
+\daiji{（定数 $T^{*}V^{*2}$ は差で消える）}で一致する。\daiji{(1) で条件2を確かめた全微分なので，線積分は経路によらず $F(\mathrm{Q}) - F(\mathrm{P})$ に等しい}。
 \kotae{\shoumonkai{1} $(\partial A/\partial V)_{T} = (\partial B/\partial T)_{V} = 2V$ \shoumonkai{2} $F = TV^{2} - T^{*}V^{*2}$ \shoumonkai{3} $C$ に沿った $\omega$ の線積分は $-T_{0}V_{0}^{2}/2 = F(\mathrm{Q}) - F(\mathrm{P})$}
 \begin{ronten}
   \item \shoumonkai{2} \noteshiki{3.10} の第2項では，$T$ を終点の値に固定したまま $V'$ について積分することを明記する。

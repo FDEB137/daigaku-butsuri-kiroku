@@ -2,62 +2,46 @@
 %% kotae
 \toi{1}{◎}{}
 \begin{align*}
-\sigma_{1}^{2}&=\begin{pmatrix}0&1\\1&0\end{pmatrix}\begin{pmatrix}0&1\\1&0\end{pmatrix}\\
-&=\begin{pmatrix}1&0\\0&1\end{pmatrix}=I\\
-\sigma_{2}^{2}&=\begin{pmatrix}0&-\ii\\\ii&0\end{pmatrix}\begin{pmatrix}0&-\ii\\\ii&0\end{pmatrix}\\
-&=\begin{pmatrix}1&0\\0&1\end{pmatrix}=I\\
-\sigma_{3}^{2}&=\begin{pmatrix}1&0\\0&-1\end{pmatrix}\begin{pmatrix}1&0\\0&-1\end{pmatrix}\\
-&=\begin{pmatrix}1&0\\0&1\end{pmatrix}=I\\
-\sigma_{1}\sigma_{2}&=\begin{pmatrix}0&1\\1&0\end{pmatrix}\begin{pmatrix}0&-\ii\\\ii&0\end{pmatrix}\\
-&=\begin{pmatrix}\ii&0\\0&-\ii\end{pmatrix}\\
-\sigma_{2}\sigma_{1}&=\begin{pmatrix}0&-\ii\\\ii&0\end{pmatrix}\begin{pmatrix}0&1\\1&0\end{pmatrix}\\
-&=\begin{pmatrix}-\ii&0\\0&\ii\end{pmatrix}
+&\sigma_{1}^{2}=\begin{pmatrix}0&1\\1&0\end{pmatrix}\begin{pmatrix}0&1\\1&0\end{pmatrix}=\begin{pmatrix}1&0\\0&1\end{pmatrix}=I
+&&\sigma_{2}^{2}=\begin{pmatrix}0&-\ii\\\ii&0\end{pmatrix}\begin{pmatrix}0&-\ii\\\ii&0\end{pmatrix}=\begin{pmatrix}1&0\\0&1\end{pmatrix}=I
+&&\sigma_{3}^{2}=\begin{pmatrix}1&0\\0&-1\end{pmatrix}\begin{pmatrix}1&0\\0&-1\end{pmatrix}=\begin{pmatrix}1&0\\0&1\end{pmatrix}=I\\
+&\sigma_{1}\sigma_{2}=\begin{pmatrix}0&1\\1&0\end{pmatrix}\begin{pmatrix}0&-\ii\\\ii&0\end{pmatrix}=\begin{pmatrix}\ii&0\\0&-\ii\end{pmatrix}
+&&\sigma_{2}\sigma_{1}=\begin{pmatrix}0&-\ii\\\ii&0\end{pmatrix}\begin{pmatrix}0&1\\1&0\end{pmatrix}=\begin{pmatrix}-\ii&0\\0&\ii\end{pmatrix}
 \end{align*}
 \toi{2}{◎}{}
 \begin{align*}
-\hat{L}_{x}\hat{L}_{y}-\hat{L}_{y}\hat{L}_{x}&=\frac{1}{4}(\sigma_{1}\sigma_{2}-\sigma_{2}\sigma_{1})\\
-&=\frac{1}{4}\biggl(\begin{pmatrix}\ii&0\\0&-\ii\end{pmatrix}-\begin{pmatrix}-\ii&0\\0&\ii\end{pmatrix}\biggr)\\
-&=\frac{1}{2}\begin{pmatrix}\ii&0\\0&-\ii\end{pmatrix}\\
-&=\frac{\ii}{2}\begin{pmatrix}1&0\\0&-1\end{pmatrix}\\
-&=\ii\hat{L}_{z}
+\hat{L}_{x}\hat{L}_{y}-\hat{L}_{y}\hat{L}_{x}&=\frac{1}{4}(\sigma_{1}\sigma_{2}-\sigma_{2}\sigma_{1})
+=\frac{1}{4}\biggl(\begin{pmatrix}\ii&0\\0&-\ii\end{pmatrix}-\begin{pmatrix}-\ii&0\\0&\ii\end{pmatrix}\biggr)
+=\frac{1}{2}\begin{pmatrix}\ii&0\\0&-\ii\end{pmatrix}
+=\frac{\ii}{2}\begin{pmatrix}1&0\\0&-1\end{pmatrix}
+=\ii\hat{L}_{z}\\
+\hat{L}^{2}&=\hat{L}_{x}^{2}+\hat{L}_{y}^{2}+\hat{L}_{z}^{2}
+=\frac{1}{4}(\sigma_{1}^{2}+\sigma_{2}^{2}+\sigma_{3}^{2})
+=\frac{3}{4}\begin{pmatrix}1&0\\0&1\end{pmatrix}
+=\frac{3}{4}I
+\qquad s(s+1)=\frac{1}{2}\cdot\frac{3}{2}=\frac{3}{4}
+\qquad\text{$3/4$ が一致}
 \end{align*}
-\begin{align*}
-\hat{L}^{2}&=\hat{L}_{x}^{2}+\hat{L}_{y}^{2}+\hat{L}_{z}^{2}\\
-&=\frac{1}{4}(\sigma_{1}^{2}+\sigma_{2}^{2}+\sigma_{3}^{2})\\
-&=\frac{3}{4}\begin{pmatrix}1&0\\0&1\end{pmatrix}\\
-&=\frac{3}{4}I
-\end{align*}
-\[ s(s+1)=\frac{1}{2}\cdot\frac{3}{2}=\frac{3}{4} \]
-$3/4$ が一致
 \toi{3}{◎}{}
-\[ \hat{L}_{x}=\frac{1}{2}\begin{pmatrix}0&1\\1&0\end{pmatrix} \]
 \begin{align*}
-\abs{\hat{L}_{x}-\lambda I}&=\begin{vmatrix}-\lambda&1/2\\1/2&-\lambda\end{vmatrix}\\
-&=\lambda^{2}-\frac{1}{4}=0
+&\hat{L}_{x}=\frac{1}{2}\begin{pmatrix}0&1\\1&0\end{pmatrix}
+\qquad\abs{\hat{L}_{x}-\lambda I}=\begin{vmatrix}-\lambda&1/2\\1/2&-\lambda\end{vmatrix}=\lambda^{2}-\frac{1}{4}=0
+\qquad\therefore\ \lambda=\pm\frac{1}{2}\\
+&\text{i) }\lambda=+\frac{1}{2}:\ \Bigl(\hat{L}_{x}-\frac{1}{2}I\Bigr)\vect{v}_{1}=\frac{1}{2}\begin{pmatrix}-1&1\\1&-1\end{pmatrix}\vect{v}_{1}=0
+&&\therefore\ \vect{v}_{1}=\frac{1}{\sqrt{2}}\begin{pmatrix}1\\1\end{pmatrix}\\
+&\text{ii) }\lambda=-\frac{1}{2}:\ \Bigl(\hat{L}_{x}+\frac{1}{2}I\Bigr)\vect{v}_{2}=\frac{1}{2}\begin{pmatrix}1&1\\1&1\end{pmatrix}\vect{v}_{2}=0
+&&\therefore\ \vect{v}_{2}=\frac{1}{\sqrt{2}}\begin{pmatrix}1\\-1\end{pmatrix}
 \end{align*}
-\[ \therefore\ \lambda=\pm\frac{1}{2} \]
-i) $\lambda=+1/2$
-\[ \Bigl(\hat{L}_{x}-\frac{1}{2}I\Bigr)\vect{v}_{1}=\frac{1}{2}\begin{pmatrix}-1&1\\1&-1\end{pmatrix}\vect{v}_{1}=0 \]
-\[ \therefore\ \vect{v}_{1}=\frac{1}{\sqrt{2}}\begin{pmatrix}1\\1\end{pmatrix} \]
-ii) $\lambda=-1/2$
-\[ \Bigl(\hat{L}_{x}+\frac{1}{2}I\Bigr)\vect{v}_{2}=\frac{1}{2}\begin{pmatrix}1&1\\1&1\end{pmatrix}\vect{v}_{2}=0 \]
-\[ \therefore\ \vect{v}_{2}=\frac{1}{\sqrt{2}}\begin{pmatrix}1\\-1\end{pmatrix} \]
 \toi{4}{◎}{}
-\begin{align*}
-\frac{1}{\sqrt{2}}\begin{pmatrix}1\\1\end{pmatrix}&=\frac{1}{\sqrt{2}}\begin{pmatrix}1\\0\end{pmatrix}+\frac{1}{\sqrt{2}}\begin{pmatrix}0\\1\end{pmatrix}\\
-&=\frac{1}{\sqrt{2}}\bigl(\ket{1/2,+1/2}+\ket{1/2,-1/2}\bigr)
-\end{align*}
-それぞれ $1/2$
+\[ \frac{1}{\sqrt{2}}\begin{pmatrix}1\\1\end{pmatrix}=\frac{1}{\sqrt{2}}\begin{pmatrix}1\\0\end{pmatrix}+\frac{1}{\sqrt{2}}\begin{pmatrix}0\\1\end{pmatrix}
+=\frac{1}{\sqrt{2}}\bigl(\ket{1/2,+1/2}+\ket{1/2,-1/2}\bigr)\qquad\text{それぞれ $1/2$} \]
 \toi{5}{◎}{}
 \begin{align*}
-\hat{L}_{+}&=\hat{L}_{x}+\ii\hat{L}_{y}\\
-&=\frac{1}{2}\begin{pmatrix}0&1\\1&0\end{pmatrix}+\frac{\ii}{2}\begin{pmatrix}0&-\ii\\\ii&0\end{pmatrix}\\
-&=\frac{1}{2}\biggl(\begin{pmatrix}0&1\\1&0\end{pmatrix}+\begin{pmatrix}0&1\\-1&0\end{pmatrix}\biggr)\\
-&=\begin{pmatrix}0&1\\0&0\end{pmatrix}
-\end{align*}
-\begin{align*}
-\hat{L}_{+}^{2}&=\begin{pmatrix}0&1\\0&0\end{pmatrix}\begin{pmatrix}0&1\\0&0\end{pmatrix}\\
-&=0
+\hat{L}_{+}&=\hat{L}_{x}+\ii\hat{L}_{y}
+=\frac{1}{2}\begin{pmatrix}0&1\\1&0\end{pmatrix}+\frac{\ii}{2}\begin{pmatrix}0&-\ii\\\ii&0\end{pmatrix}
+=\frac{1}{2}\biggl(\begin{pmatrix}0&1\\1&0\end{pmatrix}+\begin{pmatrix}0&1\\-1&0\end{pmatrix}\biggr)
+=\begin{pmatrix}0&1\\0&0\end{pmatrix}\\
+\hat{L}_{+}^{2}&=\begin{pmatrix}0&1\\0&0\end{pmatrix}\begin{pmatrix}0&1\\0&0\end{pmatrix}=0
 \end{align*}
 $m$ のとりうる値は $+1/2$，$-1/2$ の2通りで，$\hat{L}_{+}$ を1回作用させると $+1/2$ になり，2回作用させると上げる先がないので $0$ となる。
 %% kizuki

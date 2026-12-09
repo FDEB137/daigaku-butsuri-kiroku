@@ -1,18 +1,19 @@
 \documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
 \input{../../../templates/note.tex}
-\noteprint{量子力学1　第6章「有限の深さの井戸」}{2026-11-25}
+\noteprint{量子力学1　第6章「有限の深さの井戸」}{2026-12-09}
 %% note-moto	problems\量子力学1\shou06\量子力学1-6.tex
 \begin{document}
 \begin{kirokuichiran}
-  \ichirangyou{1}{L1・計算}{}{未着手}{}
-  \ichirangyou{2}{L1・計算}{}{未着手}{}
-  \ichirangyou{\hyperlink{bt-m-092-finite}{3}}{L2・導出}{◎◎○△}{B}{2026-11-21 (3)記述 (4)記述}
-  \ichirangyou{\hyperlink{bt-m-093-design}{4}}{L2・計算}{◎◎◎◎}{S}{2026-11-21}
-  \ichirangyou{5}{L2・計算}{}{未着手}{}
-  \ichirangyou{6}{L3・導出}{}{未着手}{}
-  \ichirangyou{7}{L3・導出}{}{未着手}{}
-  \ichirangyou{8}{L3・導出}{}{未着手}{}
-  \ichirangyou{9}{L4・導出}{}{未着手}{}
+  \ichiranshuukei{1}{0}{1}{0}{7}{\fukushuu{bt-m-092-finite}{3}}
+  \ichirangyou{1}{L1・計算}{}{未着手}{}{}{}
+  \ichirangyou{2}{L1・計算}{}{未着手}{}{}{}
+  \ichirangyou[y]{\hyperlink{bt-m-092-finite}{3}}{L2・導出}{\hantei{◎}\hantei{◎}\hantei{○}\hantei{△}}{B}{2026-11-21}{}{(3)記述 (4)記述 \saihatsu}
+  \ichirangyou{\hyperlink{bt-m-093-design}{4}}{L2・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-11-21}{}{}
+  \ichirangyou{5}{L2・計算}{}{未着手}{}{}{}
+  \ichirangyou{6}{L3・導出}{}{未着手}{}{}{}
+  \ichirangyou{7}{L3・導出}{}{未着手}{}{}{}
+  \ichirangyou{8}{L3・導出}{}{未着手}{}{}{}
+  \ichirangyou{9}{L4・導出}{}{未着手}{}{}{}
 \end{kirokuichiran}
 
 \mondaihen
@@ -156,16 +157,16 @@ $-a<x<a$\qquad$\abs{x}<a$
 \begin{tadashii}
 \houshin 井戸の中は三角関数，外は減衰する指数関数とし，パリティで形を絞ってから $x=a$ で $\phi'/\phi$ を等しくおく。準位の方程式の各枝が円と交わるかどうかで，束縛状態の有無・順番・数を調べる。
 \keisan
-\shoumonkai{1} 井戸の中（$\abs{x}\le a$）では $V=0$ なので $\phi''=-k^{2}\phi$，外（$\abs{x}>a$）では $\phi''=\kappa^{2}\phi$ である。外の解のうち $\abs{x}\to\infty$ で0になるのは $\ee^{-\kappa\abs{x}}$ だけである。偶パリティと奇パリティの解は，それぞれ次の形になる。
+\shoumonkai{1} 井戸の中（$\abs{x}\le a$）では $V=0$ なので $\phi''=-k^{2}\phi$，外（$\abs{x}>a$）では $\phi''=\kappa^{2}\phi$ である。\daiji{外の解のうち $\abs{x}\to\infty$ で0になるのは $\ee^{-\kappa\abs{x}}$ だけである。}偶パリティと奇パリティの解は，それぞれ次の形になる。
 \[ \phi(x)=\begin{cases} A\cos kx & (\abs{x}\le a)\\ D\ee^{-\kappa\abs{x}} & (\abs{x}>a)\end{cases}\qquad\qquad \phi(x)=\begin{cases} B\sin kx & (\abs{x}\le a)\\ \sgn(x)\,D\ee^{-\kappa\abs{x}} & (\abs{x}>a)\end{cases} \]
-どちらも偶関数か奇関数なので，$x=-a$ での条件は $x=a$ での条件と同じになる。偶パリティでは，$x=a$ での $\phi$ と $\phi'$ の連続から次の2式が出る。
+\daiji{どちらも偶関数か奇関数なので，$x=-a$ での条件は $x=a$ での条件と同じになる。}\daiji{$x=a$ での $V$ の跳びは有限なので，$\phi$ と $\phi'$ はともに連続である。}偶パリティでは，$x=a$ での $\phi$ と $\phi'$ の連続から次の2式が出る。
 \[ A\cos ka=D\ee^{-\kappa a},\qquad -kA\sin ka=-\kappa D\ee^{-\kappa a} \]
 $\cos ka=0$ なら第1式から $D=0$，第2式から $A=0$ となり $\phi\equiv 0$ なので，$\cos ka\ne 0$ である。第2式を第1式で割ると $k\tan ka=\kappa$ で，両辺に $a$ を掛けると $\eta=\xi\tan\xi$ となる。奇パリティでは次の2式が出る。
 \[ B\sin ka=D\ee^{-\kappa a},\qquad kB\cos ka=-\kappa D\ee^{-\kappa a} \]
 同様に割ると $k\cot ka=-\kappa$，すなわち $\eta=-\xi\cot\xi$ となる。また，次が成り立つ。
 \[ \xi^{2}+\eta^{2}=a^{2}\left(k^{2}+\kappa^{2}\right)=a^{2}\cdot\frac{2mE+2m(V_{0}-E)}{\hbar^{2}}=\frac{2mV_{0}a^{2}}{\hbar^{2}}=\xi_{0}^{2} \]
-\shoumonkai{2} 束縛状態では $k>0$，$\kappa>0$ なので $\xi>0$，$\eta>0$ である。$l=0,1,2,\dots$ として，偶の曲線 $\eta=\xi\tan\xi$ が正になるのは $l\pi\le\xi<l\pi+\pi/2$ の範囲で，そこでは $\xi$ も $\tan\xi$ も0以上で増えるので，$\eta$ は0から $+\infty$ へ単調に増える。奇の曲線 $\eta=-\xi\cot\xi$ が正になるのは $l\pi+\pi/2\le\xi<(l+1)\pi$ の範囲で，$-\cot\xi$ が0から $+\infty$ へ増えるので，やはり0から $+\infty$ へ単調に増える。一方，円 $\eta=\sqrt{\xi_{0}^{2}-\xi^{2}}$ は $0\le\xi\le\xi_{0}$ で $\xi_{0}$ から0へ単調に減る。
-左端 $\xi=\xi_{\mathrm{s}}$ で $\eta=0$ から始まる枝について，枝から円を引いた差は単調に増える。$\xi_{\mathrm{s}}<\xi_{0}$ なら，左端では差が負（円の方が上）で，枝が $+\infty$ に向かうか円が0に向かうところで正になるので，ちょうど1回交わる。$\xi_{\mathrm{s}}\ge\xi_{0}$ なら円がそこまで届かないので交わらない。したがって，各枝はその左端が $\xi_{0}$ より左にあるときに限り，ちょうど1つの束縛状態を与える。偶の最初の枝（$l=0$）の左端は $\xi=0<\xi_{0}$ なので，偶パリティの束縛状態は $\xi_{0}$ によらず必ず存在する。奇の最初の枝の左端は $\xi=\pi/2$ なので，奇パリティの束縛状態が存在するには $\xi_{0}>\pi/2$ が必要である。
+\shoumonkai{2} \daiji{束縛状態では $k>0$，$\kappa>0$ なので $\xi>0$，$\eta>0$ である。}$l=0,1,2,\dots$ として，偶の曲線 $\eta=\xi\tan\xi$ が正になるのは $l\pi\le\xi<l\pi+\pi/2$ の範囲で，そこでは $\xi$ も $\tan\xi$ も0以上で増えるので，$\eta$ は0から $+\infty$ へ単調に増える。奇の曲線 $\eta=-\xi\cot\xi$ が正になるのは $l\pi+\pi/2\le\xi<(l+1)\pi$ の範囲で，$-\cot\xi$ が0から $+\infty$ へ増えるので，やはり0から $+\infty$ へ単調に増える。一方，円 $\eta=\sqrt{\xi_{0}^{2}-\xi^{2}}$ は $0\le\xi\le\xi_{0}$ で $\xi_{0}$ から0へ単調に減る。
+左端 $\xi=\xi_{\mathrm{s}}$ で $\eta=0$ から始まる枝について，枝から円を引いた差は単調に増える。$\xi_{\mathrm{s}}<\xi_{0}$ なら，左端では差が負（円の方が上）で，枝が $+\infty$ に向かうか円が0に向かうところで正になるので，ちょうど1回交わる。$\xi_{\mathrm{s}}\ge\xi_{0}$ なら円がそこまで届かないので交わらない。\daiji{したがって，各枝はその左端が $\xi_{0}$ より左にあるときに限り，ちょうど1つの束縛状態を与える。}偶の最初の枝（$l=0$）の左端は $\xi=0<\xi_{0}$ なので，偶パリティの束縛状態は $\xi_{0}$ によらず必ず存在する。奇の最初の枝の左端は $\xi=\pi/2$ なので，奇パリティの束縛状態が存在するには $\xi_{0}>\pi/2$ が必要である。
 \zu[$\xi_{0}=4$ の場合。実線は $\eta=\xi\tan\xi$（偶），破線は $\eta=-\xi\cot\xi$（奇），円弧は $\xi^{2}+\eta^{2}=\xi_{0}^{2}$ で，交点（黒丸）が束縛状態]{
 \begin{tikzpicture}
 \begin{scope}[scale=0.8]
@@ -187,9 +188,9 @@ $\cos ka=0$ なら第1式から $D=0$，第2式から $A=0$ となり $\phi\equi
 \fill (3.5953,1.7532) circle (1.6pt);
 \end{scope}
 \end{tikzpicture}}
-\shoumonkai{3} (2) の枝は，$n=1,2,3,\dots$ として区間 $(n-1)\pi/2\le\xi<n\pi/2$ を順に占め，$n$ が奇数なら偶の枝，偶数なら奇の枝である。各区間には束縛状態が高々1つで，エネルギー $E=\hbar^{2}\xi^{2}/(2ma^{2})$ は $\xi$ が大きいほど高い。また，ある区間に束縛状態があれば，それより左の区間（左端がより小さい）にも必ずある。したがって，$n$ 番目に低い束縛状態は $n$ 番目の区間にあり，そのパリティは $n$ が奇数なら偶，偶数なら奇である。偶奇は交互に並び，基底状態（$n=1$）は偶パリティである。$n$ 番目の束縛状態が存在する条件は，区間の左端が円の内側にあること，すなわち $(n-1)\pi/2<\xi_{0}$ である。この条件を満たす $n$ は $n<2\xi_{0}/\pi+1$ なので，束縛状態の数は次のようになる（$\lceil y\rceil$ は $y$ 以上の最小の整数）。
+\shoumonkai{3} (2) の枝は，$n=1,2,3,\dots$ として区間 $(n-1)\pi/2\le\xi<n\pi/2$ を順に占め，$n$ が奇数なら偶の枝，偶数なら奇の枝である。\daiji{各区間には束縛状態が高々1つで，エネルギー $E=\hbar^{2}\xi^{2}/(2ma^{2})$ は $\xi$ が大きいほど高い。}また，\daiji{ある区間に束縛状態があれば，それより左の区間（左端がより小さい）にも必ずある。}したがって，$n$ 番目に低い束縛状態は $n$ 番目の区間にあり，そのパリティは $n$ が奇数なら偶，偶数なら奇である。偶奇は交互に並び，基底状態（$n=1$）は偶パリティである。$n$ 番目の束縛状態が存在する条件は，区間の左端が円の内側にあること，すなわち $(n-1)\pi/2<\xi_{0}$ である。この条件を満たす $n$ は $n<2\xi_{0}/\pi+1$ なので，束縛状態の数は次のようになる（$\lceil y\rceil$ は $y$ 以上の最小の整数）。
 \[ N=\left\lceil\frac{2\xi_{0}}{\pi}\right\rceil \]
-\shoumonkai{4} 井戸の外では $\phi=\pm D\ee^{-\kappa\abs{x}}$（$D\ne 0$）なので節は無い。井戸の中を調べる。$n=2l+1$（偶パリティ）では $l\pi\le\xi<l\pi+\pi/2$ で，$\phi=A\cos(\xi x/a)$ が0になるのは $\xi\abs{x}/a=\pi/2+l'\pi$（$l'=0,1,\dots$）のときである。$\abs{x}<a$ ではこの値が $\xi$ より小さい必要があり，$l'=0,1,\dots,l-1$ の $l$ 個が当てはまる。正と負の側を合わせて $2l=n-1$ 個である。$n=2l+2$（奇パリティ）では $l\pi+\pi/2\le\xi<(l+1)\pi$ で，$\phi=B\sin(\xi x/a)$ が0になるのは $\xi x/a=l'\pi$ のときである。$\abs{x}<a$ では $x=0$ と，正と負の側にそれぞれ $l'=1,\dots,l$ の $l$ 個があり，合わせて $2l+1=n-1$ 個である。どちらの場合も節は井戸の中に $n-1$ 個である。
+\shoumonkai{4} \daiji{井戸の外では $\phi=\pm D\ee^{-\kappa\abs{x}}$（$D\ne 0$）なので節は無い。}井戸の中を調べる。$n=2l+1$（偶パリティ）では $l\pi\le\xi<l\pi+\pi/2$ で，$\phi=A\cos(\xi x/a)$ が0になるのは $\xi\abs{x}/a=\pi/2+l'\pi$（$l'=0,1,\dots$）のときである。\daiji{$\abs{x}<a$ ではこの値が $\xi$ より小さい必要があり}，$l'=0,1,\dots,l-1$ の $l$ 個が当てはまる。正と負の側を合わせて $2l=n-1$ 個である。$n=2l+2$（奇パリティ）では $l\pi+\pi/2\le\xi<(l+1)\pi$ で，$\phi=B\sin(\xi x/a)$ が0になるのは $\xi x/a=l'\pi$ のときである。$\abs{x}<a$ では $x=0$ と，正と負の側にそれぞれ $l'=1,\dots,l$ の $l$ 個があり，合わせて $2l+1=n-1$ 個である。どちらの場合も節は井戸の中に $n-1$ 個である。
 基底状態（$n=1$）は節の無い $\cos$ の山で，$x=\pm a$ でなめらかに減衰する指数関数につながる。第1励起状態（$n=2$）は $x=0$ に節が1つある奇関数の $\sin$ の形で，外では同じく指数関数で0に近づく。
 \zu[$\xi_{0}=2\pi/3$ の井戸（Level 2 の井戸の深さを決める問題）での基底状態（左）と第1励起状態（右）の概形。縦の線は $x=\pm a$（縦の大きさは規格化していない）]{
 \begin{tikzpicture}

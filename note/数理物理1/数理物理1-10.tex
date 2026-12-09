@@ -1,25 +1,26 @@
 \documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
 \input{../../../templates/note.tex}
-\noteprint{数理物理1　第10章「フーリエ級数」}{2026-11-25}
+\noteprint{数理物理1　第10章「フーリエ級数」}{2026-12-09}
 %% note-moto	problems\数理物理1\shou10\数理物理1-10.tex
 \begin{document}
 \begin{kirokuichiran}
-  \ichirangyou{\hyperlink{bt-m-067-complex-real}{1}}{L1・導出}{◎◎◎△}{A}{2026-10-03 (4)記述}
-  \ichirangyou{\hyperlink{bt-m-068-trigprod}{2}}{L1・計算}{◎△○}{B}{2026-10-14 2回目 (2)計算 (3)記述}
-  \ichirangyou{\hyperlink{bt-m-069-pulse}{3}}{L1・計算}{◎◎◎}{S}{2026-10-03}
-  \ichirangyou{\hyperlink{bt-m-070-sawtooth}{4}}{L1・計算}{◎◎×}{C}{2026-10-03 (3)未着手}
-  \ichirangyou{\hyperlink{bt-m-071-primitive}{5}}{L1・計算}{◎△◎◎}{A}{2026-10-03 (2)記述}
-  \ichirangyou{\hyperlink{bt-m-062-zl-fourier}{6}}{L2・計算}{◎△◎◎}{A}{2026-10-03 (2)計算}
-  \ichirangyou{\hyperlink{bt-m-072-parseval}{7}}{L2・導出}{××◎◎}{C}{2026-10-03 (1)未着手 (2)未着手}
-  \ichirangyou{\hyperlink{bt-m-073-abssin}{8}}{L2・計算}{△◎◎◎}{A}{2026-10-03 (1)記述}
-  \ichirangyou{\hyperlink{bt-m-074-expfunc}{9}}{L2・計算}{◎◎◎◎◎}{S}{2026-10-03}
-  \ichirangyou{\hyperlink{bt-m-075-halfrange}{10}}{L2・計算}{◎△◎△}{B}{2026-10-03 (2)記述 (4)記述}
-  \ichirangyou{\hyperlink{bt-m-076-forced}{11}}{L2・計算}{△△◎×}{C}{2026-10-03 (1)記述 (2)記述 (4)未着手}
-  \ichirangyou{12}{L2・計算}{}{未着手}{}
-  \ichirangyou{13}{L3・導出}{}{未着手}{}
-  \ichirangyou{14}{L3・導出}{}{未着手}{}
-  \ichirangyou{15}{L3・計算}{}{未着手}{}
-  \ichirangyou{16}{L4・導出}{}{未着手}{}
+  \ichiranshuukei{2}{4}{2}{3}{5}{\fukushuu{bt-m-067-complex-real}{1}\fukushuu{bt-m-068-trigprod}{2}\fukushuu{bt-m-070-sawtooth}{4}\fukushuu{bt-m-071-primitive}{5}\fukushuu{bt-m-062-zl-fourier}{6}\fukushuu{bt-m-072-parseval}{7}\fukushuu{bt-m-073-abssin}{8}\fukushuu{bt-m-075-halfrange}{10}\fukushuu{bt-m-076-forced}{11}}
+  \ichirangyou[y]{\hyperlink{bt-m-067-complex-real}{1}}{L1・導出}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{△}}{A}{2026-10-03}{}{(4)記述}
+  \ichirangyou[y]{\hyperlink{bt-m-068-trigprod}{2}}{L1・計算}{\hantei{◎}\hantei{△}\hantei{○}}{B}{2026-10-14}{2回目}{(2)計算 (3)記述 \saihatsu}
+  \ichirangyou{\hyperlink{bt-m-069-pulse}{3}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-10-03}{}{}
+  \ichirangyou[y]{\hyperlink{bt-m-070-sawtooth}{4}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{×}}{C}{2026-10-03}{}{(3)未着手}
+  \ichirangyou[y]{\hyperlink{bt-m-071-primitive}{5}}{L1・計算}{\hantei{◎}\hantei{△}\hantei{◎}\hantei{◎}}{A}{2026-10-03}{}{(2)記述}
+  \ichirangyou[y]{\hyperlink{bt-m-062-zl-fourier}{6}}{L2・計算}{\hantei{◎}\hantei{△}\hantei{◎}\hantei{◎}}{A}{2026-10-03}{}{(2)計算}
+  \ichirangyou[y]{\hyperlink{bt-m-072-parseval}{7}}{L2・導出}{\hantei{×}\hantei{×}\hantei{◎}\hantei{◎}}{C}{2026-10-03}{}{(1)未着手 (2)未着手}
+  \ichirangyou[y]{\hyperlink{bt-m-073-abssin}{8}}{L2・計算}{\hantei{△}\hantei{◎}\hantei{◎}\hantei{◎}}{A}{2026-10-03}{}{(1)記述}
+  \ichirangyou{\hyperlink{bt-m-074-expfunc}{9}}{L2・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-10-03}{}{}
+  \ichirangyou[y]{\hyperlink{bt-m-075-halfrange}{10}}{L2・計算}{\hantei{◎}\hantei{△}\hantei{◎}\hantei{△}}{B}{2026-10-03}{}{(2)記述 (4)記述}
+  \ichirangyou[y]{\hyperlink{bt-m-076-forced}{11}}{L2・計算}{\hantei{△}\hantei{△}\hantei{◎}\hantei{×}}{C}{2026-10-03}{}{(1)記述 (2)記述 (4)未着手}
+  \ichirangyou{12}{L2・計算}{}{未着手}{}{}{}
+  \ichirangyou{13}{L3・導出}{}{未着手}{}{}{}
+  \ichirangyou{14}{L3・導出}{}{未着手}{}{}{}
+  \ichirangyou{15}{L3・計算}{}{未着手}{}{}{}
+  \ichirangyou{16}{L4・導出}{}{未着手}{}{}{}
 \end{kirokuichiran}
 
 \youtenseiri

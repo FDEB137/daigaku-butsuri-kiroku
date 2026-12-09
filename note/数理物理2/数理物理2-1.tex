@@ -1,17 +1,18 @@
 \documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
 \input{../../../templates/note.tex}
-\noteprint{数理物理2　第1章「複素数と複素平面（極形式・$n$ 乗根・振動と波）」}{2026-11-25}
+\noteprint{数理物理2　第1章「複素数と複素平面（極形式・$n$ 乗根・振動と波）」}{2026-12-09}
 %% note-moto	problems\数理物理2\shou01\数理物理2-1.tex
 \begin{document}
 \begin{kirokuichiran}
-  \ichirangyou{\hyperlink{bt-m-001-enzan}{1}}{L1・計算}{◎○◎◎}{A}{2026-11-04 (2)記述}
-  \ichirangyou{\hyperlink{bt-m-002-roots}{2}}{L1・計算}{◎○◎}{A}{2026-11-04 (2)記述}
-  \ichirangyou{\hyperlink{bt-m-003-demoivre}{3}}{L1・計算}{◎◎◎}{S}{2026-11-04}
-  \ichirangyou{\hyperlink{bt-m-006-kyousei}{4}}{L2・計算}{◎○△○}{B}{2026-11-04 (2)記述 (3)立式 (4)記述}
-  \ichirangyou{5}{L2・計算}{}{未着手}{}
-  \ichirangyou{6}{L3・導出}{}{未着手}{}
-  \ichirangyou{7}{L3・導出}{}{未着手}{}
-  \ichirangyou{8}{L4・導出}{}{未着手}{}
+  \ichiranshuukei{1}{2}{1}{0}{4}{\fukushuu{bt-m-006-kyousei}{4}}
+  \ichirangyou{\hyperlink{bt-m-001-enzan}{1}}{L1・計算}{\hantei{◎}\hantei{○}\hantei{◎}\hantei{◎}}{A}{2026-11-04}{}{(2)記述}
+  \ichirangyou{\hyperlink{bt-m-002-roots}{2}}{L1・計算}{\hantei{◎}\hantei{○}\hantei{◎}}{A}{2026-11-04}{}{(2)記述}
+  \ichirangyou{\hyperlink{bt-m-003-demoivre}{3}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-11-04}{}{}
+  \ichirangyou[y]{\hyperlink{bt-m-006-kyousei}{4}}{L2・計算}{\hantei{◎}\hantei{○}\hantei{△}\hantei{○}}{B}{2026-11-04}{}{(2)記述 (3)立式 (4)記述}
+  \ichirangyou{5}{L2・計算}{}{未着手}{}{}{}
+  \ichirangyou{6}{L3・導出}{}{未着手}{}{}{}
+  \ichirangyou{7}{L3・導出}{}{未着手}{}{}{}
+  \ichirangyou{8}{L4・導出}{}{未着手}{}{}{}
 \end{kirokuichiran}
 
 \mondaihen
@@ -74,10 +75,10 @@ z_{2}^{8}&=16\kakimachigai{\ee^{6\pi}}{\ee^{6\pi\ii}}=16
   \frac{z_{1}}{z_{2}}&=\frac{z_{1}\overline{z_{2}}}{\abs{z_{2}}^{2}}=\frac{(\sqrt{3}+\ii)(-1-\ii)}{2}\\
   &=\frac{-\sqrt{3}-\sqrt{3}\,\ii-\ii-\ii^{2}}{2}=\frac{1-\sqrt{3}}{2}-\frac{1+\sqrt{3}}{2}\ii
 \end{align*}
-\shoumonkai{2} $\abs{z_{1}}=\sqrt{3+1}=2$ で、$\cos\theta_{1}=\sqrt{3}/2$、$\sin\theta_{1}=1/2$ だから $\theta_{1}=\pi/6$ である。$\abs{z_{2}}=\sqrt{1+1}=\sqrt{2}$ で、$\cos\theta_{2}=-1/\sqrt{2}$、$\sin\theta_{2}=1/\sqrt{2}$（第2象限）だから $\theta_{2}=3\pi/4$ である。
-\shoumonkai{3} 積は偏角の和、商は偏角の差になるので、次のようになる。偏角はどちらも $-\pi<\theta\le\pi$ に入っている。
+\shoumonkai{2} $\abs{z_{1}}=\sqrt{3+1}=2$ で、$\cos\theta_{1}=\sqrt{3}/2$、$\sin\theta_{1}=1/2$ だから $\theta_{1}=\pi/6$ である。$\abs{z_{2}}=\sqrt{1+1}=\sqrt{2}$ で、\daiji{$\cos\theta_{2}=-1/\sqrt{2}$、$\sin\theta_{2}=1/\sqrt{2}$（第2象限）だから $\theta_{2}=3\pi/4$ である。}
+\shoumonkai{3} 積は偏角の和、商は偏角の差になるので、次のようになる。\daiji{偏角はどちらも $-\pi<\theta\le\pi$ に入っている。}
 \[ z_{1}z_{2}=2\sqrt{2}\,\ee^{\ii(\pi/6+3\pi/4)}=2\sqrt{2}\,\ee^{11\pi\ii/12},\qquad \frac{z_{1}}{z_{2}}=\frac{2}{\sqrt{2}}\ee^{\ii(\pi/6-3\pi/4)}=\sqrt{2}\,\ee^{-7\pi\ii/12} \]
-$z_{1}z_{2}$ の極形式の実部・虚部を (1) と比べると次のようになる。
+\daiji{$z_{1}z_{2}$ の極形式の実部・虚部を (1) と比べると}次のようになる。
 \begin{align*}
   \cos\frac{11\pi}{12}&=\frac{-(\sqrt{3}+1)}{2\sqrt{2}}=-\frac{\sqrt{6}+\sqrt{2}}{4},\\
   \sin\frac{11\pi}{12}&=\frac{\sqrt{3}-1}{2\sqrt{2}}=\frac{\sqrt{6}-\sqrt{2}}{4}
@@ -140,7 +141,7 @@ z^{4}&=16\ee^{\ii\frac{2}{3}\pi}\\
 \keisan \shoumonkai{1} 絶対値は $\sqrt{8^{2}+(8\sqrt{3})^{2}}=\sqrt{64+192}=16$ である。$\cos\varphi=-8/16=-1/2$、$\sin\varphi=8\sqrt{3}/16=\sqrt{3}/2$ だから $\varphi=2\pi/3$ で、右辺は $16\ee^{2\pi\ii/3}$ である。
 \shoumonkai{2} $z=r\ee^{\ii\theta}$（$r>0$）とおくと $z^{4}=r^{4}\ee^{4\ii\theta}$ だから、絶対値と偏角を比べて次の条件を得る。
 \[ r^{4}=16,\qquad 4\theta=\frac{2\pi}{3}+2\pi k\quad(k\text{ は整数}) \]
-$r$ は正の実数なので $r=2$、$\theta=\pi/6+k\pi/2$ である。$k=0,1,2,3$ で異なる4点が得られ、$k=4$ 以降は $k=0$ からの繰り返しになる。
+\daiji{$r$ は正の実数なので $r=2$}、$\theta=\pi/6+k\pi/2$ である。\daiji{$k=0,1,2,3$ で異なる4点が得られ、$k=4$ 以降は $k=0$ からの繰り返しになる。}
 \begin{align*}
   z_{0}&=2\ee^{\ii\pi/6}=\sqrt{3}+\ii, & z_{1}&=2\ee^{2\pi\ii/3}=-1+\sqrt{3}\,\ii,\\
   z_{2}&=2\ee^{7\pi\ii/6}=-\sqrt{3}-\ii, & z_{3}&=2\ee^{5\pi\ii/3}=1-\sqrt{3}\,\ii
@@ -151,7 +152,7 @@ $r$ は正の実数なので $r=2$、$\theta=\pi/6+k\pi/2$ である。$k=0,1,2,
   z_{0}+z_{1}+z_{2}+z_{3}&=z_{0}(1+\ii+\ii^{2}+\ii^{3})=z_{0}(1+\ii-1-\ii)=0,\\
   z_{0}z_{1}z_{2}z_{3}&=z_{0}^{4}\,\ii^{0+1+2+3}=z_{0}^{4}\,\ii^{6}=-z_{0}^{4}=-(-8+8\sqrt{3}\,\ii)=8-8\sqrt{3}\,\ii
 \end{align*}
-図形で見ると、$z_{2}=-z_{0}$、$z_{3}=-z_{1}$ で、正方形の向かい合う頂点は原点について対称だから、2つずつ打ち消し合って和は0になる（正方形の重心が原点にある）。積は、右辺を $w=-8+8\sqrt{3}\,\ii$ とおいた $z^{4}-w=(z-z_{0})(z-z_{1})(z-z_{2})(z-z_{3})$ の定数項を比べた $z_{0}z_{1}z_{2}z_{3}=-w$ とも一致する。
+図形で見ると、\daiji{$z_{2}=-z_{0}$、$z_{3}=-z_{1}$ で、正方形の向かい合う頂点は原点について対称だから、2つずつ打ち消し合って和は0になる}（正方形の重心が原点にある）。積は、右辺を $w=-8+8\sqrt{3}\,\ii$ とおいた $z^{4}-w=(z-z_{0})(z-z_{1})(z-z_{2})(z-z_{3})$ の定数項を比べた $z_{0}z_{1}z_{2}z_{3}=-w$ とも一致する。
 \kotae{\shoumonkai{1} $16\ee^{2\pi\ii/3}$ \shoumonkai{2} $\sqrt{3}+\ii$，$-1+\sqrt{3}\,\ii$，$-\sqrt{3}-\ii$，$1-\sqrt{3}\,\ii$（原点を中心とする1辺 $2\sqrt{2}$ の正方形の頂点） \shoumonkai{3} 和 $0$，積 $8-8\sqrt{3}\,\ii$}
 \begin{ronten}
   \item \shoumonkai{2} $r$ は正の実数なので，$r^{4}=16$ から $r=2$ だけをとることを述べる。
@@ -295,25 +296,25 @@ $\omega=\qty{4.0}{\radian\per\second}$　$\abs{A}=\qty{0.50}{\metre}$　$\delta=
 \end{kizuki}
 \begin{tadashii}
 \houshin (1) 実係数であることを使い、複素方程式の両辺の実部をとる。(2) $z=A\ee^{\ii\omega t}$ を代入すると微分が $\ii\omega$ を掛ける操作になり、代数方程式になる。(3) $1/A$ の実部・虚部から絶対値と偏角を読む。(4) 数値を代入する。
-\keisan \shoumonkai{1} $z(t)=x(t)+\ii y(t)$（$x,y$ は実数値の関数）とすると、実部をとる操作と微分は交換する。
+\keisan \shoumonkai{1} $z(t)=x(t)+\ii y(t)$（$x,y$ は実数値の関数）とすると、\daiji{実部をとる操作と微分は交換する。}
 \[ \dv{z}{t}=\dv{x}{t}+\ii\dv{y}{t} \]
-係数 $m,\gamma,k$ が実数なので、左辺の実部は次のようになる。
+\daiji{係数 $m,\gamma,k$ が実数なので、}左辺の実部は次のようになる。
 \[ \Re\left(m\dv[2]{z}{t}+\gamma\dv{z}{t}+kz\right)=m\dv[2]{x}{t}+\gamma\dv{x}{t}+kx \]
 右辺の実部は $\Re(F_{0}\ee^{\ii\omega t})=F_{0}\cos\omega t$ である。よって複素方程式の両辺の実部をとると、$x=\Re z$ がもとの運動方程式を満たす（係数が複素数なら、実部に $y$ が混ざってこの議論は成り立たない）。
 \shoumonkai{2} $z=A\ee^{\ii\omega t}$ のとき、微分は次のようになる。
 \[ \dv{z}{t}=\ii\omega A\ee^{\ii\omega t},\qquad \dv[2]{z}{t}=-\omega^{2}A\ee^{\ii\omega t} \]
 代入して $\ee^{\ii\omega t}$（$\neq0$）で割ると次のようになる。
 \[ (k-m\omega^{2}+\ii\gamma\omega)A=F_{0}\quad\Longrightarrow\quad A=\frac{F_{0}}{k-m\omega^{2}+\ii\gamma\omega} \]
-$\gamma\omega>0$ なので分母は0にならない。
+\daiji{$\gamma\omega>0$ なので分母は0にならない。}
 \shoumonkai{3} 絶対値は次のとおり。
 \[ \abs{A}=\frac{F_{0}}{\abs{k-m\omega^{2}+\ii\gamma\omega}}=\frac{F_{0}}{\sqrt{(k-m\omega^{2})^{2}+\gamma^{2}\omega^{2}}} \]
 $A=\abs{A}\ee^{-\ii\delta}$ から次の式が成り立つ。
 \[ \frac{1}{A}=\frac{\ee^{\ii\delta}}{\abs{A}}=\frac{k-m\omega^{2}+\ii\gamma\omega}{F_{0}} \]
-実部・虚部を比べると $\cos\delta=\abs{A}(k-m\omega^{2})/F_{0}$、$\sin\delta=\abs{A}\gamma\omega/F_{0}>0$ で、$0<\delta<\pi$ と合う。$k\neq m\omega^{2}$ のとき $\tan\delta=\gamma\omega/(k-m\omega^{2})$ であり、$k=m\omega^{2}$ のときは $\cos\delta=0$ で $\delta=\pi/2$ である。このとき $x(t)$ は次のようになる。
+実部・虚部を比べると $\cos\delta=\abs{A}(k-m\omega^{2})/F_{0}$、\daiji{$\sin\delta=\abs{A}\gamma\omega/F_{0}>0$ で、$0<\delta<\pi$ と合う。$\tan\delta$ だけでは象限が決まらないので、$\cos\delta$ の符号で象限を決める（$k<m\omega^{2}$ なら第2象限）。}$k\neq m\omega^{2}$ のとき $\tan\delta=\gamma\omega/(k-m\omega^{2})$ であり、$k=m\omega^{2}$ のときは $\cos\delta=0$ で $\delta=\pi/2$ である。このとき $x(t)$ は次のようになる。
 \[ x(t)=\Re\left(\abs{A}\ee^{\ii(\omega t-\delta)}\right)=\abs{A}\cos(\omega t-\delta) \]
 \shoumonkai{4} $\omega=\qty{3.0}{\radian\per\second}$ のとき、$k-m\omega^{2}=8.0-0.50\times9.0=\qty{3.5}{\newton\per\metre}$、$\gamma\omega=\qty{3.0}{\newton\per\metre}$ である。
 \[ \abs{A}=\frac{\qty{2.0}{\newton}}{\sqrt{3.5^{2}+3.0^{2}}\,\unit{\newton\per\metre}}=\frac{2.0}{\sqrt{21.25}}\,\unit{\metre}=\qty{0.434}{\metre} \]
-$\cos\delta>0$ なので $\delta$ は第1象限にあり、$\delta=\arctan(3.0/3.5)=\qty{0.709}{\radian}$ である。$\omega=\qty{4.0}{\radian\per\second}$ のときは $k-m\omega^{2}=8.0-0.50\times16=0$ なので、$\delta=\pi/2$ である。振幅は次のとおり。
+$\cos\delta>0$ なので $\delta$ は第1象限にあり、$\delta=\arctan(3.0/3.5)=\qty{0.709}{\radian}$ である。$\omega=\qty{4.0}{\radian\per\second}$ のときは \daiji{$k-m\omega^{2}=8.0-0.50\times16=0$ なので、$\tan\delta$ は定まらないが、$\cos\delta=0$ から $\delta=\pi/2$ である。}振幅は次のとおり。
 \[ \abs{A}=\frac{F_{0}}{\gamma\omega}=\frac{\qty{2.0}{\newton}}{\qty{4.0}{\newton\per\metre}}=\qty{0.50}{\metre} \]
 \kotae{\shoumonkai{1} 係数が実数で，実部をとる操作と微分が交換するので，複素方程式の両辺の実部をとるともとの方程式になる \shoumonkai{2} $A=\frac{F_{0}}{k-m\omega^{2}+\ii\gamma\omega}$ \shoumonkai{3} $\abs{A}=\frac{F_{0}}{\sqrt{(k-m\omega^{2})^{2}+\gamma^{2}\omega^{2}}}$，$\tan\delta=\gamma\omega/(k-m\omega^{2})$，$x(t)=\abs{A}\cos(\omega t-\delta)$ \shoumonkai{4} $\omega=\qty{3.0}{\radian\per\second}$：$\abs{A}=\qty{0.43}{\metre}$，$\delta=\qty{0.71}{\radian}$．$\omega=\qty{4.0}{\radian\per\second}$：$\abs{A}=\qty{0.50}{\metre}$，$\delta=\pi/2$}
 \begin{ronten}

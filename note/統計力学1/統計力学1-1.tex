@@ -1,15 +1,16 @@
 \documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
 \input{../../../templates/note.tex}
-\noteprint{統計力学1　第1章「統計力学とは（熱力学の復習）」}{2026-11-25}
+\noteprint{統計力学1　第1章「統計力学とは（熱力学の復習）」}{2026-12-09}
 %% note-moto	problems\統計力学1\shou01\統計力学1-1.tex
 \begin{document}
 \begin{kirokuichiran}
-  \ichirangyou{\hyperlink{bt-m-003-thermo}{1}}{L1・計算}{◎◎◎◎}{S}{2026-11-11 2回目}
-  \ichirangyou{\hyperlink{bt-m-039-saikousei}{2}}{L1・計算}{◎◎◎◎}{S}{2026-11-11}
-  \ichirangyou{\hyperlink{bt-m-056-maxwell}{3}}{L2・計算}{◎◎◎○}{C}{2026-11-11 ヒント2 (4)記述}
-  \ichirangyou{\hyperlink{bt-m-057-legendre}{4}}{L2・計算}{○○◎◎}{C}{2026-11-11 ヒント2 (1)記述 (2)記述}
-  \ichirangyou{5}{L3・導出}{}{未着手}{}
-  \ichirangyou{6}{L4・導出}{}{未着手}{}
+  \ichiranshuukei{2}{0}{0}{2}{2}{\fukushuu{bt-m-056-maxwell}{3}\fukushuu{bt-m-057-legendre}{4}}
+  \ichirangyou{\hyperlink{bt-m-003-thermo}{1}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-11-11}{2回目}{}
+  \ichirangyou{\hyperlink{bt-m-039-saikousei}{2}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-11-11}{}{}
+  \ichirangyou[y]{\hyperlink{bt-m-056-maxwell}{3}}{L2・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{○}}{C}{2026-11-11}{ヒント2}{(4)記述 \saihatsu}
+  \ichirangyou[y]{\hyperlink{bt-m-057-legendre}{4}}{L2・計算}{\hantei{○}\hantei{○}\hantei{◎}\hantei{◎}}{C}{2026-11-11}{ヒント2}{(1)記述 (2)記述 \saihatsu}
+  \ichirangyou{5}{L3・導出}{}{未着手}{}{}{}
+  \ichirangyou{6}{L4・導出}{}{未着手}{}{}{}
 \end{kirokuichiran}
 
 \youtenseiri
@@ -191,20 +192,20 @@ U(T_{2},2V)&=\frac{3nRT_{2}}{2}-\frac{an^{2}}{2V}
 \houshin ギブスの関係式から $(\partial U/\partial V)_{T}$ を $(\partial S/\partial V)_{T}$ で書き，マクスウェルの関係式で状態方程式だけで計算できる形にする。$C_{V}$ の体積依存性も状態方程式から決まるので，体積の大きい極限の値と合わせて $U$ と $S$ を組み立てる。自由膨張は $U$ 一定の不可逆過程なので，前後の状態を $U$ の保存で結び，$S$ は状態量として差をとる。
 \keisan \shoumonkai{1} $\dd U=T\,\dd S-p\,\dd V$ で $T$ を一定にして $\dd V$ で割ると
 \[ \left(\pdv{U}{V}\right)_{T}=T\left(\pdv{S}{V}\right)_{T}-p \]
-$\dd F=-S\,\dd T-p\,\dd V$ より $S=-(\partial F/\partial T)_{V}$，$p=-(\partial F/\partial V)_{T}$ で，2階微分の順序を入れ替えると $(\partial S/\partial V)_{T}=(\partial p/\partial T)_{V}$。よって示すべき式が得られる。この気体では $(\partial p/\partial T)_{V}=nR/(V-nb)$ なので
+$\dd F=-S\,\dd T-p\,\dd V$ より $S=-(\partial F/\partial T)_{V}$，$p=-(\partial F/\partial V)_{T}$ で，\daiji{2階微分の順序を入れ替えると $(\partial S/\partial V)_{T}=(\partial p/\partial T)_{V}$}。よって示すべき式が得られる。この気体では $(\partial p/\partial T)_{V}=nR/(V-nb)$ なので
 \[ \left(\pdv{U}{V}\right)_{T}=\frac{nRT}{V-nb}-\left(\frac{nRT}{V-nb}-\frac{an^{2}}{V^{2}}\right)=\frac{an^{2}}{V^{2}} \]
 \shoumonkai{2} (1) の式を $V$ 一定で $T$ について微分し，偏微分の順序を入れ替える。
 \[ \left(\pdv{C_{V}}{V}\right)_{T}=\pdv{}{T}\left[T\left(\pdv{p}{T}\right)_{V}-p\right]_{V}=\left(\pdv{p}{T}\right)_{V}+T\left(\pdv[2]{p}{T}\right)_{V}-\left(\pdv{p}{T}\right)_{V}=T\left(\pdv[2]{p}{T}\right)_{V} \]
-$p$ は $T$ の1次式なのでこれは $0$ で，$C_{V}$ は $V$ によらない。$V\to\infty$ での値が $3nR/2$（$T$ によらない）なので，任意の $V$ で $C_{V}=3nR/2$。$U$ は $(\partial U/\partial T)_{V}=3nR/2$ と (1) を満たすので
+$p$ は $T$ の1次式なのでこれは $0$ で，\daiji{$C_{V}$ は $V$ によらない。$V\to\infty$ での値が $3nR/2$（$T$ によらない）なので，任意の $V$ で $C_{V}=3nR/2$}。$U$ は $(\partial U/\partial T)_{V}=3nR/2$ と (1) を満たすので
 \[ U(T,V)=\frac{3}{2}nRT-\frac{an^{2}}{V} \]
-（$V\to\infty$ で $3nRT/2$ になるので，加える定数は $0$）。
+（\daiji{$V\to\infty$ で $3nRT/2$ になるので，加える定数は $0$}）。
 \shoumonkai{3} $\dd S=(\partial S/\partial T)_{V}\dd T+(\partial S/\partial V)_{T}\dd V$ で，$(\partial S/\partial T)_{V}=C_{V}/T$，$(\partial S/\partial V)_{T}=(\partial p/\partial T)_{V}=nR/(V-nb)$。積分して
 \[ S(T,V)=\frac{3}{2}nR\log T+nR\log(V-nb)+S_{0} \]
 \shoumonkai{4} 自由膨張では外部との熱も仕事も $0$ なので $U$ が保存する。膨張前の温度を $T_{1}=\qty{300}{\kelvin}$，膨張後を $T_{2}$ として
 \[ \frac{3}{2}nRT_{1}-\frac{an^{2}}{V}=\frac{3}{2}nRT_{2}-\frac{an^{2}}{2V} \]
 より
 \[ \Delta T=T_{2}-T_{1}=-\frac{an}{3RV}=-\frac{\num{0.1355}\times\num{1.00}}{3\times\num{8.314}\times\num{1.00e-3}}\,\unit{\kelvin}=\qty{-5.43}{\kelvin} \]
-$T_{2}=\qty{294.57}{\kelvin}$ である。エントロピーは状態量なので (3) の式の差をとる。
+$T_{2}=\qty{294.57}{\kelvin}$ である。\daiji{自由膨張は不可逆過程だが，エントロピーは状態量なので，同じ始状態と終状態を結ぶ準静的な経路で求めた (3) の式の差をとってよい}。
 \[ \Delta S=\frac{3}{2}nR\log\frac{T_{2}}{T_{1}}+nR\log\frac{2V-nb}{V-nb} \]
 第1項は $\num{12.47}\times\log(\num{0.98189})\,\unit{\joule\per\kelvin}=\qty{-0.228}{\joule\per\kelvin}$，第2項は
 \[ \num{8.314}\times\log\frac{\num{1.968e-3}}{\num{0.968e-3}}\,\unit{\joule\per\kelvin}=\num{8.314}\times\num{0.7095}\,\unit{\joule\per\kelvin}=\qty{5.899}{\joule\per\kelvin} \]
@@ -336,8 +337,8 @@ $p=U/V$ より
 \[ p=\left(\frac{AT}{3}\right)^{3/2}\left(\frac{N}{V}\right)^{1/2} \]
 $TS=3U$ なので
 \[ F=U-TS=-2U=-2\left(\frac{AT}{3}\right)^{3/2}(NV)^{1/2} \]
-（確認：$-(\partial F/\partial V)_{T,N}=(AT/3)^{3/2}N^{1/2}V^{-1/2}=p$。）
-\shoumonkai{3} 状態方程式を $V$ について解くと $V=N(AT/3)^{3}/p^{2}$。$pV=U$ なので $G=F+pV=-2U+U=-U$ で，$U=pV=N(AT/3)^{3}/p$ を使うと
+\daiji{$F$ は自然な変数 $T$，$V$，$N$ の関数として書き，$U$ や $S$ を残さない}。（確認：$-(\partial F/\partial V)_{T,N}=(AT/3)^{3/2}N^{1/2}V^{-1/2}=p$。）
+\shoumonkai{3} \daiji{$G$ の自然な変数は $T$，$p$，$N$ なので，$V$ を消して書く}。状態方程式を $V$ について解くと $V=N(AT/3)^{3}/p^{2}$。$pV=U$ なので $G=F+pV=-2U+U=-U$ で，$U=pV=N(AT/3)^{3}/p$ を使うと
 \[ G(T,p,N)=-\frac{N}{p}\left(\frac{AT}{3}\right)^{3} \]
 (1) の $\mu=-U/N$ に $U=N(AT/3)^{3}/p$ を入れると $\mu=-(AT/3)^{3}/p$ で，$G=\mu N$ が成り立つ。
 \shoumonkai{4} $\mu(T,p)=-(A/3)^{3}T^{3}/p$ を微分する。

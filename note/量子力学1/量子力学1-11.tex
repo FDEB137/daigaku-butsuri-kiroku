@@ -1,20 +1,21 @@
 \documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
 \input{../../../templates/note.tex}
-\noteprint{量子力学1　第11章「連続スペクトル：運動量の固有関数と運動量表示」}{2026-11-25}
+\noteprint{量子力学1　第11章「連続スペクトル：運動量の固有関数と運動量表示」}{2026-12-09}
 %% note-moto	problems\量子力学1\shou11\量子力学1-11.tex
 \begin{document}
 \begin{kirokuichiran}
-  \ichirangyou{\hyperlink{bt-m-057-eigen}{1}}{L1・計算}{◎◎○}{A}{2026-11-04 (3)記述}
-  \ichirangyou{\hyperlink{bt-m-058-delta}{2}}{L1・計算}{◎△◎}{B}{2026-11-04 (2)計算}
-  \ichirangyou{\hyperlink{bt-m-059-ring}{3}}{L1・計算}{○△△△}{C}{2026-11-04 (1)記述 (2)立式 (3)未着手 (4)未着手}
-  \ichirangyou{\hyperlink{bt-m-060-meaning}{4}}{L2・計算}{▲◎◎◎}{B}{2026-11-07 (1)立式}
-  \ichirangyou{\hyperlink{bt-m-061-gauss}{5}}{L2・計算}{◎○◎}{A}{2026-11-07 (2)記述}
-  \ichirangyou{\hyperlink{bt-m-062-complete}{6}}{L2・計算}{○◎◎}{A}{2026-11-07 (1)記述}
-  \ichirangyou{\hyperlink{bt-m-132-continuum}{7}}{L2・計算}{▲◎△△}{C}{2026-11-07 (1)方針 (3)未着手 (4)立式}
-  \ichirangyou{\hyperlink{bt-m-054-mom}{8}}{L3・導出}{◎○◎△×}{C}{2026-11-07 (2)記述 (4)未着手 (5)未着手}
-  \ichirangyou{9}{L3・導出}{}{未着手}{}
-  \ichirangyou{10}{L3・導出}{}{未着手}{}
-  \ichirangyou{11}{L4・計算}{}{未着手}{}
+  \ichiranshuukei{0}{3}{2}{3}{3}{\fukushuu{bt-m-058-delta}{2}\fukushuu{bt-m-059-ring}{3}\fukushuu{bt-m-060-meaning}{4}\fukushuu{bt-m-132-continuum}{7}\fukushuu{bt-m-054-mom}{8}}
+  \ichirangyou{\hyperlink{bt-m-057-eigen}{1}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{○}}{A}{2026-11-04}{}{(3)記述 \saihatsu}
+  \ichirangyou[y]{\hyperlink{bt-m-058-delta}{2}}{L1・計算}{\hantei{◎}\hantei{△}\hantei{◎}}{B}{2026-11-04}{}{(2)計算 \saihatsu}
+  \ichirangyou[y]{\hyperlink{bt-m-059-ring}{3}}{L1・計算}{\hantei{○}\hantei{△}\hantei{△}\hantei{△}}{C}{2026-11-04}{}{(1)記述 (2)立式 (3)未着手 (4)未着手 \saihatsu}
+  \ichirangyou[y]{\hyperlink{bt-m-060-meaning}{4}}{L2・計算}{\hantei{▲}\hantei{◎}\hantei{◎}\hantei{◎}}{B}{2026-11-07}{}{(1)立式 \saihatsu}
+  \ichirangyou{\hyperlink{bt-m-061-gauss}{5}}{L2・計算}{\hantei{◎}\hantei{○}\hantei{◎}}{A}{2026-11-07}{}{(2)記述 \saihatsu}
+  \ichirangyou{\hyperlink{bt-m-062-complete}{6}}{L2・計算}{\hantei{○}\hantei{◎}\hantei{◎}}{A}{2026-11-07}{}{(1)記述 \saihatsu}
+  \ichirangyou[y]{\hyperlink{bt-m-132-continuum}{7}}{L2・計算}{\hantei{▲}\hantei{◎}\hantei{△}\hantei{△}}{C}{2026-11-07}{}{(1)方針 (3)未着手 (4)立式 \saihatsu}
+  \ichirangyou[y]{\hyperlink{bt-m-054-mom}{8}}{L3・導出}{\hantei{◎}\hantei{○}\hantei{◎}\hantei{△}\hantei{×}}{C}{2026-11-07}{}{(2)記述 (4)未着手 (5)未着手 \saihatsu}
+  \ichirangyou{9}{L3・導出}{}{未着手}{}{}{}
+  \ichirangyou{10}{L3・導出}{}{未着手}{}{}{}
+  \ichirangyou{11}{L4・計算}{}{未着手}{}{}{}
 \end{kirokuichiran}
 
 \mondaihen
@@ -106,11 +107,11 @@
 
 \shoumonkai{2} $\vect{k}\cdot\vect{a}$ は実数なので $\abs{\ee^{\ii\vect{k}\cdot\vect{a}}}^{2}=1$ であり，
 \[ \abs{\phi_{\vect{k}}(\vect{a})}^{2}\dd V=\frac{1}{(2\pi)^{3}}\abs{\ee^{\ii\vect{k}\cdot\vect{a}}}^{2}\dd V=\frac{\dd V}{(2\pi)^{3}} \]
-となり，$\vect{a}$ を含まない。全空間で積分すると，被積分関数が定数 $1/(2\pi)^{3}$ なので体積とともに発散し，$\phi_{\vect{k}}$ は規格化できない。したがってこの量は絶対的な確率ではなく，相対的な確率（比）として読む。位置 $\vect{a}$ と $\vect{b}$ のまわりの同じ体積 $\dd V$ に見出す確率の比は $1$ で，粒子はどこにも同じ割合で見出される。つまり運動量が確定した状態では，粒子の位置はまったく定まらない。
+となり，$\vect{a}$ を含まない。\daiji{全空間で積分すると，被積分関数が定数 $1/(2\pi)^{3}$ なので体積とともに発散し，$\phi_{\vect{k}}$ は規格化できない。したがってこの量は絶対的な確率ではなく，相対的な確率（比）として読む。}位置 $\vect{a}$ と $\vect{b}$ のまわりの同じ体積 $\dd V$ に見出す確率の比は $1$ で，粒子はどこにも同じ割合で見出される。つまり運動量が確定した状態では，粒子の位置はまったく定まらない。
 
 \shoumonkai{3} (1) から $\hat{\vect{p}}\phi_{\pm\vect{k}}=\pm\hbar\vect{k}\,\phi_{\pm\vect{k}}$ なので
 \[ \hat{\vect{p}}\chi=\frac{\hbar\vect{k}}{\sqrt{2}}\left[\phi_{\vect{k}}-\phi_{-\vect{k}}\right] \]
-である。$\vect{k}\neq\vect{0}$ では $\phi_{\vect{k}}$ と $\phi_{-\vect{k}}$ は比例しない関数なので，これは $\chi$ の定数倍ではなく，$\chi$ は $\hat{\vect{p}}$ の固有関数でない。一方，$\hat{\vect{p}}\cdot\hat{\vect{p}}\,\phi_{\pm\vect{k}}=(\pm\hbar\vect{k})\cdot(\pm\hbar\vect{k})\,\phi_{\pm\vect{k}}=\hbar^{2}k^{2}\phi_{\pm\vect{k}}$（$k=\abs{\vect{k}}$）は符号によらないので，$\hat{\vect{p}}^{2}\chi=\hbar^{2}k^{2}\chi$ となり，$\chi$ は $\hat{\vect{p}}^{2}$ の固有関数である。確率密度は $\ee^{\ii\theta}+\ee^{-\ii\theta}=2\cos\theta$ から
+である。\daiji{$\vect{k}\neq\vect{0}$ では $\phi_{\vect{k}}$ と $\phi_{-\vect{k}}$ は比例しない関数なので，これは $\chi$ の定数倍ではなく}，$\chi$ は $\hat{\vect{p}}$ の固有関数でない。一方，$\hat{\vect{p}}\cdot\hat{\vect{p}}\,\phi_{\pm\vect{k}}=(\pm\hbar\vect{k})\cdot(\pm\hbar\vect{k})\,\phi_{\pm\vect{k}}=\hbar^{2}k^{2}\phi_{\pm\vect{k}}$（$k=\abs{\vect{k}}$）は符号によらないので，$\hat{\vect{p}}^{2}\chi=\hbar^{2}k^{2}\chi$ となり，$\chi$ は $\hat{\vect{p}}^{2}$ の固有関数である。確率密度は $\ee^{\ii\theta}+\ee^{-\ii\theta}=2\cos\theta$ から
 \[ \abs{\chi(\vect{r})}^{2}=\frac{1}{2(2\pi)^{3}}\abs{2\cos(\vect{k}\cdot\vect{r})}^{2}=\frac{2\cos^{2}(\vect{k}\cdot\vect{r})}{(2\pi)^{3}} \]
 なので，確率の比は $\cos^{2}(\vect{k}\cdot\vect{a})/\cos^{2}(\vect{k}\cdot\vect{b})$ である。
 \kotae{\shoumonkai{1} $\hat{\vect{p}}\phi_{\vect{k}}=\hbar\vect{k}\,\phi_{\vect{k}}$（固有値 $\hbar\vect{k}$） \shoumonkai{2} $\dd V/(2\pi)^{3}$（$\vect{a}$ によらない。規格化できないので比として読み，位置はまったく定まらない） \shoumonkai{3} $\hat{\vect{p}}$ の固有関数ではなく，$\hat{\vect{p}}^{2}$ の固有関数（固有値 $\hbar^{2}k^{2}$）。確率の比は $\cos^{2}(\vect{k}\cdot\vect{a})/\cos^{2}(\vect{k}\cdot\vect{b})$}
@@ -253,7 +254,7 @@ E_{1}&=\frac{2\pi^{2}\hbar^{2}}{mL^{2}}=\qty{2.41e-19}{\joule}\\
 \houshin 1階の固有値方程式を解き，周期的境界条件で固有値を決める。規格化は区間 $0\le x\le L$ で行う。エネルギーは $\hat{p}^{2}/(2m)$ の固有値として求める。
 \keisan \shoumonkai{1} 固有値方程式 $-\ii\hbar\,\dd\phi/\dd x=p\phi$ の解は $\phi(x)=A\,\ee^{\ii px/\hbar}$ である。$\phi(L)=\phi(0)$ から $\ee^{\ii pL/\hbar}=1$，つまり $pL/\hbar=2\pi n$（$n$ は整数）なので
 \[ p_{n}=\frac{2\pi\hbar n}{L}\qquad(n=0,\pm1,\pm2,\ldots) \]
-である。$\phi'(x)=(\ii p/\hbar)\phi(x)$ なので，$\phi(L)=\phi(0)$ が成り立てば $\phi'(L)=\phi'(0)$ も自動的に成り立つ。
+である。\daiji{$\phi'(x)=(\ii p/\hbar)\phi(x)$ なので，$\phi(L)=\phi(0)$ が成り立てば $\phi'(L)=\phi'(0)$ も自動的に成り立つ。}
 
 \shoumonkai{2} $\abs{\phi}^{2}=\abs{A}^{2}$ なので，規格化は $\abs{A}^{2}L=1$ である。$x=0$ で正の実数になる位相をとると $A=1/\sqrt{L}$ で
 \[ \braket{x}{n}=\frac{1}{\sqrt{L}}\ee^{2\pi\ii nx/L} \]
@@ -261,16 +262,16 @@ E_{1}&=\frac{2\pi^{2}\hbar^{2}}{mL^{2}}=\qty{2.41e-19}{\joule}\\
 
 \shoumonkai{3} ポテンシャルが $0$ なので $\hat{H}=\hat{p}^{2}/(2m)$ で，$\hat{H}\braket{x}{n}=p_{n}^{2}/(2m)\,\braket{x}{n}$ となる。よって
 \[ E_{n}=\frac{p_{n}^{2}}{2m}=\frac{2\pi^{2}\hbar^{2}n^{2}}{mL^{2}} \]
-である。$E_{n}$ は $n^{2}$ だけで決まるので，$n\neq0$ の準位は $n$ と $-n$（右向きと左向きの運動量）の2重に縮退し，$n=0$（$E_{0}=0$，定数の関数）だけが縮退しない。数値は
+である。$E_{n}$ は $n^{2}$ だけで決まるので，\daiji{$n\neq0$ の準位は $n$ と $-n$（右向きと左向きの運動量）の2重に縮退し，$n=0$（$E_{0}=0$，定数の関数）だけが縮退しない。}数値は
 \[ p_{1}=\frac{2\pi\times\qty{1.055e-34}{\joule\second}}{\qty{1.00e-9}{\metre}}=\qty{6.63e-25}{\kilogram\metre\per\second} \]
 \[ E_{1}=\frac{p_{1}^{2}}{2\melec}=\frac{(\qty{6.629e-25}{\kilogram\metre\per\second})^{2}}{2\times\qty{9.109e-31}{\kilogram}}=\qty{2.412e-19}{\joule} \]
 で，有効数字3桁では $E_{1}=\qty{2.41e-19}{\joule}$ である。電子ボルトへは丸める前の値で換算し，$\qty{2.412e-19}{\joule}\div\qty{1.602e-19}{\joule\per\electronvolt}=\qty{1.51}{\electronvolt}$ である（丸めた \num{2.41} で割ると \num{1.50} になり，3桁目がずれる）。
 
 \shoumonkai{4} (3) の $E_{n}$ を井戸の式の形に書き直すと
 \[ E_{n}=\frac{2\pi^{2}\hbar^{2}n^{2}}{mL^{2}}=\frac{(2\abs{n})^{2}\pi^{2}\hbar^{2}}{2mL^{2}}=E_{2\abs{n}}^{\text{井戸}} \]
-なので，周期的境界条件の準位（$n\neq0$）は井戸の偶数番目の準位と一致し，井戸の奇数番目の準位に当たるものは無い。また周期的境界条件では $E_{0}=0$ が許されるが，井戸の最低準位は $\pi^{2}\hbar^{2}/(2mL^{2})>0$ である。運動量の固有関数 $A\,\ee^{\ii px/\hbar}$ は絶対値が $\abs{A}$ で一定なので，$A\neq0$ なら $\phi(0)=0$ を満たせない。そのため井戸では運動量の固有関数がエネルギーの固有関数になりえない。井戸の固有関数は，区間 $0\le x\le L$ の中では
+なので，周期的境界条件の準位（$n\neq0$）は井戸の偶数番目の準位と一致し，井戸の奇数番目の準位に当たるものは無い。また周期的境界条件では $E_{0}=0$ が許されるが，井戸の最低準位は $\pi^{2}\hbar^{2}/(2mL^{2})>0$ である。\daiji{運動量の固有関数 $A\,\ee^{\ii px/\hbar}$ は絶対値が $\abs{A}$ で一定なので，$A\neq0$ なら $\phi(0)=0$ を満たせない。}そのため井戸では運動量の固有関数がエネルギーの固有関数になりえない。井戸の固有関数は，区間 $0\le x\le L$ の中では
 \[ \sin\frac{n\pi x}{L}=\frac{1}{2\ii}\left(\ee^{\ii n\pi x/L}-\ee^{-\ii n\pi x/L}\right) \]
-と，運動量 $\pm n\pi\hbar/L$ の平面波を等しい重みで重ねた形に書ける（壁で反射して往復する波）。しかし区間の外では $0$ なので，全空間に広がる平面波による展開はこの2項では済まない。運動量表示 $\tilde{\phi}(k)$ は有限の区間で切れた関数の変換になり，デルタ関数の和ではなく $k$ の連続関数になる。したがって井戸のエネルギーの固有状態は運動量の固有状態ではなく，運動量は（大きさも）1つの値に定まらない。いえるのは，波動関数が実数なので $\tilde{\phi}(-k)=\tilde{\phi}(k)^{*}$ となって運動量の分布が正負で対称になり $\expval{p}=0$ であることと，$\expval{p^{2}}=2mE_{n}^{\text{井戸}}=(n\pi\hbar/L)^{2}$（Level 3 の運動量の2乗の期待値の問題の座標表示の式で確かめられる）であることである。
+と，運動量 $\pm n\pi\hbar/L$ の平面波を等しい重みで重ねた形に書ける（壁で反射して往復する波）。\daiji{しかし区間の外では $0$ なので，全空間に広がる平面波による展開はこの2項では済まない。}運動量表示 $\tilde{\phi}(k)$ は有限の区間で切れた関数の変換になり，デルタ関数の和ではなく $k$ の連続関数になる。したがって井戸のエネルギーの固有状態は運動量の固有状態ではなく，運動量は（大きさも）1つの値に定まらない。いえるのは，波動関数が実数なので $\tilde{\phi}(-k)=\tilde{\phi}(k)^{*}$ となって運動量の分布が正負で対称になり $\expval{p}=0$ であることと，$\expval{p^{2}}=2mE_{n}^{\text{井戸}}=(n\pi\hbar/L)^{2}$（Level 3 の運動量の2乗の期待値の問題の座標表示の式で確かめられる）であることである。
 \kotae{\shoumonkai{1} $p_{n}=2\pi\hbar n/L$（$n=0,\pm1,\pm2,\ldots$） \shoumonkai{2} $\braket{x}{n}=\ee^{2\pi\ii nx/L}/\sqrt{L}$ \shoumonkai{3} $E_{n}=2\pi^{2}\hbar^{2}n^{2}/(mL^{2})$。$n\neq0$ は $\pm n$ の2重縮退，$n=0$ は縮退なし。$p_{1}=\qty{6.63e-25}{\kilogram\metre\per\second}$，$E_{1}=\qty{2.41e-19}{\joule}=\qty{1.51}{\electronvolt}$ \shoumonkai{4} $E_{n}=E_{2\abs{n}}^{\text{井戸}}$。運動量の固有関数は絶対値が一定で $\phi(0)=0$ を満たせない。井戸の固有状態は運動量の固有状態ではなく，運動量は（大きさも）定まらない（区間内は $\pm n\pi\hbar/L$ の平面波の重ね合わせの形だが，区間外で $0$ のため運動量の分布は連続）。$\expval{p}=0$，$\expval{p^{2}}=(n\pi\hbar/L)^{2}$}
 \begin{ronten}
   \item \shoumonkai{1} 2つの境界条件のうち $\phi'(L)=\phi'(0)$ は，$\phi(L)=\phi(0)$ から自動的に成り立つことを述べる。
@@ -370,9 +371,9 @@ $k/\kappa-1=u$ とおく。
 \houshin (1) は逆変換を運動量の固有関数による展開と見て，離散的な場合の「展開係数の絶対値の2乗が確率」を連続に読み替える。(2)〜(4) は $\tilde{\psi}(k)$ を求め，$q=k-k_{0}$ に移して与えられた積分を使う。
 \keisan \shoumonkai{1} 逆変換
 \[ \psi(x)=\int_{-\infty}^{\infty}\tilde{\psi}(k)\phi_{k}(x)\dd k \]
-は，$\psi$ を運動量の固有関数 $\phi_{k}$（固有値 $\hbar k$）で展開した式で，$\tilde{\psi}(k)$ が展開係数にあたる。離散的な固有値 $a_{n}$ の場合は
+は，\daiji{$\psi$ を運動量の固有関数 $\phi_{k}$（固有値 $\hbar k$）で展開した式で，$\tilde{\psi}(k)$ が展開係数にあたる。}離散的な固有値 $a_{n}$ の場合は
 \[ \psi=\sum_{n}c_{n}\phi_{n} \]
-で，$\abs{c_{n}}^{2}$ が $a_{n}$ を得る確率である（要点整理）。連続な場合は和が $k$ の積分に替わり，$\abs{\tilde{\psi}(k)}^{2}\dd k$ が，固有値が $\hbar k$ から $\hbar(k+\dd k)$ の間にある確率になる。$\psi$ が規格化されていれば $\abs{\tilde{\psi}}^{2}$ の $k$ についての積分も $1$ なので（要点整理），確率分布としての条件（非負・合計 $1$）を満たす。期待値は「値×確率」の和なので，
+で，$\abs{c_{n}}^{2}$ が $a_{n}$ を得る確率である（要点整理）。連続な場合は和が $k$ の積分に替わり，$\abs{\tilde{\psi}(k)}^{2}\dd k$ が，固有値が $\hbar k$ から $\hbar(k+\dd k)$ の間にある確率になる。\daiji{$\psi$ が規格化されていれば $\abs{\tilde{\psi}}^{2}$ の $k$ についての積分も $1$ なので（要点整理），確率分布としての条件（非負・合計 $1$）を満たす。}期待値は「値×確率」の和なので，
 \[ \expval{f(p)}=\int_{-\infty}^{\infty}f(\hbar k)\abs{\tilde{\psi}(k)}^{2}\dd k \]
 となる（$f(p)=p$ とすると要点整理の $\expval{p}$ の式）。
 
@@ -384,7 +385,7 @@ $k/\kappa-1=u$ とおく。
 \[ \int_{-\infty}^{\infty}\abs{\tilde{\psi}(k)}^{2}\dd k=\frac{2\kappa^{3}}{\pi}\int_{-\infty}^{\infty}\frac{\dd q}{(\kappa^{2}+q^{2})^{2}}=\frac{2\kappa^{3}}{\pi}\cdot\frac{\pi}{2\kappa^{3}}=1 \]
 となる。
 
-\shoumonkai{3} $\abs{\tilde{\psi}}^{2}$ は $q$ の偶関数なので，$q$ の奇関数をかけた積分は $0$ になる（$q/(\kappa^{2}+q^{2})^{2}$ は大きな $\abs{q}$ で $1/\abs{q}^{3}$ のように減るので，積分は絶対収束する）。$\hbar k=\hbar(k_{0}+q)$ より
+\shoumonkai{3} \daiji{$\abs{\tilde{\psi}}^{2}$ は $q$ の偶関数なので，$q$ の奇関数をかけた積分は $0$ になる（$q/(\kappa^{2}+q^{2})^{2}$ は大きな $\abs{q}$ で $1/\abs{q}^{3}$ のように減るので，積分は絶対収束する）。}$\hbar k=\hbar(k_{0}+q)$ より
 \[ \expval{p}=\hbar k_{0}\int\abs{\tilde{\psi}}^{2}\dd q+\hbar\int q\abs{\tilde{\psi}}^{2}\dd q=\hbar k_{0} \]
 である。$(\hbar k)^{2}=\hbar^{2}(k_{0}^{2}+2k_{0}q+q^{2})$ で，$2k_{0}q$ の項は同じ理由で $0$ なので
 \[ \expval{p^{2}}=\hbar^{2}k_{0}^{2}+\hbar^{2}\,\frac{2\kappa^{3}}{\pi}\int_{-\infty}^{\infty}\frac{q^{2}\dd q}{(\kappa^{2}+q^{2})^{2}}=\hbar^{2}k_{0}^{2}+\hbar^{2}\,\frac{2\kappa^{3}}{\pi}\cdot\frac{\pi}{2\kappa}=\hbar^{2}(k_{0}^{2}+\kappa^{2}) \]
@@ -470,7 +471,7 @@ $k_{0}$：中心，$x_{0}$：位相のみ
 \[ \abs{\psi(x)}^{2}=\sqrt{\frac{2}{\pi}}\,\frac{1}{\xi}\exp\left[-\frac{2(x-x_{0})^{2}}{\xi^{2}}\right] \]
 である。$\alpha>0$ に対して $\ee^{-\alpha u^{2}}$ の全範囲の積分は，$s=\sqrt{\alpha}\,u$ とおいて $\sqrt{\pi/\alpha}$ になる。$\alpha=2/\xi^{2}$ として
 \[ \int_{-\infty}^{\infty}\abs{\psi}^{2}\dd x=\sqrt{\frac{2}{\pi}}\,\frac{1}{\xi}\sqrt{\frac{\pi\xi^{2}}{2}}=1 \]
-で規格化されている。$\abs{\psi}^{2}$ は $x=x_{0}$ について対称なので $\expval{x}=x_{0}$ である（$(x-x_{0})\abs{\psi}^{2}$ は $x_{0}$ について奇関数で，積分は $0$）。
+で規格化されている。\daiji{$\abs{\psi}^{2}$ は $x=x_{0}$ について対称なので $\expval{x}=x_{0}$ である}（$(x-x_{0})\abs{\psi}^{2}$ は $x_{0}$ について奇関数で，積分は $0$）。
 
 \shoumonkai{2} $N=(2/\pi)^{1/4}\xi^{-1/2}$，$q=k-k_{0}$ とおく。$\ee^{\ii k_{0}x}\ee^{-\ii kx}=\ee^{-\ii qx}$ で，$x=u+x_{0}$ とすると $\ee^{-\ii qx}=\ee^{-\ii qx_{0}}\ee^{-\ii qu}$ なので
 \[ \tilde{\psi}(k)=\frac{N}{\sqrt{2\pi}}\,\ee^{-\ii qx_{0}}\int_{-\infty}^{\infty}\exp\left(-\frac{u^{2}}{\xi^{2}}-\ii qu\right)\dd u \]
@@ -478,7 +479,7 @@ $k_{0}$：中心，$x_{0}$：位相のみ
 \[ -\frac{u^{2}}{\xi^{2}}-\ii qu=-\frac{1}{\xi^{2}}\left(u^{2}+\ii q\xi^{2}u\right)=-\frac{1}{\xi^{2}}\left(u+\frac{\ii q\xi^{2}}{2}\right)^{2}-\frac{q^{2}\xi^{2}}{4} \]
 となる。最後の項は
 \[ -\frac{1}{\xi^{2}}\cdot\left(-\frac{q^{2}\xi^{4}}{4}\right) \]
-を移したものである。$v=u/\xi$ とおくと $\dd u=\xi\dd v$ で，指数の第1項は $-(v+\ii q\xi/2)^{2}=-(v-\ii a)^{2}$（$a=-q\xi/2$ は実数）になる。要点整理のガウス積分から
+を移したものである。$v=u/\xi$ とおくと $\dd u=\xi\dd v$ で，指数の第1項は $-(v+\ii q\xi/2)^{2}=-(v-\ii a)^{2}$（$a=-q\xi/2$ は実数）になる。\daiji{虚数方向のずれ $a$ が実数なので，要点整理のガウス積分が使える。}その式から
 \[ \int_{-\infty}^{\infty}\exp\left(-\frac{u^{2}}{\xi^{2}}-\ii qu\right)\dd u=\xi\sqrt{\pi}\,\ee^{-q^{2}\xi^{2}/4} \]
 である。係数をまとめると
 \[ \frac{N}{\sqrt{2\pi}}\,\xi\sqrt{\pi}=\left(\frac{2}{\pi}\right)^{1/4}\frac{\sqrt{\xi}}{\sqrt{2}}=2^{1/4-1/2}\pi^{-1/4}\xi^{1/2}=\left(\frac{\xi^{2}}{2\pi}\right)^{1/4} \]
@@ -488,7 +489,7 @@ $k_{0}$：中心，$x_{0}$：位相のみ
 
 \shoumonkai{3} 位相因子 $\ee^{-\ii(k-k_{0})x_{0}}$ は絶対値 $1$ なので
 \[ \abs{\tilde{\psi}(k)}^{2}=\frac{\xi}{\sqrt{2\pi}}\exp\left[-\frac{\xi^{2}(k-k_{0})^{2}}{2}\right] \]
-で，$x_{0}$ を含まない。これは $k=k_{0}$ について対称なので，$\expval{p}=\hbar\expval{k}=\hbar k_{0}$ である。$x_{0}$（位置のずれ）は $\tilde{\psi}$ の位相 $-(k-k_{0})x_{0}$ にだけ現れ，運動量の分布を変えない。$k_{0}$（$\ee^{\ii k_{0}x}$ による波数のずれ）は $\abs{\tilde{\psi}}^{2}$ の中心を $k=k_{0}$ に移す。
+で，$x_{0}$ を含まない。\daiji{これは $k=k_{0}$ について対称なので，$\expval{p}=\hbar\expval{k}=\hbar k_{0}$ である。}$x_{0}$（位置のずれ）は $\tilde{\psi}$ の位相 $-(k-k_{0})x_{0}$ にだけ現れ，運動量の分布を変えない。$k_{0}$（$\ee^{\ii k_{0}x}$ による波数のずれ）は $\abs{\tilde{\psi}}^{2}$ の中心を $k=k_{0}$ に移す。
 \kotae{\shoumonkai{1} 規格化されている。$\expval{x}=x_{0}$ \shoumonkai{2} $\tilde{\psi}(k)=(\xi^{2}/(2\pi))^{1/4}\exp[-\xi^{2}(k-k_{0})^{2}/4-\ii(k-k_{0})x_{0}]$ \shoumonkai{3} $\abs{\tilde{\psi}(k)}^{2}=\frac{\xi}{\sqrt{2\pi}}\ee^{-\xi^{2}(k-k_{0})^{2}/2}$（$x_{0}$ によらない）。$\expval{p}=\hbar k_{0}$。$x_{0}$ は位相に，$k_{0}$ は分布の中心に現れる}
 \begin{ronten}
   \item \shoumonkai{1} $\expval{x}=x_{0}$ の根拠として，$\abs{\psi}^{2}$ が $x=x_{0}$ について対称であることを書く。
@@ -581,17 +582,17 @@ $1/4$ で $p_{-1}=-2\pi\hbar/L$，$1/4$ で $p_{-2}=-4\pi\hbar/L$
 \houshin 完全性の式（値は $1$）を内積の間に挟んで座標表示の積分に直す。与えられた状態は三角関数を指数関数に直して $\braket{x}{n}$ の重ね合わせとして読み，係数の絶対値の2乗を確率とする。
 \keisan \shoumonkai{1} 完全性の式
 \[ \int_{0}^{L}\ketbra{x}{x}\dd x=1 \]
-を $\bra{m}$ と $\ket{n}$ の間に挟むと
+を $\bra{m}$ と $\ket{n}$ の間に挟むと，\daiji{完全性の式は値が $1$（恒等演算子）なので値は変わらず}
 \[ \braket{m}{n}=\bra{m}\left(\int_{0}^{L}\ketbra{x}{x}\dd x\right)\ket{n}=\int_{0}^{L}\braket{m}{x}\braket{x}{n}\dd x \]
 となる。$\braket{m}{x}=\braket{x}{m}^{*}=\ee^{-2\pi\ii mx/L}/\sqrt{L}$ なので
 \[ \braket{m}{n}=\frac{1}{L}\int_{0}^{L}\ee^{2\pi\ii(n-m)x/L}\dd x \]
-である。$n=m$ では被積分関数が $1$ で値は $1$。$n\neq m$ では
+である。$n=m$ では被積分関数が $1$ で値は $1$。$n\neq m$ では，\daiji{被積分関数が区間 $0\le x\le L$ で整数周期の指数関数なので}
 \[ \frac{1}{L}\left[\frac{L}{2\pi\ii(n-m)}\ee^{2\pi\ii(n-m)x/L}\right]_{0}^{L}=\frac{1}{2\pi\ii(n-m)}\left(\ee^{2\pi\ii(n-m)}-1\right)=0 \]
 となる。よって $\braket{m}{n}=\delta_{mn}$ である。同じく完全性の式を $\bra{n}$ と $\ket{\psi}$ の間に挟むと
 \[ c_{n}=\braket{n}{\psi}=\int_{0}^{L}\braket{n}{x}\braket{x}{\psi}\dd x=\int_{0}^{L}\braket{x}{n}^{*}\braket{x}{\psi}\dd x \]
 となる。
 
-\shoumonkai{2} $\cos$ と $\sin$ は実数なので，$\abs{\cos\theta+\ii\sin\theta'}^{2}=\cos^{2}\theta+\sin^{2}\theta'$ である。$0$ から $L$ までの積分では $\cos^{2}(2\pi x/L)$ も $\sin^{2}(4\pi x/L)$ も整数周期にわたるので，それぞれ $L/2$ になる。よって
+\shoumonkai{2} \daiji{$\cos$ と $\sin$ は実数なので，$\abs{\cos\theta+\ii\sin\theta'}^{2}=\cos^{2}\theta+\sin^{2}\theta'$ である。}$0$ から $L$ までの積分では $\cos^{2}(2\pi x/L)$ も $\sin^{2}(4\pi x/L)$ も整数周期にわたるので，それぞれ $L/2$ になる。よって
 \[ \int_{0}^{L}\abs{\braket{x}{\psi}}^{2}\dd x=\frac{1}{L}\left(\frac{L}{2}+\frac{L}{2}\right)=1 \]
 で規格化されている。次に
 \[ \cos\frac{2\pi x}{L}=\frac{1}{2}\left(\ee^{2\pi\ii x/L}+\ee^{-2\pi\ii x/L}\right),\qquad \ii\sin\frac{4\pi x}{L}=\frac{1}{2}\left(\ee^{4\pi\ii x/L}-\ee^{-4\pi\ii x/L}\right) \]
@@ -601,7 +602,7 @@ $1/4$ で $p_{-1}=-2\pi\hbar/L$，$1/4$ で $p_{-2}=-4\pi\hbar/L$
 
 \shoumonkai{3} 測定値は $p_{n}=2\pi\hbar n/L$ で，$n=\pm1,\pm2$ のそれぞれの確率は $\abs{c_{n}}^{2}=1/4$ である。つまり $\pm2\pi\hbar/L$，$\pm4\pi\hbar/L$ が確率 $1/4$ ずつで得られる。期待値は
 \[ \expval{p}=\sum_{n}p_{n}\abs{c_{n}}^{2}=\frac{2\pi\hbar}{L}\cdot\frac{1}{4}(1-1+2-2)=0 \]
-である。エネルギーは $E_{n}=p_{n}^{2}/(2m)$ なので
+である。\daiji{$\ket{n}$ はエネルギーの固有状態でもあり（$E_{n}=p_{n}^{2}/(2m)$），同じ確率 $\abs{c_{n}}^{2}$ を重みにできる}ので
 \[ \expval{E}=\sum_{n}\frac{p_{n}^{2}}{2m}\abs{c_{n}}^{2}=\frac{1}{2m}\left(\frac{2\pi\hbar}{L}\right)^{2}\cdot\frac{1}{4}(1+1+4+4)=\frac{1}{2m}\cdot\frac{4\pi^{2}\hbar^{2}}{L^{2}}\cdot\frac{5}{2}=\frac{5\pi^{2}\hbar^{2}}{mL^{2}} \]
 である。
 \kotae{\shoumonkai{1} 完全性の式を挟むと座標表示の積分になる。$\braket{m}{n}=\delta_{mn}$，$c_{n}=\int\braket{x}{n}^{*}\braket{x}{\psi}\dd x$（積分は $0\le x\le L$） \shoumonkai{2} $c_{1}=c_{-1}=c_{2}=1/2$，$c_{-2}=-1/2$，他は $0$ \shoumonkai{3} $\pm2\pi\hbar/L$，$\pm4\pi\hbar/L$ がそれぞれ確率 $1/4$。$\expval{p}=0$，$\expval{E}=5\pi^{2}\hbar^{2}/(mL^{2})$}
@@ -676,10 +677,10 @@ $1/4$ で $p_{-1}=-2\pi\hbar/L$，$1/4$ で $p_{-2}=-4\pi\hbar/L$
 \keisan
 \shoumonkai{1} $\phi_{n}$ は規格直交なので
 \[ c_{n}=\int_{0}^{L}\phi_{n}^{*}\psi\,\dd x=\frac{1}{\sqrt{L}}\int_{-\infty}^{\infty}\ee^{-\ii k_{n}x}\psi(x)\dd x=\sqrt{\frac{2\pi}{L}}\cdot\frac{1}{\sqrt{2\pi}}\int_{-\infty}^{\infty}\ee^{-\ii k_{n}x}\psi(x)\dd x=\sqrt{\frac{2\pi}{L}}\,\tilde{\psi}(k_{n}) \]
-（$\psi$ は範囲の外で $0$ なので，積分範囲を全区間に広げた。）
+（\daiji{$\psi$ は範囲の外で $0$ なので，積分範囲を全区間に広げた。}）
 \shoumonkai{2} $\Delta k=k_{n+1}-k_{n}=2\pi/L$ である。(1) から $\abs{c_{n}}^{2}=(2\pi/L)\abs{\tilde{\psi}(k_{n})}^{2}=\Delta k\,\abs{\tilde{\psi}(k_{n})}^{2}$ なので
 \[ 1=\sum_{n}\abs{c_{n}}^{2}=\sum_{n}\Delta k\,\abs{\tilde{\psi}(k_{n})}^{2}\ \longrightarrow\ \int_{-\infty}^{\infty}\abs{\tilde{\psi}(k)}^{2}\dd k\qquad(L\to\infty,\ \Delta k\to0) \]
-となる。右辺は $k$ 軸を幅 $\Delta k$ の区間に分けたリーマン和で，間隔が $0$ に近づくと積分になる。
+となる。\daiji{右辺は $k$ 軸を幅 $\Delta k$ の区間に分けたリーマン和で，間隔が $0$ に近づくと積分になる。}
 \shoumonkai{3} 同じく $1/L=\Delta k/(2\pi)$ として
 \[ \frac{1}{L}\sum_{n}\ee^{\ii k_{n}(x-x')}=\frac{1}{2\pi}\sum_{n}\Delta k\,\ee^{\ii k_{n}(x-x')}\ \longrightarrow\ \frac{1}{2\pi}\int_{-\infty}^{\infty}\ee^{\ii k(x-x')}\dd k=\delta(x-x') \]
 （最後はデルタ関数の積分表示）。また $\phi_{n}=\sqrt{2\pi/L}\,\phi_{k_{n}}$ を規格直交性 $\int\phi_{n}^{*}\phi_{m}\dd x=\delta_{nm}$ に入れると
@@ -777,7 +778,7 @@ $k_{n}$ は間隔 $\Delta k=2\pi/L$ で並ぶので，その数はおよそ
 &=\frac{1}{\sqrt{2\pi\hbar}}\int_{-\infty}^{\infty}\ee^{-\ii px/\hbar}x\psi\dd x
 \end{align*}
 右辺は $x\psi$ のフーリエ変換である。
-\shoumonkai{2} $\ee^{-\ii px/\hbar}$ の $x$ 微分は $(-\ii p/\hbar)\ee^{-\ii px/\hbar}$ である。部分積分を2回行い，境界項は $\abs{\ee^{-\ii px/\hbar}}=1$ と，$\psi$ と $\partial\psi/\partial x$ が $x\to\pm\infty$ で $0$ になることから消える。
+\shoumonkai{2} $\ee^{-\ii px/\hbar}$ の $x$ 微分は $(-\ii p/\hbar)\ee^{-\ii px/\hbar}$ である。部分積分を2回行い，\daiji{境界項は $\abs{\ee^{-\ii px/\hbar}}=1$ と，$\psi$ と $\partial\psi/\partial x$ が $x\to\pm\infty$ で $0$ になることから消える。}
 \begin{align*}
 \int_{-\infty}^{\infty}\ee^{-\ii px/\hbar}\pdv[2]{\psi}{x}\dd x
 &=\Bigl[\ee^{-\ii px/\hbar}\pdv{\psi}{x}\Bigr]_{-\infty}^{\infty}+\frac{\ii p}{\hbar}\int_{-\infty}^{\infty}\ee^{-\ii px/\hbar}\pdv{\psi}{x}\dd x\\
@@ -785,7 +786,7 @@ $k_{n}$ は間隔 $\Delta k=2\pi/L$ で並ぶので，その数はおよそ
 &=-\frac{p^{2}}{\hbar^{2}}\int_{-\infty}^{\infty}\ee^{-\ii px/\hbar}\psi\dd x
 \end{align*}
 両辺に $1/\sqrt{2\pi\hbar}$ をかければ，$\partial^{2}\psi/\partial x^{2}$ のフーリエ変換は $-(p^{2}/\hbar^{2})\tilde{\psi}$ である。
-\shoumonkai{3} 両辺をフーリエ変換する。左辺は $t$ 微分と $x$ 積分の順序を交換して $\ii\hbar\,\partial\tilde{\psi}/\partial t$ になる。右辺の第1項は (2) から $p^{2}\tilde{\psi}/(2m)$，第2項は (1) から $-\ii\hbar F\,\partial\tilde{\psi}/\partial p$ になる。
+\shoumonkai{3} 両辺をフーリエ変換する。\daiji{左辺は $t$ 微分と $x$ 積分の順序を交換して $\ii\hbar\,\partial\tilde{\psi}/\partial t$ になる。}右辺の第1項は (2) から $p^{2}\tilde{\psi}/(2m)$，第2項は (1) から $-\ii\hbar F\,\partial\tilde{\psi}/\partial p$ になる。
 \[ \ii\hbar\pdv{\tilde{\psi}}{t}=\frac{p^{2}}{2m}\tilde{\psi}-\ii\hbar F\pdv{\tilde{\psi}}{p} \]
 これは要点整理の運動量表示の方程式で $V(x)=-Fx$ としたもの（$x$ を $\ii\hbar\,\partial/\partial p$ に置き換え）と一致する。
 \shoumonkai{4} 代入して両辺の $\ee^{-\ii Et/\hbar}$ を落とすと
@@ -795,7 +796,7 @@ $k_{n}$ は間隔 $\Delta k=2\pi/L$ で並ぶので，その数はおよそ
 である。両辺を $\tilde{\phi}$ で割って $p$ で積分すると
 \[ \tilde{\phi}(p)=C\exp\left[\frac{\ii}{\hbar F}\left(Ep-\frac{p^{3}}{6m}\right)\right] \]
 となる。どの実数の $E$ についても解がある。
-\shoumonkai{5} 指数の肩は純虚数（$E$，$p$，$F$，$\hbar$，$m$ は実数）なので，$\abs{\tilde{\phi}(p)}^{2}=\abs{C}^{2}$ で $p$ によらない。運動量の確率分布はすべての $p$ で一様で，特定の運動量の値に定まらない（平面波と同じく，通常の意味では規格化できない）。古典力学では $\dd p/\dd t=F$ が一定なので，粒子はすべての運動量の値を一定の速さで通り過ぎ，運動量が $p$ と $p+\dd p$ の間にある時間 $\dd p/F$ は $p$ によらない。これが一様な分布に対応する。第12章の Level 1 の同時測定の問題と同じく，$E$ が定まった状態では $p$ が定まらないことも表している。
+\shoumonkai{5} \daiji{指数の肩は純虚数（$E$，$p$，$F$，$\hbar$，$m$ は実数）なので，$\abs{\tilde{\phi}(p)}^{2}=\abs{C}^{2}$ で $p$ によらない。}運動量の確率分布はすべての $p$ で一様で，特定の運動量の値に定まらない（平面波と同じく，通常の意味では規格化できない）。古典力学では $\dd p/\dd t=F$ が一定なので，\daiji{粒子はすべての運動量の値を一定の速さで通り過ぎ，運動量が $p$ と $p+\dd p$ の間にある時間 $\dd p/F$ は $p$ によらない。}これが一様な分布に対応する。第12章の Level 1 の同時測定の問題と同じく，$E$ が定まった状態では $p$ が定まらないことも表している。
 \kotae{\shoumonkai{3} 運動エネルギーの項が $p^{2}\tilde{\psi}/(2m)$，$-Fx\psi$ が $-\ii\hbar F\,\partial\tilde{\psi}/\partial p$ になる（解説の式） \shoumonkai{4} $\tilde{\phi}(p)=C\exp\left[\frac{\ii(6mEp-p^{3})}{6m\hbar F}\right]$ \shoumonkai{5} $\abs{\tilde{\phi}}^{2}=\abs{C}^{2}$（$p$ によらず一様。古典的に運動量が一定の割合 $F$ で変わることに対応）}
 \begin{ronten}
   \item \shoumonkai{2} 部分積分の境界項が消える理由として，$\abs{\ee^{-\ii px/\hbar}}=1$ と，$\psi$ と $\partial\psi/\partial x$ が $x\to\pm\infty$ で $0$ になることを述べる。
