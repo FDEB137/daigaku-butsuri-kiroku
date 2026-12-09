@@ -1,0 +1,131 @@
+% 素粒子物理学 素粒子物理学-3 問題6（024-general） 解いた日 2026-12-10
+%% kotae
+\toi{1}{◎}{}
+\begin{align*}
+\hat{L}_{-}\hat{L}_{+}&=(\hat{L}_{x}-\ii\hat{L}_{y})(\hat{L}_{x}+\ii\hat{L}_{y})\\
+&=\hat{L}_{x}^{2}+\hat{L}_{y}^{2}+\ii(\hat{L}_{x}\hat{L}_{y}-\hat{L}_{y}\hat{L}_{x})\\
+&=\hat{L}^{2}-\hat{L}_{z}^{2}+\ii[\hat{L}_{x},\hat{L}_{y}]\\
+&=\hat{L}^{2}-\hat{L}_{z}^{2}-\hat{L}_{z}
+\end{align*}
+\toi{2}{○}{記述}
+\[ \norm{\hat{L}_{+}\ket{s,m}}^{2}=\matrixel{s,m}{\hat{L}_{-}\hat{L}_{+}}{s,m} \]
+\begin{align*}
+&\matrixel{s,m}{\hat{L}_{-}\hat{L}_{+}}{s,m}\\
+&=\matrixel{s,m}{\hat{L}^{2}-\hat{L}_{z}^{2}-\hat{L}_{z}}{s,m}\\
+&=\bigl(s(s+1)-m^{2}-m\bigr)\braket{s,m}{s,m}\\
+&=s(s+1)-m(m+1)
+\end{align*}
+\[ \nuke{\hat{L}_{+}\ket{s,m}=}\sqrt{s(s+1)-m(m+1)}\,\nuke{\ket{s,m+1}} \]
+\naze{係数の値は正しいが，何の係数かを表す式が無い（答案に必要な論点）。$\hat{L}_{+}\ket{s,m}$ は $\hat{L}_{z}$ の固有値 $m+1$ の状態なので $\ket{s,m+1}$ に比例し，そのノルムの2乗が上の値なので，係数を正の実数に選ぶと $\hat{L}_{+}\ket{s,m}=\sqrt{s(s+1)-m(m+1)}\,\ket{s,m+1}$ となる，と書く。ノルムの2乗を $\hat{L}_{-}\hat{L}_{+}$ の期待値にできるのは $(\hat{L}_{+})^{\dagger}=\hat{L}_{-}$ だからである。}
+\toi{3}{△}{未着手}
+\[ \hat{L}_{+}\hat{L}_{-}=\hat{L}^{2}-\hat{L}_{z}^{2}+\hat{L}_{z} \]
+\begin{align*}
+\norm{\hat{L}_{-}\ket{s,m}}^{2}&=\matrixel{s,m}{\hat{L}_{+}\hat{L}_{-}}{s,m}\\
+&=\matrixel{s,m}{\hat{L}^{2}-\hat{L}_{z}^{2}+\hat{L}_{z}}{s,m}\\
+&=\bigl(s(s+1)-m^{2}+m\bigr)\braket{s,m}{s,m}\\
+&=s(s+1)-m(m-1)
+\end{align*}
+\begin{align*}
+s(s+1)-m(m+1)&\geq0\\
+s(s+1)-m(m-1)&\geq0
+\end{align*}
+\begin{align*}
+s^{2}+s-m^{2}-m&\geq0\\
+m^{2}+m-s^{2}-s&\leq0
+\end{align*}
+\begin{align*}
+&\frac{-1-\sqrt{1+4(s^{2}+s)}}{2}\\
+&\qquad\leq m\leq\frac{-1+\sqrt{1+4(s^{2}+s)}}{2}
+\end{align*}
+\[ \therefore\ \frac{-1-(2s+1)}{2}\leq m\leq\frac{-1+(2s+1)}{2} \]
+\[ -(s+1)\leq m\leq s\quad\cdots\text{①} \]
+\begin{align*}
+s^{2}+s-m^{2}+m&\geq0\\
+m^{2}-m-s^{2}-s&\leq0
+\end{align*}
+\begin{align*}
+&\frac{1-\sqrt{1+4(s^{2}+s)}}{2}\\
+&\qquad\leq m\leq\frac{1+\sqrt{1+4(s^{2}+s)}}{2}
+\end{align*}
+\[ \frac{1-(2s+1)}{2}\leq m\leq\frac{1+(2s+1)}{2} \]
+\[ -s\leq m\leq s+1\quad\cdots\text{②} \]
+①②より
+
+（図：数直線に①の区間 $[-s-1,s]$ と②の区間 $[-s,s+1]$ を描き，重なる $[-s,s]$ に斜線）
+\[ \therefore\ -s\leq m\leq s \]
+\nuke{$2s$ は0以上の整数}
+\naze{後半の「$m=-s$ から $\hat{L}_{+}$ で1ずつ上げて $m=s$ に届くことから $2s$ が0以上の整数」が無い。$\hat{L}_{+}$ を $k$ 回作用させると $m=-s+k$ になり，ちょうど $m=s$ で止まらない（$\hat{L}_{+}\ket{s,s}=0$ で打ち切られない）と，範囲 $-s\leq m\leq s$ の外の状態ができてしまう。よって $s-(-s)=2s$ は0以上の整数で，$s=0,1/2,1,\dots$ である。$m=\pm s$ で $\hat{L}_{\pm}$ の作用が $0$ になり範囲の外へ出ないことも一言添える。}
+\toi{4}{◎}{}
+\begin{align*}
+\hat{L}_{+}\ket{3/2,-3/2}&=\sqrt{\frac{3}{2}\cdot\frac{5}{2}-\Bigl(-\frac{3}{2}\Bigr)\Bigl(-\frac{1}{2}\Bigr)}\\
+&\qquad\times\ket{3/2,-1/2}\\
+&=\sqrt{3}\ket{3/2,-1/2}\\
+\hat{L}_{+}\ket{3/2,-1/2}&=\sqrt{\frac{3}{2}\cdot\frac{5}{2}-\Bigl(-\frac{1}{2}\Bigr)\Bigl(\frac{1}{2}\Bigr)}\\
+&\qquad\times\ket{3/2,1/2}\\
+&=2\ket{3/2,1/2}\\
+\hat{L}_{+}\ket{3/2,1/2}&=\sqrt{\frac{3}{2}\cdot\frac{5}{2}-\Bigl(\frac{1}{2}\Bigr)\Bigl(\frac{3}{2}\Bigr)}\\
+&\qquad\times\ket{3/2,3/2}\\
+&=\sqrt{3}\ket{3/2,3/2}
+\end{align*}
+\toi{5}{○}{記述}
+\begin{align*}
+\expval{L_{x}}&=\matrixel{s,m}{\hat{L}_{x}}{s,m}\\
+&=\matrixel{s,m}{\kakimachigai{\hat{L}_{+}+\ii\hat{L}_{y}}{(\hat{L}_{+}+\hat{L}_{-})/2}}{s,m}
+\end{align*}
+\begin{align*}
+&\matrixel{s,m}{\hat{L}_{+}}{s,m}\\
+&=\sqrt{s(s+1)-m(m+1)}\,\braket{s,m}{s,m+1}\\
+&=0
+\end{align*}
+\begin{align*}
+&\matrixel{s,m}{\hat{L}_{-}}{s,m}\\
+&=\sqrt{s(s+1)-m(m-1)}\,\braket{s,m}{s,m-1}\\
+&=0
+\end{align*}
+\[ \expval{L_{x}}=0 \]
+\begin{align*}
+\expval{L_{x}^{2}}&=\matrixel{s,m}{\hat{L}_{x}^{2}}{s,m}\\
+&=\bra{s,m}\Bigl(\frac{\hat{L}_{+}+\hat{L}_{-}}{2}\Bigr)^{2}\ket{s,m}\\
+&=\frac{1}{4}\bra{s,m}\bigl(\hat{L}_{+}^{2}+\hat{L}_{-}^{2}\\
+&\qquad+\hat{L}_{+}\hat{L}_{-}+\hat{L}_{-}\hat{L}_{+}\bigr)\ket{s,m}
+\end{align*}
+\begin{align*}
+\matrixel{s,m}{\hat{L}_{+}^{2}}{s,m}&=0\\
+\matrixel{s,m}{\hat{L}_{-}^{2}}{s,m}&=0
+\end{align*}
+\begin{align*}
+&\matrixel{s,m}{\hat{L}_{+}\hat{L}_{-}}{s,m}\\
+&=\sqrt{s(s+1)-m(m-1)}\,\matrixel{s,m}{\hat{L}_{+}}{s,m-1}\\
+&=\sqrt{s(s+1)-(m-1)(m-1+1)}\\
+&\qquad\times\sqrt{s(s+1)-m(m-1)}\,\braket{s,m}{s,m}\\
+&=s(s+1)-m(m-1)
+\end{align*}
+\begin{align*}
+&\matrixel{s,m}{\hat{L}_{-}\hat{L}_{+}}{s,m}\\
+&=\matrixel{s,m}{\hat{L}^{2}-\hat{L}_{z}^{2}-\hat{L}_{z}}{s,m}\\
+&=\bigl(s(s+1)-m^{2}-m\bigr)\braket{s,m}{s,m}\\
+&=s(s+1)-m(m+1)
+\end{align*}
+\begin{align*}
+\expval{L_{x}^{2}}&=\frac{1}{4}\bigl(s(s+1)-m(m-1)\\
+&\qquad+s(s+1)-m(m+1)\bigr)\\
+&=\frac{s(s+1)-m^{2}}{2}
+\end{align*}
+$s=1/2$，$m=1/2$
+\begin{align*}
+\expval{L_{x}^{2}}&=\frac{\frac{1}{2}\cdot\frac{3}{2}-\bigl(\frac{1}{2}\bigr)^{2}}{2}\\
+&=\frac{\frac{3}{4}-\frac{1}{4}}{2}\\
+&=\frac{1}{4}
+\end{align*}
+\begin{align*}
+\delta L_{x}&=\sqrt{\expval{L_{x}^{2}}-\expval{L_{x}}^{2}}\\
+&=\frac{1}{2}
+\end{align*}
+（図：横軸を $L_{x}$ として，$0$ を中心に山形に広がる曲線）
+
+どの向きにも分布している。\nuke{円錐の描像}
+\naze{$\expval{L_{x}}=0$ で $\delta L_{x}=1/2\neq0$ から $L_{x}$ が確定しないことまでは正しいが，円錐の描像への結びつけが足りない（答案に必要な論点）。$L_{y}$ も同じで，$\expval{L_{x}^{2}+L_{y}^{2}}=1/2=3/4-1/4$ は，大きさ $\sqrt{3}/2$，$z$ 成分 $1/2$ のベクトルの $xy$ 面への射影の2乗に当たる。$xy$ 面内の向きが決まらず平均が $0$ なので，ベクトルは $z$ 軸の周りの円錐上のどの向きにもありうる。なお $L_{x}$ の測定値は $\pm1/2$ の2つだけ（確率はそれぞれ $1/2$）で，図のような $0$ に山のある連続分布ではない。}
+%% kizuki
+\item \mae{第1回 問題4 (4)・10-23} (3) は「さらに…示せ」の後半（$2s$ が0以上の整数）を書かずに終えた。1つの小問に問いが2つあるときは，最後に両方に答えたかを数えて確かめる（問題5 (4) の解き落としも同じ）。
+\item 昇降演算子の係数は，値だけでなく $\hat{L}_{+}\ket{s,m}=c\,\ket{s,m+1}$ の式で答える。$\hat{L}_{+}\ket{s,m}$ が $\ket{s,m+1}$ に比例する（$\hat{L}_{z}$ の固有値が1上がる）ことが，ノルムから係数を決められる根拠である。
+\item スピン1/2の $L_{x}$ のばらつきは，測定値が $\pm1/2$ の2点に確率 $1/2$ ずつ分かれることで，$\delta L_{x}=1/2$ はその標準偏差である。円錐の描像は，$\expval{L_{x}^{2}+L_{y}^{2}}=s(s+1)-m^{2}$ が $xy$ 面への射影の2乗に当たることから言う。

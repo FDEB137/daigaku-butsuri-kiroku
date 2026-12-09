@@ -1,0 +1,1001 @@
+\documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
+\input{../../../templates/note.tex}
+\noteprint{素粒子物理学　第3回「素粒子の個性：スピン」}{2026-12-09}
+%% note-moto	problems\素粒子物理学\kai03\素粒子物理学-3.tex
+\begin{document}
+\begin{kirokuichiran}
+  \ichirangyou{\hyperlink{bt-m-019-lz}{1}}{L1・計算}{◎▲◎◎}{B}{2026-12-10 ヒント1 (2)方針}
+  \ichirangyou{\hyperlink{bt-m-020-torque}{2}}{L1・計算}{◎◎◎◎}{S}{2026-12-10}
+  \ichirangyou{\hyperlink{bt-m-021-pauli}{3}}{L1・計算}{◎◎◎◎◎}{B}{2026-12-10 ヒント1}
+  \ichirangyou{\hyperlink{bt-m-022-fermion}{4}}{L1・説明}{◎○◎○△}{B}{2026-12-10 (2)記述 (4)記述 (5)方針}
+  \ichirangyou{\hyperlink{bt-m-023-spin1}{5}}{L2・計算}{◎○◎×}{C}{2026-12-10 (2)記述 (4)未着手}
+  \ichirangyou{\hyperlink{bt-m-024-general}{6}}{L2・導出}{◎○△◎○}{B}{2026-12-10 (2)記述 (3)未着手 (5)記述}
+  \ichirangyou{\hyperlink{bt-m-025-tilt}{7}}{L2・計算}{◎◎◎◎◎}{S}{2026-12-10}
+  \ichirangyou{\hyperlink{bt-m-026-nphi}{8}}{L3・導出}{◎○◎◎◎}{A}{2026-12-10 (2)記述}
+  \ichirangyou{\hyperlink{bt-m-027-spin1tilt}{9}}{L3・導出}{◎◎◎◎}{S}{2026-12-10}
+\end{kirokuichiran}
+
+\mondaihen
+\level{1}
+% toubun: kiroku\toubun\素粒子物理学\019_2026-12-10.tex
+\mondaibangou{1}
+\begin{mondai}{019-lz}{計算}{$\hat{L}_z=-\ii\hbar\,\partial/\partial\phi$ の固有関数による展開，$L=\hbar m$ の量子化，回転する位相}
+$xy$ 面の方位角 $\phi$（$0\leq\phi<2\pi$）だけの関数の波動関数を考える。$\hat{L}_z=-\ii\hbar\,\partial/\partial\phi$ である。
+  \begin{shoumon}
+    \item $\psi_m(\phi)=\exp(\ii m\phi)$ が $\hat{L}_z$ の固有関数であることを示し，固有値を求めよ。
+    \item 波動関数 $\psi(\phi)=\cos^{2}\phi$ を $\psi_m$ の重ね合わせで表せ。この状態で $L_z$ を測ったときに得られる値とその確率を求め，$\expval{L_z}$ と $\expval{L_z^{2}}$ を求めよ。
+    \item $\psi(\phi,t)=\exp(\ii m\phi)\exp(-\ii Et/\hbar)$（$m$ は正の整数，$E>0$）の実部の形は，$z$ 軸の周りをどの向きにどの角速度で回るか。$\omega=E/\hbar$ で表せ。
+    \item 軌道角運動量の固有関数として $\exp(\ii\phi/2)$ が許されない理由を述べよ。
+  \end{shoumon}
+\notekiroku{2026-12-10 B ◎▲◎◎ (ヒント1)}
+\begin{kotaeutsushi}{2026-12-10}
+\toi{1}{◎}{}
+\begin{align*}
+\hat{L}_{z}\psi_{m}(\phi)&=-\ii\hbar\pdv{}{\phi}\exp(\ii m\phi)\\
+&=-\ii\hbar\cdot\ii m\exp(\ii m\phi)\\
+&=\hbar m\exp(\ii m\phi)\\
+&=\hbar m\,\psi_{m}(\phi)
+\end{align*}
+よって $\psi_{m}(\phi)$ は固有関数。固有値 $\hbar m$
+\toi{2}{▲}{方針}
+\begin{align*}
+\psi(\phi)&=\cos^{2}\phi\\
+&=\frac{1}{2}(\cos2\phi+1)\\
+&=\frac{1}{2}\Bigl(\frac{\ee^{2\ii\phi}+\ee^{-2\ii\phi}}{2}+\ee^{0}\Bigr)\\
+&=\frac{1}{4}\psi_{2}+\frac{1}{4}\psi_{-2}+\frac{1}{2}\psi_{0}
+\end{align*}
+\ayamari{$1/4$ で $2\hbar$，$1/4$ で $-2\hbar$，$1/2$ で $0$}{$1/6$ で $2\hbar$，$1/6$ で $-2\hbar$，$2/3$ で $0$}
+\naze{確率は展開係数そのものではなく，係数の絶対値の2乗を，2乗の和で割ったものである。$\psi_{m}$ どうしは $0$ から $2\pi$ までの積分で直交し同じノルムをもつので，$1/16:1/16:1/4$ を和 $3/8$ で割って $1/6$，$1/6$，$2/3$ になる。以降はこの誤りを引き継ぐ（$\expval{L_{z}}=0$ は変わらないが，正しくは $\expval{L_{z}^{2}}=(2\hbar)^{2}\cdot(1/6)\cdot2=4\hbar^{2}/3$）。}
+\[ \expval{L_{z}}=\frac{1}{4}\cdot2\hbar+\frac{1}{4}(-2\hbar)+\frac{1}{2}\cdot0=0 \]
+\begin{align*}
+\expval{L_{z}^{2}}&=\frac{1}{4}(2\hbar)^{2}+\frac{1}{4}(-2\hbar)^{2}+\frac{1}{2}\cdot0^{2}\\
+&=2\hbar^{2}
+\end{align*}
+\toi{3}{◎}{}
+\begin{align*}
+\psi(\phi,t)&=\exp\bigl(\ii(m\phi-\omega t)\bigr)\\
+\mathrm{Re}(\psi)&=\cos(m\phi-\omega t)
+\end{align*}
+$m\phi-\omega t=c_{0}$（$c_{0}$ は一定）
+\[ \therefore\ \phi=\frac{1}{m}(c_{0}+\omega t) \]
+$\phi$ が増える向きに角速度 $\omega/m$
+\toi{4}{◎}{}
+$\psi(\phi)=\psi(\phi+2\pi)$ を満たす必要がある。
+\begin{align*}
+\exp\Bigl(\ii\Bigl(\frac{\phi}{2}+\pi\Bigr)\Bigr)&=-\exp\Bigl(\ii\frac{\phi}{2}\Bigr)\\
+&\neq\exp\Bigl(\ii\frac{\phi}{2}\Bigr)
+\end{align*}
+よって許されない。
+\end{kotaeutsushi}
+\begin{kizuki}
+\item 測定で $m$ が得られる確率は，展開係数 $c_{m}$ そのものではなく $\abs{c_{m}}^{2}/\sum_{m'}\abs{c_{m'}}^{2}$ である（係数の絶対値の2乗を規格化したもの）。今回は係数 $1/4$，$1/4$，$1/2$ の和がたまたま1だったので確率に見えたが，確率の和が1になるべきなのは係数の2乗の和であり，それは $3/8$ である。
+\item 確率を出したら「絶対値の2乗を使ったか」「2乗の和で割ったか」を確かめる。$\expval{L_{z}^{2}}$ は $\int\psi^{*}\hat{L}_{z}^{2}\psi\,\dd\phi\big/\int\abs{\psi}^{2}\dd\phi$ の直接の積分でも検算できる。
+\end{kizuki}
+\begin{tadashii}
+\houshin $\hat{L}_z$ を固有関数に作用させる。重ね合わせの係数から確率と期待値を出す。位相が一定の点の動きから回転の角速度を求め，量子化は波動関数が1つの値に決まる条件から考える。
+\keisan \shoumonkai{1} $\hat{L}_z\psi_m=-\ii\hbar\,\partial\ee^{\ii m\phi}/\partial\phi=-\ii\hbar(\ii m)\ee^{\ii m\phi}=\hbar m\,\psi_m$ なので，固有値は $\hbar m$ である。
+
+\shoumonkai{2} $\cos\phi=(\ee^{\ii\phi}+\ee^{-\ii\phi})/2$ を2乗して
+\[ \cos^{2}\phi=\frac{1}{2}\psi_0+\frac{1}{4}\psi_2+\frac{1}{4}\psi_{-2} \]
+である。\daiji{$\psi_m$ どうしは $0$ から $2\pi$ までの積分で直交し，どれも同じノルム（$2\pi$）をもつので，確率は係数の絶対値の2乗の比になる}。係数の2乗は $1/4$，$1/16$，$1/16$ で，和は $3/8$ なので
+\[ P(0)=\frac{1/4}{3/8}=\frac{2}{3},\qquad P(+2\hbar)=P(-2\hbar)=\frac{1/16}{3/8}=\frac{1}{6} \]
+である。期待値は
+\[ \expval{L_z}=0\cdot\frac{2}{3}+2\hbar\cdot\frac{1}{6}-2\hbar\cdot\frac{1}{6}=0,\qquad \expval{L_z^{2}}=(2\hbar)^{2}\cdot\frac{1}{6}\cdot2=\frac{4}{3}\hbar^{2} \]
+である。
+
+\shoumonkai{3} 実部は $\cos(m\phi-\omega t)$ である。位相が一定の点は $m\phi-\omega t=(\text{一定})$，すなわち $\phi=(\omega/m)t+(\text{一定})$ を満たす。\daiji{$\omega>0$，$m>0$ なので，形は $\phi$ が増える向き}（$z$ 軸の正の向きから見て反時計回り）に角速度 $\omega/m$ で回る。$m=1$ なら角速度は $\omega=E/\hbar$ である。
+
+\shoumonkai{4} \daiji{$\phi$ と $\phi+2\pi$ は同じ点なので，波動関数は $\psi(\phi=0)=\psi(\phi=2\pi)$ を満たさなければならない}。$\exp(\ii\phi/2)$ は $\phi=0$ で $1$，$\phi=2\pi$ で $\ee^{\ii\pi}=-1$ となり，同じ点で2つの値をとるので許されない。
+\kotae{\shoumonkai{1} 固有値 $\hbar m$ \shoumonkai{2} $\cos^{2}\phi=\psi_0/2+\psi_2/4+\psi_{-2}/4$。$L_z=0$ が確率 $2/3$，$\pm2\hbar$ がそれぞれ $1/6$。$\expval{L_z}=0$，$\expval{L_z^{2}}=4\hbar^{2}/3$ \shoumonkai{3} $\phi$ が増える向きに角速度 $\omega/m$ \shoumonkai{4} $\phi=0$ と $2\pi$ で値が $1$ と $-1$ になり，1つの値に決まらないから}
+\begin{ronten}
+  \item \shoumonkai{2} $\psi_m$ どうしが $0$ から $2\pi$ までの積分で直交し，どれも同じノルムをもつので，確率が係数の絶対値の2乗の比になることを述べる。
+  \item \shoumonkai{3} $\omega>0$，$m>0$ であることから，位相が一定の点が $\phi$ の増える向きに動くと判断した根拠を書く。
+  \item \shoumonkai{4} $\phi$ と $\phi+2\pi$ が同じ点を表し，波動関数が1つの値に決まらなければならないことを述べる。
+\end{ronten}
+\kenzan (2) の確率の和は $2/3+1/6+1/6=1$ である。$\expval{L_z^{2}}$ は $\psi''=-2\cos2\phi$ を使った直接の積分でも $\hbar^{2}\pi/(3\pi/4)=4\hbar^{2}/3$ となり一致する。$\cos^{2}\phi$ は実関数で $\phi\to-\phi$ に対して対称なので，$\expval{L_z}=0$ は回転の向きに偏りが無いことと合う。(3) で $m$ が大きいほど遅く回るのは，$m$ 回の回転対称性をもつ形が $2\pi/m$ 回ると重なることと合う。
+\tsumazuki $\cos^{2}\phi$ の確率を係数の2乗 $1/4$，$1/16$ のまま答えない（規格化していない）。$\expval{L_z^{2}}$ は $\expval{L_z}^{2}$ と違い，$\pm$ が打ち消し合わない。
+\end{tadashii}
+\end{mondai}
+
+% toubun: kiroku\toubun\素粒子物理学\020_2026-12-10.tex
+\mondaibangou{2}
+\begin{mondai}{020-torque}{計算}{角運動量の時間変化とトルクの関係，中心力での保存}
+質量 $m$ の質点を，時刻 $t=0$ に原点から $x$ 軸の正の向きに速さ $v_0$ で水平に投げる。重力加速度は $-g\hat{\vect{z}}$ の向きで，空気抵抗は無いとする。
+  \begin{shoumon}
+    \item $\dv*{(\vect{r}\times\vect{p})}{t}=\vect{r}\times\vect{F}$ を導くときに $0$ になる項が何か，なぜ $0$ になるかを述べよ。
+    \item 時刻 $t$ での位置 $\vect{r}(t)$ と運動量 $\vect{p}(t)$ を求め，原点の周りの角運動量 $\vect{L}(t)=\vect{r}\times\vect{p}$ を成分で求めよ。
+    \item 原点の周りのトルク $\vect{r}\times\vect{F}$ を求め，(2) の $\vect{L}(t)$ の時間微分と一致することを確かめよ。
+    \item 一般に，質点にはたらく力が常に原点と質点を結ぶ直線に沿う（中心力）とき，原点の周りの $\vect{L}$ が保存することを示せ。
+  \end{shoumon}
+\notekiroku{2026-12-10 S ◎◎◎◎}
+\begin{kotaeutsushi}{2026-12-10}
+\toi{1}{◎}{}
+\begin{align*}
+\dv{(\vect{r}\times\vect{p})}{t}&=\underbrace{\dv{\vect{r}}{t}\times\vect{p}}_{0}+\vect{r}\times\dv{\vect{p}}{t}\\
+&=\underbrace{m(\vect{v}\times\vect{v})}_{0}+\vect{r}\times m\vect{a}\\
+&=\vect{r}\times\vect{F}
+\end{align*}
+（$m(\vect{v}\times\vect{v})$ に矢印で「同じベクトルの外積のため $0$」と添える）
+\toi{2}{◎}{}
+$\vect{F}=-mg\hat{\vect{z}}$，$\vect{r}(0)=(0,0,0)$，$\vect{v}(0)=(v_{0},0,0)$
+
+$m\vect{a}=\vect{F}$　$\therefore\ \vect{a}=(0,0,-g)$
+\begin{align*}
+\dv{\vect{v}}{t}&=(0,0,-g)\\
+\vect{v}(t)&=(v_{0},0,-gt)\\
+&=v_{0}\hat{\vect{x}}-gt\hat{\vect{z}}\\
+\dv{\vect{r}}{t}&=(v_{0},0,-gt)\\
+\vect{r}(t)&=\Bigl(v_{0}t,0,-\frac{1}{2}gt^{2}\Bigr)\\
+&=v_{0}t\hat{\vect{x}}-\frac{1}{2}gt^{2}\hat{\vect{z}}\\
+\vect{p}(t)&=mv_{0}\hat{\vect{x}}-mgt\hat{\vect{z}}
+\end{align*}
+（脇に外積の成分を出すたすき掛けの図）
+\begin{align*}
+\vect{L}(t)&=\vect{r}(t)\times\vect{p}(t)\\
+&=\Bigl(-\frac{1}{2}gt^{2}\cdot mv_{0}-v_{0}t(-mgt)\Bigr)\hat{\vect{y}}\\
+&=\frac{1}{2}mgv_{0}t^{2}\hat{\vect{y}}
+\end{align*}
+\toi{3}{◎}{}
+（脇に外積の成分を出すたすき掛けの図）
+\begin{align*}
+\vect{r}\times\vect{F}&=mgv_{0}t\,\hat{\vect{y}}\\
+\dv{\vect{L}}{t}&=mgv_{0}t\,\hat{\vect{y}}
+\end{align*}
+一致
+\toi{4}{◎}{}
+\[ \dv{\vect{L}}{t}=\vect{r}\times\vect{F} \]
+$\vect{F}$ が中心力のとき，方向が同じなので $\vect{r}\times\vect{F}=0$。
+
+よって $\dv*{\vect{L}}{t}=0$ で，$\vect{L}$ が保存する。
+\end{kotaeutsushi}
+\end{mondai}
+
+% toubun: kiroku\toubun\素粒子物理学\021_2026-12-10.tex
+\mondaibangou{3}
+\begin{mondai}{021-pauli}{計算}{パウリ行列の性質，スピン1/2の交換関係と $\hat{L}^{2}=3/4$，$\hat{L}_x$ の固有状態}
+スピン1/2の演算子を $\hat{L}_i=\sigma_i/2$（$i=1,2,3$ を $x,y,z$ に対応させる）とし，状態を $\ket{1/2,+1/2}=(1,0)^{\mathsf{T}}$，$\ket{1/2,-1/2}=(0,1)^{\mathsf{T}}$ で表す。$\hbar=1$ とする。
+  \begin{shoumon}
+    \item $\sigma_1^{2}$，$\sigma_2^{2}$，$\sigma_3^{2}$ と，積 $\sigma_1\sigma_2$，$\sigma_2\sigma_1$ を計算せよ。
+    \item (1) を使って $\hat{L}_x\hat{L}_y-\hat{L}_y\hat{L}_x=\ii\hat{L}_z$ を確かめよ。また $\hat{L}^{2}=\hat{L}_x^{2}+\hat{L}_y^{2}+\hat{L}_z^{2}$ を求め，$s(s+1)$ と比べよ。
+    \item $\hat{L}_x$ の固有値と，規格化した固有ベクトルを求めよ。
+    \item $\hat{L}_x$ の固有値 $+1/2$ の状態で $L_z$ を測ったとき，$+1/2$ と $-1/2$ が得られる確率をそれぞれ求めよ。
+    \item $\hat{L}_+$ の行列を求め，$\hat{L}_+^{2}=0$ を確かめよ。この結果の意味を，スピン1/2の状態の数から説明せよ。
+  \end{shoumon}
+\notekiroku{2026-12-10 B ◎◎◎◎◎ (ヒント1)}
+\begin{kotaeutsushi}{2026-12-10}
+\toi{1}{◎}{}
+\begin{align*}
+\sigma_{1}^{2}&=\begin{pmatrix}0&1\\1&0\end{pmatrix}\begin{pmatrix}0&1\\1&0\end{pmatrix}\\
+&=\begin{pmatrix}1&0\\0&1\end{pmatrix}=I\\
+\sigma_{2}^{2}&=\begin{pmatrix}0&-\ii\\\ii&0\end{pmatrix}\begin{pmatrix}0&-\ii\\\ii&0\end{pmatrix}\\
+&=\begin{pmatrix}1&0\\0&1\end{pmatrix}=I\\
+\sigma_{3}^{2}&=\begin{pmatrix}1&0\\0&-1\end{pmatrix}\begin{pmatrix}1&0\\0&-1\end{pmatrix}\\
+&=\begin{pmatrix}1&0\\0&1\end{pmatrix}=I\\
+\sigma_{1}\sigma_{2}&=\begin{pmatrix}0&1\\1&0\end{pmatrix}\begin{pmatrix}0&-\ii\\\ii&0\end{pmatrix}\\
+&=\begin{pmatrix}\ii&0\\0&-\ii\end{pmatrix}\\
+\sigma_{2}\sigma_{1}&=\begin{pmatrix}0&-\ii\\\ii&0\end{pmatrix}\begin{pmatrix}0&1\\1&0\end{pmatrix}\\
+&=\begin{pmatrix}-\ii&0\\0&\ii\end{pmatrix}
+\end{align*}
+\toi{2}{◎}{}
+\begin{align*}
+\hat{L}_{x}\hat{L}_{y}-\hat{L}_{y}\hat{L}_{x}&=\frac{1}{4}(\sigma_{1}\sigma_{2}-\sigma_{2}\sigma_{1})\\
+&=\frac{1}{4}\biggl(\begin{pmatrix}\ii&0\\0&-\ii\end{pmatrix}-\begin{pmatrix}-\ii&0\\0&\ii\end{pmatrix}\biggr)\\
+&=\frac{1}{2}\begin{pmatrix}\ii&0\\0&-\ii\end{pmatrix}\\
+&=\frac{\ii}{2}\begin{pmatrix}1&0\\0&-1\end{pmatrix}\\
+&=\ii\hat{L}_{z}
+\end{align*}
+\begin{align*}
+\hat{L}^{2}&=\hat{L}_{x}^{2}+\hat{L}_{y}^{2}+\hat{L}_{z}^{2}\\
+&=\frac{1}{4}(\sigma_{1}^{2}+\sigma_{2}^{2}+\sigma_{3}^{2})\\
+&=\frac{3}{4}\begin{pmatrix}1&0\\0&1\end{pmatrix}\\
+&=\frac{3}{4}I
+\end{align*}
+\[ s(s+1)=\frac{1}{2}\cdot\frac{3}{2}=\frac{3}{4} \]
+$3/4$ が一致
+\toi{3}{◎}{}
+\[ \hat{L}_{x}=\frac{1}{2}\begin{pmatrix}0&1\\1&0\end{pmatrix} \]
+\begin{align*}
+\abs{\hat{L}_{x}-\lambda I}&=\begin{vmatrix}-\lambda&1/2\\1/2&-\lambda\end{vmatrix}\\
+&=\lambda^{2}-\frac{1}{4}=0
+\end{align*}
+\[ \therefore\ \lambda=\pm\frac{1}{2} \]
+i) $\lambda=+1/2$
+\[ \Bigl(\hat{L}_{x}-\frac{1}{2}I\Bigr)\vect{v}_{1}=\frac{1}{2}\begin{pmatrix}-1&1\\1&-1\end{pmatrix}\vect{v}_{1}=0 \]
+\[ \therefore\ \vect{v}_{1}=\frac{1}{\sqrt{2}}\begin{pmatrix}1\\1\end{pmatrix} \]
+ii) $\lambda=-1/2$
+\[ \Bigl(\hat{L}_{x}+\frac{1}{2}I\Bigr)\vect{v}_{2}=\frac{1}{2}\begin{pmatrix}1&1\\1&1\end{pmatrix}\vect{v}_{2}=0 \]
+\[ \therefore\ \vect{v}_{2}=\frac{1}{\sqrt{2}}\begin{pmatrix}1\\-1\end{pmatrix} \]
+\toi{4}{◎}{}
+\begin{align*}
+\frac{1}{\sqrt{2}}\begin{pmatrix}1\\1\end{pmatrix}&=\frac{1}{\sqrt{2}}\begin{pmatrix}1\\0\end{pmatrix}+\frac{1}{\sqrt{2}}\begin{pmatrix}0\\1\end{pmatrix}\\
+&=\frac{1}{\sqrt{2}}\bigl(\ket{1/2,+1/2}+\ket{1/2,-1/2}\bigr)
+\end{align*}
+それぞれ $1/2$
+\toi{5}{◎}{}
+\begin{align*}
+\hat{L}_{+}&=\hat{L}_{x}+\ii\hat{L}_{y}\\
+&=\frac{1}{2}\begin{pmatrix}0&1\\1&0\end{pmatrix}+\frac{\ii}{2}\begin{pmatrix}0&-\ii\\\ii&0\end{pmatrix}\\
+&=\frac{1}{2}\biggl(\begin{pmatrix}0&1\\1&0\end{pmatrix}+\begin{pmatrix}0&1\\-1&0\end{pmatrix}\biggr)\\
+&=\begin{pmatrix}0&1\\0&0\end{pmatrix}
+\end{align*}
+\begin{align*}
+\hat{L}_{+}^{2}&=\begin{pmatrix}0&1\\0&0\end{pmatrix}\begin{pmatrix}0&1\\0&0\end{pmatrix}\\
+&=0
+\end{align*}
+$m$ のとりうる値は $+1/2$，$-1/2$ の2通りで，$\hat{L}_{+}$ を1回作用させると $+1/2$ になり，2回作用させると上げる先がないので $0$ となる。
+\end{kotaeutsushi}
+\end{mondai}
+
+% toubun: kiroku\toubun\素粒子物理学\022_2026-12-10.tex
+\mondaibangou{4}
+\begin{mondai}{022-fermion}{説明}{スピンの値と内部自由度 $2s+1$，フェルミオンとボソン，パウリの排他律，クォークの電荷と質量の広がり}
+次の問いに答えよ。
+  \begin{shoumon}
+    \item スピン $s=0$，$1/2$，$1$，$3/2$ の粒子の内部自由度（$s_z$ のとりうる値の数）をそれぞれ求めよ。
+    \item 電子，ニュートリノ，$u$ クォーク，光子（スピン1），ヒッグス粒子（スピン0）を，フェルミオンとボソンに分けよ。
+    \item 陽子 $uud$，中性子 $udd$，$\Delta^{++}$ 粒子 $uuu$ の電荷を，電気素量 $e$ を単位として求めよ。
+    \item 電子がもしボソンだったら原子の姿はどうなるか。パウリの排他律と 1S 軌道に入る電子の数を使って説明せよ。
+    \item トップクォークの質量を \qty{173}{\giga\electronvolt}，電子の質量を \qty{0.511}{\mega\electronvolt} として，質量の比を有効数字3桁で求め，何桁異なるかを答えよ。
+  \end{shoumon}
+\notekiroku{2026-12-10 B ◎○◎○△}
+\begin{kotaeutsushi}{2026-12-10}
+\toi{1}{◎}{}
+$s=0$：$0$ … 1\\
+$s=1/2$：$-1/2$，$+1/2$ … 2\\
+$s=1$：$-1$，$0$，$+1$ … 3\\
+$s=3/2$：$-3/2$，$-1/2$，$+1/2$，$+3/2$ … 4
+\toi{2}{○}{記述}
+フェルミオン … 電子，ニュートリノ，$u$ クォーク\,\nuke{スピン半整数}\\
+ボソン … 光子，ヒッグス粒子\,\nuke{スピン整数}
+\naze{分け方の基準（スピンが半整数ならフェルミオン，整数ならボソン）が無い（答案に必要な論点）。分類そのものは正しい。}
+\toi{3}{◎}{}
+（図：$u$，$u$，$d$ をそれぞれ丸で囲んで並べた絵。以下も同じ）
+\[ \Bigl(+\frac{2}{3}\Bigr)\times2+\Bigl(-\frac{1}{3}\Bigr)\times1=+1 \]
+（図：$u$，$d$，$d$）
+\[ \Bigl(+\frac{2}{3}\Bigr)\times1+\Bigl(-\frac{1}{3}\Bigr)\times2=0 \]
+（図：$u$，$u$，$u$）
+\[ \Bigl(+\frac{2}{3}\Bigr)\times3=+2 \]
+\toi{4}{○}{記述}
+パウリの排他律はボソンには適用されないので，すべての電子が 1S 軌道に入ってしまう。\nuke{実際は 1S に2個まで}
+\naze{問題が使うよう指定した「1S 軌道に入る電子の数」が無い（答案に必要な論点）。実際の電子はフェルミオンなので，排他律により 1S 軌道にはスピンの状態の違う2個までしか入れず，3個目からは上の軌道に入って殻構造ができる。ボソンなら全電子が 1S に落ち，殻構造（元素ごとの化学的性質の違い）が無くなる，と比べて書く。}
+\toi{5}{△}{方針}
+\[ \frac{\qty{173}{\giga\electronvolt}}{\qty{0.511}{\mega\electronvolt}}=\ayamari{338551.\ldots}{\num{3.39e5}} \]
+\ayamari{6桁}{約5桁}
+\naze{有効数字3桁の指定なので比は \num{3.39e5} と書く。「何桁異なるか」は10の何乗違うかで，$\num{3.39e5}\simeq10^{5.5}$ なので約5桁である。338551 が6桁の数であることは，1桁の数（1）との違いが $6-1=5$ 桁であることを表す。}
+\end{kotaeutsushi}
+\begin{kizuki}
+\item 「何桁異なるか」は比が10の何乗か（常用対数の整数部分）で答える。比が \num{3.39e5} なら $10^{5}$ の桁なので5桁で，比を書いたときの数字の個数（6個）ではない。要点整理の「質量は5桁異なる」と照らして確かめる。
+\item \mae{第1回 問題1 (1)・10-23，第2回 問題1・10-28} 有効数字3桁の指定に対し，割り算の結果を 338551… のまま書いた。電卓の値は指定の桁で丸め，\num{3.39e5} と指数で書く。
+\item \mae{第2回 問題4 (1)・10-28} 問題が「パウリの排他律と 1S 軌道に入る電子の数を使って」と材料を指定したのに，電子の数（2個）に触れなかった。(2) の分け方の基準も同じで，問いが指定した語と判断の基準を答えに書いたかを最後に確かめる。
+\end{kizuki}
+\begin{tadashii}
+\houshin 自由度は $m$ の数 $2s+1$，統計性はスピンが半整数か整数か，電荷はクォークの電荷の和で決まる。原子の姿はパウリの排他律の有無で比べる。
+\keisan \shoumonkai{1} \daiji{$m=-s,-s+1,\dots,s$ の $2s+1$ 個}なので，$s=0$ で1，$s=1/2$ で2，$s=1$ で3，$s=3/2$ で4 である。
+
+\shoumonkai{2} \daiji{スピンが半整数}の電子・ニュートリノ・$u$ クォーク（どれもスピン1/2）はフェルミオン，\daiji{スピンが整数}の光子（スピン1）とヒッグス粒子（スピン0）はボソンである。
+
+\shoumonkai{3} $u$ の電荷は $+2/3$，$d$ は $-1/3$（$e$ 単位）なので
+\[ uud:\ \frac{2}{3}+\frac{2}{3}-\frac{1}{3}=+1,\qquad udd:\ \frac{2}{3}-\frac{1}{3}-\frac{1}{3}=0,\qquad uuu:\ 3\times\frac{2}{3}=+2 \]
+である。
+
+\shoumonkai{4} \daiji{電子はフェルミオンなので，パウリの排他律により同じ状態に1個しか入れない。1S 軌道には向きの違う2つのスピン状態しかないので2個まで}で，3個目からはよりエネルギーの高い軌道に入る。これが元素ごとに異なる電子配置と化学的性質を生む。\daiji{もし電子がボソンなら，同じ状態にいくつでも入れるので，すべての電子が最もエネルギーの低い 1S 軌道に落ちてしまい，実際の原子の姿（殻構造）が得られない}。
+
+\shoumonkai{5} $\qty{0.511}{\mega\electronvolt}=\qty{5.11e-4}{\giga\electronvolt}$ なので，比は $173/(\num{5.11e-4})=\num{3.39e5}$ である。$\log_{10}(\num{3.39e5})\simeq5.5$ なので，約5桁異なる。
+\kotae{\shoumonkai{1} 1，2，3，4 \shoumonkai{2} フェルミオン：電子・ニュートリノ・$u$ クォーク。ボソン：光子・ヒッグス粒子 \shoumonkai{3} 陽子 $+1$，中性子 $0$，$\Delta^{++}$ は $+2$ \shoumonkai{4} 全電子が 1S 軌道に落ち，殻構造が無くなる（実際は排他律で 1S は2個まで） \shoumonkai{5} \num{3.39e5}。約5桁}
+\begin{ronten}
+  \item \shoumonkai{1} $m$ が $-s$ から $s$ まで1ずつ変わるので，状態の数が $2s+1$ であることを述べる。
+  \item \shoumonkai{2} スピンが半整数ならフェルミオン，整数ならボソンという分け方の基準を書く。
+  \item \shoumonkai{4} 電子はフェルミオンなので，パウリの排他律により 1S 軌道に入れるのはスピンの状態の違う2個までであることを述べる。
+  \item \shoumonkai{4} ボソンなら同じ状態にいくつでも入れるので，すべての電子が最もエネルギーの低い状態に入り，殻構造ができないことを書く。
+\end{ronten}
+\kenzan 陽子と中性子の電荷 $+1$，$0$ は実際の値と合い，$\Delta^{++}$ の名前の「$++$」（電荷 $+2$）とも合う。(5) の比は，要点整理の「質量はニュートリノを除いても5桁異なる」と合う。
+\tsumazuki (1) でスピン1/2の自由度を「1/2」や「1」と答えない（状態の数は $2s+1$）。(4) で 1S に2個入るのは，空間の軌道が同じでもスピンの状態が違えば「別の状態」だからである。
+\end{tadashii}
+\end{mondai}
+
+\level{2}
+% toubun: kiroku\toubun\素粒子物理学\023_2026-12-10.tex
+\mondaibangou{5}
+\begin{mondai}{023-spin1}{計算}{昇降演算子の作用からスピン1の $3\times3$ 行列を作ること，$\hat{L}^{2}=2$ と $\hat{L}_x$ の固有状態}
+スピン1の状態を $\ket{1,1}=(1,0,0)^{\mathsf{T}}$，$\ket{1,0}=(0,1,0)^{\mathsf{T}}$，$\ket{1,-1}=(0,0,1)^{\mathsf{T}}$ で表す（$\hbar=1$）。
+  \begin{shoumon}
+    \item 昇降演算子の作用の式を使って，$\hat{L}_+\ket{1,m}$ と $\hat{L}_-\ket{1,m}$（$m=1,0,-1$）を求めよ。
+    \item $\hat{L}_z$，$\hat{L}_+$，$\hat{L}_-$ の $3\times3$ 行列を求め，それから $\hat{L}_x$，$\hat{L}_y$ の行列を求めよ。
+    \item $\hat{L}^{2}=\hat{L}_x^{2}+\hat{L}_y^{2}+\hat{L}_z^{2}$ を行列で計算し，$s(s+1)$ の単位行列になることを確かめよ。
+    \item ベクトル $(1/2,\,1/\sqrt{2},\,1/2)^{\mathsf{T}}$ が $\hat{L}_x$ の固有ベクトルであることを示し，固有値を求めよ。この状態で $L_z$ を測ったとき，$+1$，$0$，$-1$ が得られる確率をそれぞれ求めよ。
+  \end{shoumon}
+\notekiroku{2026-12-10 C ◎○◎×}
+\begin{kotaeutsushi}{2026-12-10}
+\toi{1}{◎}{}
+\[ \hat{L}_{\pm}\ket{1,m}=\sqrt{1(1+1)-m(m\pm1)}\,\ket{1,m\pm1} \]
+\begin{align*}
+\hat{L}_{+}\ket{1,-1}&=\sqrt{2}\ket{1,0}\\
+\hat{L}_{-}\ket{1,-1}&=0\\
+\hat{L}_{+}\ket{1,0}&=\sqrt{2}\ket{1,1}\\
+\hat{L}_{-}\ket{1,0}&=\sqrt{2}\ket{1,-1}\\
+\hat{L}_{+}\ket{1,1}&=0\\
+\hat{L}_{-}\ket{1,1}&=\sqrt{2}\ket{1,0}
+\end{align*}
+\toi{2}{○}{記述}
+\begin{align*}
+\hat{L}_{z}\ket{1,1}&=\ket{1,1}\\
+\hat{L}_{z}\ket{1,0}&=0\\
+\hat{L}_{z}\ket{1,-1}&=-\kakimachigai{\ket{1,1}}{\ket{1,-1}}
+\end{align*}
+\[ \hat{L}_{z}=\begin{pmatrix}1&0&0\\0&0&0\\0&0&-1\end{pmatrix} \]
+\begin{align*}
+\hat{L}_{+}\ket{1,1}&=0\\
+\hat{L}_{+}\ket{1,0}&=\sqrt{2}\ket{1,1}\\
+\hat{L}_{+}\ket{1,-1}&=\sqrt{2}\ket{1,0}
+\end{align*}
+\[ \hat{L}_{+}=\begin{pmatrix}0&\sqrt{2}&0\\0&0&\sqrt{2}\\0&0&0\end{pmatrix} \]
+\begin{align*}
+\hat{L}_{-}\ket{1,1}&=\sqrt{2}\ket{1,0}\\
+\hat{L}_{-}\ket{1,0}&=\sqrt{2}\ket{1,-1}\\
+\hat{L}_{-}\ket{1,-1}&=0
+\end{align*}
+\[ \hat{L}_{-}=\begin{pmatrix}0&0&0\\\sqrt{2}&0&0\\0&\sqrt{2}&0\end{pmatrix} \]
+\begin{align*}
+\hat{L}_{x}&=\frac{\hat{L}_{+}+\hat{L}_{-}}{2}=\frac{1}{\sqrt{2}}\begin{pmatrix}0&1&0\\1&0&1\\0&1&0\end{pmatrix}\\
+\hat{L}_{y}&=\ii\frac{\hat{L}_{-}-\hat{L}_{+}}{2}\\
+&=\ayamari{\frac{1}{\sqrt{2}}}{\frac{\ii}{\sqrt{2}}}\begin{pmatrix}0&-1&0\\1&0&-1\\0&1&0\end{pmatrix}
+\end{align*}
+\naze{$\ii(\hat{L}_{-}-\hat{L}_{+})/2$ の $\ii$ が行列の前から落ちている。正しくは前の因子が $\ii/\sqrt{2}$ で，成分は $\mp\ii/\sqrt{2}$ になり，$\hat{L}_{y}$ はエルミート行列になる。(3) では $\hat{L}_{y}^{2}$ に $-1/2$ を掛けており，$\ii$ を入れた形で計算できている。}
+\toi{3}{◎}{}
+\begin{align*}
+\hat{L}_{x}^{2}&=\frac{1}{2}\begin{pmatrix}0&1&0\\1&0&1\\0&1&0\end{pmatrix}\begin{pmatrix}0&1&0\\1&0&1\\0&1&0\end{pmatrix}\\
+&=\frac{1}{2}\begin{pmatrix}1&0&1\\0&2&0\\1&0&1\end{pmatrix}\\
+\hat{L}_{y}^{2}&=-\frac{1}{2}\begin{pmatrix}0&-1&0\\1&0&-1\\0&1&0\end{pmatrix}\begin{pmatrix}0&-1&0\\1&0&-1\\0&1&0\end{pmatrix}\\
+&=-\frac{1}{2}\begin{pmatrix}-1&0&1\\0&-2&0\\1&0&-1\end{pmatrix}\\
+\hat{L}_{z}^{2}&=\begin{pmatrix}1&0&0\\0&0&0\\0&0&-1\end{pmatrix}\begin{pmatrix}1&0&0\\0&0&0\\0&0&-1\end{pmatrix}\\
+&=\begin{pmatrix}1&0&0\\0&0&0\\0&0&1\end{pmatrix}
+\end{align*}
+\begin{align*}
+\hat{L}^{2}&=\hat{L}_{x}^{2}+\hat{L}_{y}^{2}+\hat{L}_{z}^{2}\\
+&=\frac{1}{2}\begin{pmatrix}1&0&1\\0&2&0\\1&0&1\end{pmatrix}-\frac{1}{2}\begin{pmatrix}-1&0&1\\0&-2&0\\1&0&-1\end{pmatrix}\\
+&\qquad+\begin{pmatrix}1&0&0\\0&0&0\\0&0&1\end{pmatrix}\\
+&=\begin{pmatrix}\frac{1}{2}+\frac{1}{2}+1&0&\frac{1}{2}-\frac{1}{2}+0\\0&1+1+0&0\\\frac{1}{2}-\frac{1}{2}+0&0&\frac{1}{2}+\frac{1}{2}+1\end{pmatrix}\\
+&=\begin{pmatrix}2&0&0\\0&2&0\\0&0&2\end{pmatrix}\\
+&=2I
+\end{align*}
+$s(s+1)=2$ の単位行列になっている。
+\toi{4}{×}{未着手}
+\mikai
+\end{kotaeutsushi}
+\begin{kizuki}
+\item \mae{第1回 問題4 (4)・10-23} (4) を解き落とした。問題を終えたら小問の数を数え，全部に答えたかを確かめる（問題6 (3) の後半も同じ）。
+\item $\hat{L}_{y}=(\hat{L}_{+}-\hat{L}_{-})/(2\ii)$ のように $\ii$ を含む係数は，行列にまとめた後で $\hat{L}_{y}$ がエルミート（転置して複素共役をとると元に戻る）かを見て確かめる。実数の反対称行列のままならエルミートでないので，$\ii$ の書き落としに気付ける。
+\end{kizuki}
+\begin{tadashii}
+\houshin 昇降演算子の作用の式に $s=1$ を代入して係数を求め，各基底への作用を列に並べて行列を作る。$\hat{L}_x$，$\hat{L}_y$ は $\hat{L}_\pm$ の和と差から作る。
+\keisan \shoumonkai{1} $s(s+1)=2$ なので
+\begin{align*}
+\hat{L}_+\ket{1,1}&=0,\quad \hat{L}_+\ket{1,0}=\sqrt{2-0\cdot1}\,\ket{1,1}=\sqrt{2}\ket{1,1},\\
+\hat{L}_+\ket{1,-1}&=\sqrt{2-(-1)\cdot0}\,\ket{1,0}=\sqrt{2}\ket{1,0},\\
+\hat{L}_-\ket{1,1}&=\sqrt{2-1\cdot0}\,\ket{1,0}=\sqrt{2}\ket{1,0},\\
+\hat{L}_-\ket{1,0}&=\sqrt{2-0\cdot(-1)}\,\ket{1,-1}=\sqrt{2}\ket{1,-1},\quad \hat{L}_-\ket{1,-1}=0
+\end{align*}
+である。\daiji{$\hat{L}_+\ket{1,1}$ の係数は $\sqrt{2-1\cdot2}=0$，$\hat{L}_-\ket{1,-1}$ の係数は $\sqrt{2-(-1)(-2)}=0$ である}。
+
+\shoumonkai{2} \daiji{行列の第 $j$ 列は，$j$ 番目の基底に作用させた結果である}。よって
+\[ \hat{L}_z=\begin{pmatrix}1&0&0\\0&0&0\\0&0&-1\end{pmatrix},\qquad \hat{L}_+=\sqrt{2}\begin{pmatrix}0&1&0\\0&0&1\\0&0&0\end{pmatrix},\qquad \hat{L}_-=\sqrt{2}\begin{pmatrix}0&0&0\\1&0&0\\0&1&0\end{pmatrix} \]
+である。$\hat{L}_x=(\hat{L}_++\hat{L}_-)/2$，$\hat{L}_y=(\hat{L}_+-\hat{L}_-)/(2\ii)$ から
+\[ \hat{L}_x=\frac{1}{\sqrt{2}}\begin{pmatrix}0&1&0\\1&0&1\\0&1&0\end{pmatrix},\qquad \hat{L}_y=\frac{1}{\sqrt{2}}\begin{pmatrix}0&-\ii&0\\\ii&0&-\ii\\0&\ii&0\end{pmatrix} \]
+である（$1/\ii=-\ii$ を使った）。
+
+\shoumonkai{3} 行列の積を計算すると
+\[ \hat{L}_x^{2}=\frac{1}{2}\begin{pmatrix}1&0&1\\0&2&0\\1&0&1\end{pmatrix},\qquad \hat{L}_y^{2}=\frac{1}{2}\begin{pmatrix}1&0&-1\\0&2&0\\-1&0&1\end{pmatrix},\qquad \hat{L}_z^{2}=\begin{pmatrix}1&0&0\\0&0&0\\0&0&1\end{pmatrix} \]
+である。$\hat{L}_x^{2}+\hat{L}_y^{2}=\mathrm{diag}(1,2,1)$ なので，$\hat{L}^{2}=\mathrm{diag}(2,2,2)$ となり，$s(s+1)=2$ の単位行列である。
+
+\shoumonkai{4} $\vect{u}=(1/2,1/\sqrt{2},1/2)^{\mathsf{T}}$ とすると
+\[ \hat{L}_x\vect{u}=\frac{1}{\sqrt{2}}\begin{pmatrix}1/\sqrt{2}\\1/2+1/2\\1/\sqrt{2}\end{pmatrix}=\begin{pmatrix}1/2\\1/\sqrt{2}\\1/2\end{pmatrix}=\vect{u} \]
+なので，固有値は $+1$ である。\daiji{$\vect{u}$ は $1/4+1/2+1/4=1$ で規格化されている}。$L_z=+1$，$0$，$-1$ が得られる確率は成分の2乗で，$1/4$，$1/2$，$1/4$ である。
+\kotae{\shoumonkai{1} $\hat{L}_+\ket{1,0}=\sqrt{2}\ket{1,1}$，$\hat{L}_+\ket{1,-1}=\sqrt{2}\ket{1,0}$，$\hat{L}_-\ket{1,1}=\sqrt{2}\ket{1,0}$，$\hat{L}_-\ket{1,0}=\sqrt{2}\ket{1,-1}$，$\hat{L}_+\ket{1,1}=\hat{L}_-\ket{1,-1}=0$ \shoumonkai{2} 上の行列のとおり \shoumonkai{3} $\hat{L}^{2}=2$（単位行列の2倍） \shoumonkai{4} 固有値 $+1$。確率は $1/4$，$1/2$，$1/4$}
+\begin{ronten}
+  \item \shoumonkai{1} $m=1$ での $\hat{L}_+$ と $m=-1$ での $\hat{L}_-$ の係数が $0$ になることを，係数の式に代入して示す。
+  \item \shoumonkai{2} 行列の第 $j$ 列が $j$ 番目の基底に作用させた結果である，という並べ方の約束を書く。
+  \item \shoumonkai{4} ベクトルが規格化されていることを確かめてから，成分の2乗を確率とする。
+\end{ronten}
+\kenzan $\hat{L}_x$，$\hat{L}_y$ はどちらもエルミート（転置して複素共役をとると元に戻る）である。交換関係の $(1,1)$ 成分を確かめると，$(\hat{L}_x\hat{L}_y)_{11}=(1/2)(1\cdot\ii)=\ii/2$，$(\hat{L}_y\hat{L}_x)_{11}=(1/2)(-\ii\cdot1)=-\ii/2$ で，差は $\ii=\ii(\hat{L}_z)_{11}$ となり合う。(4) の確率の和は1で，$\expval{L_z}=1/4-1/4=0$ は $x$ 軸を向いた状態として妥当である。
+\tsumazuki 行列の成分を「行」と「列」で取り違えやすい。$\hat{L}_+$ は $m$ を上げるので，基底を $m$ の大きい順に並べると対角線の右上に成分が並ぶ。
+\end{tadashii}
+\end{mondai}
+
+% toubun: kiroku\toubun\素粒子物理学\024_2026-12-10.tex
+\mondaibangou{6}
+\begin{mondai}{024-general}{導出}{一般の $s$ での $\hat{L}_+$ の作用，$m$ の範囲と $2s$ が整数になること，$\expval{L_x^{2}}$ と円錐の描像}
+大きさ $s$ の角運動量の状態 $\ket{s,m}$（規格化済み）を考える（$\hbar=1$）。$\hat{L}_x$，$\hat{L}_y$ はエルミートで，$(\hat{L}_+)^{\dagger}=\hat{L}_-$ である。
+  \begin{shoumon}
+    \item 交換関係を使って $\hat{L}_-\hat{L}_+=\hat{L}^{2}-\hat{L}_z^{2}-\hat{L}_z$ を導け。
+    \item (1) を使って $\norm{\hat{L}_+\ket{s,m}}^{2}=s(s+1)-m(m+1)$ を示し，$\hat{L}_+\ket{s,m}$ の係数（正の実数に選ぶ）を求めよ。
+    \item ノルムの2乗が負にならないことから，$\hat{L}_+$ と $\hat{L}_-$ の両方について条件を出し，$-s\leq m\leq s$ を導け（$s\geq0$ とする）。さらに，$m=-s$ から $\hat{L}_+$ で1ずつ上げて $m=s$ に届くことから，$2s$ が0以上の整数であることを示せ。
+    \item $s=3/2$ のとき，$\hat{L}_+\ket{3/2,m}$（$m=-3/2,-1/2,1/2$）の係数をそれぞれ求めよ。
+    \item $\ket{s,m}$ での $\expval{L_x}$ が $0$ であること，および
+    \[ \expval{L_x^{2}}=\frac{s(s+1)-m^{2}}{2} \]
+    を示せ。$s=1/2$，$m=1/2$ での値を求め，スピン1/2の角運動量のベクトルが $z$ 軸の周りのどの向きにもありうるという描像と結びつけて説明せよ。
+  \end{shoumon}
+\notekiroku{2026-12-10 B ◎○△◎○}
+\begin{kotaeutsushi}{2026-12-10}
+\toi{1}{◎}{}
+\begin{align*}
+\hat{L}_{-}\hat{L}_{+}&=(\hat{L}_{x}-\ii\hat{L}_{y})(\hat{L}_{x}+\ii\hat{L}_{y})\\
+&=\hat{L}_{x}^{2}+\hat{L}_{y}^{2}+\ii(\hat{L}_{x}\hat{L}_{y}-\hat{L}_{y}\hat{L}_{x})\\
+&=\hat{L}^{2}-\hat{L}_{z}^{2}+\ii[\hat{L}_{x},\hat{L}_{y}]\\
+&=\hat{L}^{2}-\hat{L}_{z}^{2}-\hat{L}_{z}
+\end{align*}
+\toi{2}{○}{記述}
+\[ \norm{\hat{L}_{+}\ket{s,m}}^{2}=\matrixel{s,m}{\hat{L}_{-}\hat{L}_{+}}{s,m} \]
+\begin{align*}
+&\matrixel{s,m}{\hat{L}_{-}\hat{L}_{+}}{s,m}\\
+&=\matrixel{s,m}{\hat{L}^{2}-\hat{L}_{z}^{2}-\hat{L}_{z}}{s,m}\\
+&=\bigl(s(s+1)-m^{2}-m\bigr)\braket{s,m}{s,m}\\
+&=s(s+1)-m(m+1)
+\end{align*}
+\[ \nuke{\hat{L}_{+}\ket{s,m}=}\sqrt{s(s+1)-m(m+1)}\,\nuke{\ket{s,m+1}} \]
+\naze{係数の値は正しいが，何の係数かを表す式が無い（答案に必要な論点）。$\hat{L}_{+}\ket{s,m}$ は $\hat{L}_{z}$ の固有値 $m+1$ の状態なので $\ket{s,m+1}$ に比例し，そのノルムの2乗が上の値なので，係数を正の実数に選ぶと $\hat{L}_{+}\ket{s,m}=\sqrt{s(s+1)-m(m+1)}\,\ket{s,m+1}$ となる，と書く。ノルムの2乗を $\hat{L}_{-}\hat{L}_{+}$ の期待値にできるのは $(\hat{L}_{+})^{\dagger}=\hat{L}_{-}$ だからである。}
+\toi{3}{△}{未着手}
+\[ \hat{L}_{+}\hat{L}_{-}=\hat{L}^{2}-\hat{L}_{z}^{2}+\hat{L}_{z} \]
+\begin{align*}
+\norm{\hat{L}_{-}\ket{s,m}}^{2}&=\matrixel{s,m}{\hat{L}_{+}\hat{L}_{-}}{s,m}\\
+&=\matrixel{s,m}{\hat{L}^{2}-\hat{L}_{z}^{2}+\hat{L}_{z}}{s,m}\\
+&=\bigl(s(s+1)-m^{2}+m\bigr)\braket{s,m}{s,m}\\
+&=s(s+1)-m(m-1)
+\end{align*}
+\begin{align*}
+s(s+1)-m(m+1)&\geq0\\
+s(s+1)-m(m-1)&\geq0
+\end{align*}
+\begin{align*}
+s^{2}+s-m^{2}-m&\geq0\\
+m^{2}+m-s^{2}-s&\leq0
+\end{align*}
+\begin{align*}
+&\frac{-1-\sqrt{1+4(s^{2}+s)}}{2}\\
+&\qquad\leq m\leq\frac{-1+\sqrt{1+4(s^{2}+s)}}{2}
+\end{align*}
+\[ \therefore\ \frac{-1-(2s+1)}{2}\leq m\leq\frac{-1+(2s+1)}{2} \]
+\[ -(s+1)\leq m\leq s\quad\cdots\text{①} \]
+\begin{align*}
+s^{2}+s-m^{2}+m&\geq0\\
+m^{2}-m-s^{2}-s&\leq0
+\end{align*}
+\begin{align*}
+&\frac{1-\sqrt{1+4(s^{2}+s)}}{2}\\
+&\qquad\leq m\leq\frac{1+\sqrt{1+4(s^{2}+s)}}{2}
+\end{align*}
+\[ \frac{1-(2s+1)}{2}\leq m\leq\frac{1+(2s+1)}{2} \]
+\[ -s\leq m\leq s+1\quad\cdots\text{②} \]
+①②より
+
+（図：数直線に①の区間 $[-s-1,s]$ と②の区間 $[-s,s+1]$ を描き，重なる $[-s,s]$ に斜線）
+\[ \therefore\ -s\leq m\leq s \]
+\nuke{$2s$ は0以上の整数}
+\naze{後半の「$m=-s$ から $\hat{L}_{+}$ で1ずつ上げて $m=s$ に届くことから $2s$ が0以上の整数」が無い。$\hat{L}_{+}$ を $k$ 回作用させると $m=-s+k$ になり，ちょうど $m=s$ で止まらない（$\hat{L}_{+}\ket{s,s}=0$ で打ち切られない）と，範囲 $-s\leq m\leq s$ の外の状態ができてしまう。よって $s-(-s)=2s$ は0以上の整数で，$s=0,1/2,1,\dots$ である。$m=\pm s$ で $\hat{L}_{\pm}$ の作用が $0$ になり範囲の外へ出ないことも一言添える。}
+\toi{4}{◎}{}
+\begin{align*}
+\hat{L}_{+}\ket{3/2,-3/2}&=\sqrt{\frac{3}{2}\cdot\frac{5}{2}-\Bigl(-\frac{3}{2}\Bigr)\Bigl(-\frac{1}{2}\Bigr)}\\
+&\qquad\times\ket{3/2,-1/2}\\
+&=\sqrt{3}\ket{3/2,-1/2}\\
+\hat{L}_{+}\ket{3/2,-1/2}&=\sqrt{\frac{3}{2}\cdot\frac{5}{2}-\Bigl(-\frac{1}{2}\Bigr)\Bigl(\frac{1}{2}\Bigr)}\\
+&\qquad\times\ket{3/2,1/2}\\
+&=2\ket{3/2,1/2}\\
+\hat{L}_{+}\ket{3/2,1/2}&=\sqrt{\frac{3}{2}\cdot\frac{5}{2}-\Bigl(\frac{1}{2}\Bigr)\Bigl(\frac{3}{2}\Bigr)}\\
+&\qquad\times\ket{3/2,3/2}\\
+&=\sqrt{3}\ket{3/2,3/2}
+\end{align*}
+\toi{5}{○}{記述}
+\begin{align*}
+\expval{L_{x}}&=\matrixel{s,m}{\hat{L}_{x}}{s,m}\\
+&=\matrixel{s,m}{\kakimachigai{\hat{L}_{+}+\ii\hat{L}_{y}}{(\hat{L}_{+}+\hat{L}_{-})/2}}{s,m}
+\end{align*}
+\begin{align*}
+&\matrixel{s,m}{\hat{L}_{+}}{s,m}\\
+&=\sqrt{s(s+1)-m(m+1)}\,\braket{s,m}{s,m+1}\\
+&=0
+\end{align*}
+\begin{align*}
+&\matrixel{s,m}{\hat{L}_{-}}{s,m}\\
+&=\sqrt{s(s+1)-m(m-1)}\,\braket{s,m}{s,m-1}\\
+&=0
+\end{align*}
+\[ \expval{L_{x}}=0 \]
+\begin{align*}
+\expval{L_{x}^{2}}&=\matrixel{s,m}{\hat{L}_{x}^{2}}{s,m}\\
+&=\bra{s,m}\Bigl(\frac{\hat{L}_{+}+\hat{L}_{-}}{2}\Bigr)^{2}\ket{s,m}\\
+&=\frac{1}{4}\bra{s,m}\bigl(\hat{L}_{+}^{2}+\hat{L}_{-}^{2}\\
+&\qquad+\hat{L}_{+}\hat{L}_{-}+\hat{L}_{-}\hat{L}_{+}\bigr)\ket{s,m}
+\end{align*}
+\begin{align*}
+\matrixel{s,m}{\hat{L}_{+}^{2}}{s,m}&=0\\
+\matrixel{s,m}{\hat{L}_{-}^{2}}{s,m}&=0
+\end{align*}
+\begin{align*}
+&\matrixel{s,m}{\hat{L}_{+}\hat{L}_{-}}{s,m}\\
+&=\sqrt{s(s+1)-m(m-1)}\,\matrixel{s,m}{\hat{L}_{+}}{s,m-1}\\
+&=\sqrt{s(s+1)-(m-1)(m-1+1)}\\
+&\qquad\times\sqrt{s(s+1)-m(m-1)}\,\braket{s,m}{s,m}\\
+&=s(s+1)-m(m-1)
+\end{align*}
+\begin{align*}
+&\matrixel{s,m}{\hat{L}_{-}\hat{L}_{+}}{s,m}\\
+&=\matrixel{s,m}{\hat{L}^{2}-\hat{L}_{z}^{2}-\hat{L}_{z}}{s,m}\\
+&=\bigl(s(s+1)-m^{2}-m\bigr)\braket{s,m}{s,m}\\
+&=s(s+1)-m(m+1)
+\end{align*}
+\begin{align*}
+\expval{L_{x}^{2}}&=\frac{1}{4}\bigl(s(s+1)-m(m-1)\\
+&\qquad+s(s+1)-m(m+1)\bigr)\\
+&=\frac{s(s+1)-m^{2}}{2}
+\end{align*}
+$s=1/2$，$m=1/2$
+\begin{align*}
+\expval{L_{x}^{2}}&=\frac{\frac{1}{2}\cdot\frac{3}{2}-\bigl(\frac{1}{2}\bigr)^{2}}{2}\\
+&=\frac{\frac{3}{4}-\frac{1}{4}}{2}\\
+&=\frac{1}{4}
+\end{align*}
+\begin{align*}
+\delta L_{x}&=\sqrt{\expval{L_{x}^{2}}-\expval{L_{x}}^{2}}\\
+&=\frac{1}{2}
+\end{align*}
+（図：横軸を $L_{x}$ として，$0$ を中心に山形に広がる曲線）
+
+どの向きにも分布している。\nuke{円錐の描像}
+\naze{$\expval{L_{x}}=0$ で $\delta L_{x}=1/2\neq0$ から $L_{x}$ が確定しないことまでは正しいが，円錐の描像への結びつけが足りない（答案に必要な論点）。$L_{y}$ も同じで，$\expval{L_{x}^{2}+L_{y}^{2}}=1/2=3/4-1/4$ は，大きさ $\sqrt{3}/2$，$z$ 成分 $1/2$ のベクトルの $xy$ 面への射影の2乗に当たる。$xy$ 面内の向きが決まらず平均が $0$ なので，ベクトルは $z$ 軸の周りの円錐上のどの向きにもありうる。なお $L_{x}$ の測定値は $\pm1/2$ の2つだけ（確率はそれぞれ $1/2$）で，図のような $0$ に山のある連続分布ではない。}
+\end{kotaeutsushi}
+\begin{kizuki}
+\item \mae{第1回 問題4 (4)・10-23} (3) は「さらに…示せ」の後半（$2s$ が0以上の整数）を書かずに終えた。1つの小問に問いが2つあるときは，最後に両方に答えたかを数えて確かめる（問題5 (4) の解き落としも同じ）。
+\item 昇降演算子の係数は，値だけでなく $\hat{L}_{+}\ket{s,m}=c\,\ket{s,m+1}$ の式で答える。$\hat{L}_{+}\ket{s,m}$ が $\ket{s,m+1}$ に比例する（$\hat{L}_{z}$ の固有値が1上がる）ことが，ノルムから係数を決められる根拠である。
+\item スピン1/2の $L_{x}$ のばらつきは，測定値が $\pm1/2$ の2点に確率 $1/2$ ずつ分かれることで，$\delta L_{x}=1/2$ はその標準偏差である。円錐の描像は，$\expval{L_{x}^{2}+L_{y}^{2}}=s(s+1)-m^{2}$ が $xy$ 面への射影の2乗に当たることから言う。
+\end{kizuki}
+\begin{tadashii}
+\houshin $\hat{L}_-\hat{L}_+$ を交換関係で書き直し，その期待値をノルムの2乗として読む。ノルムの2乗が負にならない条件から $m$ の範囲を出し，$\hat{L}_x^{2}$ の期待値は $\hat{L}_\pm$ で展開して $m$ を変えない項だけを残す。
+\keisan \shoumonkai{1} 次のように展開する。
+\begin{align*}
+\hat{L}_-\hat{L}_+&=(\hat{L}_x-\ii\hat{L}_y)(\hat{L}_x+\ii\hat{L}_y)=\hat{L}_x^{2}+\hat{L}_y^{2}+\ii(\hat{L}_x\hat{L}_y-\hat{L}_y\hat{L}_x)\\
+&=\hat{L}^{2}-\hat{L}_z^{2}+\ii(\ii\hat{L}_z)=\hat{L}^{2}-\hat{L}_z^{2}-\hat{L}_z
+\end{align*}
+
+\shoumonkai{2} \daiji{$(\hat{L}_+)^{\dagger}=\hat{L}_-$ なので，$\norm{\hat{L}_+\ket{s,m}}^{2}=\matrixel{s,m}{\hat{L}_-\hat{L}_+}{s,m}$ である}。(1) と $\hat{L}^{2}\ket{s,m}=s(s+1)\ket{s,m}$，$\hat{L}_z\ket{s,m}=m\ket{s,m}$ から
+\[ \norm{\hat{L}_+\ket{s,m}}^{2}=s(s+1)-m^{2}-m=s(s+1)-m(m+1) \]
+である。\daiji{$\hat{L}_+\ket{s,m}$ は $\ket{s,m+1}$ に比例する}ので，係数を正の実数に選ぶと
+\[ \hat{L}_+\ket{s,m}=\sqrt{s(s+1)-m(m+1)}\,\ket{s,m+1} \]
+である。
+
+\shoumonkai{3} 同様に $\norm{\hat{L}_-\ket{s,m}}^{2}=s(s+1)-m(m-1)$ である。2つのノルムの2乗が負にならない条件は
+\[ s(s+1)-m(m+1)=-(m-s)(m+s+1)\geq0,\qquad s(s+1)-m(m-1)=-(m+s)(m-s-1)\geq0 \]
+である。1つ目から $-s-1\leq m\leq s$，2つ目から $-s\leq m\leq s+1$ なので，\daiji{両方から $-s\leq m\leq s$} である。\daiji{$m=s$ では $\hat{L}_+\ket{s,s}=0$，$m=-s$ では $\hat{L}_-\ket{s,-s}=0$ となり，範囲の外へは出ない}。\daiji{$m=-s$ から $\hat{L}_+$ で1ずつ上げて $m=s$ に届くには，$s-(-s)=2s$ が0以上の整数でなければならない（届かなければ，範囲の外の $m$ をもつ状態ができてしまう）}。よって $s=0,1/2,1,3/2,\dots$ である。
+
+\shoumonkai{4} $s(s+1)=15/4$ なので
+\begin{align*}
+m=-\frac{3}{2}:&\ \sqrt{\frac{15}{4}-\Bigl(-\frac{3}{2}\Bigr)\Bigl(-\frac{1}{2}\Bigr)}=\sqrt{3}\\
+m=-\frac{1}{2}:&\ \sqrt{\frac{15}{4}-\Bigl(-\frac{1}{2}\Bigr)\Bigl(\frac{1}{2}\Bigr)}=2\\
+m=\frac{1}{2}:&\ \sqrt{\frac{15}{4}-\frac{1}{2}\cdot\frac{3}{2}}=\sqrt{3}
+\end{align*}
+である。
+
+\shoumonkai{5} $\hat{L}_x=(\hat{L}_++\hat{L}_-)/2$ で，\daiji{$\hat{L}_\pm\ket{s,m}$ は $\ket{s,m\pm1}$ に比例し $\ket{s,m}$ と直交する}ので，$\expval{L_x}=0$ である。次に
+\[ \hat{L}_x^{2}=\frac{1}{4}\bigl(\hat{L}_+^{2}+\hat{L}_-^{2}+\hat{L}_+\hat{L}_-+\hat{L}_-\hat{L}_+\bigr) \]
+で，\daiji{$\hat{L}_\pm^{2}$ は $m$ を2だけ変えるので期待値に寄与しない}。残りの2項に，要点整理の積の式と (1) を使うと
+\[ \expval{L_x^{2}}=\frac{1}{4}\Bigl\{\bigl[s(s+1)-m^{2}+m\bigr]+\bigl[s(s+1)-m^{2}-m\bigr]\Bigr\}=\frac{s(s+1)-m^{2}}{2} \]
+となる。$s=m=1/2$ では $(3/4-1/4)/2=1/4$ である。\daiji{$\expval{L_x}=0$ なのに $\expval{L_x^{2}}=1/4\neq0$ なので，$L_x$ は確定しない}。同じ値が $L_y$ にもあり，\daiji{$\expval{L_x^{2}+L_y^{2}}=1/2=3/4-1/4$ は，大きさ $\sqrt{3}/2$，$z$ 成分 $1/2$ のベクトルの $xy$ 面への射影の2乗に当たる}。$xy$ 面内の向きは決まらず平均すると0なので，ベクトルは $z$ 軸の周りの円錐上のどの向きにもありうる，という描像と合う。
+\kotae{\shoumonkai{1} 上の計算のとおり \shoumonkai{2} $\hat{L}_+\ket{s,m}=\sqrt{s(s+1)-m(m+1)}\,\ket{s,m+1}$ \shoumonkai{3} $-s\leq m\leq s$。$2s$ は0以上の整数（$s=0,1/2,1,\dots$） \shoumonkai{4} $\sqrt{3}$，$2$，$\sqrt{3}$ \shoumonkai{5} $\expval{L_x}=0$，$\expval{L_x^{2}}=[s(s+1)-m^{2}]/2$。$s=m=1/2$ で $1/4$}
+\begin{ronten}
+  \item \shoumonkai{2} $(\hat{L}_+)^{\dagger}=\hat{L}_-$ からノルムの2乗が $\hat{L}_-\hat{L}_+$ の期待値になること，$\hat{L}_+\ket{s,m}$ が $\ket{s,m+1}$ に比例することを述べてから係数を決める。
+  \item \shoumonkai{3} $\hat{L}_+$ と $\hat{L}_-$ の両方のノルムの条件を使い，$m=\pm s$ で $\hat{L}_\pm$ の作用が $0$ になって範囲の外へ出ないことを書く。
+  \item \shoumonkai{3} $m=-s$ から1ずつ上げて $m=s$ にちょうど届かなければ範囲の外の $m$ をもつ状態ができてしまうことを，$2s$ が整数になる理由として書く。
+  \item \shoumonkai{5} $\hat{L}_\pm\ket{s,m}$ が $\ket{s,m}$ と直交するので，$m$ を変えない項だけが期待値に残ることを述べる。
+  \item \shoumonkai{5} $\expval{L_x}=0$ でも $\expval{L_x^{2}}\neq0$ なので $L_x$ が確定しないこと，$\expval{L_x^{2}+L_y^{2}}=s(s+1)-m^{2}$（$s=m=1/2$ では $3/4-1/4$）が $xy$ 面への射影の2乗に当たることを述べて，円錐の描像に結びつける。
+\end{ronten}
+\kenzan (4) は $m\to-m-1$ の入れ替えで対称（$m=-3/2$ と $m=1/2$ が同じ）であり，(2) の式の対称性 $m(m+1)$ と合う。(5) で $s=1$，$m=0$ とすると $\expval{L_x^{2}}=1$ で，Level 2 のスピン1の問題の $\hat{L}_x^{2}$ の対角成分 $(\hat{L}_x^{2})_{22}=1$ と一致する。$m=s$ のとき $\expval{L_x^{2}}=s/2$ で，$s^{2}$ に比べた割合 $1/(2s)$ は $s$ が大きいほど小さく，古典的な「向きの決まったベクトル」に近づく。
+\tsumazuki (3) は片方の不等式だけでは範囲が $-s-1\leq m\leq s$ になり，下の端が決まらない。$\hat{L}_+$ と $\hat{L}_-$ の両方を使う。
+\end{tadashii}
+\end{mondai}
+
+% toubun: kiroku\toubun\素粒子物理学\025_2026-12-10.tex
+\mondaibangou{7}
+\begin{mondai}{025-tilt}{計算}{傾いた向きのスピン状態 $\ket{\theta}$ での測定確率と期待値，逆向きの状態との直交，$2\pi$ 回転の符号}
+$z$ 軸から $x$ 軸の側へ $\theta$ 傾けた向きの上向きスピンの状態を
+  \[ \ket{\theta}=\sin\frac{\theta}{2}\ket{1/2,-1/2}+\cos\frac{\theta}{2}\ket{1/2,+1/2} \]
+  とする（$\hbar=1$）。
+  \begin{shoumon}
+    \item $\ket{\theta}$ で $L_z$ を測ったとき $+1/2$ が得られる確率を求めよ。$\theta=\ang{60}$ と $\theta=\ang{120}$ での値も求めよ。
+    \item $\expval{L_z}$，$\expval{L_x}$，$\expval{L_y}$ を求め，期待値のベクトル $(\expval{L_x},\expval{L_y},\expval{L_z})$ が向き $\vect{n}=(\sin\theta,0,\cos\theta)$ とどう関係するかを述べよ。
+    \item $\theta=\pi$ のときの $\ket{\theta}$ を求め，物理的な意味を述べよ。
+    \item $\ket{\theta}$ と $\ket{\theta+\pi}$ の内積を計算して，直交することを示せ。
+    \item $\ket{\theta+2\pi}=-\ket{\theta}$ を示し，(1)(2) の確率や期待値が $\theta\to\theta+2\pi$ で変わらないことを確かめよ。
+  \end{shoumon}
+\notekiroku{2026-12-10 S ◎◎◎◎◎}
+\begin{kotaeutsushi}{2026-12-10}
+\toi{1}{◎}{}
+\[ \frac{\cos^{2}(\theta/2)}{\sin^{2}(\theta/2)+\cos^{2}(\theta/2)}=\cos^{2}\frac{\theta}{2} \]
+$\theta=\ang{60}$ のとき $3/4$\\
+$\theta=\ang{120}$ のとき $1/4$
+\toi{2}{◎}{}
+\[ \expval{L_{z}}=\matrixel{\theta}{\hat{L}_{z}}{\theta} \]
+\begin{align*}
+\hat{L}_{z}\ket{\theta}&=-\frac{1}{2}\sin\frac{\theta}{2}\ket{1/2,-1/2}\\
+&\qquad+\frac{1}{2}\cos\frac{\theta}{2}\ket{1/2,+1/2}
+\end{align*}
+\begin{align*}
+\expval{L_{z}}&=-\frac{1}{2}\sin^{2}\frac{\theta}{2}+\frac{1}{2}\cos^{2}\frac{\theta}{2}\\
+&=\frac{1}{2}\cos\theta
+\end{align*}
+\begin{align*}
+\expval{L_{x}}&=\matrixel{\theta}{\hat{L}_{x}}{\theta}\\
+&=\bra{\theta}\frac{\hat{L}_{+}+\hat{L}_{-}}{2}\ket{\theta}\\
+&=\frac{1}{2}\bigl(\matrixel{\theta}{\hat{L}_{+}}{\theta}+\matrixel{\theta}{\hat{L}_{-}}{\theta}\bigr)
+\end{align*}
+\begin{align*}
+\hat{L}_{+}\ket{\theta}&=\sqrt{\frac{1}{2}\Bigl(\frac{3}{2}\Bigr)-\Bigl(-\frac{1}{2}\Bigr)\Bigl(\frac{1}{2}\Bigr)}\\
+&\qquad\times\sin\frac{\theta}{2}\ket{1/2,+1/2}\\
+&=\sin\frac{\theta}{2}\ket{1/2,+1/2}\\
+\hat{L}_{-}\ket{\theta}&=\sqrt{\frac{1}{2}\Bigl(\frac{3}{2}\Bigr)-\Bigl(\frac{1}{2}\Bigr)\Bigl(-\frac{1}{2}\Bigr)}\\
+&\qquad\times\cos\frac{\theta}{2}\ket{1/2,-1/2}\\
+&=\cos\frac{\theta}{2}\ket{1/2,-1/2}
+\end{align*}
+\begin{align*}
+\expval{L_{x}}&=\frac{1}{2}\Bigl(\cos\frac{\theta}{2}\sin\frac{\theta}{2}+\sin\frac{\theta}{2}\cos\frac{\theta}{2}\Bigr)\\
+&=\frac{1}{2}\sin\theta
+\end{align*}
+\begin{align*}
+\expval{L_{y}}&=\matrixel{\theta}{\hat{L}_{y}}{\theta}\\
+&=\bra{\theta}\frac{\ii}{2}(\hat{L}_{-}-\hat{L}_{+})\ket{\theta}\\
+&=\frac{\ii}{2}\bigl(\matrixel{\theta}{\hat{L}_{-}}{\theta}-\matrixel{\theta}{\hat{L}_{+}}{\theta}\bigr)\\
+&=\frac{\ii}{2}\Bigl(\sin\frac{\theta}{2}\cos\frac{\theta}{2}-\cos\frac{\theta}{2}\sin\frac{\theta}{2}\Bigr)\\
+&=0
+\end{align*}
+\begin{align*}
+&(\expval{L_{x}},\expval{L_{y}},\expval{L_{z}})\\
+&=\Bigl(\frac{1}{2}\sin\theta,0,\frac{1}{2}\cos\theta\Bigr)
+\end{align*}
+$\vect{n}$ と同じ向き
+\toi{3}{◎}{}
+\[ \ket{\pi}=\ket{1/2,-1/2} \]
+\kakimachigai{スピン $-1/2$ の粒子}{スピンの $z$ 成分が $-1/2$（下向き）}の状態
+\toi{4}{◎}{}
+\begin{align*}
+\ket{\theta+\pi}&=\sin\Bigl(\frac{\theta}{2}+\frac{\pi}{2}\Bigr)\ket{1/2,-1/2}\\
+&\qquad+\cos\Bigl(\frac{\theta}{2}+\frac{\pi}{2}\Bigr)\ket{1/2,+1/2}\\
+&=\cos\frac{\theta}{2}\ket{1/2,-1/2}\\
+&\qquad-\sin\frac{\theta}{2}\ket{1/2,+1/2}
+\end{align*}
+\begin{align*}
+&\kakimachigai{\ket{\theta}\cdot\ket{\theta+\pi}}{\braket{\theta}{\theta+\pi}}\\
+&=\sin\frac{\theta}{2}\cos\frac{\theta}{2}+\cos\frac{\theta}{2}\Bigl(-\sin\frac{\theta}{2}\Bigr)\\
+&=0
+\end{align*}
+よって直交
+\toi{5}{◎}{}
+\begin{align*}
+\ket{\theta+2\pi}&=\sin\Bigl(\frac{\theta}{2}+\pi\Bigr)\ket{1/2,-1/2}\\
+&\qquad+\cos\Bigl(\frac{\theta}{2}+\pi\Bigr)\ket{1/2,+1/2}\\
+&=-\sin\frac{\theta}{2}\ket{1/2,-1/2}\\
+&\qquad-\cos\frac{\theta}{2}\ket{1/2,+1/2}\\
+&=-\ket{\theta}
+\end{align*}
+\[ \cos^{2}\Bigl(\frac{\theta}{2}+\pi\Bigr)=\Bigl(-\cos\frac{\theta}{2}\Bigr)^{2}=\cos^{2}\frac{\theta}{2} \]
+\begin{align*}
+&\Bigl(\frac{1}{2}\sin(\theta+2\pi),0,\frac{1}{2}\cos(\theta+2\pi)\Bigr)\\
+&=\Bigl(\frac{1}{2}\sin\theta,0,\frac{1}{2}\cos\theta\Bigr)
+\end{align*}
+\end{kotaeutsushi}
+\end{mondai}
+
+\level{3}
+% toubun: kiroku\toubun\素粒子物理学\026_2026-12-10.tex
+\mondaibangou{8}
+\begin{mondai}{026-nphi}{導出}{任意の向き $\vect{n}$ のスピン演算子の固有状態，$\expval{\hat{\vect{L}}}=\vect{n}/2$，$z$ 軸の周りの回転と $2\pi$ での符号}
+極角 $\theta$，方位角 $\varphi$ の向き $\vect{n}=(\sin\theta\cos\varphi,\,\sin\theta\sin\varphi,\,\cos\theta)$ について，スピン1/2の演算子 $\hat{L}_n=\vect{n}\cdot\hat{\vect{L}}=n_x\hat{L}_x+n_y\hat{L}_y+n_z\hat{L}_z$ を考える（$\hbar=1$，$\hat{L}_i=\sigma_i/2$）。状態は $(a,b)^{\mathsf{T}}=a\ket{1/2,+1/2}+b\ket{1/2,-1/2}$ と書く。
+  \begin{shoumon}
+    \item $\hat{L}_n$ の $2\times2$ 行列を求め，固有値が $\pm1/2$ であることを示せ。
+    \item 固有値 $+1/2$ の規格化した固有状態が，全体の位相を除いて
+    \[ \ket{\vect{n}}=\cos\frac{\theta}{2}\ket{1/2,+1/2}+\ee^{\ii\varphi}\sin\frac{\theta}{2}\ket{1/2,-1/2} \]
+    であることを示せ。$\varphi=0$ で要点整理の $\ket{\theta}$ に一致することも確かめよ。
+    \item 固有値 $-1/2$ の規格化した固有状態を1つ求め，$\ket{\vect{n}}$ と直交することを確かめよ。
+    \item $\ket{\vect{n}}$ での $\expval{L_x}$，$\expval{L_y}$，$\expval{L_z}$ を求め，$\expval{\hat{\vect{L}}}=\vect{n}/2$ を示せ。
+    \item \hanigai $z$ 軸の周りに角 $\chi$ だけ回す演算子は $\exp(-\ii\chi\hat{L}_z)$ で与えられる。これを $\ket{\vect{n}}$ に作用させると，全体の位相因子を除いて $\varphi$ が $\varphi+\chi$ に変わった状態になることを示せ。また $\chi=2\pi$ では状態が $-\ket{\vect{n}}$ になることを示せ。
+  \end{shoumon}
+\notekiroku{2026-12-10 A ◎○◎◎◎}
+\begin{kotaeutsushi}{2026-12-10}
+\toi{1}{◎}{}
+\begin{align*}
+\hat{L}_{n}&=\sin\theta\cos\varphi\cdot\frac{1}{2}\begin{pmatrix}0&1\\1&0\end{pmatrix}\\
+&\qquad+\sin\theta\sin\varphi\cdot\frac{1}{2}\begin{pmatrix}0&-\ii\\\ii&0\end{pmatrix}\\
+&\qquad+\cos\theta\cdot\frac{1}{2}\begin{pmatrix}1&0\\0&-1\end{pmatrix}\\
+&=\frac{1}{2}\begin{pmatrix}\cos\theta&\sin\theta(\cos\varphi-\ii\sin\varphi)\\\sin\theta(\cos\varphi+\ii\sin\varphi)&-\cos\theta\end{pmatrix}\\
+&=\frac{1}{2}\begin{pmatrix}\cos\theta&\sin\theta\,\ee^{-\ii\varphi}\\\sin\theta\,\ee^{\ii\varphi}&-\cos\theta\end{pmatrix}
+\end{align*}
+\begin{align*}
+\abs{\hat{L}_{n}-\lambda I}&=\begin{vmatrix}\frac{1}{2}\cos\theta-\lambda&\frac{1}{2}\sin\theta\,\ee^{-\ii\varphi}\\\frac{1}{2}\sin\theta\,\ee^{\ii\varphi}&-\frac{1}{2}\cos\theta-\lambda\end{vmatrix}\\
+&=\Bigl(\lambda^{2}-\frac{1}{4}\cos^{2}\theta\Bigr)-\frac{1}{4}\sin^{2}\theta\\
+&=\lambda^{2}-\frac{1}{4}
+\end{align*}
+\[ \therefore\ \lambda=\pm\frac{1}{2} \]
+\toi{2}{○}{記述}
+$\lambda=1/2$
+\[ \hat{L}_{n}-\frac{1}{2}I=\frac{1}{2}\begin{pmatrix}\cos\theta-1&\sin\theta\,\ee^{-\ii\varphi}\\\sin\theta\,\ee^{\ii\varphi}&-\cos\theta-1\end{pmatrix} \]
+\[ \Bigl(\hat{L}_{n}-\frac{1}{2}I\Bigr)\begin{pmatrix}a\\b\end{pmatrix}=0 \]
+\begin{align*}
+(\cos\theta-1)a+\sin\theta\,\ee^{-\ii\varphi}b&=0\\
+\sin\theta\,\ee^{\ii\varphi}a-(\cos\theta+1)b&=0
+\end{align*}
+\[ \therefore\ \frac{b}{a}=\frac{\sin\theta\,\ee^{\ii\varphi}}{\cos\theta+1} \]
+\begin{align*}
+&(\cos\theta-1)a+\sin\theta\,\ee^{-\ii\varphi}\cdot\frac{\sin\theta\,\ee^{\ii\varphi}}{\cos\theta+1}a\\
+&=0
+\end{align*}
+\[ \Bigl(\cos\theta-1+\frac{\sin^{2}\theta}{\cos\theta+1}\Bigr)a=0 \]
+\begin{align*}
+&\Bigl(\cos\theta-1+\frac{\sin^{2}\theta}{\cos\theta+1}\Bigr)a\\
+&=\Bigl(\frac{\cos^{2}\theta-1+\sin^{2}\theta}{\cos\theta+1}\Bigr)a\\
+&=0
+\end{align*}
+$a=\cos(\theta/2)$ とする。\nuke{全体の位相は任意}
+\begin{align*}
+b&=\frac{\sin\theta\,\ee^{\ii\varphi}}{\cos\theta+1}\cos\frac{\theta}{2}\\
+&=\frac{2\sin(\theta/2)\cos(\theta/2)}{2\cos^{2}(\theta/2)}\cos\frac{\theta}{2}\cdot\ee^{\ii\varphi}\\
+&=\ee^{\ii\varphi}\sin\frac{\theta}{2}
+\end{align*}
+\begin{align*}
+\ket{\vect{n}}&=\cos\frac{\theta}{2}\ket{1/2,+1/2}\\
+&\qquad+\ee^{\ii\varphi}\sin\frac{\theta}{2}\ket{1/2,-1/2}
+\end{align*}
+\nuke{$\abs{a}^{2}+\abs{b}^{2}=1$}
+
+$\varphi=0$ で
+\begin{align*}
+\ket{\vect{n}}&=\cos\frac{\theta}{2}\ket{1/2,+1/2}\\
+&\qquad+\sin\frac{\theta}{2}\ket{1/2,-1/2}\\
+&=\ket{\theta}
+\end{align*}
+\naze{$a=\cos(\theta/2)$ と選んでよい理由と，規格化の確認が無い（答案に必要な論点）。固有ベクトルは定数倍（全体の位相）を除いてしか決まらないので，$b/a$ を満たすものの中から $a=\cos(\theta/2)$ を選べる。このとき $\abs{a}^{2}+\abs{b}^{2}=\cos^{2}(\theta/2)+\sin^{2}(\theta/2)=1$ で規格化されている，と書く。もう一方の行の式も満たすことの確認は正しくできている。}
+\toi{3}{◎}{}
+$\lambda=-1/2$
+\[ \hat{L}_{n}+\frac{1}{2}I=\frac{1}{2}\begin{pmatrix}\cos\theta+1&\sin\theta\,\ee^{-\ii\varphi}\\\sin\theta\,\ee^{\ii\varphi}&-\cos\theta+1\end{pmatrix} \]
+\[ \Bigl(\hat{L}_{n}+\frac{1}{2}I\Bigr)\begin{pmatrix}a\\b\end{pmatrix}=0 \]
+（枠で囲んだ自分のメモ：$a\to c$，$b\to d$ に直しておく）
+\begin{align*}
+(\cos\theta+1)a+\sin\theta\,\ee^{-\ii\varphi}b&=0\\
+\sin\theta\,\ee^{\ii\varphi}a-(\cos\theta-1)b&=0
+\end{align*}
+\begin{align*}
+\frac{b}{a}&=\frac{\sin\theta\,\ee^{\ii\varphi}}{\cos\theta-1}\\
+&=\frac{2\sin(\theta/2)\cos(\theta/2)}{-2\sin^{2}(\theta/2)}\ee^{\ii\varphi}\\
+&=-\frac{\cos(\theta/2)}{\sin(\theta/2)}\ee^{\ii\varphi}
+\end{align*}
+$a=\sin(\theta/2)$ とする。
+\[ b=-\ee^{\ii\varphi}\cos\frac{\theta}{2} \]
+\begin{align*}
+\ket{\vect{m}}&=\sin\frac{\theta}{2}\ket{1/2,+1/2}\\
+&\qquad-\ee^{\ii\varphi}\cos\frac{\theta}{2}\ket{1/2,-1/2}
+\end{align*}
+\begin{align*}
+&\braket{\vect{n}}{\vect{m}}\\
+&=\cos\frac{\theta}{2}\sin\frac{\theta}{2}\\
+&\qquad+\ee^{-\ii\varphi}\sin\frac{\theta}{2}\cdot\Bigl(-\ee^{\ii\varphi}\cos\frac{\theta}{2}\Bigr)\\
+&=\cos\frac{\theta}{2}\sin\frac{\theta}{2}-\cos\frac{\theta}{2}\sin\frac{\theta}{2}\\
+&=0
+\end{align*}
+よって直交
+\toi{4}{◎}{}
+\begin{align*}
+\expval{L_{x}}&=\matrixel{\vect{n}}{\hat{L}_{x}}{\vect{n}}\\
+&=\bra{\vect{n}}\frac{\hat{L}_{+}+\hat{L}_{-}}{2}\ket{\vect{n}}\\
+&=\frac{1}{2}\bigl(\matrixel{\vect{n}}{\hat{L}_{+}}{\vect{n}}+\matrixel{\vect{n}}{\hat{L}_{-}}{\vect{n}}\bigr)
+\end{align*}
+\begin{align*}
+\hat{L}_{+}\ket{\vect{n}}&=\sqrt{\frac{1}{2}\Bigl(\frac{3}{2}\Bigr)-\Bigl(-\frac{1}{2}\Bigr)\Bigl(\frac{1}{2}\Bigr)}\\
+&\qquad\times\ee^{\ii\varphi}\sin\frac{\theta}{2}\ket{1/2,+1/2}\\
+&=\ee^{\ii\varphi}\sin\frac{\theta}{2}\ket{1/2,+1/2}
+\end{align*}
+\begin{align*}
+\matrixel{\vect{n}}{\hat{L}_{+}}{\vect{n}}&=\ee^{\ii\varphi}\sin\frac{\theta}{2}\cos\frac{\theta}{2}\\
+&=\frac{1}{2}\ee^{\ii\varphi}\sin\theta
+\end{align*}
+\begin{align*}
+\hat{L}_{-}\ket{\vect{n}}&=\sqrt{\frac{1}{2}\Bigl(\frac{3}{2}\Bigr)-\Bigl(+\frac{1}{2}\Bigr)\Bigl(-\frac{1}{2}\Bigr)}\\
+&\qquad\times\cos\frac{\theta}{2}\ket{1/2,-1/2}\\
+&=\cos\frac{\theta}{2}\ket{1/2,-1/2}
+\end{align*}
+\begin{align*}
+\matrixel{\vect{n}}{\hat{L}_{-}}{\vect{n}}&=\ee^{-\ii\varphi}\sin\frac{\theta}{2}\cos\frac{\theta}{2}\\
+&=\frac{1}{2}\ee^{-\ii\varphi}\sin\theta
+\end{align*}
+\begin{align*}
+\expval{L_{x}}&=\frac{1}{2}\Bigl(\sin\theta\,\frac{\ee^{\ii\varphi}+\ee^{-\ii\varphi}}{2}\Bigr)\\
+&=\frac{1}{2}\sin\theta\cos\varphi
+\end{align*}
+\begin{align*}
+\expval{L_{y}}&=\matrixel{\vect{n}}{\hat{L}_{y}}{\vect{n}}\\
+&=\bra{\vect{n}}\frac{\ii}{2}(\hat{L}_{-}-\hat{L}_{+})\ket{\vect{n}}\\
+&=\frac{\ii}{2}\bigl(\matrixel{\vect{n}}{\hat{L}_{-}}{\vect{n}}-\matrixel{\vect{n}}{\hat{L}_{+}}{\vect{n}}\bigr)\\
+&=\frac{\ii}{2}\Bigl(\frac{1}{2}\ee^{-\ii\varphi}\sin\theta-\frac{1}{2}\ee^{\ii\varphi}\sin\theta\Bigr)\\
+&=\frac{1}{2}\sin\theta\sin\varphi
+\end{align*}
+\[ \expval{L_{z}}=\matrixel{\vect{n}}{\hat{L}_{z}}{\vect{n}} \]
+\begin{align*}
+\hat{L}_{z}\ket{\vect{n}}&=\frac{1}{2}\cos\frac{\theta}{2}\ket{1/2,+1/2}\\
+&\qquad-\frac{1}{2}\ee^{\ii\varphi}\sin\frac{\theta}{2}\ket{1/2,-1/2}
+\end{align*}
+\begin{align*}
+\expval{L_{z}}&=\cos\frac{\theta}{2}\cdot\frac{1}{2}\cos\frac{\theta}{2}\\
+&\qquad+\ee^{-\ii\varphi}\sin\frac{\theta}{2}\Bigl(-\frac{1}{2}\ee^{\ii\varphi}\sin\frac{\theta}{2}\Bigr)\\
+&=\frac{1}{2}\cos^{2}\frac{\theta}{2}-\frac{1}{2}\sin^{2}\frac{\theta}{2}\\
+&=\frac{1}{2}\cos\theta
+\end{align*}
+\begin{align*}
+\expval{\hat{\vect{L}}}&=\Bigl(\tfrac{1}{2}\sin\theta\cos\varphi,\ \tfrac{1}{2}\sin\theta\sin\varphi,\ \tfrac{1}{2}\cos\theta\Bigr)\\
+&=\frac{1}{2}\vect{n}
+\end{align*}
+\toi{5}{◎}{}
+\begin{align*}
+&\exp(-\ii\chi\hat{L}_{z})\ket{\vect{n}}\\
+&=\sum_{n=0}^{\infty}\frac{1}{n!}(-\ii\chi\hat{L}_{z})^{n}\ket{\vect{n}}\\
+&=\sum_{n=0}^{\infty}\frac{1}{n!}(-\ii\chi)^{n}\biggl(\Bigl(\frac{1}{2}\Bigr)^{n}\cos\frac{\theta}{2}\ket{1/2,+1/2}\\
+&\qquad+\Bigl(-\frac{1}{2}\Bigr)^{n}\ee^{\ii\varphi}\sin\frac{\theta}{2}\ket{1/2,-1/2}\biggr)\\
+&=\sum_{n=0}^{\infty}\biggl(\frac{1}{n!}\Bigl(\frac{-\ii\chi}{2}\Bigr)^{n}\cos\frac{\theta}{2}\ket{1/2,+1/2}\\
+&\qquad+\frac{1}{n!}\Bigl(\frac{\ii\chi}{2}\Bigr)^{n}\ee^{\ii\varphi}\sin\frac{\theta}{2}\ket{1/2,-1/2}\biggr)\\
+&=\exp\Bigl(\frac{-\ii\chi}{2}\Bigr)\cos\frac{\theta}{2}\ket{1/2,+1/2}\\
+&\qquad+\exp\Bigl(\frac{\ii\chi}{2}\Bigr)\ee^{\ii\varphi}\sin\frac{\theta}{2}\ket{1/2,-1/2}
+\end{align*}
+位相因子を除くと
+\begin{align*}
+&\cos\frac{\theta}{2}\ket{1/2,+1/2}\\
+&\qquad+\exp(\ii\chi)\ee^{\ii\varphi}\sin\frac{\theta}{2}\ket{1/2,-1/2}\\
+&=\cos\frac{\theta}{2}\ket{1/2,+1/2}\\
+&\qquad+\ee^{\ii(\varphi+\chi)}\sin\frac{\theta}{2}\ket{1/2,-1/2}
+\end{align*}
+$\varphi\to\varphi+\chi$ の状態
+
+$\chi=2\pi$
+\begin{align*}
+&\exp\Bigl(\frac{-2\pi\ii}{2}\Bigr)\cos\frac{\theta}{2}\ket{1/2,+1/2}\\
+&\qquad+\exp\Bigl(\frac{2\pi\ii}{2}\Bigr)\ee^{\ii\varphi}\sin\frac{\theta}{2}\ket{1/2,-1/2}\\
+&=-\cos\frac{\theta}{2}\ket{1/2,+1/2}\\
+&\qquad-\ee^{\ii\varphi}\sin\frac{\theta}{2}\ket{1/2,-1/2}\\
+&=-\ket{\vect{n}}
+\end{align*}
+\end{kotaeutsushi}
+\begin{kizuki}
+\item 固有ベクトルを1つ選ぶときは，「固有ベクトルは定数倍（全体の位相）を除いて決まるので $a=\cos(\theta/2)$ と選べる」と一言書き，最後に $\abs{a}^{2}+\abs{b}^{2}=1$ で規格化を確かめる。問題が「規格化した固有状態」と指定しているときは，この確認も答えの一部である。(3) も同じで，$a=\sin(\theta/2)$ を選んだ後に規格化を確かめておく。
+\item \jibunmemo 枠で囲んだメモ「$a\to c$，$b\to d$ に直しておく」。
+\end{kizuki}
+\begin{tadashii}
+\houshin パウリ行列の線形結合として $\hat{L}_n$ の行列を作り，固有値の式を解く。期待値は $a^{*}b$ で書き，回転の演算子は対角行列として各成分に位相を掛ける。
+\keisan \shoumonkai{1} $\hat{L}_n=(n_x\sigma_1+n_y\sigma_2+n_z\sigma_3)/2$ で，非対角成分は $(n_x\mp\ii n_y)/2=\sin\theta(\cos\varphi\mp\ii\sin\varphi)/2=\sin\theta\,\ee^{\mp\ii\varphi}/2$ なので
+\[ \hat{L}_n=\frac{1}{2}\begin{pmatrix}\cos\theta&\sin\theta\,\ee^{-\ii\varphi}\\\sin\theta\,\ee^{\ii\varphi}&-\cos\theta\end{pmatrix} \]
+である。特性方程式は
+\[ \Bigl(\frac{\cos\theta}{2}-\lambda\Bigr)\Bigl(-\frac{\cos\theta}{2}-\lambda\Bigr)-\frac{\sin^{2}\theta}{4}=\lambda^{2}-\frac{1}{4}=0 \]
+なので，固有値は $\pm1/2$ である。
+
+\shoumonkai{2} 固有値 $+1/2$ の式の1行目は $(\cos\theta-1)a+\sin\theta\,\ee^{-\ii\varphi}b=0$ なので
+\[ \frac{b}{a}=\ee^{\ii\varphi}\frac{1-\cos\theta}{\sin\theta}=\ee^{\ii\varphi}\frac{2\sin^{2}(\theta/2)}{2\sin(\theta/2)\cos(\theta/2)}=\ee^{\ii\varphi}\tan\frac{\theta}{2} \]
+である。\daiji{固有状態は全体の位相を除いてしか決まらないので，$a=\cos(\theta/2)$ と選べる}。このとき $b=\ee^{\ii\varphi}\sin(\theta/2)$ で，$\abs{a}^{2}+\abs{b}^{2}=1$ と規格化されている。\daiji{2行目 $\sin\theta\,\ee^{\ii\varphi}a-(1+\cos\theta)b=0$ も満たされる}ことは，$\sin\theta\cos(\theta/2)=2\sin(\theta/2)\cos^{2}(\theta/2)=(1+\cos\theta)\sin(\theta/2)$ からわかる。$\varphi=0$ とすると $\cos(\theta/2)\ket{1/2,+1/2}+\sin(\theta/2)\ket{1/2,-1/2}$ となり，$\ket{\theta}$ に一致する。
+
+\shoumonkai{3} 固有値 $-1/2$ の式の1行目は $(\cos\theta+1)a+\sin\theta\,\ee^{-\ii\varphi}b=0$ である。$b=\cos(\theta/2)$ とおくと
+\[ a=-\ee^{-\ii\varphi}\frac{\sin\theta}{1+\cos\theta}\cos\frac{\theta}{2}=-\ee^{-\ii\varphi}\sin\frac{\theta}{2} \]
+なので，$\ket{-\vect{n}}=-\ee^{-\ii\varphi}\sin(\theta/2)\ket{1/2,+1/2}+\cos(\theta/2)\ket{1/2,-1/2}$ である（規格化済み）。内積は
+\[ \braket{\vect{n}}{-\vect{n}}=\cos\frac{\theta}{2}\Bigl(-\ee^{-\ii\varphi}\sin\frac{\theta}{2}\Bigr)+\ee^{-\ii\varphi}\sin\frac{\theta}{2}\cos\frac{\theta}{2}=0 \]
+で，直交する（\daiji{ブラでは $b$ の複素共役 $\ee^{-\ii\varphi}\sin(\theta/2)$ を使う}）。
+
+\shoumonkai{4} 一般の $(a,b)^{\mathsf{T}}$ で
+\[ \expval{\sigma_1}=a^{*}b+b^{*}a=2\Re(a^{*}b),\qquad \expval{\sigma_2}=-\ii a^{*}b+\ii b^{*}a=2\Im(a^{*}b),\qquad \expval{\sigma_3}=\abs{a}^{2}-\abs{b}^{2} \]
+である。$a^{*}b=\ee^{\ii\varphi}\sin(\theta/2)\cos(\theta/2)=\ee^{\ii\varphi}(\sin\theta)/2$ なので
+\[ \expval{L_x}=\frac{\sin\theta\cos\varphi}{2},\qquad \expval{L_y}=\frac{\sin\theta\sin\varphi}{2},\qquad \expval{L_z}=\frac{\cos^{2}(\theta/2)-\sin^{2}(\theta/2)}{2}=\frac{\cos\theta}{2} \]
+であり，$\expval{\hat{\vect{L}}}=\vect{n}/2$ である。
+
+\shoumonkai{5} \daiji{$\hat{L}_z=\mathrm{diag}(1/2,-1/2)$ は対角行列なので，$\exp(-\ii\chi\hat{L}_z)=\mathrm{diag}(\ee^{-\ii\chi/2},\ee^{\ii\chi/2})$ は各成分に位相を掛けるだけである}。$\ket{\vect{n}}$ に作用させると
+\[ \exp(-\ii\chi\hat{L}_z)\ket{\vect{n}}=\ee^{-\ii\chi/2}\Bigl[\cos\frac{\theta}{2}\ket{1/2,+1/2}+\ee^{\ii(\varphi+\chi)}\sin\frac{\theta}{2}\ket{1/2,-1/2}\Bigr] \]
+で，\daiji{全体の位相因子 $\ee^{-\ii\chi/2}$ を除くと $\varphi$ が $\varphi+\chi$ に変わった状態}，すなわち向き $\vect{n}$ を $z$ 軸の周りに $\chi$ だけ回した向きの状態である。$\chi=2\pi$ では $\ee^{\ii(\varphi+2\pi)}=\ee^{\ii\varphi}$ で\daiji{括弧の中は元に戻るが，前の因子が $\ee^{-\ii\pi}=-1$ なので，状態は $-\ket{\vect{n}}$ になる}。
+\kotae{\shoumonkai{1} 上の行列で，固有値は $\pm1/2$ \shoumonkai{2} 上の計算のとおり（$b/a=\ee^{\ii\varphi}\tan(\theta/2)$） \shoumonkai{3} $-\ee^{-\ii\varphi}\sin(\theta/2)\ket{1/2,+1/2}+\cos(\theta/2)\ket{1/2,-1/2}$。内積は0 \shoumonkai{4} $\expval{\hat{\vect{L}}}=(\sin\theta\cos\varphi,\sin\theta\sin\varphi,\cos\theta)/2=\vect{n}/2$ \shoumonkai{5} 全体の位相 $\ee^{-\ii\chi/2}$ を除いて $\varphi\to\varphi+\chi$。$\chi=2\pi$ で因子が $-1$}
+\begin{ronten}
+  \item \shoumonkai{2} 固有状態は全体の位相を除いてしか決まらないので $a=\cos(\theta/2)$ と選べることを述べ，2行目の式も満たされることを確かめる。
+  \item \shoumonkai{3} 内積をとるとき，ブラで係数の複素共役をとることを書く。
+  \item \shoumonkai{5} $\hat{L}_z$ が対角行列なので $\exp(-\ii\chi\hat{L}_z)$ が各成分に位相を掛けるだけになること，全体の位相因子を除いて状態を比べることを述べる。
+  \item \shoumonkai{5} $\chi=2\pi$ では，前半で除いた全体の位相因子 $\ee^{-\ii\chi/2}$ を捨てずに残し，括弧の中が元に戻っても前の因子が $-1$ になることを示す。
+\end{ronten}
+\kenzan $\theta=0$ で $\ket{\vect{n}}=\ket{1/2,+1/2}$（$\varphi$ によらない），$\theta=\pi$ で $\ee^{\ii\varphi}\ket{1/2,-1/2}$（下向き。位相だけ $\varphi$ による）となり，北極・南極で方位角が意味を失うことと合う。$\theta=\pi/2$，$\varphi=\pi/2$（$y$ 軸の向き）では $(1,\ii)^{\mathsf{T}}/\sqrt{2}$ で，$\sigma_2$ の固有値 $+1$ の固有ベクトルになる。(5) の $-1$ は，要点整理の $\ket{2\pi}=-\ket{1/2,+1/2}$（$y$ 軸の周りの回転に当たる）と同じく，回転軸によらずスピン1/2に $2\pi$ 回転で現れる符号である。
+\tsumazuki (3) の内積では，ブラにするときに係数の複素共役をとる。$\ee^{\ii\varphi}$ をそのまま使うと内積が0にならない。(5) で，固有状態は全体の位相を除いてしか決まらないので，$\chi=2\pi$ での $-1$ は「同じ演算子で連続的に回したとき」の符号として読む。
+\end{tadashii}
+\end{mondai}
+
+% toubun: kiroku\toubun\素粒子物理学\027_2026-12-10.tex
+\mondaibangou{9}
+\begin{mondai}{027-spin1tilt}{導出}{スピン1の傾いた向きの固有状態と，$2\pi$ 回転で元に戻ること（スピン1/2との比較）}
+スピン1（$\hbar=1$）で，$z$ 軸から $x$ 軸の側へ $\theta$ 傾けた向きの角運動量 $\hat{L}_\theta=\sin\theta\,\hat{L}_x+\cos\theta\,\hat{L}_z$ を考える。基底は Level 2 のスピン1の問題と同じ $\ket{1,1}$，$\ket{1,0}$，$\ket{1,-1}$ の順にとり，そこで求めた $\hat{L}_x$ の行列を使ってよい。
+  \begin{shoumon}
+    \item $\hat{L}_\theta$ の $3\times3$ 行列を求めよ。
+    \item ベクトル
+    \[ \vect{v}(\theta)=\Bigl(\frac{1+\cos\theta}{2},\ \frac{\sin\theta}{\sqrt{2}},\ \frac{1-\cos\theta}{2}\Bigr)^{\mathsf{T}} \]
+    が規格化されていて，$\hat{L}_\theta$ の固有値 $+1$ の固有ベクトルであることを示せ。$\theta=0$ と $\theta=\pi$ で $\vect{v}$ が何になるかも答えよ。
+    \item $\vect{v}(\theta)$ で $L_z$ を測ったとき，$+1$，$0$，$-1$ が得られる確率を求め，$\expval{L_z}=\cos\theta$ を示せ。$\theta=\pi/2$ での確率も求めよ。
+    \item $\vect{v}$ の各成分を $\cos(\theta/2)$ と $\sin(\theta/2)$ で書き直し，$\vect{v}(2\pi)=\vect{v}(0)$ を示せ。スピン1/2の $\ket{2\pi}=-\ket{0}$ と比べ，違いが生じる理由を，成分に現れる半角の関数の次数から説明せよ。
+  \end{shoumon}
+\notekiroku{2026-12-10 S ◎◎◎◎}
+\begin{kotaeutsushi}{2026-12-10}
+\toi{1}{◎}{}
+\begin{align*}
+\hat{L}_{\theta}&=\frac{\sin\theta}{\sqrt{2}}\begin{pmatrix}0&1&0\\1&0&1\\0&1&0\end{pmatrix}\\
+&\qquad+\cos\theta\begin{pmatrix}1&0&0\\0&0&0\\0&0&-1\end{pmatrix}\\
+&=\begin{pmatrix}\cos\theta&\frac{1}{\sqrt{2}}\sin\theta&0\\\frac{1}{\sqrt{2}}\sin\theta&0&\frac{1}{\sqrt{2}}\sin\theta\\0&\frac{1}{\sqrt{2}}\sin\theta&-\cos\theta\end{pmatrix}
+\end{align*}
+\toi{2}{◎}{}
+\begin{align*}
+\abs{\vect{v}(\theta)}^{2}&=\frac{1}{4}(1+\cos\theta)^{2}+\frac{1}{2}\sin^{2}\theta\\
+&\qquad+\frac{1}{4}(1-\cos\theta)^{2}\\
+&=\frac{1}{2}+\frac{1}{2}\cos^{2}\theta+\frac{1}{2}\sin^{2}\theta\\
+&=1
+\end{align*}
+より規格化されている。
+\begin{align*}
+&\hat{L}_{\theta}\vect{v}(\theta)\\
+&=\frac{1}{2\sqrt{2}}\begin{pmatrix}\sqrt{2}\cos\theta&\sin\theta&0\\\sin\theta&0&\sin\theta\\0&\sin\theta&-\sqrt{2}\cos\theta\end{pmatrix}\begin{pmatrix}1+\cos\theta\\\sqrt{2}\sin\theta\\1-\cos\theta\end{pmatrix}
+\end{align*}
+i)
+\begin{align*}
+&\frac{1}{2\sqrt{2}}\bigl(\sqrt{2}\cos\theta(1+\cos\theta)+\sin\theta\cdot\sqrt{2}\sin\theta\bigr)\\
+&=\frac{1}{2}(\cos\theta+\cos^{2}\theta+\sin^{2}\theta)\\
+&=\frac{1}{2}(1+\cos\theta)
+\end{align*}
+ii)
+\begin{align*}
+&\frac{1}{2\sqrt{2}}\bigl(\sin\theta(1+\cos\theta)+\sin\theta(1-\cos\theta)\bigr)\\
+&=\frac{1}{\sqrt{2}}\sin\theta
+\end{align*}
+iii)
+\begin{align*}
+&\frac{1}{2\sqrt{2}}\bigl(\sin\theta\cdot\sqrt{2}\sin\theta-\sqrt{2}\cos\theta\cdot(1-\cos\theta)\bigr)\\
+&=\frac{1}{2}(\sin^{2}\theta-\cos\theta+\cos^{2}\theta)\\
+&=\frac{1}{2}(1-\cos\theta)
+\end{align*}
+よって
+\[ \hat{L}_{\theta}\vect{v}(\theta)=+1\,\vect{v}(\theta) \]
+$\vect{v}(\theta)$ は固有値1の固有ベクトル
+\begin{align*}
+\vect{v}(0)&=(1,0,0)^{\mathsf{T}}=\ket{1,1}\\
+\vect{v}(\pi)&=(0,0,1)^{\mathsf{T}}=\ket{1,-1}
+\end{align*}
+\toi{3}{◎}{}
+\begin{align*}
+\vect{v}(\theta)&=\frac{1+\cos\theta}{2}\ket{1,1}+\frac{\sin\theta}{\sqrt{2}}\ket{1,0}\\
+&\qquad+\frac{1-\cos\theta}{2}\ket{1,-1}
+\end{align*}
+\begin{align*}
++1&\cdots\frac{\bigl(\frac{1+\cos\theta}{2}\bigr)^{2}}{\abs{\vect{v}(\theta)}^{2}}=\frac{1}{4}(1+\cos\theta)^{2}\\
+0&\cdots\frac{\bigl(\frac{\sin\theta}{\sqrt{2}}\bigr)^{2}}{\abs{\vect{v}(\theta)}^{2}}=\frac{1}{2}\sin^{2}\theta\\
+-1&\cdots\frac{\bigl(\frac{1-\cos\theta}{2}\bigr)^{2}}{\abs{\vect{v}(\theta)}^{2}}=\frac{1}{4}(1-\cos\theta)^{2}
+\end{align*}
+\begin{align*}
+\expval{L_{z}}&=+1\cdot\frac{1}{4}(1+\cos\theta)^{2}+0\cdot\frac{1}{2}\sin^{2}\theta\\
+&\qquad+(-1)\cdot\frac{1}{4}(1-\cos\theta)^{2}\\
+&=\cos\theta
+\end{align*}
+$\theta=\pi/2$
+\begin{align*}
++1&\cdots\frac{1}{4}(1+0)^{2}=\frac{1}{4}\\
+0&\cdots\frac{1}{2}\cdot1^{2}=\frac{1}{2}\\
+-1&\cdots\frac{1}{4}(1-0)^{2}=\frac{1}{4}
+\end{align*}
+\toi{4}{◎}{}
+\begin{align*}
+\frac{1+\cos\theta}{2}&=\cos^{2}\frac{\theta}{2}\\
+\frac{\sin\theta}{\sqrt{2}}&=\frac{2\sin(\theta/2)\cos(\theta/2)}{\sqrt{2}}\\
+&=\sqrt{2}\sin\frac{\theta}{2}\cos\frac{\theta}{2}\\
+\frac{1-\cos\theta}{2}&=\sin^{2}\frac{\theta}{2}
+\end{align*}
+\begin{align*}
+\vect{v}(2\pi)&=(\cos^{2}\pi,\sqrt{2}\sin\pi\cos\pi,\sin^{2}\pi)^{\mathsf{T}}\\
+&=(1,0,0)^{\mathsf{T}}\\
+&=\ket{1,1}\\
+&=\vect{v}(0)
+\end{align*}
+\begin{align*}
+\ket{\theta}&=\cos\frac{\theta}{2}\ket{1/2,+1/2}\\
+&\qquad+\sin\frac{\theta}{2}\ket{1/2,-1/2}
+\end{align*}
+スピン1/2では三角関数の次数が1であるのに対して，スピン1では2なので，$2\pi$ でスピン1/2は反転し，スピン1は戻る。
+\end{kotaeutsushi}
+\end{mondai}
+
+\noteowari
+\end{document}

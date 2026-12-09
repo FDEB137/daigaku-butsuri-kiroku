@@ -1,0 +1,41 @@
+% 素粒子物理学 素粒子物理学-3 問題2（020-torque） 解いた日 2026-12-10
+%% kotae
+\toi{1}{◎}{}
+\begin{align*}
+\dv{(\vect{r}\times\vect{p})}{t}&=\underbrace{\dv{\vect{r}}{t}\times\vect{p}}_{0}+\vect{r}\times\dv{\vect{p}}{t}\\
+&=\underbrace{m(\vect{v}\times\vect{v})}_{0}+\vect{r}\times m\vect{a}\\
+&=\vect{r}\times\vect{F}
+\end{align*}
+（$m(\vect{v}\times\vect{v})$ に矢印で「同じベクトルの外積のため $0$」と添える）
+\toi{2}{◎}{}
+$\vect{F}=-mg\hat{\vect{z}}$，$\vect{r}(0)=(0,0,0)$，$\vect{v}(0)=(v_{0},0,0)$
+
+$m\vect{a}=\vect{F}$　$\therefore\ \vect{a}=(0,0,-g)$
+\begin{align*}
+\dv{\vect{v}}{t}&=(0,0,-g)\\
+\vect{v}(t)&=(v_{0},0,-gt)\\
+&=v_{0}\hat{\vect{x}}-gt\hat{\vect{z}}\\
+\dv{\vect{r}}{t}&=(v_{0},0,-gt)\\
+\vect{r}(t)&=\Bigl(v_{0}t,0,-\frac{1}{2}gt^{2}\Bigr)\\
+&=v_{0}t\hat{\vect{x}}-\frac{1}{2}gt^{2}\hat{\vect{z}}\\
+\vect{p}(t)&=mv_{0}\hat{\vect{x}}-mgt\hat{\vect{z}}
+\end{align*}
+（脇に外積の成分を出すたすき掛けの図）
+\begin{align*}
+\vect{L}(t)&=\vect{r}(t)\times\vect{p}(t)\\
+&=\Bigl(-\frac{1}{2}gt^{2}\cdot mv_{0}-v_{0}t(-mgt)\Bigr)\hat{\vect{y}}\\
+&=\frac{1}{2}mgv_{0}t^{2}\hat{\vect{y}}
+\end{align*}
+\toi{3}{◎}{}
+（脇に外積の成分を出すたすき掛けの図）
+\begin{align*}
+\vect{r}\times\vect{F}&=mgv_{0}t\,\hat{\vect{y}}\\
+\dv{\vect{L}}{t}&=mgv_{0}t\,\hat{\vect{y}}
+\end{align*}
+一致
+\toi{4}{◎}{}
+\[ \dv{\vect{L}}{t}=\vect{r}\times\vect{F} \]
+$\vect{F}$ が中心力のとき，方向が同じなので $\vect{r}\times\vect{F}=0$。
+
+よって $\dv*{\vect{L}}{t}=0$ で，$\vect{L}$ が保存する。
+%% kizuki

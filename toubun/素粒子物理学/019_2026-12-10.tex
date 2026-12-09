@@ -1,0 +1,42 @@
+% 素粒子物理学 素粒子物理学-3 問題1（019-lz） 解いた日 2026-12-10
+%% kotae
+\toi{1}{◎}{}
+\begin{align*}
+\hat{L}_{z}\psi_{m}(\phi)&=-\ii\hbar\pdv{}{\phi}\exp(\ii m\phi)\\
+&=-\ii\hbar\cdot\ii m\exp(\ii m\phi)\\
+&=\hbar m\exp(\ii m\phi)\\
+&=\hbar m\,\psi_{m}(\phi)
+\end{align*}
+よって $\psi_{m}(\phi)$ は固有関数。固有値 $\hbar m$
+\toi{2}{▲}{方針}
+\begin{align*}
+\psi(\phi)&=\cos^{2}\phi\\
+&=\frac{1}{2}(\cos2\phi+1)\\
+&=\frac{1}{2}\Bigl(\frac{\ee^{2\ii\phi}+\ee^{-2\ii\phi}}{2}+\ee^{0}\Bigr)\\
+&=\frac{1}{4}\psi_{2}+\frac{1}{4}\psi_{-2}+\frac{1}{2}\psi_{0}
+\end{align*}
+\ayamari{$1/4$ で $2\hbar$，$1/4$ で $-2\hbar$，$1/2$ で $0$}{$1/6$ で $2\hbar$，$1/6$ で $-2\hbar$，$2/3$ で $0$}
+\naze{確率は展開係数そのものではなく，係数の絶対値の2乗を，2乗の和で割ったものである。$\psi_{m}$ どうしは $0$ から $2\pi$ までの積分で直交し同じノルムをもつので，$1/16:1/16:1/4$ を和 $3/8$ で割って $1/6$，$1/6$，$2/3$ になる。以降はこの誤りを引き継ぐ（$\expval{L_{z}}=0$ は変わらないが，正しくは $\expval{L_{z}^{2}}=(2\hbar)^{2}\cdot(1/6)\cdot2=4\hbar^{2}/3$）。}
+\[ \expval{L_{z}}=\frac{1}{4}\cdot2\hbar+\frac{1}{4}(-2\hbar)+\frac{1}{2}\cdot0=0 \]
+\begin{align*}
+\expval{L_{z}^{2}}&=\frac{1}{4}(2\hbar)^{2}+\frac{1}{4}(-2\hbar)^{2}+\frac{1}{2}\cdot0^{2}\\
+&=2\hbar^{2}
+\end{align*}
+\toi{3}{◎}{}
+\begin{align*}
+\psi(\phi,t)&=\exp\bigl(\ii(m\phi-\omega t)\bigr)\\
+\mathrm{Re}(\psi)&=\cos(m\phi-\omega t)
+\end{align*}
+$m\phi-\omega t=c_{0}$（$c_{0}$ は一定）
+\[ \therefore\ \phi=\frac{1}{m}(c_{0}+\omega t) \]
+$\phi$ が増える向きに角速度 $\omega/m$
+\toi{4}{◎}{}
+$\psi(\phi)=\psi(\phi+2\pi)$ を満たす必要がある。
+\begin{align*}
+\exp\Bigl(\ii\Bigl(\frac{\phi}{2}+\pi\Bigr)\Bigr)&=-\exp\Bigl(\ii\frac{\phi}{2}\Bigr)\\
+&\neq\exp\Bigl(\ii\frac{\phi}{2}\Bigr)
+\end{align*}
+よって許されない。
+%% kizuki
+\item 測定で $m$ が得られる確率は，展開係数 $c_{m}$ そのものではなく $\abs{c_{m}}^{2}/\sum_{m'}\abs{c_{m'}}^{2}$ である（係数の絶対値の2乗を規格化したもの）。今回は係数 $1/4$，$1/4$，$1/2$ の和がたまたま1だったので確率に見えたが，確率の和が1になるべきなのは係数の2乗の和であり，それは $3/8$ である。
+\item 確率を出したら「絶対値の2乗を使ったか」「2乗の和で割ったか」を確かめる。$\expval{L_{z}^{2}}$ は $\int\psi^{*}\hat{L}_{z}^{2}\psi\,\dd\phi\big/\int\abs{\psi}^{2}\dd\phi$ の直接の積分でも検算できる。
