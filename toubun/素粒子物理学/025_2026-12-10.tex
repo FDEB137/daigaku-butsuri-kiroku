@@ -2,74 +2,50 @@
 %% kotae
 \toi{1}{◎}{}
 \[ \frac{\cos^{2}(\theta/2)}{\sin^{2}(\theta/2)+\cos^{2}(\theta/2)}=\cos^{2}\frac{\theta}{2} \]
-$\theta=\ang{60}$ のとき $3/4$\\
-$\theta=\ang{120}$ のとき $1/4$
+$\theta=\ang{60}$ のとき $3/4$\qquad $\theta=\ang{120}$ のとき $1/4$
 \toi{2}{◎}{}
-\[ \expval{L_{z}}=\matrixel{\theta}{\hat{L}_{z}}{\theta} \]
 \begin{align*}
-\hat{L}_{z}\ket{\theta}&=-\frac{1}{2}\sin\frac{\theta}{2}\ket{1/2,-1/2}\\
-&\qquad+\frac{1}{2}\cos\frac{\theta}{2}\ket{1/2,+1/2}
+\expval{L_{z}}&=\matrixel{\theta}{\hat{L}_{z}}{\theta}\\
+\hat{L}_{z}\ket{\theta}&=-\frac{1}{2}\sin\frac{\theta}{2}\ket{1/2,-1/2}+\frac{1}{2}\cos\frac{\theta}{2}\ket{1/2,+1/2}\\
+\expval{L_{z}}&=-\frac{1}{2}\sin^{2}\frac{\theta}{2}+\frac{1}{2}\cos^{2}\frac{\theta}{2}=\frac{1}{2}\cos\theta
 \end{align*}
 \begin{align*}
-\expval{L_{z}}&=-\frac{1}{2}\sin^{2}\frac{\theta}{2}+\frac{1}{2}\cos^{2}\frac{\theta}{2}\\
-&=\frac{1}{2}\cos\theta
-\end{align*}
-\begin{align*}
-\expval{L_{x}}&=\matrixel{\theta}{\hat{L}_{x}}{\theta}\\
-&=\bra{\theta}\frac{\hat{L}_{+}+\hat{L}_{-}}{2}\ket{\theta}\\
+\expval{L_{x}}&=\matrixel{\theta}{\hat{L}_{x}}{\theta}=\bra{\theta}\frac{\hat{L}_{+}+\hat{L}_{-}}{2}\ket{\theta}\\
 &=\frac{1}{2}\bigl(\matrixel{\theta}{\hat{L}_{+}}{\theta}+\matrixel{\theta}{\hat{L}_{-}}{\theta}\bigr)
 \end{align*}
 \begin{align*}
-\hat{L}_{+}\ket{\theta}&=\sqrt{\frac{1}{2}\Bigl(\frac{3}{2}\Bigr)-\Bigl(-\frac{1}{2}\Bigr)\Bigl(\frac{1}{2}\Bigr)}\\
-&\qquad\times\sin\frac{\theta}{2}\ket{1/2,+1/2}\\
-&=\sin\frac{\theta}{2}\ket{1/2,+1/2}\\
-\hat{L}_{-}\ket{\theta}&=\sqrt{\frac{1}{2}\Bigl(\frac{3}{2}\Bigr)-\Bigl(\frac{1}{2}\Bigr)\Bigl(-\frac{1}{2}\Bigr)}\\
-&\qquad\times\cos\frac{\theta}{2}\ket{1/2,-1/2}\\
-&=\cos\frac{\theta}{2}\ket{1/2,-1/2}
+\hat{L}_{+}\ket{\theta}&=\sqrt{\frac{1}{2}\Bigl(\frac{3}{2}\Bigr)-\Bigl(-\frac{1}{2}\Bigr)\Bigl(\frac{1}{2}\Bigr)}\times\sin\frac{\theta}{2}\ket{1/2,+1/2}=\sin\frac{\theta}{2}\ket{1/2,+1/2}\\
+\hat{L}_{-}\ket{\theta}&=\sqrt{\frac{1}{2}\Bigl(\frac{3}{2}\Bigr)-\Bigl(\frac{1}{2}\Bigr)\Bigl(-\frac{1}{2}\Bigr)}\times\cos\frac{\theta}{2}\ket{1/2,-1/2}=\cos\frac{\theta}{2}\ket{1/2,-1/2}
 \end{align*}
 \begin{align*}
-\expval{L_{x}}&=\frac{1}{2}\Bigl(\cos\frac{\theta}{2}\sin\frac{\theta}{2}+\sin\frac{\theta}{2}\cos\frac{\theta}{2}\Bigr)\\
-&=\frac{1}{2}\sin\theta
+\expval{L_{x}}&=\frac{1}{2}\Bigl(\cos\frac{\theta}{2}\sin\frac{\theta}{2}+\sin\frac{\theta}{2}\cos\frac{\theta}{2}\Bigr)=\frac{1}{2}\sin\theta
 \end{align*}
 \begin{align*}
-\expval{L_{y}}&=\matrixel{\theta}{\hat{L}_{y}}{\theta}\\
-&=\bra{\theta}\frac{\ii}{2}(\hat{L}_{-}-\hat{L}_{+})\ket{\theta}\\
+\expval{L_{y}}&=\matrixel{\theta}{\hat{L}_{y}}{\theta}=\bra{\theta}\frac{\ii}{2}(\hat{L}_{-}-\hat{L}_{+})\ket{\theta}\\
 &=\frac{\ii}{2}\bigl(\matrixel{\theta}{\hat{L}_{-}}{\theta}-\matrixel{\theta}{\hat{L}_{+}}{\theta}\bigr)\\
-&=\frac{\ii}{2}\Bigl(\sin\frac{\theta}{2}\cos\frac{\theta}{2}-\cos\frac{\theta}{2}\sin\frac{\theta}{2}\Bigr)\\
-&=0
+&=\frac{\ii}{2}\Bigl(\sin\frac{\theta}{2}\cos\frac{\theta}{2}-\cos\frac{\theta}{2}\sin\frac{\theta}{2}\Bigr)=0
 \end{align*}
 \begin{align*}
-&(\expval{L_{x}},\expval{L_{y}},\expval{L_{z}})\\
-&=\Bigl(\frac{1}{2}\sin\theta,0,\frac{1}{2}\cos\theta\Bigr)
+(\expval{L_{x}},\expval{L_{y}},\expval{L_{z}})&=\Bigl(\frac{1}{2}\sin\theta,0,\frac{1}{2}\cos\theta\Bigr)\qquad\text{$\vect{n}$ と同じ向き}
 \end{align*}
-$\vect{n}$ と同じ向き
 \toi{3}{◎}{}
 \[ \ket{\pi}=\ket{1/2,-1/2} \]
 \kakimachigai{スピン $-1/2$ の粒子}{スピンの $z$ 成分が $-1/2$（下向き）}の状態
 \toi{4}{◎}{}
 \begin{align*}
-\ket{\theta+\pi}&=\sin\Bigl(\frac{\theta}{2}+\frac{\pi}{2}\Bigr)\ket{1/2,-1/2}\\
-&\qquad+\cos\Bigl(\frac{\theta}{2}+\frac{\pi}{2}\Bigr)\ket{1/2,+1/2}\\
-&=\cos\frac{\theta}{2}\ket{1/2,-1/2}\\
-&\qquad-\sin\frac{\theta}{2}\ket{1/2,+1/2}
+\ket{\theta+\pi}&=\sin\Bigl(\frac{\theta}{2}+\frac{\pi}{2}\Bigr)\ket{1/2,-1/2}+\cos\Bigl(\frac{\theta}{2}+\frac{\pi}{2}\Bigr)\ket{1/2,+1/2}\\
+&=\cos\frac{\theta}{2}\ket{1/2,-1/2}-\sin\frac{\theta}{2}\ket{1/2,+1/2}
 \end{align*}
 \begin{align*}
-&\kakimachigai{\ket{\theta}\cdot\ket{\theta+\pi}}{\braket{\theta}{\theta+\pi}}\\
-&=\sin\frac{\theta}{2}\cos\frac{\theta}{2}+\cos\frac{\theta}{2}\Bigl(-\sin\frac{\theta}{2}\Bigr)\\
-&=0
+\kakimachigai{\ket{\theta}\cdot\ket{\theta+\pi}}{\braket{\theta}{\theta+\pi}}&=\sin\frac{\theta}{2}\cos\frac{\theta}{2}+\cos\frac{\theta}{2}\Bigl(-\sin\frac{\theta}{2}\Bigr)=0\qquad\text{よって直交}
 \end{align*}
-よって直交
 \toi{5}{◎}{}
 \begin{align*}
-\ket{\theta+2\pi}&=\sin\Bigl(\frac{\theta}{2}+\pi\Bigr)\ket{1/2,-1/2}\\
-&\qquad+\cos\Bigl(\frac{\theta}{2}+\pi\Bigr)\ket{1/2,+1/2}\\
-&=-\sin\frac{\theta}{2}\ket{1/2,-1/2}\\
-&\qquad-\cos\frac{\theta}{2}\ket{1/2,+1/2}\\
-&=-\ket{\theta}
+\ket{\theta+2\pi}&=\sin\Bigl(\frac{\theta}{2}+\pi\Bigr)\ket{1/2,-1/2}+\cos\Bigl(\frac{\theta}{2}+\pi\Bigr)\ket{1/2,+1/2}\\
+&=-\sin\frac{\theta}{2}\ket{1/2,-1/2}-\cos\frac{\theta}{2}\ket{1/2,+1/2}=-\ket{\theta}
 \end{align*}
-\[ \cos^{2}\Bigl(\frac{\theta}{2}+\pi\Bigr)=\Bigl(-\cos\frac{\theta}{2}\Bigr)^{2}=\cos^{2}\frac{\theta}{2} \]
 \begin{align*}
-&\Bigl(\frac{1}{2}\sin(\theta+2\pi),0,\frac{1}{2}\cos(\theta+2\pi)\Bigr)\\
-&=\Bigl(\frac{1}{2}\sin\theta,0,\frac{1}{2}\cos\theta\Bigr)
+\cos^{2}\Bigl(\frac{\theta}{2}+\pi\Bigr)&=\Bigl(-\cos\frac{\theta}{2}\Bigr)^{2}=\cos^{2}\frac{\theta}{2}\\
+\Bigl(\frac{1}{2}\sin(\theta+2\pi),0,\frac{1}{2}\cos(\theta+2\pi)\Bigr)&=\Bigl(\frac{1}{2}\sin\theta,0,\frac{1}{2}\cos\theta\Bigr)
 \end{align*}
 %% kizuki

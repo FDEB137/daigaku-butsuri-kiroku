@@ -2,22 +2,22 @@
 %% kotae
 \toi{1}{◎}{}
 \begin{align*}
-&\sigma_{1}^{2}=\begin{pmatrix}0&1\\1&0\end{pmatrix}\begin{pmatrix}0&1\\1&0\end{pmatrix}=\begin{pmatrix}1&0\\0&1\end{pmatrix}=I
-&&\sigma_{2}^{2}=\begin{pmatrix}0&-\ii\\\ii&0\end{pmatrix}\begin{pmatrix}0&-\ii\\\ii&0\end{pmatrix}=\begin{pmatrix}1&0\\0&1\end{pmatrix}=I
-&&\sigma_{3}^{2}=\begin{pmatrix}1&0\\0&-1\end{pmatrix}\begin{pmatrix}1&0\\0&-1\end{pmatrix}=\begin{pmatrix}1&0\\0&1\end{pmatrix}=I\\
+&\sigma_{1}^{2}=\begin{pmatrix}0&1\\1&0\end{pmatrix}\begin{pmatrix}0&1\\1&0\end{pmatrix}=I
+&&\sigma_{2}^{2}=\begin{pmatrix}0&-\ii\\\ii&0\end{pmatrix}\begin{pmatrix}0&-\ii\\\ii&0\end{pmatrix}=I
+&&\sigma_{3}^{2}=\begin{pmatrix}1&0\\0&-1\end{pmatrix}\begin{pmatrix}1&0\\0&-1\end{pmatrix}=I\\
 &\sigma_{1}\sigma_{2}=\begin{pmatrix}0&1\\1&0\end{pmatrix}\begin{pmatrix}0&-\ii\\\ii&0\end{pmatrix}=\begin{pmatrix}\ii&0\\0&-\ii\end{pmatrix}
 &&\sigma_{2}\sigma_{1}=\begin{pmatrix}0&-\ii\\\ii&0\end{pmatrix}\begin{pmatrix}0&1\\1&0\end{pmatrix}=\begin{pmatrix}-\ii&0\\0&\ii\end{pmatrix}
 \end{align*}
 \toi{2}{◎}{}
 \begin{align*}
 \hat{L}_{x}\hat{L}_{y}-\hat{L}_{y}\hat{L}_{x}&=\frac{1}{4}(\sigma_{1}\sigma_{2}-\sigma_{2}\sigma_{1})
-=\frac{1}{4}\biggl(\begin{pmatrix}\ii&0\\0&-\ii\end{pmatrix}-\begin{pmatrix}-\ii&0\\0&\ii\end{pmatrix}\biggr)
-=\frac{1}{2}\begin{pmatrix}\ii&0\\0&-\ii\end{pmatrix}
-=\frac{\ii}{2}\begin{pmatrix}1&0\\0&-1\end{pmatrix}
-=\ii\hat{L}_{z}\\
+=\frac{1}{4}\biggl(\begin{pmatrix}\ii&0\\0&-\ii\end{pmatrix}-\begin{pmatrix}-\ii&0\\0&\ii\end{pmatrix}\biggr)\\
+&=\frac{1}{2}\begin{pmatrix}\ii&0\\0&-\ii\end{pmatrix}
+=\frac{\ii}{2}\begin{pmatrix}1&0\\0&-1\end{pmatrix}\\
+&=\ii\hat{L}_{z}\\
 \hat{L}^{2}&=\hat{L}_{x}^{2}+\hat{L}_{y}^{2}+\hat{L}_{z}^{2}
-=\frac{1}{4}(\sigma_{1}^{2}+\sigma_{2}^{2}+\sigma_{3}^{2})
-=\frac{3}{4}\begin{pmatrix}1&0\\0&1\end{pmatrix}
+=\frac{1}{4}(\sigma_{1}^{2}+\sigma_{2}^{2}+\sigma_{3}^{2})\\
+&=\frac{3}{4}\begin{pmatrix}1&0\\0&1\end{pmatrix}
 =\frac{3}{4}I
 \qquad s(s+1)=\frac{1}{2}\cdot\frac{3}{2}=\frac{3}{4}
 \qquad\text{$3/4$ が一致}
@@ -25,12 +25,15 @@
 \toi{3}{◎}{}
 \begin{align*}
 &\hat{L}_{x}=\frac{1}{2}\begin{pmatrix}0&1\\1&0\end{pmatrix}
-\qquad\abs{\hat{L}_{x}-\lambda I}=\begin{vmatrix}-\lambda&1/2\\1/2&-\lambda\end{vmatrix}=\lambda^{2}-\frac{1}{4}=0
+\qquad\abs{\hat{L}_{x}-\lambda I}=\begin{vmatrix}-\lambda&1/2\\1/2&-\lambda\end{vmatrix}\\
+&=\lambda^{2}-\frac{1}{4}=0
 \qquad\therefore\ \lambda=\pm\frac{1}{2}\\
-&\text{i) }\lambda=+\frac{1}{2}:\ \Bigl(\hat{L}_{x}-\frac{1}{2}I\Bigr)\vect{v}_{1}=\frac{1}{2}\begin{pmatrix}-1&1\\1&-1\end{pmatrix}\vect{v}_{1}=0
-&&\therefore\ \vect{v}_{1}=\frac{1}{\sqrt{2}}\begin{pmatrix}1\\1\end{pmatrix}\\
-&\text{ii) }\lambda=-\frac{1}{2}:\ \Bigl(\hat{L}_{x}+\frac{1}{2}I\Bigr)\vect{v}_{2}=\frac{1}{2}\begin{pmatrix}1&1\\1&1\end{pmatrix}\vect{v}_{2}=0
-&&\therefore\ \vect{v}_{2}=\frac{1}{\sqrt{2}}\begin{pmatrix}1\\-1\end{pmatrix}
+&\text{i) }\lambda=+\frac{1}{2}\text{ のとき}\\
+&\Bigl(\hat{L}_{x}-\frac{1}{2}I\Bigr)\vect{v}_{1}=\frac{1}{2}\begin{pmatrix}-1&1\\1&-1\end{pmatrix}\vect{v}_{1}=0
+\qquad\therefore\ \vect{v}_{1}=\frac{1}{\sqrt{2}}\begin{pmatrix}1\\1\end{pmatrix}\\
+&\text{ii) }\lambda=-\frac{1}{2}\text{ のとき}\\
+&\Bigl(\hat{L}_{x}+\frac{1}{2}I\Bigr)\vect{v}_{2}=\frac{1}{2}\begin{pmatrix}1&1\\1&1\end{pmatrix}\vect{v}_{2}=0
+\qquad\therefore\ \vect{v}_{2}=\frac{1}{\sqrt{2}}\begin{pmatrix}1\\-1\end{pmatrix}
 \end{align*}
 \toi{4}{◎}{}
 \[ \frac{1}{\sqrt{2}}\begin{pmatrix}1\\1\end{pmatrix}=\frac{1}{\sqrt{2}}\begin{pmatrix}1\\0\end{pmatrix}+\frac{1}{\sqrt{2}}\begin{pmatrix}0\\1\end{pmatrix}
@@ -38,8 +41,8 @@
 \toi{5}{◎}{}
 \begin{align*}
 \hat{L}_{+}&=\hat{L}_{x}+\ii\hat{L}_{y}
-=\frac{1}{2}\begin{pmatrix}0&1\\1&0\end{pmatrix}+\frac{\ii}{2}\begin{pmatrix}0&-\ii\\\ii&0\end{pmatrix}
-=\frac{1}{2}\biggl(\begin{pmatrix}0&1\\1&0\end{pmatrix}+\begin{pmatrix}0&1\\-1&0\end{pmatrix}\biggr)
+=\frac{1}{2}\begin{pmatrix}0&1\\1&0\end{pmatrix}+\frac{\ii}{2}\begin{pmatrix}0&-\ii\\\ii&0\end{pmatrix}\\
+&=\frac{1}{2}\biggl(\begin{pmatrix}0&1\\1&0\end{pmatrix}+\begin{pmatrix}0&1\\-1&0\end{pmatrix}\biggr)
 =\begin{pmatrix}0&1\\0&0\end{pmatrix}\\
 \hat{L}_{+}^{2}&=\begin{pmatrix}0&1\\0&0\end{pmatrix}\begin{pmatrix}0&1\\0&0\end{pmatrix}=0
 \end{align*}

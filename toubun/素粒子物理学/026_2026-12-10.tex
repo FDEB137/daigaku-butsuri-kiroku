@@ -2,161 +2,108 @@
 %% kotae
 \toi{1}{◎}{}
 \begin{align*}
-\hat{L}_{n}&=\sin\theta\cos\varphi\cdot\frac{1}{2}\begin{pmatrix}0&1\\1&0\end{pmatrix}\\
-&\qquad+\sin\theta\sin\varphi\cdot\frac{1}{2}\begin{pmatrix}0&-\ii\\\ii&0\end{pmatrix}\\
-&\qquad+\cos\theta\cdot\frac{1}{2}\begin{pmatrix}1&0\\0&-1\end{pmatrix}\\
-&=\frac{1}{2}\begin{pmatrix}\cos\theta&\sin\theta(\cos\varphi-\ii\sin\varphi)\\\sin\theta(\cos\varphi+\ii\sin\varphi)&-\cos\theta\end{pmatrix}\\
-&=\frac{1}{2}\begin{pmatrix}\cos\theta&\sin\theta\,\ee^{-\ii\varphi}\\\sin\theta\,\ee^{\ii\varphi}&-\cos\theta\end{pmatrix}
+\hat{L}_{n}&=\sin\theta\cos\varphi\cdot\frac{1}{2}\begin{pmatrix}0&1\\1&0\end{pmatrix}+\sin\theta\sin\varphi\cdot\frac{1}{2}\begin{pmatrix}0&-\ii\\\ii&0\end{pmatrix}+\cos\theta\cdot\frac{1}{2}\begin{pmatrix}1&0\\0&-1\end{pmatrix}\\
+&=\frac{1}{2}\begin{pmatrix}\cos\theta&\sin\theta(\cos\varphi-\ii\sin\varphi)\\\sin\theta(\cos\varphi+\ii\sin\varphi)&-\cos\theta\end{pmatrix}
+=\frac{1}{2}\begin{pmatrix}\cos\theta&\sin\theta\,\ee^{-\ii\varphi}\\\sin\theta\,\ee^{\ii\varphi}&-\cos\theta\end{pmatrix}
 \end{align*}
 \begin{align*}
-\abs{\hat{L}_{n}-\lambda I}&=\begin{vmatrix}\frac{1}{2}\cos\theta-\lambda&\frac{1}{2}\sin\theta\,\ee^{-\ii\varphi}\\\frac{1}{2}\sin\theta\,\ee^{\ii\varphi}&-\frac{1}{2}\cos\theta-\lambda\end{vmatrix}\\
-&=\Bigl(\lambda^{2}-\frac{1}{4}\cos^{2}\theta\Bigr)-\frac{1}{4}\sin^{2}\theta\\
+\abs{\hat{L}_{n}-\lambda I}&=\begin{vmatrix}\frac{1}{2}\cos\theta-\lambda&\frac{1}{2}\sin\theta\,\ee^{-\ii\varphi}\\\frac{1}{2}\sin\theta\,\ee^{\ii\varphi}&-\frac{1}{2}\cos\theta-\lambda\end{vmatrix}
+=\Bigl(\lambda^{2}-\frac{1}{4}\cos^{2}\theta\Bigr)-\frac{1}{4}\sin^{2}\theta\\
 &=\lambda^{2}-\frac{1}{4}
 \end{align*}
 \[ \therefore\ \lambda=\pm\frac{1}{2} \]
 \toi{2}{○}{記述}
 $\lambda=1/2$
-\[ \hat{L}_{n}-\frac{1}{2}I=\frac{1}{2}\begin{pmatrix}\cos\theta-1&\sin\theta\,\ee^{-\ii\varphi}\\\sin\theta\,\ee^{\ii\varphi}&-\cos\theta-1\end{pmatrix} \]
-\[ \Bigl(\hat{L}_{n}-\frac{1}{2}I\Bigr)\begin{pmatrix}a\\b\end{pmatrix}=0 \]
 \begin{align*}
-(\cos\theta-1)a+\sin\theta\,\ee^{-\ii\varphi}b&=0\\
-\sin\theta\,\ee^{\ii\varphi}a-(\cos\theta+1)b&=0
+\hat{L}_{n}-\frac{1}{2}I&=\frac{1}{2}\begin{pmatrix}\cos\theta-1&\sin\theta\,\ee^{-\ii\varphi}\\\sin\theta\,\ee^{\ii\varphi}&-\cos\theta-1\end{pmatrix}
+\qquad\Bigl(\hat{L}_{n}-\frac{1}{2}I\Bigr)\begin{pmatrix}a\\b\end{pmatrix}=0
 \end{align*}
-\[ \therefore\ \frac{b}{a}=\frac{\sin\theta\,\ee^{\ii\varphi}}{\cos\theta+1} \]
 \begin{align*}
-&(\cos\theta-1)a+\sin\theta\,\ee^{-\ii\varphi}\cdot\frac{\sin\theta\,\ee^{\ii\varphi}}{\cos\theta+1}a\\
-&=0
+(\cos\theta-1)a+\sin\theta\,\ee^{-\ii\varphi}b&=0&\sin\theta\,\ee^{\ii\varphi}a-(\cos\theta+1)b&=0\\
+\therefore\ \frac{b}{a}&=\frac{\sin\theta\,\ee^{\ii\varphi}}{\cos\theta+1}
 \end{align*}
-\[ \Bigl(\cos\theta-1+\frac{\sin^{2}\theta}{\cos\theta+1}\Bigr)a=0 \]
 \begin{align*}
-&\Bigl(\cos\theta-1+\frac{\sin^{2}\theta}{\cos\theta+1}\Bigr)a\\
-&=\Bigl(\frac{\cos^{2}\theta-1+\sin^{2}\theta}{\cos\theta+1}\Bigr)a\\
-&=0
+&(\cos\theta-1)a+\sin\theta\,\ee^{-\ii\varphi}\cdot\frac{\sin\theta\,\ee^{\ii\varphi}}{\cos\theta+1}a=0\\
+&\Bigl(\cos\theta-1+\frac{\sin^{2}\theta}{\cos\theta+1}\Bigr)a=\Bigl(\frac{\cos^{2}\theta-1+\sin^{2}\theta}{\cos\theta+1}\Bigr)a=0
 \end{align*}
 $a=\cos(\theta/2)$ とする。\nuke{全体の位相は任意}
 \begin{align*}
-b&=\frac{\sin\theta\,\ee^{\ii\varphi}}{\cos\theta+1}\cos\frac{\theta}{2}\\
-&=\frac{2\sin(\theta/2)\cos(\theta/2)}{2\cos^{2}(\theta/2)}\cos\frac{\theta}{2}\cdot\ee^{\ii\varphi}\\
-&=\ee^{\ii\varphi}\sin\frac{\theta}{2}
-\end{align*}
-\begin{align*}
-\ket{\vect{n}}&=\cos\frac{\theta}{2}\ket{1/2,+1/2}\\
-&\qquad+\ee^{\ii\varphi}\sin\frac{\theta}{2}\ket{1/2,-1/2}
+b&=\frac{\sin\theta\,\ee^{\ii\varphi}}{\cos\theta+1}\cos\frac{\theta}{2}=\frac{2\sin(\theta/2)\cos(\theta/2)}{2\cos^{2}(\theta/2)}\cos\frac{\theta}{2}\cdot\ee^{\ii\varphi}\\
+&=\ee^{\ii\varphi}\sin\frac{\theta}{2}\\
+\ket{\vect{n}}&=\cos\frac{\theta}{2}\ket{1/2,+1/2}+\ee^{\ii\varphi}\sin\frac{\theta}{2}\ket{1/2,-1/2}
 \end{align*}
 \nuke{$\abs{a}^{2}+\abs{b}^{2}=1$}
-
 $\varphi=0$ で
 \begin{align*}
-\ket{\vect{n}}&=\cos\frac{\theta}{2}\ket{1/2,+1/2}\\
-&\qquad+\sin\frac{\theta}{2}\ket{1/2,-1/2}\\
-&=\ket{\theta}
+\ket{\vect{n}}&=\cos\frac{\theta}{2}\ket{1/2,+1/2}+\sin\frac{\theta}{2}\ket{1/2,-1/2}=\ket{\theta}
 \end{align*}
 \naze{$a=\cos(\theta/2)$ と選んでよい理由と，規格化の確認が無い（答案に必要な論点）。固有ベクトルは定数倍（全体の位相）を除いてしか決まらないので，$b/a$ を満たすものの中から $a=\cos(\theta/2)$ を選べる。このとき $\abs{a}^{2}+\abs{b}^{2}=\cos^{2}(\theta/2)+\sin^{2}(\theta/2)=1$ で規格化されている，と書く。もう一方の行の式も満たすことの確認は正しくできている。}
 \toi{3}{◎}{}
 $\lambda=-1/2$
-\[ \hat{L}_{n}+\frac{1}{2}I=\frac{1}{2}\begin{pmatrix}\cos\theta+1&\sin\theta\,\ee^{-\ii\varphi}\\\sin\theta\,\ee^{\ii\varphi}&-\cos\theta+1\end{pmatrix} \]
-\[ \Bigl(\hat{L}_{n}+\frac{1}{2}I\Bigr)\begin{pmatrix}a\\b\end{pmatrix}=0 \]
+\begin{align*}
+\hat{L}_{n}+\frac{1}{2}I&=\frac{1}{2}\begin{pmatrix}\cos\theta+1&\sin\theta\,\ee^{-\ii\varphi}\\\sin\theta\,\ee^{\ii\varphi}&-\cos\theta+1\end{pmatrix}
+\qquad\Bigl(\hat{L}_{n}+\frac{1}{2}I\Bigr)\begin{pmatrix}a\\b\end{pmatrix}=0
+\end{align*}
 （枠で囲んだ自分のメモ：$a\to c$，$b\to d$ に直しておく）
 \begin{align*}
-(\cos\theta+1)a+\sin\theta\,\ee^{-\ii\varphi}b&=0\\
-\sin\theta\,\ee^{\ii\varphi}a-(\cos\theta-1)b&=0
+(\cos\theta+1)a+\sin\theta\,\ee^{-\ii\varphi}b&=0&\sin\theta\,\ee^{\ii\varphi}a-(\cos\theta-1)b&=0
 \end{align*}
 \begin{align*}
-\frac{b}{a}&=\frac{\sin\theta\,\ee^{\ii\varphi}}{\cos\theta-1}\\
-&=\frac{2\sin(\theta/2)\cos(\theta/2)}{-2\sin^{2}(\theta/2)}\ee^{\ii\varphi}\\
+\frac{b}{a}&=\frac{\sin\theta\,\ee^{\ii\varphi}}{\cos\theta-1}=\frac{2\sin(\theta/2)\cos(\theta/2)}{-2\sin^{2}(\theta/2)}\ee^{\ii\varphi}\\
 &=-\frac{\cos(\theta/2)}{\sin(\theta/2)}\ee^{\ii\varphi}
 \end{align*}
 $a=\sin(\theta/2)$ とする。
-\[ b=-\ee^{\ii\varphi}\cos\frac{\theta}{2} \]
 \begin{align*}
-\ket{\vect{m}}&=\sin\frac{\theta}{2}\ket{1/2,+1/2}\\
-&\qquad-\ee^{\ii\varphi}\cos\frac{\theta}{2}\ket{1/2,-1/2}
+b&=-\ee^{\ii\varphi}\cos\frac{\theta}{2}\qquad\ket{\vect{m}}=\sin\frac{\theta}{2}\ket{1/2,+1/2}-\ee^{\ii\varphi}\cos\frac{\theta}{2}\ket{1/2,-1/2}
 \end{align*}
 \begin{align*}
-&\braket{\vect{n}}{\vect{m}}\\
-&=\cos\frac{\theta}{2}\sin\frac{\theta}{2}\\
-&\qquad+\ee^{-\ii\varphi}\sin\frac{\theta}{2}\cdot\Bigl(-\ee^{\ii\varphi}\cos\frac{\theta}{2}\Bigr)\\
-&=\cos\frac{\theta}{2}\sin\frac{\theta}{2}-\cos\frac{\theta}{2}\sin\frac{\theta}{2}\\
-&=0
+\braket{\vect{n}}{\vect{m}}&=\cos\frac{\theta}{2}\sin\frac{\theta}{2}+\ee^{-\ii\varphi}\sin\frac{\theta}{2}\cdot\Bigl(-\ee^{\ii\varphi}\cos\frac{\theta}{2}\Bigr)\\
+&=\cos\frac{\theta}{2}\sin\frac{\theta}{2}-\cos\frac{\theta}{2}\sin\frac{\theta}{2}=0
 \end{align*}
 よって直交
 \toi{4}{◎}{}
 \begin{align*}
-\expval{L_{x}}&=\matrixel{\vect{n}}{\hat{L}_{x}}{\vect{n}}\\
-&=\bra{\vect{n}}\frac{\hat{L}_{+}+\hat{L}_{-}}{2}\ket{\vect{n}}\\
+\expval{L_{x}}&=\matrixel{\vect{n}}{\hat{L}_{x}}{\vect{n}}=\bra{\vect{n}}\frac{\hat{L}_{+}+\hat{L}_{-}}{2}\ket{\vect{n}}\\
 &=\frac{1}{2}\bigl(\matrixel{\vect{n}}{\hat{L}_{+}}{\vect{n}}+\matrixel{\vect{n}}{\hat{L}_{-}}{\vect{n}}\bigr)
 \end{align*}
 \begin{align*}
-\hat{L}_{+}\ket{\vect{n}}&=\sqrt{\frac{1}{2}\Bigl(\frac{3}{2}\Bigr)-\Bigl(-\frac{1}{2}\Bigr)\Bigl(\frac{1}{2}\Bigr)}\\
-&\qquad\times\ee^{\ii\varphi}\sin\frac{\theta}{2}\ket{1/2,+1/2}\\
-&=\ee^{\ii\varphi}\sin\frac{\theta}{2}\ket{1/2,+1/2}
+\hat{L}_{+}\ket{\vect{n}}&=\sqrt{\frac{1}{2}\Bigl(\frac{3}{2}\Bigr)-\Bigl(-\frac{1}{2}\Bigr)\Bigl(\frac{1}{2}\Bigr)}\times\ee^{\ii\varphi}\sin\frac{\theta}{2}\ket{1/2,+1/2}=\ee^{\ii\varphi}\sin\frac{\theta}{2}\ket{1/2,+1/2}\\
+\matrixel{\vect{n}}{\hat{L}_{+}}{\vect{n}}&=\ee^{\ii\varphi}\sin\frac{\theta}{2}\cos\frac{\theta}{2}=\frac{1}{2}\ee^{\ii\varphi}\sin\theta\\
+\hat{L}_{-}\ket{\vect{n}}&=\sqrt{\frac{1}{2}\Bigl(\frac{3}{2}\Bigr)-\Bigl(+\frac{1}{2}\Bigr)\Bigl(-\frac{1}{2}\Bigr)}\times\cos\frac{\theta}{2}\ket{1/2,-1/2}=\cos\frac{\theta}{2}\ket{1/2,-1/2}\\
+\matrixel{\vect{n}}{\hat{L}_{-}}{\vect{n}}&=\ee^{-\ii\varphi}\sin\frac{\theta}{2}\cos\frac{\theta}{2}=\frac{1}{2}\ee^{-\ii\varphi}\sin\theta
 \end{align*}
 \begin{align*}
-\matrixel{\vect{n}}{\hat{L}_{+}}{\vect{n}}&=\ee^{\ii\varphi}\sin\frac{\theta}{2}\cos\frac{\theta}{2}\\
-&=\frac{1}{2}\ee^{\ii\varphi}\sin\theta
-\end{align*}
-\begin{align*}
-\hat{L}_{-}\ket{\vect{n}}&=\sqrt{\frac{1}{2}\Bigl(\frac{3}{2}\Bigr)-\Bigl(+\frac{1}{2}\Bigr)\Bigl(-\frac{1}{2}\Bigr)}\\
-&\qquad\times\cos\frac{\theta}{2}\ket{1/2,-1/2}\\
-&=\cos\frac{\theta}{2}\ket{1/2,-1/2}
-\end{align*}
-\begin{align*}
-\matrixel{\vect{n}}{\hat{L}_{-}}{\vect{n}}&=\ee^{-\ii\varphi}\sin\frac{\theta}{2}\cos\frac{\theta}{2}\\
-&=\frac{1}{2}\ee^{-\ii\varphi}\sin\theta
-\end{align*}
-\begin{align*}
-\expval{L_{x}}&=\frac{1}{2}\Bigl(\sin\theta\,\frac{\ee^{\ii\varphi}+\ee^{-\ii\varphi}}{2}\Bigr)\\
-&=\frac{1}{2}\sin\theta\cos\varphi
-\end{align*}
-\begin{align*}
-\expval{L_{y}}&=\matrixel{\vect{n}}{\hat{L}_{y}}{\vect{n}}\\
-&=\bra{\vect{n}}\frac{\ii}{2}(\hat{L}_{-}-\hat{L}_{+})\ket{\vect{n}}\\
+\expval{L_{x}}&=\frac{1}{2}\Bigl(\sin\theta\,\frac{\ee^{\ii\varphi}+\ee^{-\ii\varphi}}{2}\Bigr)=\frac{1}{2}\sin\theta\cos\varphi\\
+\expval{L_{y}}&=\matrixel{\vect{n}}{\hat{L}_{y}}{\vect{n}}=\bra{\vect{n}}\frac{\ii}{2}(\hat{L}_{-}-\hat{L}_{+})\ket{\vect{n}}\\
 &=\frac{\ii}{2}\bigl(\matrixel{\vect{n}}{\hat{L}_{-}}{\vect{n}}-\matrixel{\vect{n}}{\hat{L}_{+}}{\vect{n}}\bigr)\\
-&=\frac{\ii}{2}\Bigl(\frac{1}{2}\ee^{-\ii\varphi}\sin\theta-\frac{1}{2}\ee^{\ii\varphi}\sin\theta\Bigr)\\
-&=\frac{1}{2}\sin\theta\sin\varphi
-\end{align*}
-\[ \expval{L_{z}}=\matrixel{\vect{n}}{\hat{L}_{z}}{\vect{n}} \]
-\begin{align*}
-\hat{L}_{z}\ket{\vect{n}}&=\frac{1}{2}\cos\frac{\theta}{2}\ket{1/2,+1/2}\\
-&\qquad-\frac{1}{2}\ee^{\ii\varphi}\sin\frac{\theta}{2}\ket{1/2,-1/2}
+&=\frac{\ii}{2}\Bigl(\frac{1}{2}\ee^{-\ii\varphi}\sin\theta-\frac{1}{2}\ee^{\ii\varphi}\sin\theta\Bigr)=\frac{1}{2}\sin\theta\sin\varphi
 \end{align*}
 \begin{align*}
-\expval{L_{z}}&=\cos\frac{\theta}{2}\cdot\frac{1}{2}\cos\frac{\theta}{2}\\
-&\qquad+\ee^{-\ii\varphi}\sin\frac{\theta}{2}\Bigl(-\frac{1}{2}\ee^{\ii\varphi}\sin\frac{\theta}{2}\Bigr)\\
-&=\frac{1}{2}\cos^{2}\frac{\theta}{2}-\frac{1}{2}\sin^{2}\frac{\theta}{2}\\
-&=\frac{1}{2}\cos\theta
+\expval{L_{z}}&=\matrixel{\vect{n}}{\hat{L}_{z}}{\vect{n}}\qquad\hat{L}_{z}\ket{\vect{n}}=\frac{1}{2}\cos\frac{\theta}{2}\ket{1/2,+1/2}-\frac{1}{2}\ee^{\ii\varphi}\sin\frac{\theta}{2}\ket{1/2,-1/2}\\
+\expval{L_{z}}&=\cos\frac{\theta}{2}\cdot\frac{1}{2}\cos\frac{\theta}{2}+\ee^{-\ii\varphi}\sin\frac{\theta}{2}\Bigl(-\frac{1}{2}\ee^{\ii\varphi}\sin\frac{\theta}{2}\Bigr)\\
+&=\frac{1}{2}\cos^{2}\frac{\theta}{2}-\frac{1}{2}\sin^{2}\frac{\theta}{2}=\frac{1}{2}\cos\theta
 \end{align*}
 \begin{align*}
-\expval{\hat{\vect{L}}}&=\Bigl(\tfrac{1}{2}\sin\theta\cos\varphi,\ \tfrac{1}{2}\sin\theta\sin\varphi,\ \tfrac{1}{2}\cos\theta\Bigr)\\
-&=\frac{1}{2}\vect{n}
+\expval{\hat{\vect{L}}}&=\Bigl(\tfrac{1}{2}\sin\theta\cos\varphi,\ \tfrac{1}{2}\sin\theta\sin\varphi,\ \tfrac{1}{2}\cos\theta\Bigr)=\frac{1}{2}\vect{n}
 \end{align*}
 \toi{5}{◎}{}
 \begin{align*}
-&\exp(-\ii\chi\hat{L}_{z})\ket{\vect{n}}\\
-&=\sum_{n=0}^{\infty}\frac{1}{n!}(-\ii\chi\hat{L}_{z})^{n}\ket{\vect{n}}\\
-&=\sum_{n=0}^{\infty}\frac{1}{n!}(-\ii\chi)^{n}\biggl(\Bigl(\frac{1}{2}\Bigr)^{n}\cos\frac{\theta}{2}\ket{1/2,+1/2}\\
-&\qquad+\Bigl(-\frac{1}{2}\Bigr)^{n}\ee^{\ii\varphi}\sin\frac{\theta}{2}\ket{1/2,-1/2}\biggr)\\
-&=\sum_{n=0}^{\infty}\biggl(\frac{1}{n!}\Bigl(\frac{-\ii\chi}{2}\Bigr)^{n}\cos\frac{\theta}{2}\ket{1/2,+1/2}\\
-&\qquad+\frac{1}{n!}\Bigl(\frac{\ii\chi}{2}\Bigr)^{n}\ee^{\ii\varphi}\sin\frac{\theta}{2}\ket{1/2,-1/2}\biggr)\\
-&=\exp\Bigl(\frac{-\ii\chi}{2}\Bigr)\cos\frac{\theta}{2}\ket{1/2,+1/2}\\
-&\qquad+\exp\Bigl(\frac{\ii\chi}{2}\Bigr)\ee^{\ii\varphi}\sin\frac{\theta}{2}\ket{1/2,-1/2}
+\exp(-\ii\chi\hat{L}_{z})\ket{\vect{n}}&=\sum_{n=0}^{\infty}\frac{1}{n!}(-\ii\chi\hat{L}_{z})^{n}\ket{\vect{n}}\\
+&=\sum_{n=0}^{\infty}\frac{1}{n!}(-\ii\chi)^{n}\biggl(\Bigl(\frac{1}{2}\Bigr)^{n}\cos\frac{\theta}{2}\ket{1/2,+1/2}+\Bigl(-\frac{1}{2}\Bigr)^{n}\ee^{\ii\varphi}\sin\frac{\theta}{2}\ket{1/2,-1/2}\biggr)\\
+&=\sum_{n=0}^{\infty}\biggl(\frac{1}{n!}\Bigl(\frac{-\ii\chi}{2}\Bigr)^{n}\cos\frac{\theta}{2}\ket{1/2,+1/2}+\frac{1}{n!}\Bigl(\frac{\ii\chi}{2}\Bigr)^{n}\ee^{\ii\varphi}\sin\frac{\theta}{2}\ket{1/2,-1/2}\biggr)\\
+&=\exp\Bigl(\frac{-\ii\chi}{2}\Bigr)\cos\frac{\theta}{2}\ket{1/2,+1/2}+\exp\Bigl(\frac{\ii\chi}{2}\Bigr)\ee^{\ii\varphi}\sin\frac{\theta}{2}\ket{1/2,-1/2}
 \end{align*}
 位相因子を除くと
 \begin{align*}
-&\cos\frac{\theta}{2}\ket{1/2,+1/2}\\
-&\qquad+\exp(\ii\chi)\ee^{\ii\varphi}\sin\frac{\theta}{2}\ket{1/2,-1/2}\\
-&=\cos\frac{\theta}{2}\ket{1/2,+1/2}\\
-&\qquad+\ee^{\ii(\varphi+\chi)}\sin\frac{\theta}{2}\ket{1/2,-1/2}
+&\cos\frac{\theta}{2}\ket{1/2,+1/2}+\exp(\ii\chi)\ee^{\ii\varphi}\sin\frac{\theta}{2}\ket{1/2,-1/2}\\
+&=\cos\frac{\theta}{2}\ket{1/2,+1/2}+\ee^{\ii(\varphi+\chi)}\sin\frac{\theta}{2}\ket{1/2,-1/2}
 \end{align*}
 $\varphi\to\varphi+\chi$ の状態
 
 $\chi=2\pi$
 \begin{align*}
-&\exp\Bigl(\frac{-2\pi\ii}{2}\Bigr)\cos\frac{\theta}{2}\ket{1/2,+1/2}\\
-&\qquad+\exp\Bigl(\frac{2\pi\ii}{2}\Bigr)\ee^{\ii\varphi}\sin\frac{\theta}{2}\ket{1/2,-1/2}\\
-&=-\cos\frac{\theta}{2}\ket{1/2,+1/2}\\
-&\qquad-\ee^{\ii\varphi}\sin\frac{\theta}{2}\ket{1/2,-1/2}\\
-&=-\ket{\vect{n}}
+&\exp\Bigl(\frac{-2\pi\ii}{2}\Bigr)\cos\frac{\theta}{2}\ket{1/2,+1/2}+\exp\Bigl(\frac{2\pi\ii}{2}\Bigr)\ee^{\ii\varphi}\sin\frac{\theta}{2}\ket{1/2,-1/2}\\
+&=-\cos\frac{\theta}{2}\ket{1/2,+1/2}-\ee^{\ii\varphi}\sin\frac{\theta}{2}\ket{1/2,-1/2}=-\ket{\vect{n}}
 \end{align*}
 %% kizuki
 \item 固有ベクトルを1つ選ぶときは，「固有ベクトルは定数倍（全体の位相）を除いて決まるので $a=\cos(\theta/2)$ と選べる」と一言書き，最後に $\abs{a}^{2}+\abs{b}^{2}=1$ で規格化を確かめる。問題が「規格化した固有状態」と指定しているときは，この確認も答えの一部である。(3) も同じで，$a=\sin(\theta/2)$ を選んだ後に規格化を確かめておく。

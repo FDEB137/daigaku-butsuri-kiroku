@@ -32,39 +32,32 @@ $xy$ 面の方位角 $\phi$（$0\leq\phi<2\pi$）だけの関数の波動関数�
 \begin{kotaeutsushi}{2026-12-10}
 \toi{1}{◎}{}
 \begin{align*}
-\hat{L}_{z}\psi_{m}(\phi)&=-\ii\hbar\pdv{}{\phi}\exp(\ii m\phi)\\
-&=-\ii\hbar\cdot\ii m\exp(\ii m\phi)\\
-&=\hbar m\exp(\ii m\phi)\\
-&=\hbar m\,\psi_{m}(\phi)
+\hat{L}_{z}\psi_{m}(\phi)&=-\ii\hbar\pdv{}{\phi}\exp(\ii m\phi)=-\ii\hbar\cdot\ii m\exp(\ii m\phi)\\
+&=\hbar m\exp(\ii m\phi)=\hbar m\,\psi_{m}(\phi)
 \end{align*}
 よって $\psi_{m}(\phi)$ は固有関数。固有値 $\hbar m$
 \toi{2}{▲}{方針}
 \begin{align*}
-\psi(\phi)&=\cos^{2}\phi\\
-&=\frac{1}{2}(\cos2\phi+1)\\
-&=\frac{1}{2}\Bigl(\frac{\ee^{2\ii\phi}+\ee^{-2\ii\phi}}{2}+\ee^{0}\Bigr)\\
-&=\frac{1}{4}\psi_{2}+\frac{1}{4}\psi_{-2}+\frac{1}{2}\psi_{0}
+\psi(\phi)&=\cos^{2}\phi=\frac{1}{2}(\cos2\phi+1)\\
+&=\frac{1}{2}\Bigl(\frac{\ee^{2\ii\phi}+\ee^{-2\ii\phi}}{2}+\ee^{0}\Bigr)
+=\frac{1}{4}\psi_{2}+\frac{1}{4}\psi_{-2}+\frac{1}{2}\psi_{0}
 \end{align*}
 \ayamari{$1/4$ で $2\hbar$，$1/4$ で $-2\hbar$，$1/2$ で $0$}{$1/6$ で $2\hbar$，$1/6$ で $-2\hbar$，$2/3$ で $0$}
 \naze{確率は展開係数そのものではなく，係数の絶対値の2乗を，2乗の和で割ったものである。$\psi_{m}$ どうしは $0$ から $2\pi$ までの積分で直交し同じノルムをもつので，$1/16:1/16:1/4$ を和 $3/8$ で割って $1/6$，$1/6$，$2/3$ になる。以降はこの誤りを引き継ぐ（$\expval{L_{z}}=0$ は変わらないが，正しくは $\expval{L_{z}^{2}}=(2\hbar)^{2}\cdot(1/6)\cdot2=4\hbar^{2}/3$）。}
-\[ \expval{L_{z}}=\frac{1}{4}\cdot2\hbar+\frac{1}{4}(-2\hbar)+\frac{1}{2}\cdot0=0 \]
 \begin{align*}
-\expval{L_{z}^{2}}&=\frac{1}{4}(2\hbar)^{2}+\frac{1}{4}(-2\hbar)^{2}+\frac{1}{2}\cdot0^{2}\\
-&=2\hbar^{2}
+\expval{L_{z}}&=\frac{1}{4}\cdot2\hbar+\frac{1}{4}(-2\hbar)+\frac{1}{2}\cdot0=0\\
+\expval{L_{z}^{2}}&=\frac{1}{4}(2\hbar)^{2}+\frac{1}{4}(-2\hbar)^{2}+\frac{1}{2}\cdot0^{2}=2\hbar^{2}
 \end{align*}
 \toi{3}{◎}{}
 \begin{align*}
-\psi(\phi,t)&=\exp\bigl(\ii(m\phi-\omega t)\bigr)\\
-\mathrm{Re}(\psi)&=\cos(m\phi-\omega t)
+\psi(\phi,t)&=\exp\bigl(\ii(m\phi-\omega t)\bigr)\qquad\mathrm{Re}(\psi)=\cos(m\phi-\omega t)
 \end{align*}
 $m\phi-\omega t=c_{0}$（$c_{0}$ は一定）
-\[ \therefore\ \phi=\frac{1}{m}(c_{0}+\omega t) \]
-$\phi$ が増える向きに角速度 $\omega/m$
+\[ \therefore\ \phi=\frac{1}{m}(c_{0}+\omega t)\qquad\text{$\phi$ が増える向きに角速度 $\omega/m$} \]
 \toi{4}{◎}{}
 $\psi(\phi)=\psi(\phi+2\pi)$ を満たす必要がある。
 \begin{align*}
-\exp\Bigl(\ii\Bigl(\frac{\phi}{2}+\pi\Bigr)\Bigr)&=-\exp\Bigl(\ii\frac{\phi}{2}\Bigr)\\
-&\neq\exp\Bigl(\ii\frac{\phi}{2}\Bigr)
+\exp\Bigl(\ii\Bigl(\frac{\phi}{2}+\pi\Bigr)\Bigr)&=-\exp\Bigl(\ii\frac{\phi}{2}\Bigr)\neq\exp\Bigl(\ii\frac{\phi}{2}\Bigr)
 \end{align*}
 よって許されない。
 \end{kotaeutsushi}
@@ -113,8 +106,7 @@ $\psi(\phi)=\psi(\phi+2\pi)$ を満たす必要がある。
 \toi{1}{◎}{}
 \begin{align*}
 \dv{(\vect{r}\times\vect{p})}{t}&=\underbrace{\dv{\vect{r}}{t}\times\vect{p}}_{0}+\vect{r}\times\dv{\vect{p}}{t}\\
-&=\underbrace{m(\vect{v}\times\vect{v})}_{0}+\vect{r}\times m\vect{a}\\
-&=\vect{r}\times\vect{F}
+&=\underbrace{m(\vect{v}\times\vect{v})}_{0}+\vect{r}\times m\vect{a}=\vect{r}\times\vect{F}
 \end{align*}
 （$m(\vect{v}\times\vect{v})$ に矢印で「同じベクトルの外積のため $0$」と添える）
 \toi{2}{◎}{}
@@ -122,32 +114,23 @@ $\vect{F}=-mg\hat{\vect{z}}$，$\vect{r}(0)=(0,0,0)$，$\vect{v}(0)=(v_{0},0,0)$
 
 $m\vect{a}=\vect{F}$　$\therefore\ \vect{a}=(0,0,-g)$
 \begin{align*}
-\dv{\vect{v}}{t}&=(0,0,-g)\\
-\vect{v}(t)&=(v_{0},0,-gt)\\
-&=v_{0}\hat{\vect{x}}-gt\hat{\vect{z}}\\
-\dv{\vect{r}}{t}&=(v_{0},0,-gt)\\
-\vect{r}(t)&=\Bigl(v_{0}t,0,-\frac{1}{2}gt^{2}\Bigr)\\
-&=v_{0}t\hat{\vect{x}}-\frac{1}{2}gt^{2}\hat{\vect{z}}\\
+\dv{\vect{v}}{t}&=(0,0,-g)\qquad\vect{v}(t)=(v_{0},0,-gt)=v_{0}\hat{\vect{x}}-gt\hat{\vect{z}}\\
+\dv{\vect{r}}{t}&=(v_{0},0,-gt)\qquad\vect{r}(t)=\Bigl(v_{0}t,0,-\frac{1}{2}gt^{2}\Bigr)=v_{0}t\hat{\vect{x}}-\frac{1}{2}gt^{2}\hat{\vect{z}}\\
 \vect{p}(t)&=mv_{0}\hat{\vect{x}}-mgt\hat{\vect{z}}
 \end{align*}
 （脇に外積の成分を出すたすき掛けの図）
 \begin{align*}
 \vect{L}(t)&=\vect{r}(t)\times\vect{p}(t)\\
-&=\Bigl(-\frac{1}{2}gt^{2}\cdot mv_{0}-v_{0}t(-mgt)\Bigr)\hat{\vect{y}}\\
-&=\frac{1}{2}mgv_{0}t^{2}\hat{\vect{y}}
+&=\Bigl(-\frac{1}{2}gt^{2}\cdot mv_{0}-v_{0}t(-mgt)\Bigr)\hat{\vect{y}}=\frac{1}{2}mgv_{0}t^{2}\hat{\vect{y}}
 \end{align*}
 \toi{3}{◎}{}
 （脇に外積の成分を出すたすき掛けの図）
 \begin{align*}
-\vect{r}\times\vect{F}&=mgv_{0}t\,\hat{\vect{y}}\\
-\dv{\vect{L}}{t}&=mgv_{0}t\,\hat{\vect{y}}
+\vect{r}\times\vect{F}&=mgv_{0}t\,\hat{\vect{y}}\qquad\dv{\vect{L}}{t}=mgv_{0}t\,\hat{\vect{y}}\qquad\text{一致}
 \end{align*}
-一致
 \toi{4}{◎}{}
 \[ \dv{\vect{L}}{t}=\vect{r}\times\vect{F} \]
-$\vect{F}$ が中心力のとき，方向が同じなので $\vect{r}\times\vect{F}=0$。
-
-よって $\dv*{\vect{L}}{t}=0$ で，$\vect{L}$ が保存する。
+$\vect{F}$ が中心力のとき，方向が同じなので $\vect{r}\times\vect{F}=0$。よって $\dv*{\vect{L}}{t}=0$ で，$\vect{L}$ が保存する。
 \end{kotaeutsushi}
 \end{mondai}
 
@@ -166,22 +149,22 @@ $\vect{F}$ が中心力のとき，方向が同じなので $\vect{r}\times\vect
 \begin{kotaeutsushi}{2026-12-10}
 \toi{1}{◎}{}
 \begin{align*}
-&\sigma_{1}^{2}=\begin{pmatrix}0&1\\1&0\end{pmatrix}\begin{pmatrix}0&1\\1&0\end{pmatrix}=\begin{pmatrix}1&0\\0&1\end{pmatrix}=I
-&&\sigma_{2}^{2}=\begin{pmatrix}0&-\ii\\\ii&0\end{pmatrix}\begin{pmatrix}0&-\ii\\\ii&0\end{pmatrix}=\begin{pmatrix}1&0\\0&1\end{pmatrix}=I
-&&\sigma_{3}^{2}=\begin{pmatrix}1&0\\0&-1\end{pmatrix}\begin{pmatrix}1&0\\0&-1\end{pmatrix}=\begin{pmatrix}1&0\\0&1\end{pmatrix}=I\\
+&\sigma_{1}^{2}=\begin{pmatrix}0&1\\1&0\end{pmatrix}\begin{pmatrix}0&1\\1&0\end{pmatrix}=I
+&&\sigma_{2}^{2}=\begin{pmatrix}0&-\ii\\\ii&0\end{pmatrix}\begin{pmatrix}0&-\ii\\\ii&0\end{pmatrix}=I
+&&\sigma_{3}^{2}=\begin{pmatrix}1&0\\0&-1\end{pmatrix}\begin{pmatrix}1&0\\0&-1\end{pmatrix}=I\\
 &\sigma_{1}\sigma_{2}=\begin{pmatrix}0&1\\1&0\end{pmatrix}\begin{pmatrix}0&-\ii\\\ii&0\end{pmatrix}=\begin{pmatrix}\ii&0\\0&-\ii\end{pmatrix}
 &&\sigma_{2}\sigma_{1}=\begin{pmatrix}0&-\ii\\\ii&0\end{pmatrix}\begin{pmatrix}0&1\\1&0\end{pmatrix}=\begin{pmatrix}-\ii&0\\0&\ii\end{pmatrix}
 \end{align*}
 \toi{2}{◎}{}
 \begin{align*}
 \hat{L}_{x}\hat{L}_{y}-\hat{L}_{y}\hat{L}_{x}&=\frac{1}{4}(\sigma_{1}\sigma_{2}-\sigma_{2}\sigma_{1})
-=\frac{1}{4}\biggl(\begin{pmatrix}\ii&0\\0&-\ii\end{pmatrix}-\begin{pmatrix}-\ii&0\\0&\ii\end{pmatrix}\biggr)
-=\frac{1}{2}\begin{pmatrix}\ii&0\\0&-\ii\end{pmatrix}
-=\frac{\ii}{2}\begin{pmatrix}1&0\\0&-1\end{pmatrix}
-=\ii\hat{L}_{z}\\
+=\frac{1}{4}\biggl(\begin{pmatrix}\ii&0\\0&-\ii\end{pmatrix}-\begin{pmatrix}-\ii&0\\0&\ii\end{pmatrix}\biggr)\\
+&=\frac{1}{2}\begin{pmatrix}\ii&0\\0&-\ii\end{pmatrix}
+=\frac{\ii}{2}\begin{pmatrix}1&0\\0&-1\end{pmatrix}\\
+&=\ii\hat{L}_{z}\\
 \hat{L}^{2}&=\hat{L}_{x}^{2}+\hat{L}_{y}^{2}+\hat{L}_{z}^{2}
-=\frac{1}{4}(\sigma_{1}^{2}+\sigma_{2}^{2}+\sigma_{3}^{2})
-=\frac{3}{4}\begin{pmatrix}1&0\\0&1\end{pmatrix}
+=\frac{1}{4}(\sigma_{1}^{2}+\sigma_{2}^{2}+\sigma_{3}^{2})\\
+&=\frac{3}{4}\begin{pmatrix}1&0\\0&1\end{pmatrix}
 =\frac{3}{4}I
 \qquad s(s+1)=\frac{1}{2}\cdot\frac{3}{2}=\frac{3}{4}
 \qquad\text{$3/4$ が一致}
@@ -189,12 +172,15 @@ $\vect{F}$ が中心力のとき，方向が同じなので $\vect{r}\times\vect
 \toi{3}{◎}{}
 \begin{align*}
 &\hat{L}_{x}=\frac{1}{2}\begin{pmatrix}0&1\\1&0\end{pmatrix}
-\qquad\abs{\hat{L}_{x}-\lambda I}=\begin{vmatrix}-\lambda&1/2\\1/2&-\lambda\end{vmatrix}=\lambda^{2}-\frac{1}{4}=0
+\qquad\abs{\hat{L}_{x}-\lambda I}=\begin{vmatrix}-\lambda&1/2\\1/2&-\lambda\end{vmatrix}\\
+&=\lambda^{2}-\frac{1}{4}=0
 \qquad\therefore\ \lambda=\pm\frac{1}{2}\\
-&\text{i) }\lambda=+\frac{1}{2}:\ \Bigl(\hat{L}_{x}-\frac{1}{2}I\Bigr)\vect{v}_{1}=\frac{1}{2}\begin{pmatrix}-1&1\\1&-1\end{pmatrix}\vect{v}_{1}=0
-&&\therefore\ \vect{v}_{1}=\frac{1}{\sqrt{2}}\begin{pmatrix}1\\1\end{pmatrix}\\
-&\text{ii) }\lambda=-\frac{1}{2}:\ \Bigl(\hat{L}_{x}+\frac{1}{2}I\Bigr)\vect{v}_{2}=\frac{1}{2}\begin{pmatrix}1&1\\1&1\end{pmatrix}\vect{v}_{2}=0
-&&\therefore\ \vect{v}_{2}=\frac{1}{\sqrt{2}}\begin{pmatrix}1\\-1\end{pmatrix}
+&\text{i) }\lambda=+\frac{1}{2}\text{ のとき}\\
+&\Bigl(\hat{L}_{x}-\frac{1}{2}I\Bigr)\vect{v}_{1}=\frac{1}{2}\begin{pmatrix}-1&1\\1&-1\end{pmatrix}\vect{v}_{1}=0
+\qquad\therefore\ \vect{v}_{1}=\frac{1}{\sqrt{2}}\begin{pmatrix}1\\1\end{pmatrix}\\
+&\text{ii) }\lambda=-\frac{1}{2}\text{ のとき}\\
+&\Bigl(\hat{L}_{x}+\frac{1}{2}I\Bigr)\vect{v}_{2}=\frac{1}{2}\begin{pmatrix}1&1\\1&1\end{pmatrix}\vect{v}_{2}=0
+\qquad\therefore\ \vect{v}_{2}=\frac{1}{\sqrt{2}}\begin{pmatrix}1\\-1\end{pmatrix}
 \end{align*}
 \toi{4}{◎}{}
 \[ \frac{1}{\sqrt{2}}\begin{pmatrix}1\\1\end{pmatrix}=\frac{1}{\sqrt{2}}\begin{pmatrix}1\\0\end{pmatrix}+\frac{1}{\sqrt{2}}\begin{pmatrix}0\\1\end{pmatrix}
@@ -202,8 +188,8 @@ $\vect{F}$ が中心力のとき，方向が同じなので $\vect{r}\times\vect
 \toi{5}{◎}{}
 \begin{align*}
 \hat{L}_{+}&=\hat{L}_{x}+\ii\hat{L}_{y}
-=\frac{1}{2}\begin{pmatrix}0&1\\1&0\end{pmatrix}+\frac{\ii}{2}\begin{pmatrix}0&-\ii\\\ii&0\end{pmatrix}
-=\frac{1}{2}\biggl(\begin{pmatrix}0&1\\1&0\end{pmatrix}+\begin{pmatrix}0&1\\-1&0\end{pmatrix}\biggr)
+=\frac{1}{2}\begin{pmatrix}0&1\\1&0\end{pmatrix}+\frac{\ii}{2}\begin{pmatrix}0&-\ii\\\ii&0\end{pmatrix}\\
+&=\frac{1}{2}\biggl(\begin{pmatrix}0&1\\1&0\end{pmatrix}+\begin{pmatrix}0&1\\-1&0\end{pmatrix}\biggr)
 =\begin{pmatrix}0&1\\0&0\end{pmatrix}\\
 \hat{L}_{+}^{2}&=\begin{pmatrix}0&1\\0&0\end{pmatrix}\begin{pmatrix}0&1\\0&0\end{pmatrix}=0
 \end{align*}
@@ -225,27 +211,23 @@ $m$ のとりうる値は $+1/2$，$-1/2$ の2通りで，$\hat{L}_{+}$ を1回�
 \notekiroku{2026-12-10 B ◎○◎○△}
 \begin{kotaeutsushi}{2026-12-10}
 \toi{1}{◎}{}
-$s=0$：$0$ … 1\\
-$s=1/2$：$-1/2$，$+1/2$ … 2\\
-$s=1$：$-1$，$0$，$+1$ … 3\\
-$s=3/2$：$-3/2$，$-1/2$，$+1/2$，$+3/2$ … 4
+$s=0$：$0$ … 1\qquad $s=1/2$：$-1/2$，$+1/2$ … 2\\
+$s=1$：$-1$，$0$，$+1$ … 3\qquad $s=3/2$：$-3/2$，$-1/2$，$+1/2$，$+3/2$ … 4
 \toi{2}{○}{記述}
 フェルミオン … 電子，ニュートリノ，$u$ クォーク\,\nuke{スピン半整数}\\
 ボソン … 光子，ヒッグス粒子\,\nuke{スピン整数}
 \naze{分け方の基準（スピンが半整数ならフェルミオン，整数ならボソン）が無い（答案に必要な論点）。分類そのものは正しい。}
 \toi{3}{◎}{}
 （図：$u$，$u$，$d$ をそれぞれ丸で囲んで並べた絵。以下も同じ）
-\[ \Bigl(+\frac{2}{3}\Bigr)\times2+\Bigl(-\frac{1}{3}\Bigr)\times1=+1 \]
-（図：$u$，$d$，$d$）
-\[ \Bigl(+\frac{2}{3}\Bigr)\times1+\Bigl(-\frac{1}{3}\Bigr)\times2=0 \]
-（図：$u$，$u$，$u$）
-\[ \Bigl(+\frac{2}{3}\Bigr)\times3=+2 \]
+\begin{align*}
+&\Bigl(+\frac{2}{3}\Bigr)\times2+\Bigl(-\frac{1}{3}\Bigr)\times1=+1\qquad\text{（図：$u$，$d$，$d$）}\ \Bigl(+\frac{2}{3}\Bigr)\times1+\Bigl(-\frac{1}{3}\Bigr)\times2=0\\
+&\text{（図：$u$，$u$，$u$）}\ \Bigl(+\frac{2}{3}\Bigr)\times3=+2
+\end{align*}
 \toi{4}{○}{記述}
 パウリの排他律はボソンには適用されないので，すべての電子が 1S 軌道に入ってしまう。\nuke{実際は 1S に2個まで}
 \naze{問題が使うよう指定した「1S 軌道に入る電子の数」が無い（答案に必要な論点）。実際の電子はフェルミオンなので，排他律により 1S 軌道にはスピンの状態の違う2個までしか入れず，3個目からは上の軌道に入って殻構造ができる。ボソンなら全電子が 1S に落ち，殻構造（元素ごとの化学的性質の違い）が無くなる，と比べて書く。}
 \toi{5}{△}{方針}
-\[ \frac{\qty{173}{\giga\electronvolt}}{\qty{0.511}{\mega\electronvolt}}=\ayamari{338551.\ldots}{\num{3.39e5}} \]
-\ayamari{6桁}{約5桁}
+\[ \frac{\qty{173}{\giga\electronvolt}}{\qty{0.511}{\mega\electronvolt}}=\ayamari{338551.\ldots}{\num{3.39e5}}\qquad\ayamari{6桁}{約5桁} \]
 \naze{有効数字3桁の指定なので比は \num{3.39e5} と書く。「何桁異なるか」は10の何乗違うかで，$\num{3.39e5}\simeq10^{5.5}$ なので約5桁である。338551 が6桁の数であることは，1桁の数（1）との違いが $6-1=5$ 桁であることを表す。}
 \end{kotaeutsushi}
 \begin{kizuki}
@@ -294,53 +276,34 @@ $s=3/2$：$-3/2$，$-1/2$，$+1/2$，$+3/2$ … 4
 \toi{1}{◎}{}
 \[ \hat{L}_{\pm}\ket{1,m}=\sqrt{1(1+1)-m(m\pm1)}\,\ket{1,m\pm1} \]
 \begin{align*}
-\hat{L}_{+}\ket{1,-1}&=\sqrt{2}\ket{1,0}\\
-\hat{L}_{-}\ket{1,-1}&=0\\
-\hat{L}_{+}\ket{1,0}&=\sqrt{2}\ket{1,1}\\
-\hat{L}_{-}\ket{1,0}&=\sqrt{2}\ket{1,-1}\\
-\hat{L}_{+}\ket{1,1}&=0\\
-\hat{L}_{-}\ket{1,1}&=\sqrt{2}\ket{1,0}
+\hat{L}_{+}\ket{1,-1}&=\sqrt{2}\ket{1,0}&\hat{L}_{+}\ket{1,0}&=\sqrt{2}\ket{1,1}&\hat{L}_{+}\ket{1,1}&=0\\
+\hat{L}_{-}\ket{1,-1}&=0&\hat{L}_{-}\ket{1,0}&=\sqrt{2}\ket{1,-1}&\hat{L}_{-}\ket{1,1}&=\sqrt{2}\ket{1,0}
 \end{align*}
 \toi{2}{○}{記述}
 \begin{align*}
-\hat{L}_{z}\ket{1,1}&=\ket{1,1}\\
-\hat{L}_{z}\ket{1,0}&=0\\
-\hat{L}_{z}\ket{1,-1}&=-\kakimachigai{\ket{1,1}}{\ket{1,-1}}
+\hat{L}_{z}\ket{1,1}&=\ket{1,1}&\hat{L}_{z}\ket{1,0}&=0&\hat{L}_{z}\ket{1,-1}&=-\kakimachigai{\ket{1,1}}{\ket{1,-1}}\\
+\hat{L}_{z}&=\begin{pmatrix}1&0&0\\0&0&0\\0&0&-1\end{pmatrix}\\
+\hat{L}_{+}\ket{1,1}&=0&\hat{L}_{+}\ket{1,0}&=\sqrt{2}\ket{1,1}&\hat{L}_{+}\ket{1,-1}&=\sqrt{2}\ket{1,0}\\
+\hat{L}_{+}&=\begin{pmatrix}0&\sqrt{2}&0\\0&0&\sqrt{2}\\0&0&0\end{pmatrix}\\
+\hat{L}_{-}\ket{1,1}&=\sqrt{2}\ket{1,0}&\hat{L}_{-}\ket{1,0}&=\sqrt{2}\ket{1,-1}&\hat{L}_{-}\ket{1,-1}&=0\\
+\hat{L}_{-}&=\begin{pmatrix}0&0&0\\\sqrt{2}&0&0\\0&\sqrt{2}&0\end{pmatrix}
 \end{align*}
-\[ \hat{L}_{z}=\begin{pmatrix}1&0&0\\0&0&0\\0&0&-1\end{pmatrix} \]
-\begin{align*}
-\hat{L}_{+}\ket{1,1}&=0\\
-\hat{L}_{+}\ket{1,0}&=\sqrt{2}\ket{1,1}\\
-\hat{L}_{+}\ket{1,-1}&=\sqrt{2}\ket{1,0}
-\end{align*}
-\[ \hat{L}_{+}=\begin{pmatrix}0&\sqrt{2}&0\\0&0&\sqrt{2}\\0&0&0\end{pmatrix} \]
-\begin{align*}
-\hat{L}_{-}\ket{1,1}&=\sqrt{2}\ket{1,0}\\
-\hat{L}_{-}\ket{1,0}&=\sqrt{2}\ket{1,-1}\\
-\hat{L}_{-}\ket{1,-1}&=0
-\end{align*}
-\[ \hat{L}_{-}=\begin{pmatrix}0&0&0\\\sqrt{2}&0&0\\0&\sqrt{2}&0\end{pmatrix} \]
 \begin{align*}
 \hat{L}_{x}&=\frac{\hat{L}_{+}+\hat{L}_{-}}{2}=\frac{1}{\sqrt{2}}\begin{pmatrix}0&1&0\\1&0&1\\0&1&0\end{pmatrix}\\
-\hat{L}_{y}&=\ii\frac{\hat{L}_{-}-\hat{L}_{+}}{2}\\
-&=\ayamari{\frac{1}{\sqrt{2}}}{\frac{\ii}{\sqrt{2}}}\begin{pmatrix}0&-1&0\\1&0&-1\\0&1&0\end{pmatrix}
+\hat{L}_{y}&=\ii\frac{\hat{L}_{-}-\hat{L}_{+}}{2}=\ayamari{\frac{1}{\sqrt{2}}}{\frac{\ii}{\sqrt{2}}}\begin{pmatrix}0&-1&0\\1&0&-1\\0&1&0\end{pmatrix}
 \end{align*}
 \naze{$\ii(\hat{L}_{-}-\hat{L}_{+})/2$ の $\ii$ が行列の前から落ちている。正しくは前の因子が $\ii/\sqrt{2}$ で，成分は $\mp\ii/\sqrt{2}$ になり，$\hat{L}_{y}$ はエルミート行列になる。(3) では $\hat{L}_{y}^{2}$ に $-1/2$ を掛けており，$\ii$ を入れた形で計算できている。}
 \toi{3}{◎}{}
 \begin{align*}
-\hat{L}_{x}^{2}&=\frac{1}{2}\begin{pmatrix}0&1&0\\1&0&1\\0&1&0\end{pmatrix}\begin{pmatrix}0&1&0\\1&0&1\\0&1&0\end{pmatrix}\\
-&=\frac{1}{2}\begin{pmatrix}1&0&1\\0&2&0\\1&0&1\end{pmatrix}\\
-\hat{L}_{y}^{2}&=-\frac{1}{2}\begin{pmatrix}0&-1&0\\1&0&-1\\0&1&0\end{pmatrix}\begin{pmatrix}0&-1&0\\1&0&-1\\0&1&0\end{pmatrix}\\
-&=-\frac{1}{2}\begin{pmatrix}-1&0&1\\0&-2&0\\1&0&-1\end{pmatrix}\\
-\hat{L}_{z}^{2}&=\begin{pmatrix}1&0&0\\0&0&0\\0&0&-1\end{pmatrix}\begin{pmatrix}1&0&0\\0&0&0\\0&0&-1\end{pmatrix}\\
-&=\begin{pmatrix}1&0&0\\0&0&0\\0&0&1\end{pmatrix}
+\hat{L}_{x}^{2}&=\frac{1}{2}\begin{pmatrix}0&1&0\\1&0&1\\0&1&0\end{pmatrix}\begin{pmatrix}0&1&0\\1&0&1\\0&1&0\end{pmatrix}=\frac{1}{2}\begin{pmatrix}1&0&1\\0&2&0\\1&0&1\end{pmatrix}\\
+\hat{L}_{y}^{2}&=-\frac{1}{2}\begin{pmatrix}0&-1&0\\1&0&-1\\0&1&0\end{pmatrix}\begin{pmatrix}0&-1&0\\1&0&-1\\0&1&0\end{pmatrix}=-\frac{1}{2}\begin{pmatrix}-1&0&1\\0&-2&0\\1&0&-1\end{pmatrix}\\
+\hat{L}_{z}^{2}&=\begin{pmatrix}1&0&0\\0&0&0\\0&0&-1\end{pmatrix}\begin{pmatrix}1&0&0\\0&0&0\\0&0&-1\end{pmatrix}=\begin{pmatrix}1&0&0\\0&0&0\\0&0&1\end{pmatrix}
 \end{align*}
 \begin{align*}
-\hat{L}^{2}&=\hat{L}_{x}^{2}+\hat{L}_{y}^{2}+\hat{L}_{z}^{2}\\
-&=\frac{1}{2}\begin{pmatrix}1&0&1\\0&2&0\\1&0&1\end{pmatrix}-\frac{1}{2}\begin{pmatrix}-1&0&1\\0&-2&0\\1&0&-1\end{pmatrix}\\
-&\qquad+\begin{pmatrix}1&0&0\\0&0&0\\0&0&1\end{pmatrix}\\
-&=\begin{pmatrix}\frac{1}{2}+\frac{1}{2}+1&0&\frac{1}{2}-\frac{1}{2}+0\\0&1+1+0&0\\\frac{1}{2}-\frac{1}{2}+0&0&\frac{1}{2}+\frac{1}{2}+1\end{pmatrix}\\
-&=\begin{pmatrix}2&0&0\\0&2&0\\0&0&2\end{pmatrix}\\
+\hat{L}^{2}&=\hat{L}_{x}^{2}+\hat{L}_{y}^{2}+\hat{L}_{z}^{2}
+=\frac{1}{2}\begin{pmatrix}1&0&1\\0&2&0\\1&0&1\end{pmatrix}-\frac{1}{2}\begin{pmatrix}-1&0&1\\0&-2&0\\1&0&-1\end{pmatrix}+\begin{pmatrix}1&0&0\\0&0&0\\0&0&1\end{pmatrix}\\
+&=\begin{pmatrix}\frac{1}{2}+\frac{1}{2}+1&0&\frac{1}{2}-\frac{1}{2}+0\\0&1+1+0&0\\\frac{1}{2}-\frac{1}{2}+0&0&\frac{1}{2}+\frac{1}{2}+1\end{pmatrix}
+=\begin{pmatrix}2&0&0\\0&2&0\\0&0&2\end{pmatrix}\\
 &=2I
 \end{align*}
 $s(s+1)=2$ の単位行列になっている。
@@ -403,128 +366,79 @@ $s(s+1)=2$ の単位行列になっている。
 \begin{kotaeutsushi}{2026-12-10}
 \toi{1}{◎}{}
 \begin{align*}
-\hat{L}_{-}\hat{L}_{+}&=(\hat{L}_{x}-\ii\hat{L}_{y})(\hat{L}_{x}+\ii\hat{L}_{y})\\
-&=\hat{L}_{x}^{2}+\hat{L}_{y}^{2}+\ii(\hat{L}_{x}\hat{L}_{y}-\hat{L}_{y}\hat{L}_{x})\\
-&=\hat{L}^{2}-\hat{L}_{z}^{2}+\ii[\hat{L}_{x},\hat{L}_{y}]\\
-&=\hat{L}^{2}-\hat{L}_{z}^{2}-\hat{L}_{z}
+\hat{L}_{-}\hat{L}_{+}&=(\hat{L}_{x}-\ii\hat{L}_{y})(\hat{L}_{x}+\ii\hat{L}_{y})=\hat{L}_{x}^{2}+\hat{L}_{y}^{2}+\ii(\hat{L}_{x}\hat{L}_{y}-\hat{L}_{y}\hat{L}_{x})\\
+&=\hat{L}^{2}-\hat{L}_{z}^{2}+\ii[\hat{L}_{x},\hat{L}_{y}]=\hat{L}^{2}-\hat{L}_{z}^{2}-\hat{L}_{z}
 \end{align*}
 \toi{2}{○}{記述}
-\[ \norm{\hat{L}_{+}\ket{s,m}}^{2}=\matrixel{s,m}{\hat{L}_{-}\hat{L}_{+}}{s,m} \]
 \begin{align*}
-&\matrixel{s,m}{\hat{L}_{-}\hat{L}_{+}}{s,m}\\
+\norm{\hat{L}_{+}\ket{s,m}}^{2}&=\matrixel{s,m}{\hat{L}_{-}\hat{L}_{+}}{s,m}\\
 &=\matrixel{s,m}{\hat{L}^{2}-\hat{L}_{z}^{2}-\hat{L}_{z}}{s,m}\\
-&=\bigl(s(s+1)-m^{2}-m\bigr)\braket{s,m}{s,m}\\
-&=s(s+1)-m(m+1)
+&=\bigl(s(s+1)-m^{2}-m\bigr)\braket{s,m}{s,m}=s(s+1)-m(m+1)
 \end{align*}
 \[ \nuke{\hat{L}_{+}\ket{s,m}=}\sqrt{s(s+1)-m(m+1)}\,\nuke{\ket{s,m+1}} \]
 \naze{係数の値は正しいが，何の係数かを表す式が無い（答案に必要な論点）。$\hat{L}_{+}\ket{s,m}$ は $\hat{L}_{z}$ の固有値 $m+1$ の状態なので $\ket{s,m+1}$ に比例し，そのノルムの2乗が上の値なので，係数を正の実数に選ぶと $\hat{L}_{+}\ket{s,m}=\sqrt{s(s+1)-m(m+1)}\,\ket{s,m+1}$ となる，と書く。ノルムの2乗を $\hat{L}_{-}\hat{L}_{+}$ の期待値にできるのは $(\hat{L}_{+})^{\dagger}=\hat{L}_{-}$ だからである。}
 \toi{3}{△}{未着手}
-\[ \hat{L}_{+}\hat{L}_{-}=\hat{L}^{2}-\hat{L}_{z}^{2}+\hat{L}_{z} \]
 \begin{align*}
-\norm{\hat{L}_{-}\ket{s,m}}^{2}&=\matrixel{s,m}{\hat{L}_{+}\hat{L}_{-}}{s,m}\\
-&=\matrixel{s,m}{\hat{L}^{2}-\hat{L}_{z}^{2}+\hat{L}_{z}}{s,m}\\
-&=\bigl(s(s+1)-m^{2}+m\bigr)\braket{s,m}{s,m}\\
-&=s(s+1)-m(m-1)
+\hat{L}_{+}\hat{L}_{-}&=\hat{L}^{2}-\hat{L}_{z}^{2}+\hat{L}_{z}\\
+\norm{\hat{L}_{-}\ket{s,m}}^{2}&=\matrixel{s,m}{\hat{L}_{+}\hat{L}_{-}}{s,m}=\matrixel{s,m}{\hat{L}^{2}-\hat{L}_{z}^{2}+\hat{L}_{z}}{s,m}\\
+&=\bigl(s(s+1)-m^{2}+m\bigr)\braket{s,m}{s,m}=s(s+1)-m(m-1)
 \end{align*}
 \begin{align*}
-s(s+1)-m(m+1)&\geq0\\
-s(s+1)-m(m-1)&\geq0
+s(s+1)-m(m+1)&\geq0&s(s+1)-m(m-1)&\geq0\\
+s^{2}+s-m^{2}-m&\geq0&s^{2}+s-m^{2}+m&\geq0\\
+m^{2}+m-s^{2}-s&\leq0&m^{2}-m-s^{2}-s&\leq0
 \end{align*}
 \begin{align*}
-s^{2}+s-m^{2}-m&\geq0\\
-m^{2}+m-s^{2}-s&\leq0
+&\frac{-1-\sqrt{1+4(s^{2}+s)}}{2}\leq m\leq\frac{-1+\sqrt{1+4(s^{2}+s)}}{2}\\
+&\therefore\ \frac{-1-(2s+1)}{2}\leq m\leq\frac{-1+(2s+1)}{2}\qquad-(s+1)\leq m\leq s\quad\cdots\text{①}\\
+&\frac{1-\sqrt{1+4(s^{2}+s)}}{2}\leq m\leq\frac{1+\sqrt{1+4(s^{2}+s)}}{2}\\
+&\frac{1-(2s+1)}{2}\leq m\leq\frac{1+(2s+1)}{2}\qquad-s\leq m\leq s+1\quad\cdots\text{②}
 \end{align*}
-\begin{align*}
-&\frac{-1-\sqrt{1+4(s^{2}+s)}}{2}\\
-&\qquad\leq m\leq\frac{-1+\sqrt{1+4(s^{2}+s)}}{2}
-\end{align*}
-\[ \therefore\ \frac{-1-(2s+1)}{2}\leq m\leq\frac{-1+(2s+1)}{2} \]
-\[ -(s+1)\leq m\leq s\quad\cdots\text{①} \]
-\begin{align*}
-s^{2}+s-m^{2}+m&\geq0\\
-m^{2}-m-s^{2}-s&\leq0
-\end{align*}
-\begin{align*}
-&\frac{1-\sqrt{1+4(s^{2}+s)}}{2}\\
-&\qquad\leq m\leq\frac{1+\sqrt{1+4(s^{2}+s)}}{2}
-\end{align*}
-\[ \frac{1-(2s+1)}{2}\leq m\leq\frac{1+(2s+1)}{2} \]
-\[ -s\leq m\leq s+1\quad\cdots\text{②} \]
-①②より
-
-（図：数直線に①の区間 $[-s-1,s]$ と②の区間 $[-s,s+1]$ を描き，重なる $[-s,s]$ に斜線）
+①②より（図：数直線に①の区間 $[-s-1,s]$ と②の区間 $[-s,s+1]$ を描き，重なる $[-s,s]$ に斜線）
 \[ \therefore\ -s\leq m\leq s \]
 \nuke{$2s$ は0以上の整数}
 \naze{後半の「$m=-s$ から $\hat{L}_{+}$ で1ずつ上げて $m=s$ に届くことから $2s$ が0以上の整数」が無い。$\hat{L}_{+}$ を $k$ 回作用させると $m=-s+k$ になり，ちょうど $m=s$ で止まらない（$\hat{L}_{+}\ket{s,s}=0$ で打ち切られない）と，範囲 $-s\leq m\leq s$ の外の状態ができてしまう。よって $s-(-s)=2s$ は0以上の整数で，$s=0,1/2,1,\dots$ である。$m=\pm s$ で $\hat{L}_{\pm}$ の作用が $0$ になり範囲の外へ出ないことも一言添える。}
 \toi{4}{◎}{}
 \begin{align*}
-\hat{L}_{+}\ket{3/2,-3/2}&=\sqrt{\frac{3}{2}\cdot\frac{5}{2}-\Bigl(-\frac{3}{2}\Bigr)\Bigl(-\frac{1}{2}\Bigr)}\\
-&\qquad\times\ket{3/2,-1/2}\\
-&=\sqrt{3}\ket{3/2,-1/2}\\
-\hat{L}_{+}\ket{3/2,-1/2}&=\sqrt{\frac{3}{2}\cdot\frac{5}{2}-\Bigl(-\frac{1}{2}\Bigr)\Bigl(\frac{1}{2}\Bigr)}\\
-&\qquad\times\ket{3/2,1/2}\\
-&=2\ket{3/2,1/2}\\
-\hat{L}_{+}\ket{3/2,1/2}&=\sqrt{\frac{3}{2}\cdot\frac{5}{2}-\Bigl(\frac{1}{2}\Bigr)\Bigl(\frac{3}{2}\Bigr)}\\
-&\qquad\times\ket{3/2,3/2}\\
-&=\sqrt{3}\ket{3/2,3/2}
+\hat{L}_{+}\ket{3/2,-3/2}&=\sqrt{\frac{3}{2}\cdot\frac{5}{2}-\Bigl(-\frac{3}{2}\Bigr)\Bigl(-\frac{1}{2}\Bigr)}\times\ket{3/2,-1/2}=\sqrt{3}\ket{3/2,-1/2}\\
+\hat{L}_{+}\ket{3/2,-1/2}&=\sqrt{\frac{3}{2}\cdot\frac{5}{2}-\Bigl(-\frac{1}{2}\Bigr)\Bigl(\frac{1}{2}\Bigr)}\times\ket{3/2,1/2}=2\ket{3/2,1/2}\\
+\hat{L}_{+}\ket{3/2,1/2}&=\sqrt{\frac{3}{2}\cdot\frac{5}{2}-\Bigl(\frac{1}{2}\Bigr)\Bigl(\frac{3}{2}\Bigr)}\times\ket{3/2,3/2}=\sqrt{3}\ket{3/2,3/2}
 \end{align*}
 \toi{5}{○}{記述}
 \begin{align*}
-\expval{L_{x}}&=\matrixel{s,m}{\hat{L}_{x}}{s,m}\\
-&=\matrixel{s,m}{\kakimachigai{\hat{L}_{+}+\ii\hat{L}_{y}}{(\hat{L}_{+}+\hat{L}_{-})/2}}{s,m}
+\expval{L_{x}}&=\matrixel{s,m}{\hat{L}_{x}}{s,m}=\matrixel{s,m}{\kakimachigai{\hat{L}_{+}+\ii\hat{L}_{y}}{(\hat{L}_{+}+\hat{L}_{-})/2}}{s,m}
 \end{align*}
 \begin{align*}
-&\matrixel{s,m}{\hat{L}_{+}}{s,m}\\
-&=\sqrt{s(s+1)-m(m+1)}\,\braket{s,m}{s,m+1}\\
-&=0
-\end{align*}
-\begin{align*}
-&\matrixel{s,m}{\hat{L}_{-}}{s,m}\\
-&=\sqrt{s(s+1)-m(m-1)}\,\braket{s,m}{s,m-1}\\
-&=0
+\matrixel{s,m}{\hat{L}_{+}}{s,m}&=\sqrt{s(s+1)-m(m+1)}\,\braket{s,m}{s,m+1}=0\\
+\matrixel{s,m}{\hat{L}_{-}}{s,m}&=\sqrt{s(s+1)-m(m-1)}\,\braket{s,m}{s,m-1}=0
 \end{align*}
 \[ \expval{L_{x}}=0 \]
 \begin{align*}
-\expval{L_{x}^{2}}&=\matrixel{s,m}{\hat{L}_{x}^{2}}{s,m}\\
-&=\bra{s,m}\Bigl(\frac{\hat{L}_{+}+\hat{L}_{-}}{2}\Bigr)^{2}\ket{s,m}\\
-&=\frac{1}{4}\bra{s,m}\bigl(\hat{L}_{+}^{2}+\hat{L}_{-}^{2}\\
-&\qquad+\hat{L}_{+}\hat{L}_{-}+\hat{L}_{-}\hat{L}_{+}\bigr)\ket{s,m}
+\expval{L_{x}^{2}}&=\matrixel{s,m}{\hat{L}_{x}^{2}}{s,m}=\bra{s,m}\Bigl(\frac{\hat{L}_{+}+\hat{L}_{-}}{2}\Bigr)^{2}\ket{s,m}\\
+&=\frac{1}{4}\bra{s,m}\bigl(\hat{L}_{+}^{2}+\hat{L}_{-}^{2}+\hat{L}_{+}\hat{L}_{-}+\hat{L}_{-}\hat{L}_{+}\bigr)\ket{s,m}
 \end{align*}
 \begin{align*}
-\matrixel{s,m}{\hat{L}_{+}^{2}}{s,m}&=0\\
-\matrixel{s,m}{\hat{L}_{-}^{2}}{s,m}&=0
+\matrixel{s,m}{\hat{L}_{+}^{2}}{s,m}&=0&\matrixel{s,m}{\hat{L}_{-}^{2}}{s,m}&=0
 \end{align*}
 \begin{align*}
-&\matrixel{s,m}{\hat{L}_{+}\hat{L}_{-}}{s,m}\\
-&=\sqrt{s(s+1)-m(m-1)}\,\matrixel{s,m}{\hat{L}_{+}}{s,m-1}\\
-&=\sqrt{s(s+1)-(m-1)(m-1+1)}\\
-&\qquad\times\sqrt{s(s+1)-m(m-1)}\,\braket{s,m}{s,m}\\
+\matrixel{s,m}{\hat{L}_{+}\hat{L}_{-}}{s,m}&=\sqrt{s(s+1)-m(m-1)}\,\matrixel{s,m}{\hat{L}_{+}}{s,m-1}\\
+&=\sqrt{s(s+1)-(m-1)(m-1+1)}\times\sqrt{s(s+1)-m(m-1)}\,\braket{s,m}{s,m}\\
 &=s(s+1)-m(m-1)
 \end{align*}
 \begin{align*}
-&\matrixel{s,m}{\hat{L}_{-}\hat{L}_{+}}{s,m}\\
-&=\matrixel{s,m}{\hat{L}^{2}-\hat{L}_{z}^{2}-\hat{L}_{z}}{s,m}\\
-&=\bigl(s(s+1)-m^{2}-m\bigr)\braket{s,m}{s,m}\\
-&=s(s+1)-m(m+1)
+\matrixel{s,m}{\hat{L}_{-}\hat{L}_{+}}{s,m}&=\matrixel{s,m}{\hat{L}^{2}-\hat{L}_{z}^{2}-\hat{L}_{z}}{s,m}\\
+&=\bigl(s(s+1)-m^{2}-m\bigr)\braket{s,m}{s,m}=s(s+1)-m(m+1)
 \end{align*}
 \begin{align*}
-\expval{L_{x}^{2}}&=\frac{1}{4}\bigl(s(s+1)-m(m-1)\\
-&\qquad+s(s+1)-m(m+1)\bigr)\\
-&=\frac{s(s+1)-m^{2}}{2}
+\expval{L_{x}^{2}}&=\frac{1}{4}\bigl(s(s+1)-m(m-1)+s(s+1)-m(m+1)\bigr)=\frac{s(s+1)-m^{2}}{2}
 \end{align*}
 $s=1/2$，$m=1/2$
 \begin{align*}
-\expval{L_{x}^{2}}&=\frac{\frac{1}{2}\cdot\frac{3}{2}-\bigl(\frac{1}{2}\bigr)^{2}}{2}\\
-&=\frac{\frac{3}{4}-\frac{1}{4}}{2}\\
-&=\frac{1}{4}
+\expval{L_{x}^{2}}&=\frac{\frac{1}{2}\cdot\frac{3}{2}-\bigl(\frac{1}{2}\bigr)^{2}}{2}=\frac{\frac{3}{4}-\frac{1}{4}}{2}\\
+&=\frac{1}{4}\qquad
+\delta L_{x}=\sqrt{\expval{L_{x}^{2}}-\expval{L_{x}}^{2}}=\frac{1}{2}
 \end{align*}
-\begin{align*}
-\delta L_{x}&=\sqrt{\expval{L_{x}^{2}}-\expval{L_{x}}^{2}}\\
-&=\frac{1}{2}
-\end{align*}
-（図：横軸を $L_{x}$ として，$0$ を中心に山形に広がる曲線）
-
-どの向きにも分布している。\nuke{円錐の描像}
+（図：横軸を $L_{x}$ として，$0$ を中心に山形に広がる曲線）どの向きにも分布している。\nuke{円錐の描像}
 \naze{$\expval{L_{x}}=0$ で $\delta L_{x}=1/2\neq0$ から $L_{x}$ が確定しないことまでは正しいが，円錐の描像への結びつけが足りない（答案に必要な論点）。$L_{y}$ も同じで，$\expval{L_{x}^{2}+L_{y}^{2}}=1/2=3/4-1/4$ は，大きさ $\sqrt{3}/2$，$z$ 成分 $1/2$ のベクトルの $xy$ 面への射影の2乗に当たる。$xy$ 面内の向きが決まらず平均が $0$ なので，ベクトルは $z$ 軸の周りの円錐上のどの向きにもありうる。なお $L_{x}$ の測定値は $\pm1/2$ の2つだけ（確率はそれぞれ $1/2$）で，図のような $0$ に山のある連続分布ではない。}
 \end{kotaeutsushi}
 \begin{kizuki}
@@ -593,75 +507,51 @@ $z$ 軸から $x$ 軸の側へ $\theta$ 傾けた向きの上向きスピンの�
 \begin{kotaeutsushi}{2026-12-10}
 \toi{1}{◎}{}
 \[ \frac{\cos^{2}(\theta/2)}{\sin^{2}(\theta/2)+\cos^{2}(\theta/2)}=\cos^{2}\frac{\theta}{2} \]
-$\theta=\ang{60}$ のとき $3/4$\\
-$\theta=\ang{120}$ のとき $1/4$
+$\theta=\ang{60}$ のとき $3/4$\qquad $\theta=\ang{120}$ のとき $1/4$
 \toi{2}{◎}{}
-\[ \expval{L_{z}}=\matrixel{\theta}{\hat{L}_{z}}{\theta} \]
 \begin{align*}
-\hat{L}_{z}\ket{\theta}&=-\frac{1}{2}\sin\frac{\theta}{2}\ket{1/2,-1/2}\\
-&\qquad+\frac{1}{2}\cos\frac{\theta}{2}\ket{1/2,+1/2}
+\expval{L_{z}}&=\matrixel{\theta}{\hat{L}_{z}}{\theta}\\
+\hat{L}_{z}\ket{\theta}&=-\frac{1}{2}\sin\frac{\theta}{2}\ket{1/2,-1/2}+\frac{1}{2}\cos\frac{\theta}{2}\ket{1/2,+1/2}\\
+\expval{L_{z}}&=-\frac{1}{2}\sin^{2}\frac{\theta}{2}+\frac{1}{2}\cos^{2}\frac{\theta}{2}=\frac{1}{2}\cos\theta
 \end{align*}
 \begin{align*}
-\expval{L_{z}}&=-\frac{1}{2}\sin^{2}\frac{\theta}{2}+\frac{1}{2}\cos^{2}\frac{\theta}{2}\\
-&=\frac{1}{2}\cos\theta
-\end{align*}
-\begin{align*}
-\expval{L_{x}}&=\matrixel{\theta}{\hat{L}_{x}}{\theta}\\
-&=\bra{\theta}\frac{\hat{L}_{+}+\hat{L}_{-}}{2}\ket{\theta}\\
+\expval{L_{x}}&=\matrixel{\theta}{\hat{L}_{x}}{\theta}=\bra{\theta}\frac{\hat{L}_{+}+\hat{L}_{-}}{2}\ket{\theta}\\
 &=\frac{1}{2}\bigl(\matrixel{\theta}{\hat{L}_{+}}{\theta}+\matrixel{\theta}{\hat{L}_{-}}{\theta}\bigr)
 \end{align*}
 \begin{align*}
-\hat{L}_{+}\ket{\theta}&=\sqrt{\frac{1}{2}\Bigl(\frac{3}{2}\Bigr)-\Bigl(-\frac{1}{2}\Bigr)\Bigl(\frac{1}{2}\Bigr)}\\
-&\qquad\times\sin\frac{\theta}{2}\ket{1/2,+1/2}\\
-&=\sin\frac{\theta}{2}\ket{1/2,+1/2}\\
-\hat{L}_{-}\ket{\theta}&=\sqrt{\frac{1}{2}\Bigl(\frac{3}{2}\Bigr)-\Bigl(\frac{1}{2}\Bigr)\Bigl(-\frac{1}{2}\Bigr)}\\
-&\qquad\times\cos\frac{\theta}{2}\ket{1/2,-1/2}\\
-&=\cos\frac{\theta}{2}\ket{1/2,-1/2}
+\hat{L}_{+}\ket{\theta}&=\sqrt{\frac{1}{2}\Bigl(\frac{3}{2}\Bigr)-\Bigl(-\frac{1}{2}\Bigr)\Bigl(\frac{1}{2}\Bigr)}\times\sin\frac{\theta}{2}\ket{1/2,+1/2}=\sin\frac{\theta}{2}\ket{1/2,+1/2}\\
+\hat{L}_{-}\ket{\theta}&=\sqrt{\frac{1}{2}\Bigl(\frac{3}{2}\Bigr)-\Bigl(\frac{1}{2}\Bigr)\Bigl(-\frac{1}{2}\Bigr)}\times\cos\frac{\theta}{2}\ket{1/2,-1/2}=\cos\frac{\theta}{2}\ket{1/2,-1/2}
 \end{align*}
 \begin{align*}
-\expval{L_{x}}&=\frac{1}{2}\Bigl(\cos\frac{\theta}{2}\sin\frac{\theta}{2}+\sin\frac{\theta}{2}\cos\frac{\theta}{2}\Bigr)\\
-&=\frac{1}{2}\sin\theta
+\expval{L_{x}}&=\frac{1}{2}\Bigl(\cos\frac{\theta}{2}\sin\frac{\theta}{2}+\sin\frac{\theta}{2}\cos\frac{\theta}{2}\Bigr)=\frac{1}{2}\sin\theta
 \end{align*}
 \begin{align*}
-\expval{L_{y}}&=\matrixel{\theta}{\hat{L}_{y}}{\theta}\\
-&=\bra{\theta}\frac{\ii}{2}(\hat{L}_{-}-\hat{L}_{+})\ket{\theta}\\
+\expval{L_{y}}&=\matrixel{\theta}{\hat{L}_{y}}{\theta}=\bra{\theta}\frac{\ii}{2}(\hat{L}_{-}-\hat{L}_{+})\ket{\theta}\\
 &=\frac{\ii}{2}\bigl(\matrixel{\theta}{\hat{L}_{-}}{\theta}-\matrixel{\theta}{\hat{L}_{+}}{\theta}\bigr)\\
-&=\frac{\ii}{2}\Bigl(\sin\frac{\theta}{2}\cos\frac{\theta}{2}-\cos\frac{\theta}{2}\sin\frac{\theta}{2}\Bigr)\\
-&=0
+&=\frac{\ii}{2}\Bigl(\sin\frac{\theta}{2}\cos\frac{\theta}{2}-\cos\frac{\theta}{2}\sin\frac{\theta}{2}\Bigr)=0
 \end{align*}
 \begin{align*}
-&(\expval{L_{x}},\expval{L_{y}},\expval{L_{z}})\\
-&=\Bigl(\frac{1}{2}\sin\theta,0,\frac{1}{2}\cos\theta\Bigr)
+(\expval{L_{x}},\expval{L_{y}},\expval{L_{z}})&=\Bigl(\frac{1}{2}\sin\theta,0,\frac{1}{2}\cos\theta\Bigr)\qquad\text{$\vect{n}$ と同じ向き}
 \end{align*}
-$\vect{n}$ と同じ向き
 \toi{3}{◎}{}
 \[ \ket{\pi}=\ket{1/2,-1/2} \]
 \kakimachigai{スピン $-1/2$ の粒子}{スピンの $z$ 成分が $-1/2$（下向き）}の状態
 \toi{4}{◎}{}
 \begin{align*}
-\ket{\theta+\pi}&=\sin\Bigl(\frac{\theta}{2}+\frac{\pi}{2}\Bigr)\ket{1/2,-1/2}\\
-&\qquad+\cos\Bigl(\frac{\theta}{2}+\frac{\pi}{2}\Bigr)\ket{1/2,+1/2}\\
-&=\cos\frac{\theta}{2}\ket{1/2,-1/2}\\
-&\qquad-\sin\frac{\theta}{2}\ket{1/2,+1/2}
+\ket{\theta+\pi}&=\sin\Bigl(\frac{\theta}{2}+\frac{\pi}{2}\Bigr)\ket{1/2,-1/2}+\cos\Bigl(\frac{\theta}{2}+\frac{\pi}{2}\Bigr)\ket{1/2,+1/2}\\
+&=\cos\frac{\theta}{2}\ket{1/2,-1/2}-\sin\frac{\theta}{2}\ket{1/2,+1/2}
 \end{align*}
 \begin{align*}
-&\kakimachigai{\ket{\theta}\cdot\ket{\theta+\pi}}{\braket{\theta}{\theta+\pi}}\\
-&=\sin\frac{\theta}{2}\cos\frac{\theta}{2}+\cos\frac{\theta}{2}\Bigl(-\sin\frac{\theta}{2}\Bigr)\\
-&=0
+\kakimachigai{\ket{\theta}\cdot\ket{\theta+\pi}}{\braket{\theta}{\theta+\pi}}&=\sin\frac{\theta}{2}\cos\frac{\theta}{2}+\cos\frac{\theta}{2}\Bigl(-\sin\frac{\theta}{2}\Bigr)=0\qquad\text{よって直交}
 \end{align*}
-よって直交
 \toi{5}{◎}{}
 \begin{align*}
-\ket{\theta+2\pi}&=\sin\Bigl(\frac{\theta}{2}+\pi\Bigr)\ket{1/2,-1/2}\\
-&\qquad+\cos\Bigl(\frac{\theta}{2}+\pi\Bigr)\ket{1/2,+1/2}\\
-&=-\sin\frac{\theta}{2}\ket{1/2,-1/2}\\
-&\qquad-\cos\frac{\theta}{2}\ket{1/2,+1/2}\\
-&=-\ket{\theta}
+\ket{\theta+2\pi}&=\sin\Bigl(\frac{\theta}{2}+\pi\Bigr)\ket{1/2,-1/2}+\cos\Bigl(\frac{\theta}{2}+\pi\Bigr)\ket{1/2,+1/2}\\
+&=-\sin\frac{\theta}{2}\ket{1/2,-1/2}-\cos\frac{\theta}{2}\ket{1/2,+1/2}=-\ket{\theta}
 \end{align*}
-\[ \cos^{2}\Bigl(\frac{\theta}{2}+\pi\Bigr)=\Bigl(-\cos\frac{\theta}{2}\Bigr)^{2}=\cos^{2}\frac{\theta}{2} \]
 \begin{align*}
-&\Bigl(\frac{1}{2}\sin(\theta+2\pi),0,\frac{1}{2}\cos(\theta+2\pi)\Bigr)\\
-&=\Bigl(\frac{1}{2}\sin\theta,0,\frac{1}{2}\cos\theta\Bigr)
+\cos^{2}\Bigl(\frac{\theta}{2}+\pi\Bigr)&=\Bigl(-\cos\frac{\theta}{2}\Bigr)^{2}=\cos^{2}\frac{\theta}{2}\\
+\Bigl(\frac{1}{2}\sin(\theta+2\pi),0,\frac{1}{2}\cos(\theta+2\pi)\Bigr)&=\Bigl(\frac{1}{2}\sin\theta,0,\frac{1}{2}\cos\theta\Bigr)
 \end{align*}
 \end{kotaeutsushi}
 \end{mondai}
@@ -684,161 +574,108 @@ $\vect{n}$ と同じ向き
 \begin{kotaeutsushi}{2026-12-10}
 \toi{1}{◎}{}
 \begin{align*}
-\hat{L}_{n}&=\sin\theta\cos\varphi\cdot\frac{1}{2}\begin{pmatrix}0&1\\1&0\end{pmatrix}\\
-&\qquad+\sin\theta\sin\varphi\cdot\frac{1}{2}\begin{pmatrix}0&-\ii\\\ii&0\end{pmatrix}\\
-&\qquad+\cos\theta\cdot\frac{1}{2}\begin{pmatrix}1&0\\0&-1\end{pmatrix}\\
-&=\frac{1}{2}\begin{pmatrix}\cos\theta&\sin\theta(\cos\varphi-\ii\sin\varphi)\\\sin\theta(\cos\varphi+\ii\sin\varphi)&-\cos\theta\end{pmatrix}\\
-&=\frac{1}{2}\begin{pmatrix}\cos\theta&\sin\theta\,\ee^{-\ii\varphi}\\\sin\theta\,\ee^{\ii\varphi}&-\cos\theta\end{pmatrix}
+\hat{L}_{n}&=\sin\theta\cos\varphi\cdot\frac{1}{2}\begin{pmatrix}0&1\\1&0\end{pmatrix}+\sin\theta\sin\varphi\cdot\frac{1}{2}\begin{pmatrix}0&-\ii\\\ii&0\end{pmatrix}+\cos\theta\cdot\frac{1}{2}\begin{pmatrix}1&0\\0&-1\end{pmatrix}\\
+&=\frac{1}{2}\begin{pmatrix}\cos\theta&\sin\theta(\cos\varphi-\ii\sin\varphi)\\\sin\theta(\cos\varphi+\ii\sin\varphi)&-\cos\theta\end{pmatrix}
+=\frac{1}{2}\begin{pmatrix}\cos\theta&\sin\theta\,\ee^{-\ii\varphi}\\\sin\theta\,\ee^{\ii\varphi}&-\cos\theta\end{pmatrix}
 \end{align*}
 \begin{align*}
-\abs{\hat{L}_{n}-\lambda I}&=\begin{vmatrix}\frac{1}{2}\cos\theta-\lambda&\frac{1}{2}\sin\theta\,\ee^{-\ii\varphi}\\\frac{1}{2}\sin\theta\,\ee^{\ii\varphi}&-\frac{1}{2}\cos\theta-\lambda\end{vmatrix}\\
-&=\Bigl(\lambda^{2}-\frac{1}{4}\cos^{2}\theta\Bigr)-\frac{1}{4}\sin^{2}\theta\\
+\abs{\hat{L}_{n}-\lambda I}&=\begin{vmatrix}\frac{1}{2}\cos\theta-\lambda&\frac{1}{2}\sin\theta\,\ee^{-\ii\varphi}\\\frac{1}{2}\sin\theta\,\ee^{\ii\varphi}&-\frac{1}{2}\cos\theta-\lambda\end{vmatrix}
+=\Bigl(\lambda^{2}-\frac{1}{4}\cos^{2}\theta\Bigr)-\frac{1}{4}\sin^{2}\theta\\
 &=\lambda^{2}-\frac{1}{4}
 \end{align*}
 \[ \therefore\ \lambda=\pm\frac{1}{2} \]
 \toi{2}{○}{記述}
 $\lambda=1/2$
-\[ \hat{L}_{n}-\frac{1}{2}I=\frac{1}{2}\begin{pmatrix}\cos\theta-1&\sin\theta\,\ee^{-\ii\varphi}\\\sin\theta\,\ee^{\ii\varphi}&-\cos\theta-1\end{pmatrix} \]
-\[ \Bigl(\hat{L}_{n}-\frac{1}{2}I\Bigr)\begin{pmatrix}a\\b\end{pmatrix}=0 \]
 \begin{align*}
-(\cos\theta-1)a+\sin\theta\,\ee^{-\ii\varphi}b&=0\\
-\sin\theta\,\ee^{\ii\varphi}a-(\cos\theta+1)b&=0
+\hat{L}_{n}-\frac{1}{2}I&=\frac{1}{2}\begin{pmatrix}\cos\theta-1&\sin\theta\,\ee^{-\ii\varphi}\\\sin\theta\,\ee^{\ii\varphi}&-\cos\theta-1\end{pmatrix}
+\qquad\Bigl(\hat{L}_{n}-\frac{1}{2}I\Bigr)\begin{pmatrix}a\\b\end{pmatrix}=0
 \end{align*}
-\[ \therefore\ \frac{b}{a}=\frac{\sin\theta\,\ee^{\ii\varphi}}{\cos\theta+1} \]
 \begin{align*}
-&(\cos\theta-1)a+\sin\theta\,\ee^{-\ii\varphi}\cdot\frac{\sin\theta\,\ee^{\ii\varphi}}{\cos\theta+1}a\\
-&=0
+(\cos\theta-1)a+\sin\theta\,\ee^{-\ii\varphi}b&=0&\sin\theta\,\ee^{\ii\varphi}a-(\cos\theta+1)b&=0\\
+\therefore\ \frac{b}{a}&=\frac{\sin\theta\,\ee^{\ii\varphi}}{\cos\theta+1}
 \end{align*}
-\[ \Bigl(\cos\theta-1+\frac{\sin^{2}\theta}{\cos\theta+1}\Bigr)a=0 \]
 \begin{align*}
-&\Bigl(\cos\theta-1+\frac{\sin^{2}\theta}{\cos\theta+1}\Bigr)a\\
-&=\Bigl(\frac{\cos^{2}\theta-1+\sin^{2}\theta}{\cos\theta+1}\Bigr)a\\
-&=0
+&(\cos\theta-1)a+\sin\theta\,\ee^{-\ii\varphi}\cdot\frac{\sin\theta\,\ee^{\ii\varphi}}{\cos\theta+1}a=0\\
+&\Bigl(\cos\theta-1+\frac{\sin^{2}\theta}{\cos\theta+1}\Bigr)a=\Bigl(\frac{\cos^{2}\theta-1+\sin^{2}\theta}{\cos\theta+1}\Bigr)a=0
 \end{align*}
 $a=\cos(\theta/2)$ とする。\nuke{全体の位相は任意}
 \begin{align*}
-b&=\frac{\sin\theta\,\ee^{\ii\varphi}}{\cos\theta+1}\cos\frac{\theta}{2}\\
-&=\frac{2\sin(\theta/2)\cos(\theta/2)}{2\cos^{2}(\theta/2)}\cos\frac{\theta}{2}\cdot\ee^{\ii\varphi}\\
-&=\ee^{\ii\varphi}\sin\frac{\theta}{2}
-\end{align*}
-\begin{align*}
-\ket{\vect{n}}&=\cos\frac{\theta}{2}\ket{1/2,+1/2}\\
-&\qquad+\ee^{\ii\varphi}\sin\frac{\theta}{2}\ket{1/2,-1/2}
+b&=\frac{\sin\theta\,\ee^{\ii\varphi}}{\cos\theta+1}\cos\frac{\theta}{2}=\frac{2\sin(\theta/2)\cos(\theta/2)}{2\cos^{2}(\theta/2)}\cos\frac{\theta}{2}\cdot\ee^{\ii\varphi}\\
+&=\ee^{\ii\varphi}\sin\frac{\theta}{2}\\
+\ket{\vect{n}}&=\cos\frac{\theta}{2}\ket{1/2,+1/2}+\ee^{\ii\varphi}\sin\frac{\theta}{2}\ket{1/2,-1/2}
 \end{align*}
 \nuke{$\abs{a}^{2}+\abs{b}^{2}=1$}
-
 $\varphi=0$ で
 \begin{align*}
-\ket{\vect{n}}&=\cos\frac{\theta}{2}\ket{1/2,+1/2}\\
-&\qquad+\sin\frac{\theta}{2}\ket{1/2,-1/2}\\
-&=\ket{\theta}
+\ket{\vect{n}}&=\cos\frac{\theta}{2}\ket{1/2,+1/2}+\sin\frac{\theta}{2}\ket{1/2,-1/2}=\ket{\theta}
 \end{align*}
 \naze{$a=\cos(\theta/2)$ と選んでよい理由と，規格化の確認が無い（答案に必要な論点）。固有ベクトルは定数倍（全体の位相）を除いてしか決まらないので，$b/a$ を満たすものの中から $a=\cos(\theta/2)$ を選べる。このとき $\abs{a}^{2}+\abs{b}^{2}=\cos^{2}(\theta/2)+\sin^{2}(\theta/2)=1$ で規格化されている，と書く。もう一方の行の式も満たすことの確認は正しくできている。}
 \toi{3}{◎}{}
 $\lambda=-1/2$
-\[ \hat{L}_{n}+\frac{1}{2}I=\frac{1}{2}\begin{pmatrix}\cos\theta+1&\sin\theta\,\ee^{-\ii\varphi}\\\sin\theta\,\ee^{\ii\varphi}&-\cos\theta+1\end{pmatrix} \]
-\[ \Bigl(\hat{L}_{n}+\frac{1}{2}I\Bigr)\begin{pmatrix}a\\b\end{pmatrix}=0 \]
+\begin{align*}
+\hat{L}_{n}+\frac{1}{2}I&=\frac{1}{2}\begin{pmatrix}\cos\theta+1&\sin\theta\,\ee^{-\ii\varphi}\\\sin\theta\,\ee^{\ii\varphi}&-\cos\theta+1\end{pmatrix}
+\qquad\Bigl(\hat{L}_{n}+\frac{1}{2}I\Bigr)\begin{pmatrix}a\\b\end{pmatrix}=0
+\end{align*}
 （枠で囲んだ自分のメモ：$a\to c$，$b\to d$ に直しておく）
 \begin{align*}
-(\cos\theta+1)a+\sin\theta\,\ee^{-\ii\varphi}b&=0\\
-\sin\theta\,\ee^{\ii\varphi}a-(\cos\theta-1)b&=0
+(\cos\theta+1)a+\sin\theta\,\ee^{-\ii\varphi}b&=0&\sin\theta\,\ee^{\ii\varphi}a-(\cos\theta-1)b&=0
 \end{align*}
 \begin{align*}
-\frac{b}{a}&=\frac{\sin\theta\,\ee^{\ii\varphi}}{\cos\theta-1}\\
-&=\frac{2\sin(\theta/2)\cos(\theta/2)}{-2\sin^{2}(\theta/2)}\ee^{\ii\varphi}\\
+\frac{b}{a}&=\frac{\sin\theta\,\ee^{\ii\varphi}}{\cos\theta-1}=\frac{2\sin(\theta/2)\cos(\theta/2)}{-2\sin^{2}(\theta/2)}\ee^{\ii\varphi}\\
 &=-\frac{\cos(\theta/2)}{\sin(\theta/2)}\ee^{\ii\varphi}
 \end{align*}
 $a=\sin(\theta/2)$ とする。
-\[ b=-\ee^{\ii\varphi}\cos\frac{\theta}{2} \]
 \begin{align*}
-\ket{\vect{m}}&=\sin\frac{\theta}{2}\ket{1/2,+1/2}\\
-&\qquad-\ee^{\ii\varphi}\cos\frac{\theta}{2}\ket{1/2,-1/2}
+b&=-\ee^{\ii\varphi}\cos\frac{\theta}{2}\qquad\ket{\vect{m}}=\sin\frac{\theta}{2}\ket{1/2,+1/2}-\ee^{\ii\varphi}\cos\frac{\theta}{2}\ket{1/2,-1/2}
 \end{align*}
 \begin{align*}
-&\braket{\vect{n}}{\vect{m}}\\
-&=\cos\frac{\theta}{2}\sin\frac{\theta}{2}\\
-&\qquad+\ee^{-\ii\varphi}\sin\frac{\theta}{2}\cdot\Bigl(-\ee^{\ii\varphi}\cos\frac{\theta}{2}\Bigr)\\
-&=\cos\frac{\theta}{2}\sin\frac{\theta}{2}-\cos\frac{\theta}{2}\sin\frac{\theta}{2}\\
-&=0
+\braket{\vect{n}}{\vect{m}}&=\cos\frac{\theta}{2}\sin\frac{\theta}{2}+\ee^{-\ii\varphi}\sin\frac{\theta}{2}\cdot\Bigl(-\ee^{\ii\varphi}\cos\frac{\theta}{2}\Bigr)\\
+&=\cos\frac{\theta}{2}\sin\frac{\theta}{2}-\cos\frac{\theta}{2}\sin\frac{\theta}{2}=0
 \end{align*}
 よって直交
 \toi{4}{◎}{}
 \begin{align*}
-\expval{L_{x}}&=\matrixel{\vect{n}}{\hat{L}_{x}}{\vect{n}}\\
-&=\bra{\vect{n}}\frac{\hat{L}_{+}+\hat{L}_{-}}{2}\ket{\vect{n}}\\
+\expval{L_{x}}&=\matrixel{\vect{n}}{\hat{L}_{x}}{\vect{n}}=\bra{\vect{n}}\frac{\hat{L}_{+}+\hat{L}_{-}}{2}\ket{\vect{n}}\\
 &=\frac{1}{2}\bigl(\matrixel{\vect{n}}{\hat{L}_{+}}{\vect{n}}+\matrixel{\vect{n}}{\hat{L}_{-}}{\vect{n}}\bigr)
 \end{align*}
 \begin{align*}
-\hat{L}_{+}\ket{\vect{n}}&=\sqrt{\frac{1}{2}\Bigl(\frac{3}{2}\Bigr)-\Bigl(-\frac{1}{2}\Bigr)\Bigl(\frac{1}{2}\Bigr)}\\
-&\qquad\times\ee^{\ii\varphi}\sin\frac{\theta}{2}\ket{1/2,+1/2}\\
-&=\ee^{\ii\varphi}\sin\frac{\theta}{2}\ket{1/2,+1/2}
+\hat{L}_{+}\ket{\vect{n}}&=\sqrt{\frac{1}{2}\Bigl(\frac{3}{2}\Bigr)-\Bigl(-\frac{1}{2}\Bigr)\Bigl(\frac{1}{2}\Bigr)}\times\ee^{\ii\varphi}\sin\frac{\theta}{2}\ket{1/2,+1/2}=\ee^{\ii\varphi}\sin\frac{\theta}{2}\ket{1/2,+1/2}\\
+\matrixel{\vect{n}}{\hat{L}_{+}}{\vect{n}}&=\ee^{\ii\varphi}\sin\frac{\theta}{2}\cos\frac{\theta}{2}=\frac{1}{2}\ee^{\ii\varphi}\sin\theta\\
+\hat{L}_{-}\ket{\vect{n}}&=\sqrt{\frac{1}{2}\Bigl(\frac{3}{2}\Bigr)-\Bigl(+\frac{1}{2}\Bigr)\Bigl(-\frac{1}{2}\Bigr)}\times\cos\frac{\theta}{2}\ket{1/2,-1/2}=\cos\frac{\theta}{2}\ket{1/2,-1/2}\\
+\matrixel{\vect{n}}{\hat{L}_{-}}{\vect{n}}&=\ee^{-\ii\varphi}\sin\frac{\theta}{2}\cos\frac{\theta}{2}=\frac{1}{2}\ee^{-\ii\varphi}\sin\theta
 \end{align*}
 \begin{align*}
-\matrixel{\vect{n}}{\hat{L}_{+}}{\vect{n}}&=\ee^{\ii\varphi}\sin\frac{\theta}{2}\cos\frac{\theta}{2}\\
-&=\frac{1}{2}\ee^{\ii\varphi}\sin\theta
-\end{align*}
-\begin{align*}
-\hat{L}_{-}\ket{\vect{n}}&=\sqrt{\frac{1}{2}\Bigl(\frac{3}{2}\Bigr)-\Bigl(+\frac{1}{2}\Bigr)\Bigl(-\frac{1}{2}\Bigr)}\\
-&\qquad\times\cos\frac{\theta}{2}\ket{1/2,-1/2}\\
-&=\cos\frac{\theta}{2}\ket{1/2,-1/2}
-\end{align*}
-\begin{align*}
-\matrixel{\vect{n}}{\hat{L}_{-}}{\vect{n}}&=\ee^{-\ii\varphi}\sin\frac{\theta}{2}\cos\frac{\theta}{2}\\
-&=\frac{1}{2}\ee^{-\ii\varphi}\sin\theta
-\end{align*}
-\begin{align*}
-\expval{L_{x}}&=\frac{1}{2}\Bigl(\sin\theta\,\frac{\ee^{\ii\varphi}+\ee^{-\ii\varphi}}{2}\Bigr)\\
-&=\frac{1}{2}\sin\theta\cos\varphi
-\end{align*}
-\begin{align*}
-\expval{L_{y}}&=\matrixel{\vect{n}}{\hat{L}_{y}}{\vect{n}}\\
-&=\bra{\vect{n}}\frac{\ii}{2}(\hat{L}_{-}-\hat{L}_{+})\ket{\vect{n}}\\
+\expval{L_{x}}&=\frac{1}{2}\Bigl(\sin\theta\,\frac{\ee^{\ii\varphi}+\ee^{-\ii\varphi}}{2}\Bigr)=\frac{1}{2}\sin\theta\cos\varphi\\
+\expval{L_{y}}&=\matrixel{\vect{n}}{\hat{L}_{y}}{\vect{n}}=\bra{\vect{n}}\frac{\ii}{2}(\hat{L}_{-}-\hat{L}_{+})\ket{\vect{n}}\\
 &=\frac{\ii}{2}\bigl(\matrixel{\vect{n}}{\hat{L}_{-}}{\vect{n}}-\matrixel{\vect{n}}{\hat{L}_{+}}{\vect{n}}\bigr)\\
-&=\frac{\ii}{2}\Bigl(\frac{1}{2}\ee^{-\ii\varphi}\sin\theta-\frac{1}{2}\ee^{\ii\varphi}\sin\theta\Bigr)\\
-&=\frac{1}{2}\sin\theta\sin\varphi
-\end{align*}
-\[ \expval{L_{z}}=\matrixel{\vect{n}}{\hat{L}_{z}}{\vect{n}} \]
-\begin{align*}
-\hat{L}_{z}\ket{\vect{n}}&=\frac{1}{2}\cos\frac{\theta}{2}\ket{1/2,+1/2}\\
-&\qquad-\frac{1}{2}\ee^{\ii\varphi}\sin\frac{\theta}{2}\ket{1/2,-1/2}
+&=\frac{\ii}{2}\Bigl(\frac{1}{2}\ee^{-\ii\varphi}\sin\theta-\frac{1}{2}\ee^{\ii\varphi}\sin\theta\Bigr)=\frac{1}{2}\sin\theta\sin\varphi
 \end{align*}
 \begin{align*}
-\expval{L_{z}}&=\cos\frac{\theta}{2}\cdot\frac{1}{2}\cos\frac{\theta}{2}\\
-&\qquad+\ee^{-\ii\varphi}\sin\frac{\theta}{2}\Bigl(-\frac{1}{2}\ee^{\ii\varphi}\sin\frac{\theta}{2}\Bigr)\\
-&=\frac{1}{2}\cos^{2}\frac{\theta}{2}-\frac{1}{2}\sin^{2}\frac{\theta}{2}\\
-&=\frac{1}{2}\cos\theta
+\expval{L_{z}}&=\matrixel{\vect{n}}{\hat{L}_{z}}{\vect{n}}\qquad\hat{L}_{z}\ket{\vect{n}}=\frac{1}{2}\cos\frac{\theta}{2}\ket{1/2,+1/2}-\frac{1}{2}\ee^{\ii\varphi}\sin\frac{\theta}{2}\ket{1/2,-1/2}\\
+\expval{L_{z}}&=\cos\frac{\theta}{2}\cdot\frac{1}{2}\cos\frac{\theta}{2}+\ee^{-\ii\varphi}\sin\frac{\theta}{2}\Bigl(-\frac{1}{2}\ee^{\ii\varphi}\sin\frac{\theta}{2}\Bigr)\\
+&=\frac{1}{2}\cos^{2}\frac{\theta}{2}-\frac{1}{2}\sin^{2}\frac{\theta}{2}=\frac{1}{2}\cos\theta
 \end{align*}
 \begin{align*}
-\expval{\hat{\vect{L}}}&=\Bigl(\tfrac{1}{2}\sin\theta\cos\varphi,\ \tfrac{1}{2}\sin\theta\sin\varphi,\ \tfrac{1}{2}\cos\theta\Bigr)\\
-&=\frac{1}{2}\vect{n}
+\expval{\hat{\vect{L}}}&=\Bigl(\tfrac{1}{2}\sin\theta\cos\varphi,\ \tfrac{1}{2}\sin\theta\sin\varphi,\ \tfrac{1}{2}\cos\theta\Bigr)=\frac{1}{2}\vect{n}
 \end{align*}
 \toi{5}{◎}{}
 \begin{align*}
-&\exp(-\ii\chi\hat{L}_{z})\ket{\vect{n}}\\
-&=\sum_{n=0}^{\infty}\frac{1}{n!}(-\ii\chi\hat{L}_{z})^{n}\ket{\vect{n}}\\
-&=\sum_{n=0}^{\infty}\frac{1}{n!}(-\ii\chi)^{n}\biggl(\Bigl(\frac{1}{2}\Bigr)^{n}\cos\frac{\theta}{2}\ket{1/2,+1/2}\\
-&\qquad+\Bigl(-\frac{1}{2}\Bigr)^{n}\ee^{\ii\varphi}\sin\frac{\theta}{2}\ket{1/2,-1/2}\biggr)\\
-&=\sum_{n=0}^{\infty}\biggl(\frac{1}{n!}\Bigl(\frac{-\ii\chi}{2}\Bigr)^{n}\cos\frac{\theta}{2}\ket{1/2,+1/2}\\
-&\qquad+\frac{1}{n!}\Bigl(\frac{\ii\chi}{2}\Bigr)^{n}\ee^{\ii\varphi}\sin\frac{\theta}{2}\ket{1/2,-1/2}\biggr)\\
-&=\exp\Bigl(\frac{-\ii\chi}{2}\Bigr)\cos\frac{\theta}{2}\ket{1/2,+1/2}\\
-&\qquad+\exp\Bigl(\frac{\ii\chi}{2}\Bigr)\ee^{\ii\varphi}\sin\frac{\theta}{2}\ket{1/2,-1/2}
+\exp(-\ii\chi\hat{L}_{z})\ket{\vect{n}}&=\sum_{n=0}^{\infty}\frac{1}{n!}(-\ii\chi\hat{L}_{z})^{n}\ket{\vect{n}}\\
+&=\sum_{n=0}^{\infty}\frac{1}{n!}(-\ii\chi)^{n}\biggl(\Bigl(\frac{1}{2}\Bigr)^{n}\cos\frac{\theta}{2}\ket{1/2,+1/2}+\Bigl(-\frac{1}{2}\Bigr)^{n}\ee^{\ii\varphi}\sin\frac{\theta}{2}\ket{1/2,-1/2}\biggr)\\
+&=\sum_{n=0}^{\infty}\biggl(\frac{1}{n!}\Bigl(\frac{-\ii\chi}{2}\Bigr)^{n}\cos\frac{\theta}{2}\ket{1/2,+1/2}+\frac{1}{n!}\Bigl(\frac{\ii\chi}{2}\Bigr)^{n}\ee^{\ii\varphi}\sin\frac{\theta}{2}\ket{1/2,-1/2}\biggr)\\
+&=\exp\Bigl(\frac{-\ii\chi}{2}\Bigr)\cos\frac{\theta}{2}\ket{1/2,+1/2}+\exp\Bigl(\frac{\ii\chi}{2}\Bigr)\ee^{\ii\varphi}\sin\frac{\theta}{2}\ket{1/2,-1/2}
 \end{align*}
 位相因子を除くと
 \begin{align*}
-&\cos\frac{\theta}{2}\ket{1/2,+1/2}\\
-&\qquad+\exp(\ii\chi)\ee^{\ii\varphi}\sin\frac{\theta}{2}\ket{1/2,-1/2}\\
-&=\cos\frac{\theta}{2}\ket{1/2,+1/2}\\
-&\qquad+\ee^{\ii(\varphi+\chi)}\sin\frac{\theta}{2}\ket{1/2,-1/2}
+&\cos\frac{\theta}{2}\ket{1/2,+1/2}+\exp(\ii\chi)\ee^{\ii\varphi}\sin\frac{\theta}{2}\ket{1/2,-1/2}\\
+&=\cos\frac{\theta}{2}\ket{1/2,+1/2}+\ee^{\ii(\varphi+\chi)}\sin\frac{\theta}{2}\ket{1/2,-1/2}
 \end{align*}
 $\varphi\to\varphi+\chi$ の状態
 
 $\chi=2\pi$
 \begin{align*}
-&\exp\Bigl(\frac{-2\pi\ii}{2}\Bigr)\cos\frac{\theta}{2}\ket{1/2,+1/2}\\
-&\qquad+\exp\Bigl(\frac{2\pi\ii}{2}\Bigr)\ee^{\ii\varphi}\sin\frac{\theta}{2}\ket{1/2,-1/2}\\
-&=-\cos\frac{\theta}{2}\ket{1/2,+1/2}\\
-&\qquad-\ee^{\ii\varphi}\sin\frac{\theta}{2}\ket{1/2,-1/2}\\
-&=-\ket{\vect{n}}
+&\exp\Bigl(\frac{-2\pi\ii}{2}\Bigr)\cos\frac{\theta}{2}\ket{1/2,+1/2}+\exp\Bigl(\frac{2\pi\ii}{2}\Bigr)\ee^{\ii\varphi}\sin\frac{\theta}{2}\ket{1/2,-1/2}\\
+&=-\cos\frac{\theta}{2}\ket{1/2,+1/2}-\ee^{\ii\varphi}\sin\frac{\theta}{2}\ket{1/2,-1/2}=-\ket{\vect{n}}
 \end{align*}
 \end{kotaeutsushi}
 \begin{kizuki}
@@ -901,50 +738,31 @@ $\chi=2\pi$
 \begin{kotaeutsushi}{2026-12-10}
 \toi{1}{◎}{}
 \begin{align*}
-\hat{L}_{\theta}&=\frac{\sin\theta}{\sqrt{2}}\begin{pmatrix}0&1&0\\1&0&1\\0&1&0\end{pmatrix}\\
-&\qquad+\cos\theta\begin{pmatrix}1&0&0\\0&0&0\\0&0&-1\end{pmatrix}\\
+\hat{L}_{\theta}&=\frac{\sin\theta}{\sqrt{2}}\begin{pmatrix}0&1&0\\1&0&1\\0&1&0\end{pmatrix}+\cos\theta\begin{pmatrix}1&0&0\\0&0&0\\0&0&-1\end{pmatrix}\\
 &=\begin{pmatrix}\cos\theta&\frac{1}{\sqrt{2}}\sin\theta&0\\\frac{1}{\sqrt{2}}\sin\theta&0&\frac{1}{\sqrt{2}}\sin\theta\\0&\frac{1}{\sqrt{2}}\sin\theta&-\cos\theta\end{pmatrix}
 \end{align*}
 \toi{2}{◎}{}
 \begin{align*}
-\abs{\vect{v}(\theta)}^{2}&=\frac{1}{4}(1+\cos\theta)^{2}+\frac{1}{2}\sin^{2}\theta\\
-&\qquad+\frac{1}{4}(1-\cos\theta)^{2}\\
-&=\frac{1}{2}+\frac{1}{2}\cos^{2}\theta+\frac{1}{2}\sin^{2}\theta\\
-&=1
+\abs{\vect{v}(\theta)}^{2}&=\frac{1}{4}(1+\cos\theta)^{2}+\frac{1}{2}\sin^{2}\theta+\frac{1}{4}(1-\cos\theta)^{2}\\
+&=\frac{1}{2}+\frac{1}{2}\cos^{2}\theta+\frac{1}{2}\sin^{2}\theta=1
 \end{align*}
 より規格化されている。
 \begin{align*}
-&\hat{L}_{\theta}\vect{v}(\theta)\\
-&=\frac{1}{2\sqrt{2}}\begin{pmatrix}\sqrt{2}\cos\theta&\sin\theta&0\\\sin\theta&0&\sin\theta\\0&\sin\theta&-\sqrt{2}\cos\theta\end{pmatrix}\begin{pmatrix}1+\cos\theta\\\sqrt{2}\sin\theta\\1-\cos\theta\end{pmatrix}
+\hat{L}_{\theta}\vect{v}(\theta)&=\frac{1}{2\sqrt{2}}\begin{pmatrix}\sqrt{2}\cos\theta&\sin\theta&0\\\sin\theta&0&\sin\theta\\0&\sin\theta&-\sqrt{2}\cos\theta\end{pmatrix}\begin{pmatrix}1+\cos\theta\\\sqrt{2}\sin\theta\\1-\cos\theta\end{pmatrix}
 \end{align*}
-i)
 \begin{align*}
-&\frac{1}{2\sqrt{2}}\bigl(\sqrt{2}\cos\theta(1+\cos\theta)+\sin\theta\cdot\sqrt{2}\sin\theta\bigr)\\
-&=\frac{1}{2}(\cos\theta+\cos^{2}\theta+\sin^{2}\theta)\\
-&=\frac{1}{2}(1+\cos\theta)
-\end{align*}
-ii)
-\begin{align*}
-&\frac{1}{2\sqrt{2}}\bigl(\sin\theta(1+\cos\theta)+\sin\theta(1-\cos\theta)\bigr)\\
-&=\frac{1}{\sqrt{2}}\sin\theta
-\end{align*}
-iii)
-\begin{align*}
-&\frac{1}{2\sqrt{2}}\bigl(\sin\theta\cdot\sqrt{2}\sin\theta-\sqrt{2}\cos\theta\cdot(1-\cos\theta)\bigr)\\
-&=\frac{1}{2}(\sin^{2}\theta-\cos\theta+\cos^{2}\theta)\\
-&=\frac{1}{2}(1-\cos\theta)
+\text{i) }&\frac{1}{2\sqrt{2}}\bigl(\sqrt{2}\cos\theta(1+\cos\theta)+\sin\theta\cdot\sqrt{2}\sin\theta\bigr)=\frac{1}{2}(\cos\theta+\cos^{2}\theta+\sin^{2}\theta)=\frac{1}{2}(1+\cos\theta)\\
+\text{ii) }&\frac{1}{2\sqrt{2}}\bigl(\sin\theta(1+\cos\theta)+\sin\theta(1-\cos\theta)\bigr)=\frac{1}{\sqrt{2}}\sin\theta\\
+\text{iii) }&\frac{1}{2\sqrt{2}}\bigl(\sin\theta\cdot\sqrt{2}\sin\theta-\sqrt{2}\cos\theta\cdot(1-\cos\theta)\bigr)=\frac{1}{2}(\sin^{2}\theta-\cos\theta+\cos^{2}\theta)=\frac{1}{2}(1-\cos\theta)
 \end{align*}
 よって
-\[ \hat{L}_{\theta}\vect{v}(\theta)=+1\,\vect{v}(\theta) \]
-$\vect{v}(\theta)$ は固有値1の固有ベクトル
+\[ \hat{L}_{\theta}\vect{v}(\theta)=+1\,\vect{v}(\theta)\qquad\text{$\vect{v}(\theta)$ は固有値1の固有ベクトル} \]
 \begin{align*}
-\vect{v}(0)&=(1,0,0)^{\mathsf{T}}=\ket{1,1}\\
-\vect{v}(\pi)&=(0,0,1)^{\mathsf{T}}=\ket{1,-1}
+\vect{v}(0)&=(1,0,0)^{\mathsf{T}}=\ket{1,1}&\vect{v}(\pi)&=(0,0,1)^{\mathsf{T}}=\ket{1,-1}
 \end{align*}
 \toi{3}{◎}{}
 \begin{align*}
-\vect{v}(\theta)&=\frac{1+\cos\theta}{2}\ket{1,1}+\frac{\sin\theta}{\sqrt{2}}\ket{1,0}\\
-&\qquad+\frac{1-\cos\theta}{2}\ket{1,-1}
+\vect{v}(\theta)&=\frac{1+\cos\theta}{2}\ket{1,1}+\frac{\sin\theta}{\sqrt{2}}\ket{1,0}+\frac{1-\cos\theta}{2}\ket{1,-1}
 \end{align*}
 \begin{align*}
 +1&\cdots\frac{\bigl(\frac{1+\cos\theta}{2}\bigr)^{2}}{\abs{\vect{v}(\theta)}^{2}}=\frac{1}{4}(1+\cos\theta)^{2}\\
@@ -952,32 +770,23 @@ $\vect{v}(\theta)$ は固有値1の固有ベクトル
 -1&\cdots\frac{\bigl(\frac{1-\cos\theta}{2}\bigr)^{2}}{\abs{\vect{v}(\theta)}^{2}}=\frac{1}{4}(1-\cos\theta)^{2}
 \end{align*}
 \begin{align*}
-\expval{L_{z}}&=+1\cdot\frac{1}{4}(1+\cos\theta)^{2}+0\cdot\frac{1}{2}\sin^{2}\theta\\
-&\qquad+(-1)\cdot\frac{1}{4}(1-\cos\theta)^{2}\\
-&=\cos\theta
+\expval{L_{z}}&=+1\cdot\frac{1}{4}(1+\cos\theta)^{2}+0\cdot\frac{1}{2}\sin^{2}\theta+(-1)\cdot\frac{1}{4}(1-\cos\theta)^{2}=\cos\theta
 \end{align*}
 $\theta=\pi/2$
 \begin{align*}
-+1&\cdots\frac{1}{4}(1+0)^{2}=\frac{1}{4}\\
-0&\cdots\frac{1}{2}\cdot1^{2}=\frac{1}{2}\\
--1&\cdots\frac{1}{4}(1-0)^{2}=\frac{1}{4}
++1&\cdots\frac{1}{4}(1+0)^{2}=\frac{1}{4}&0&\cdots\frac{1}{2}\cdot1^{2}=\frac{1}{2}&-1&\cdots\frac{1}{4}(1-0)^{2}=\frac{1}{4}
 \end{align*}
 \toi{4}{◎}{}
 \begin{align*}
-\frac{1+\cos\theta}{2}&=\cos^{2}\frac{\theta}{2}\\
-\frac{\sin\theta}{\sqrt{2}}&=\frac{2\sin(\theta/2)\cos(\theta/2)}{\sqrt{2}}\\
-&=\sqrt{2}\sin\frac{\theta}{2}\cos\frac{\theta}{2}\\
-\frac{1-\cos\theta}{2}&=\sin^{2}\frac{\theta}{2}
+\frac{1+\cos\theta}{2}&=\cos^{2}\frac{\theta}{2}&\frac{1-\cos\theta}{2}&=\sin^{2}\frac{\theta}{2}\\
+\frac{\sin\theta}{\sqrt{2}}&=\frac{2\sin(\theta/2)\cos(\theta/2)}{\sqrt{2}}=\sqrt{2}\sin\frac{\theta}{2}\cos\frac{\theta}{2}
 \end{align*}
 \begin{align*}
-\vect{v}(2\pi)&=(\cos^{2}\pi,\sqrt{2}\sin\pi\cos\pi,\sin^{2}\pi)^{\mathsf{T}}\\
-&=(1,0,0)^{\mathsf{T}}\\
-&=\ket{1,1}\\
-&=\vect{v}(0)
+\vect{v}(2\pi)&=(\cos^{2}\pi,\sqrt{2}\sin\pi\cos\pi,\sin^{2}\pi)^{\mathsf{T}}=(1,0,0)^{\mathsf{T}}\\
+&=\ket{1,1}=\vect{v}(0)
 \end{align*}
 \begin{align*}
-\ket{\theta}&=\cos\frac{\theta}{2}\ket{1/2,+1/2}\\
-&\qquad+\sin\frac{\theta}{2}\ket{1/2,-1/2}
+\ket{\theta}&=\cos\frac{\theta}{2}\ket{1/2,+1/2}+\sin\frac{\theta}{2}\ket{1/2,-1/2}
 \end{align*}
 スピン1/2では三角関数の次数が1であるのに対して，スピン1では2なので，$2\pi$ でスピン1/2は反転し，スピン1は戻る。
 \end{kotaeutsushi}

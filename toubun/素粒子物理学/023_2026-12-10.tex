@@ -3,53 +3,34 @@
 \toi{1}{◎}{}
 \[ \hat{L}_{\pm}\ket{1,m}=\sqrt{1(1+1)-m(m\pm1)}\,\ket{1,m\pm1} \]
 \begin{align*}
-\hat{L}_{+}\ket{1,-1}&=\sqrt{2}\ket{1,0}\\
-\hat{L}_{-}\ket{1,-1}&=0\\
-\hat{L}_{+}\ket{1,0}&=\sqrt{2}\ket{1,1}\\
-\hat{L}_{-}\ket{1,0}&=\sqrt{2}\ket{1,-1}\\
-\hat{L}_{+}\ket{1,1}&=0\\
-\hat{L}_{-}\ket{1,1}&=\sqrt{2}\ket{1,0}
+\hat{L}_{+}\ket{1,-1}&=\sqrt{2}\ket{1,0}&\hat{L}_{+}\ket{1,0}&=\sqrt{2}\ket{1,1}&\hat{L}_{+}\ket{1,1}&=0\\
+\hat{L}_{-}\ket{1,-1}&=0&\hat{L}_{-}\ket{1,0}&=\sqrt{2}\ket{1,-1}&\hat{L}_{-}\ket{1,1}&=\sqrt{2}\ket{1,0}
 \end{align*}
 \toi{2}{○}{記述}
 \begin{align*}
-\hat{L}_{z}\ket{1,1}&=\ket{1,1}\\
-\hat{L}_{z}\ket{1,0}&=0\\
-\hat{L}_{z}\ket{1,-1}&=-\kakimachigai{\ket{1,1}}{\ket{1,-1}}
+\hat{L}_{z}\ket{1,1}&=\ket{1,1}&\hat{L}_{z}\ket{1,0}&=0&\hat{L}_{z}\ket{1,-1}&=-\kakimachigai{\ket{1,1}}{\ket{1,-1}}\\
+\hat{L}_{z}&=\begin{pmatrix}1&0&0\\0&0&0\\0&0&-1\end{pmatrix}\\
+\hat{L}_{+}\ket{1,1}&=0&\hat{L}_{+}\ket{1,0}&=\sqrt{2}\ket{1,1}&\hat{L}_{+}\ket{1,-1}&=\sqrt{2}\ket{1,0}\\
+\hat{L}_{+}&=\begin{pmatrix}0&\sqrt{2}&0\\0&0&\sqrt{2}\\0&0&0\end{pmatrix}\\
+\hat{L}_{-}\ket{1,1}&=\sqrt{2}\ket{1,0}&\hat{L}_{-}\ket{1,0}&=\sqrt{2}\ket{1,-1}&\hat{L}_{-}\ket{1,-1}&=0\\
+\hat{L}_{-}&=\begin{pmatrix}0&0&0\\\sqrt{2}&0&0\\0&\sqrt{2}&0\end{pmatrix}
 \end{align*}
-\[ \hat{L}_{z}=\begin{pmatrix}1&0&0\\0&0&0\\0&0&-1\end{pmatrix} \]
-\begin{align*}
-\hat{L}_{+}\ket{1,1}&=0\\
-\hat{L}_{+}\ket{1,0}&=\sqrt{2}\ket{1,1}\\
-\hat{L}_{+}\ket{1,-1}&=\sqrt{2}\ket{1,0}
-\end{align*}
-\[ \hat{L}_{+}=\begin{pmatrix}0&\sqrt{2}&0\\0&0&\sqrt{2}\\0&0&0\end{pmatrix} \]
-\begin{align*}
-\hat{L}_{-}\ket{1,1}&=\sqrt{2}\ket{1,0}\\
-\hat{L}_{-}\ket{1,0}&=\sqrt{2}\ket{1,-1}\\
-\hat{L}_{-}\ket{1,-1}&=0
-\end{align*}
-\[ \hat{L}_{-}=\begin{pmatrix}0&0&0\\\sqrt{2}&0&0\\0&\sqrt{2}&0\end{pmatrix} \]
 \begin{align*}
 \hat{L}_{x}&=\frac{\hat{L}_{+}+\hat{L}_{-}}{2}=\frac{1}{\sqrt{2}}\begin{pmatrix}0&1&0\\1&0&1\\0&1&0\end{pmatrix}\\
-\hat{L}_{y}&=\ii\frac{\hat{L}_{-}-\hat{L}_{+}}{2}\\
-&=\ayamari{\frac{1}{\sqrt{2}}}{\frac{\ii}{\sqrt{2}}}\begin{pmatrix}0&-1&0\\1&0&-1\\0&1&0\end{pmatrix}
+\hat{L}_{y}&=\ii\frac{\hat{L}_{-}-\hat{L}_{+}}{2}=\ayamari{\frac{1}{\sqrt{2}}}{\frac{\ii}{\sqrt{2}}}\begin{pmatrix}0&-1&0\\1&0&-1\\0&1&0\end{pmatrix}
 \end{align*}
 \naze{$\ii(\hat{L}_{-}-\hat{L}_{+})/2$ の $\ii$ が行列の前から落ちている。正しくは前の因子が $\ii/\sqrt{2}$ で，成分は $\mp\ii/\sqrt{2}$ になり，$\hat{L}_{y}$ はエルミート行列になる。(3) では $\hat{L}_{y}^{2}$ に $-1/2$ を掛けており，$\ii$ を入れた形で計算できている。}
 \toi{3}{◎}{}
 \begin{align*}
-\hat{L}_{x}^{2}&=\frac{1}{2}\begin{pmatrix}0&1&0\\1&0&1\\0&1&0\end{pmatrix}\begin{pmatrix}0&1&0\\1&0&1\\0&1&0\end{pmatrix}\\
-&=\frac{1}{2}\begin{pmatrix}1&0&1\\0&2&0\\1&0&1\end{pmatrix}\\
-\hat{L}_{y}^{2}&=-\frac{1}{2}\begin{pmatrix}0&-1&0\\1&0&-1\\0&1&0\end{pmatrix}\begin{pmatrix}0&-1&0\\1&0&-1\\0&1&0\end{pmatrix}\\
-&=-\frac{1}{2}\begin{pmatrix}-1&0&1\\0&-2&0\\1&0&-1\end{pmatrix}\\
-\hat{L}_{z}^{2}&=\begin{pmatrix}1&0&0\\0&0&0\\0&0&-1\end{pmatrix}\begin{pmatrix}1&0&0\\0&0&0\\0&0&-1\end{pmatrix}\\
-&=\begin{pmatrix}1&0&0\\0&0&0\\0&0&1\end{pmatrix}
+\hat{L}_{x}^{2}&=\frac{1}{2}\begin{pmatrix}0&1&0\\1&0&1\\0&1&0\end{pmatrix}\begin{pmatrix}0&1&0\\1&0&1\\0&1&0\end{pmatrix}=\frac{1}{2}\begin{pmatrix}1&0&1\\0&2&0\\1&0&1\end{pmatrix}\\
+\hat{L}_{y}^{2}&=-\frac{1}{2}\begin{pmatrix}0&-1&0\\1&0&-1\\0&1&0\end{pmatrix}\begin{pmatrix}0&-1&0\\1&0&-1\\0&1&0\end{pmatrix}=-\frac{1}{2}\begin{pmatrix}-1&0&1\\0&-2&0\\1&0&-1\end{pmatrix}\\
+\hat{L}_{z}^{2}&=\begin{pmatrix}1&0&0\\0&0&0\\0&0&-1\end{pmatrix}\begin{pmatrix}1&0&0\\0&0&0\\0&0&-1\end{pmatrix}=\begin{pmatrix}1&0&0\\0&0&0\\0&0&1\end{pmatrix}
 \end{align*}
 \begin{align*}
-\hat{L}^{2}&=\hat{L}_{x}^{2}+\hat{L}_{y}^{2}+\hat{L}_{z}^{2}\\
-&=\frac{1}{2}\begin{pmatrix}1&0&1\\0&2&0\\1&0&1\end{pmatrix}-\frac{1}{2}\begin{pmatrix}-1&0&1\\0&-2&0\\1&0&-1\end{pmatrix}\\
-&\qquad+\begin{pmatrix}1&0&0\\0&0&0\\0&0&1\end{pmatrix}\\
-&=\begin{pmatrix}\frac{1}{2}+\frac{1}{2}+1&0&\frac{1}{2}-\frac{1}{2}+0\\0&1+1+0&0\\\frac{1}{2}-\frac{1}{2}+0&0&\frac{1}{2}+\frac{1}{2}+1\end{pmatrix}\\
-&=\begin{pmatrix}2&0&0\\0&2&0\\0&0&2\end{pmatrix}\\
+\hat{L}^{2}&=\hat{L}_{x}^{2}+\hat{L}_{y}^{2}+\hat{L}_{z}^{2}
+=\frac{1}{2}\begin{pmatrix}1&0&1\\0&2&0\\1&0&1\end{pmatrix}-\frac{1}{2}\begin{pmatrix}-1&0&1\\0&-2&0\\1&0&-1\end{pmatrix}+\begin{pmatrix}1&0&0\\0&0&0\\0&0&1\end{pmatrix}\\
+&=\begin{pmatrix}\frac{1}{2}+\frac{1}{2}+1&0&\frac{1}{2}-\frac{1}{2}+0\\0&1+1+0&0\\\frac{1}{2}-\frac{1}{2}+0&0&\frac{1}{2}+\frac{1}{2}+1\end{pmatrix}
+=\begin{pmatrix}2&0&0\\0&2&0\\0&0&2\end{pmatrix}\\
 &=2I
 \end{align*}
 $s(s+1)=2$ の単位行列になっている。
