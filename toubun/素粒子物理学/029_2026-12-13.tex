@@ -1,0 +1,45 @@
+% 素粒子物理学 素粒子物理学-4 問題2（029-spin） 解いた日 2026-12-13
+%% kotae
+\toi{1}{△}{計算}
+\begin{align*}
+\hat{H}_{D}&=\begin{pmatrix}m&\vect{\sigma}\cdot\vect{p}\\\vect{\sigma}\cdot\vect{p}&-m\end{pmatrix}=\begin{pmatrix}m&p\sigma_{1}\\p\sigma_{1}&-m\end{pmatrix}\\
+&=\ayamari{\begin{pmatrix}m&m&0&p\\m&m&p&0\\0&p&-m&-m\\p&0&-m&-m\end{pmatrix}}{\begin{pmatrix}m&0&0&p\\0&m&p&0\\0&p&-m&0\\p&0&0&-m\end{pmatrix}}
+\end{align*}
+\naze{ブロックで書いた $m$ は $mI$（$2\times2$ の単位行列の $m$ 倍）なので，$4\times4$ に直すと対角のブロックは $\begin{pmatrix}m&0\\0&m\end{pmatrix}$ で，非対角の成分は $0$ である。ブロックの形 $\begin{pmatrix}m&p\sigma_{1}\\p\sigma_{1}&-m\end{pmatrix}$ までは正しい。}
+\toi{2}{◎}{}
+\begin{align*}
+\hat{s}_{x}^{2}&=\frac{1}{2}\begin{pmatrix}\sigma_{1}&0\\0&\sigma_{1}\end{pmatrix}\cdot\frac{1}{2}\begin{pmatrix}\sigma_{1}&0\\0&\sigma_{1}\end{pmatrix}=\frac{1}{4}\begin{pmatrix}\sigma_{1}^{2}&0\\0&\sigma_{1}^{2}\end{pmatrix}\\
+&=\frac{1}{4}I
+\end{align*}
+\[ \hat{s}_{y}^{2}=\frac{1}{4}I\qquad\hat{s}_{z}^{2}=\frac{1}{4}I\qquad\hat{\vect{s}}^{2}=\frac{3}{4}I\qquad\text{スピン $s=1/2$ の $s(s+1)=3/4$ と一致} \]
+\toi{3}{○}{記述}
+\begin{align*}
+\hat{H}_{D}\hat{s}_{z}&=\frac{1}{2}\begin{pmatrix}m&p\sigma_{1}\\p\sigma_{1}&-m\end{pmatrix}\begin{pmatrix}\sigma_{3}&0\\0&\sigma_{3}\end{pmatrix}=\frac{1}{2}\begin{pmatrix}m\sigma_{3}&p\sigma_{1}\sigma_{3}\\p\sigma_{1}\sigma_{3}&-m\sigma_{3}\end{pmatrix}\\
+&=\frac{1}{2}\begin{pmatrix}m\sigma_{3}&-\ii p\sigma_{2}\\-\ii p\sigma_{2}&-m\sigma_{3}\end{pmatrix}\\
+\hat{s}_{z}\hat{H}_{D}&=\frac{1}{2}\begin{pmatrix}\sigma_{3}&0\\0&\sigma_{3}\end{pmatrix}\begin{pmatrix}m&p\sigma_{1}\\p\sigma_{1}&-m\end{pmatrix}=\frac{1}{2}\begin{pmatrix}m\sigma_{3}&p\sigma_{3}\sigma_{1}\\p\sigma_{3}\sigma_{1}&-m\sigma_{3}\end{pmatrix}\\
+&=\frac{1}{2}\begin{pmatrix}m\sigma_{3}&\ii p\sigma_{2}\\\ii p\sigma_{2}&-m\sigma_{3}\end{pmatrix}
+\end{align*}
+\begin{align*}
+[\hat{H}_{D},\hat{s}_{z}]&=\frac{1}{2}\begin{pmatrix}0&-2\ii p\sigma_{2}\\-2\ii p\sigma_{2}&0\end{pmatrix}=-\ii p\begin{pmatrix}0&\sigma_{2}\\\sigma_{2}&0\end{pmatrix}\\
+&=-\ii p\gamma^{0}\gamma^{2}
+\end{align*}
+\[ [\hat{H}_{D},\hat{s}_{y}]=\ii p\gamma^{0}\gamma^{3}\qquad\nuke{\text{途中の計算}} \]
+\naze{$[\hat{H}_{D},\hat{s}_{y}]$ は結果だけで計算が無い（結果は正しい）。$\hat{s}_{z}$ と同じく，非対角のブロックが $\frac{1}{2}p(\sigma_{1}\sigma_{2}-\sigma_{2}\sigma_{1})=\frac{1}{2}p(2\ii\sigma_{3})=\ii p\sigma_{3}$ になる，という1行が要る。}
+\begin{align*}
+(\ii\gamma^{0}\vect{\gamma}\times\vect{p})_{y}&=\ii\gamma^{0}(\gamma^{3}p-\gamma^{1}\cdot0)=\ii p\gamma^{0}\gamma^{3}\\
+&=[\hat{H}_{D},\hat{s}_{y}]\\
+(\ii\gamma^{0}\vect{\gamma}\times\vect{p})_{z}&=\ii\gamma^{0}(\gamma^{1}\cdot0-\gamma^{2}p)=-\ii p\gamma^{0}\gamma^{2}\\
+&=[\hat{H}_{D},\hat{s}_{z}]
+\end{align*}
+\toi{4}{◎}{}
+\begin{align*}
+\hat{H}_{D}\hat{s}_{x}&=\frac{1}{2}\begin{pmatrix}m&p\sigma_{1}\\p\sigma_{1}&-m\end{pmatrix}\begin{pmatrix}\sigma_{1}&0\\0&\sigma_{1}\end{pmatrix}=\frac{1}{2}\begin{pmatrix}m\sigma_{1}&p\sigma_{1}^{2}\\p\sigma_{1}^{2}&-m\sigma_{1}\end{pmatrix}\\
+&=\frac{1}{2}\begin{pmatrix}m\sigma_{1}&p\\p&-m\sigma_{1}\end{pmatrix}\\
+\hat{s}_{x}\hat{H}_{D}&=\frac{1}{2}\begin{pmatrix}\sigma_{1}&0\\0&\sigma_{1}\end{pmatrix}\begin{pmatrix}m&p\sigma_{1}\\p\sigma_{1}&-m\end{pmatrix}=\frac{1}{2}\begin{pmatrix}m\sigma_{1}&p\sigma_{1}^{2}\\p\sigma_{1}^{2}&-m\sigma_{1}\end{pmatrix}\\
+&=\frac{1}{2}\begin{pmatrix}m\sigma_{1}&p\\p&-m\sigma_{1}\end{pmatrix}
+\end{align*}
+\[ [\hat{H}_{D},\hat{s}_{x}]=0\qquad p=0\text{ のとき}\quad[\hat{H}_{D},\hat{\vect{s}}]=0 \]
+$z$ 方向にのみ運動量をもつとき，スピンの $z$ 成分とエネルギーを同時に決定できる。
+%% kizuki
+\item ブロック行列の $m$ や $E-m$ は単位行列の倍数（$mI$）なので，$4\times4$ に直すと対角にだけ入る。問題4 (1) では $E-m$ を正しく対角に置けている。書き直した後に $p=0$ と置いて，静止した粒子の $\hat{H}_{D}=\mathrm{diag}(m,m,-m,-m)$ に戻るかを見る（今回の行列では $m$ が非対角にも残るので気付ける）。
+\item 「同様に」で済ませる計算でも，結果を決める1行（ここでは非対角のブロック $\frac{1}{2}p(\sigma_{1}\sigma_{2}-\sigma_{2}\sigma_{1})=\ii p\sigma_{3}$）は書く。

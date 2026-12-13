@@ -1,0 +1,34 @@
+% 素粒子物理学 素粒子物理学-4 問題1（028-gamma） 解いた日 2026-12-13
+%% kotae
+\toi{1}{◎}{}
+\begin{align*}
+(\gamma^{0})^{2}&=\begin{pmatrix}I&0\\0&-I\end{pmatrix}\begin{pmatrix}I&0\\0&-I\end{pmatrix}=\begin{pmatrix}I&0\\0&I\end{pmatrix}\\
+(\gamma^{1})^{2}&=\begin{pmatrix}0&\sigma_{1}\\-\sigma_{1}&0\end{pmatrix}\begin{pmatrix}0&\sigma_{1}\\-\sigma_{1}&0\end{pmatrix}=\begin{pmatrix}-\sigma_{1}^{2}&0\\0&-\sigma_{1}^{2}\end{pmatrix}\\
+&=\begin{pmatrix}-I&0\\0&-I\end{pmatrix}
+\end{align*}
+\toi{2}{◎}{}
+\begin{align*}
+\gamma^{0}\gamma^{1}&=\begin{pmatrix}I&0\\0&-I\end{pmatrix}\begin{pmatrix}0&\sigma_{1}\\-\sigma_{1}&0\end{pmatrix}=\begin{pmatrix}0&\sigma_{1}\\\sigma_{1}&0\end{pmatrix}&
+\gamma^{1}\gamma^{0}&=\begin{pmatrix}0&\sigma_{1}\\-\sigma_{1}&0\end{pmatrix}\begin{pmatrix}I&0\\0&-I\end{pmatrix}=\begin{pmatrix}0&-\sigma_{1}\\-\sigma_{1}&0\end{pmatrix}
+\end{align*}
+\[ \gamma^{0}\gamma^{1}+\gamma^{1}\gamma^{0}=0 \]
+\begin{align*}
+\gamma^{1}\gamma^{2}&=\begin{pmatrix}0&\sigma_{1}\\-\sigma_{1}&0\end{pmatrix}\begin{pmatrix}0&\sigma_{2}\\-\sigma_{2}&0\end{pmatrix}=\begin{pmatrix}-\sigma_{1}\sigma_{2}&0\\0&-\sigma_{1}\sigma_{2}\end{pmatrix}\\
+&=\begin{pmatrix}-\ii\sigma_{3}&0\\0&-\ii\sigma_{3}\end{pmatrix}\\
+\gamma^{2}\gamma^{1}&=\begin{pmatrix}0&\sigma_{2}\\-\sigma_{2}&0\end{pmatrix}\begin{pmatrix}0&\sigma_{1}\\-\sigma_{1}&0\end{pmatrix}=\begin{pmatrix}-\sigma_{2}\sigma_{1}&0\\0&-\sigma_{2}\sigma_{1}\end{pmatrix}\\
+&=\begin{pmatrix}\ii\sigma_{3}&0\\0&\ii\sigma_{3}\end{pmatrix}
+\end{align*}
+\[ \gamma^{1}\gamma^{2}+\gamma^{2}\gamma^{1}=0 \]
+\toi{3}{◎}{}
+\[ \gamma^{0}\gamma^{i}=\begin{pmatrix}I&0\\0&-I\end{pmatrix}\begin{pmatrix}0&\sigma_{i}\\-\sigma_{i}&0\end{pmatrix}=\begin{pmatrix}0&\sigma_{i}\\\sigma_{i}&0\end{pmatrix} \]
+\toi{4}{△}{未着手}
+\begin{align*}
+\gamma^{5}&=\ii\begin{pmatrix}I&0\\0&-I\end{pmatrix}\begin{pmatrix}0&\sigma_{1}\\-\sigma_{1}&0\end{pmatrix}\begin{pmatrix}0&\sigma_{2}\\-\sigma_{2}&0\end{pmatrix}\begin{pmatrix}0&\sigma_{3}\\-\sigma_{3}&0\end{pmatrix}\\
+&=\ii\begin{pmatrix}0&\sigma_{1}\\\sigma_{1}&0\end{pmatrix}\begin{pmatrix}-\sigma_{2}\sigma_{3}&0\\0&-\sigma_{2}\sigma_{3}\end{pmatrix}
+=\ii\begin{pmatrix}0&\sigma_{1}\\\sigma_{1}&0\end{pmatrix}\begin{pmatrix}-\ii\sigma_{1}&0\\0&-\ii\sigma_{1}\end{pmatrix}\\
+&=\ii\begin{pmatrix}0&-\ii\sigma_{1}^{2}\\-\ii\sigma_{1}^{2}&0\end{pmatrix}=\begin{pmatrix}0&I\\I&0\end{pmatrix}
+\end{align*}
+\nuke{$(\gamma^{5})^{2}$}
+\naze{$\gamma^{5}$ の計算は正しいが，問いの後半「また $(\gamma^{5})^{2}$ を求めよ」が無い。非対角のブロックどうしの積で $(\gamma^{5})^{2}=\begin{pmatrix}I\cdot I&0\\0&I\cdot I\end{pmatrix}=I$ となる（固有値は $\pm1$ で，カイラリティが $\pm1$ をとることに対応する）。}
+%% kizuki
+\item \mae{第3回 問題6 (3)・問題5 (4)・12-10，第1回 問題4 (4)・10-23} (4) は「また $(\gamma^{5})^{2}$ を求めよ」の後半を書かずに終えた。1つの小問に「〜せよ」が2つあるときは，解き終えたら数えて両方に答えたかを確かめる（問題3 (3) の規格化も同じ）。

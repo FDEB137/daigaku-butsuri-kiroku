@@ -1,0 +1,30 @@
+% 素粒子物理学 素粒子物理学-4 問題3（030-chi） 解いた日 2026-12-13
+%% kotae
+\toi{1}{◎}{}
+\[ \frac{1}{2}(1\cdot\sigma_{2})u_{A}=hu_{A}\qquad\begin{pmatrix}0&-\frac{\ii}{2}\\\frac{\ii}{2}&0\end{pmatrix}u_{A}\qquad\begin{vmatrix}-h&-\frac{\ii}{2}\\\frac{\ii}{2}&-h\end{vmatrix}=h^{2}-\frac{1}{4}=0\qquad\therefore h=\pm\frac{1}{2} \]
+i) $h_{+}=1/2$ のとき
+\[ \frac{1}{2}\begin{pmatrix}-1&-\ii\\\ii&-1\end{pmatrix}u_{A+}=0\qquad u_{A+}=\frac{1}{\sqrt{2}}\begin{pmatrix}1\\\ii\end{pmatrix} \]
+ii) $h_{-}=-1/2$ のとき
+\[ \frac{1}{2}\begin{pmatrix}1&-\ii\\\ii&1\end{pmatrix}u_{A-}=0\qquad u_{A-}=\frac{1}{\sqrt{2}}\begin{pmatrix}1\\-\ii\end{pmatrix} \]
+\[ h=\pm\frac{1}{2}\qquad u_{A}=\frac{1}{\sqrt{2}}\begin{pmatrix}1\\\pm\ii\end{pmatrix} \]
+\toi{2}{◎}{}
+$\theta=\pi/2$，$\phi=\pi/2$
+\[ \chi_{+}=\begin{pmatrix}\cos\frac{\pi}{4}\\\sin\frac{\pi}{4}\,\ee^{\ii\pi/2}\end{pmatrix}=\frac{1}{\sqrt{2}}\begin{pmatrix}1\\\ii\end{pmatrix}\qquad\chi_{-}=\begin{pmatrix}-\sin\frac{\pi}{4}\\\cos\frac{\pi}{4}\,\ee^{\ii\pi/2}\end{pmatrix}=\frac{1}{\sqrt{2}}\begin{pmatrix}-1\\\ii\end{pmatrix} \]
+位相が違うだけなので，物理的に問題ない。
+\toi{3}{△}{未着手}
+\begin{align*}
+\chi_{+}^{\dagger}\chi_{-}&=\begin{pmatrix}\cos\frac{\theta}{2}&\sin\frac{\theta}{2}\,\ee^{-\ii\phi}\end{pmatrix}\begin{pmatrix}-\sin\frac{\theta}{2}\\\cos\frac{\theta}{2}\,\kakimachigai{\ee^{\ii\theta/2}}{\ee^{\ii\phi}}\end{pmatrix}\\
+&=\cos\frac{\theta}{2}\left(-\sin\frac{\theta}{2}\right)+\sin\frac{\theta}{2}\cos\frac{\theta}{2}=0\\
+\chi_{-}^{\dagger}\chi_{+}&=\begin{pmatrix}-\sin\frac{\theta}{2}&\cos\frac{\theta}{2}\,\ee^{-\ii\phi}\end{pmatrix}\begin{pmatrix}\cos\frac{\theta}{2}\\\sin\frac{\theta}{2}\,\ee^{\ii\phi}\end{pmatrix}\\
+&=-\sin\frac{\theta}{2}\cos\frac{\theta}{2}+\cos\frac{\theta}{2}\sin\frac{\theta}{2}=0
+\end{align*}
+\nuke{$\chi_{\pm}^{\dagger}\chi_{\pm}=1$}
+\naze{直交は正しく示せているが，問いの後半「$\chi_{\pm}^{\dagger}\chi_{\pm}=1$ を示せ」が無い。$\chi_{+}^{\dagger}\chi_{+}=\cos^{2}(\theta/2)+\sin^{2}(\theta/2)\,\ee^{-\ii\phi}\ee^{\ii\phi}=1$，$\chi_{-}^{\dagger}\chi_{-}=\sin^{2}(\theta/2)+\cos^{2}(\theta/2)=1$ を書く。$\chi_{-}^{\dagger}\chi_{+}$ は $\chi_{+}^{\dagger}\chi_{-}$ の複素共役なので，計算し直さなくても $0$ である。}
+\toi{4}{◎}{}
+\begin{align*}
+\chi_{+}\big|_{\phi=0}&=\begin{pmatrix}\cos\frac{\theta}{2}\\\sin\frac{\theta}{2}\end{pmatrix}=\ket{\theta}\\
+&=\cos\frac{\theta}{2}\ket{1/2,+1/2}+\sin\frac{\theta}{2}\ket{1/2,-1/2}
+\end{align*}
+\[ \frac{\cos^{2}\frac{\theta}{2}}{\cos^{2}\frac{\theta}{2}+\sin^{2}\frac{\theta}{2}}=\cos^{2}\frac{\theta}{2}\qquad\theta=\ang{60}\text{ のとき }\frac{3}{4} \]
+%% kizuki
+\item \mae{第3回 問題6 (3)・12-10} (3) は「$\chi_{+}^{\dagger}\chi_{-}=0$ と $\chi_{\pm}^{\dagger}\chi_{\pm}=1$ を示せ」の後半（規格化）を書かず，代わりに $\chi_{+}^{\dagger}\chi_{-}$ の複素共役にすぎない $\chi_{-}^{\dagger}\chi_{+}$ を計算した。問題1 (4) と同じく，「〜と〜を示せ」は示す式を先に書き出してから解き，最後に1つずつ消し込む。

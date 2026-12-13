@@ -1,0 +1,26 @@
+% 素粒子物理学 素粒子物理学-4 問題4（031-norm） 解いた日 2026-12-13
+%% kotae
+\toi{1}{◎}{}
+\begin{align*}
+\gamma^{\mu}p_{\mu}&=\gamma^{0}E+\gamma^{1}\cdot0+\gamma^{2}\cdot0+\gamma^{3}(-p)=E\gamma^{0}-p\gamma^{3}\\
+&=\begin{pmatrix}E&0\\0&-E\end{pmatrix}-p\begin{pmatrix}0&\sigma_{3}\\-\sigma_{3}&0\end{pmatrix}=\begin{pmatrix}E&-p\sigma_{3}\\p\sigma_{3}&-E\end{pmatrix}
+\end{align*}
+\begin{align*}
+\gamma^{\mu}p_{\mu}-m&=\begin{pmatrix}E-m&-p\sigma_{3}\\p\sigma_{3}&-E-m\end{pmatrix}=\begin{pmatrix}E-m&0&-p&0\\0&E-m&0&p\\p&0&-E-m&0\\0&-p&0&-E-m\end{pmatrix}
+\end{align*}
+\toi{2}{◎}{}
+\begin{align*}
+(\gamma^{\mu}p_{\mu}-m)u_{\uparrow}&=N\begin{pmatrix}E-m&0&-p&0\\0&E-m&0&p\\p&0&-E-m&0\\0&-p&0&-E-m\end{pmatrix}\begin{pmatrix}1\\0\\\kappa\\0\end{pmatrix}
+=N\begin{pmatrix}E-m-p\kappa\\0\\p-(E+m)\kappa\\0\end{pmatrix}\\
+&=N\begin{pmatrix}E-m-\frac{p^{2}}{E+m}\\0\\p-p\\0\end{pmatrix}=N\begin{pmatrix}\frac{E^{2}-m^{2}-p^{2}}{E+m}\\0\\0\\0\end{pmatrix}\\
+&=0\qquad(\leftarrow E^{2}-p^{2}=m^{2})
+\end{align*}
+\toi{3}{◎}{}
+\begin{align*}
+u_{\uparrow}^{\dagger}u_{\uparrow}&=N^{2}\begin{pmatrix}1&0&\kappa&0\end{pmatrix}\begin{pmatrix}1\\0\\\kappa\\0\end{pmatrix}=N^{2}(1+\kappa^{2})\\
+&=N^{2}\left(1+\left(\frac{p}{E+m}\right)^{2}\right)=N^{2}\frac{E^{2}+2mE+m^{2}+p^{2}}{(E+m)^{2}}\\
+&=N^{2}\frac{2E^{2}+2mE}{(E+m)^{2}}=N^{2}\frac{2E}{E+m}\\
+&=2E\left(\frac{N^{2}}{E+m}\right)
+\end{align*}
+\[ \therefore N^{2}=E+m\qquad N=\sqrt{E+m} \]
+%% kizuki

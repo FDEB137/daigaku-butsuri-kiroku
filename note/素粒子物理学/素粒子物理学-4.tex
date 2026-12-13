@@ -1,0 +1,310 @@
+\documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
+\input{../../../templates/note.tex}
+\noteprint{素粒子物理学　第4回「スピン1/2粒子」}{2026-12-13}
+%% note-moto	problems\素粒子物理学\kai04\素粒子物理学-4.tex
+\begin{document}
+\begin{kirokuichiran}
+  \ichiranshuukei{1}{2}{1}{0}{8}{\fukushuu{bt-m-028-gamma}{1}\fukushuu{bt-m-029-spin}{2}\fukushuu{bt-m-030-chi}{3}}
+  \ichirangyou[y]{\hyperlink{bt-m-028-gamma}{1}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{△}}{A}{2026-12-13}{}{(4)未着手 \saihatsu}
+  \ichirangyou[y]{\hyperlink{bt-m-029-spin}{2}}{L1・計算}{\hantei{△}\hantei{◎}\hantei{○}\hantei{◎}}{B}{2026-12-13}{}{(1)計算 (3)記述}
+  \ichirangyou[y]{\hyperlink{bt-m-030-chi}{3}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{△}\hantei{◎}}{A}{2026-12-13}{}{(3)未着手 \saihatsu}
+  \ichirangyou{\hyperlink{bt-m-031-norm}{4}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-12-13}{}{}
+  \ichirangyou{5}{L1・計算}{}{未着手}{}{}{}
+  \ichirangyou{6}{L2・導出}{}{未着手}{}{}{}
+  \ichirangyou{7}{L2・計算}{}{未着手}{}{}{}
+  \ichirangyou{8}{L2・説明}{}{未着手}{}{}{}
+  \ichirangyou{9}{L3・導出}{}{未着手}{}{}{}
+  \ichirangyou{10}{L3・導出}{}{未着手}{}{}{}
+  \ichirangyou{11}{L3・導出}{}{未着手}{}{}{}
+  \ichirangyou{12}{L4・説明}{}{未着手}{}{}{}
+\end{kirokuichiran}
+
+\mondaihen
+\level{1}
+% toubun: kiroku\toubun\素粒子物理学\028_2026-12-13.tex
+\mondaibangou{1}
+\begin{mondai}{028-gamma}{計算}{ディラック表示の $\gamma$ 行列の積と反交換関係，$\gamma^0\gamma^i$ と $\gamma^5=\ii\gamma^0\gamma^1\gamma^2\gamma^3$ の具体形}
+\begin{teisuu}
+  電子の質量 & $\melec$ & \qty{0.511}{\mega\electronvolt}\\
+  ミューオンの質量 & $m_\mu$ & \qty{106}{\mega\electronvolt}\\
+  荷電パイ中間子の質量 & $m_\pi$ & \qty{140}{\mega\electronvolt}\\
+\end{teisuu}
+ディラック表示の $\gamma$ 行列を $2\times2$ のブロックを成分とする行列として扱う。パウリ行列の積は要点整理の関係を使ってよい。
+  \begin{shoumon}
+    \item $(\gamma^0)^2$ と $(\gamma^1)^2$ を計算せよ。
+    \item $\gamma^0\gamma^1+\gamma^1\gamma^0$ と $\gamma^1\gamma^2+\gamma^2\gamma^1$ を計算せよ。
+    \item $\gamma^0\gamma^i$（$i=1,2,3$）をブロック行列で求めよ。
+    \item $\gamma^5=\ii\gamma^0\gamma^1\gamma^2\gamma^3$ を計算して，非対角のブロックに単位行列が並ぶ形になることを確かめよ。また $(\gamma^5)^2$ を求めよ。
+  \end{shoumon}
+\notekiroku{2026-12-13 A ◎◎◎△}
+\begin{kotaeutsushi}{2026-12-13}
+\toi{1}{◎}{}
+\begin{align*}
+(\gamma^{0})^{2}&=\begin{pmatrix}I&0\\0&-I\end{pmatrix}\begin{pmatrix}I&0\\0&-I\end{pmatrix}=\begin{pmatrix}I&0\\0&I\end{pmatrix}\\
+(\gamma^{1})^{2}&=\begin{pmatrix}0&\sigma_{1}\\-\sigma_{1}&0\end{pmatrix}\begin{pmatrix}0&\sigma_{1}\\-\sigma_{1}&0\end{pmatrix}=\begin{pmatrix}-\sigma_{1}^{2}&0\\0&-\sigma_{1}^{2}\end{pmatrix}\\
+&=\begin{pmatrix}-I&0\\0&-I\end{pmatrix}
+\end{align*}
+\toi{2}{◎}{}
+\begin{align*}
+\gamma^{0}\gamma^{1}&=\begin{pmatrix}I&0\\0&-I\end{pmatrix}\begin{pmatrix}0&\sigma_{1}\\-\sigma_{1}&0\end{pmatrix}=\begin{pmatrix}0&\sigma_{1}\\\sigma_{1}&0\end{pmatrix}&
+\gamma^{1}\gamma^{0}&=\begin{pmatrix}0&\sigma_{1}\\-\sigma_{1}&0\end{pmatrix}\begin{pmatrix}I&0\\0&-I\end{pmatrix}=\begin{pmatrix}0&-\sigma_{1}\\-\sigma_{1}&0\end{pmatrix}
+\end{align*}
+\[ \gamma^{0}\gamma^{1}+\gamma^{1}\gamma^{0}=0 \]
+\begin{align*}
+\gamma^{1}\gamma^{2}&=\begin{pmatrix}0&\sigma_{1}\\-\sigma_{1}&0\end{pmatrix}\begin{pmatrix}0&\sigma_{2}\\-\sigma_{2}&0\end{pmatrix}=\begin{pmatrix}-\sigma_{1}\sigma_{2}&0\\0&-\sigma_{1}\sigma_{2}\end{pmatrix}\\
+&=\begin{pmatrix}-\ii\sigma_{3}&0\\0&-\ii\sigma_{3}\end{pmatrix}\\
+\gamma^{2}\gamma^{1}&=\begin{pmatrix}0&\sigma_{2}\\-\sigma_{2}&0\end{pmatrix}\begin{pmatrix}0&\sigma_{1}\\-\sigma_{1}&0\end{pmatrix}=\begin{pmatrix}-\sigma_{2}\sigma_{1}&0\\0&-\sigma_{2}\sigma_{1}\end{pmatrix}\\
+&=\begin{pmatrix}\ii\sigma_{3}&0\\0&\ii\sigma_{3}\end{pmatrix}
+\end{align*}
+\[ \gamma^{1}\gamma^{2}+\gamma^{2}\gamma^{1}=0 \]
+\toi{3}{◎}{}
+\[ \gamma^{0}\gamma^{i}=\begin{pmatrix}I&0\\0&-I\end{pmatrix}\begin{pmatrix}0&\sigma_{i}\\-\sigma_{i}&0\end{pmatrix}=\begin{pmatrix}0&\sigma_{i}\\\sigma_{i}&0\end{pmatrix} \]
+\toi{4}{△}{未着手}
+\begin{align*}
+\gamma^{5}&=\ii\begin{pmatrix}I&0\\0&-I\end{pmatrix}\begin{pmatrix}0&\sigma_{1}\\-\sigma_{1}&0\end{pmatrix}\begin{pmatrix}0&\sigma_{2}\\-\sigma_{2}&0\end{pmatrix}\begin{pmatrix}0&\sigma_{3}\\-\sigma_{3}&0\end{pmatrix}\\
+&=\ii\begin{pmatrix}0&\sigma_{1}\\\sigma_{1}&0\end{pmatrix}\begin{pmatrix}-\sigma_{2}\sigma_{3}&0\\0&-\sigma_{2}\sigma_{3}\end{pmatrix}
+=\ii\begin{pmatrix}0&\sigma_{1}\\\sigma_{1}&0\end{pmatrix}\begin{pmatrix}-\ii\sigma_{1}&0\\0&-\ii\sigma_{1}\end{pmatrix}\\
+&=\ii\begin{pmatrix}0&-\ii\sigma_{1}^{2}\\-\ii\sigma_{1}^{2}&0\end{pmatrix}=\begin{pmatrix}0&I\\I&0\end{pmatrix}
+\end{align*}
+\nuke{$(\gamma^{5})^{2}$}
+\naze{$\gamma^{5}$ の計算は正しいが，問いの後半「また $(\gamma^{5})^{2}$ を求めよ」が無い。非対角のブロックどうしの積で $(\gamma^{5})^{2}=\begin{pmatrix}I\cdot I&0\\0&I\cdot I\end{pmatrix}=I$ となる（固有値は $\pm1$ で，カイラリティが $\pm1$ をとることに対応する）。}
+\end{kotaeutsushi}
+\begin{kizuki}
+\item \mae{第3回 問題6 (3)・問題5 (4)・12-10，第1回 問題4 (4)・10-23} (4) は「また $(\gamma^{5})^{2}$ を求めよ」の後半を書かずに終えた。1つの小問に「〜せよ」が2つあるときは，解き終えたら数えて両方に答えたかを確かめる（問題3 (3) の規格化も同じ）。
+\end{kizuki}
+\begin{tadashii}
+\houshin ブロック行列の積を計算する。パウリ行列は互いに交換しないので，積の順序を保ったまま $\sigma_i^2=I$ と $\sigma_1\sigma_2=-\sigma_2\sigma_1=\ii\sigma_3$（巡回）を使う。
+\keisan \shoumonkai{1} 対角のブロックだけの積と，非対角のブロックだけの積である。
+\[ (\gamma^0)^2=\begin{pmatrix}I^2&0\\0&(-I)^2\end{pmatrix}=I,\qquad (\gamma^1)^2=\begin{pmatrix}0&\sigma_1\\-\sigma_1&0\end{pmatrix}\begin{pmatrix}0&\sigma_1\\-\sigma_1&0\end{pmatrix}=\begin{pmatrix}-\sigma_1^2&0\\0&-\sigma_1^2\end{pmatrix}=-I \]
+ここで右辺の $I$ は $4\times4$ の単位行列である。
+\shoumonkai{2} それぞれの積を計算する。
+\[ \gamma^0\gamma^1=\begin{pmatrix}0&\sigma_1\\\sigma_1&0\end{pmatrix},\qquad \gamma^1\gamma^0=\begin{pmatrix}0&\sigma_1\\-\sigma_1&0\end{pmatrix}\begin{pmatrix}I&0\\0&-I\end{pmatrix}=\begin{pmatrix}0&-\sigma_1\\-\sigma_1&0\end{pmatrix} \]
+なので $\gamma^0\gamma^1+\gamma^1\gamma^0=0$ である。また
+\[ \gamma^1\gamma^2=\begin{pmatrix}-\sigma_1\sigma_2&0\\0&-\sigma_1\sigma_2\end{pmatrix},\qquad \gamma^2\gamma^1=\begin{pmatrix}-\sigma_2\sigma_1&0\\0&-\sigma_2\sigma_1\end{pmatrix} \]
+で，$\sigma_1\sigma_2+\sigma_2\sigma_1=\ii\sigma_3-\ii\sigma_3=0$ なので $\gamma^1\gamma^2+\gamma^2\gamma^1=0$ である。
+\shoumonkai{3} 上の $\gamma^0\gamma^1$ と同じ計算で，$\gamma^0$ は下のブロックの符号だけを反転させる。
+\[ \gamma^0\gamma^i=\begin{pmatrix}I&0\\0&-I\end{pmatrix}\begin{pmatrix}0&\sigma_i\\-\sigma_i&0\end{pmatrix}=\begin{pmatrix}0&\sigma_i\\\sigma_i&0\end{pmatrix} \]
+\shoumonkai{4} $\sigma_1\sigma_2=\ii\sigma_3$ と $\sigma_3^2=I$ を使って順に掛ける。
+\begin{align*}
+\gamma^1\gamma^2&=\begin{pmatrix}-\ii\sigma_3&0\\0&-\ii\sigma_3\end{pmatrix},\\
+\gamma^1\gamma^2\gamma^3&=\begin{pmatrix}-\ii\sigma_3&0\\0&-\ii\sigma_3\end{pmatrix}\begin{pmatrix}0&\sigma_3\\-\sigma_3&0\end{pmatrix}=\begin{pmatrix}0&-\ii I\\\ii I&0\end{pmatrix},\\
+\gamma^0\gamma^1\gamma^2\gamma^3&=\begin{pmatrix}I&0\\0&-I\end{pmatrix}\begin{pmatrix}0&-\ii I\\\ii I&0\end{pmatrix}=\begin{pmatrix}0&-\ii I\\-\ii I&0\end{pmatrix}
+\end{align*}
+これに $\ii$ を掛けると $\ii\cdot(-\ii)=1$ なので
+\[ \gamma^5=\ii\gamma^0\gamma^1\gamma^2\gamma^3=\begin{pmatrix}0&I\\I&0\end{pmatrix} \]
+となる。2乗すると非対角のブロックどうしの積で
+\[ (\gamma^5)^2=\begin{pmatrix}I\cdot I&0\\0&I\cdot I\end{pmatrix}=I \]
+である。
+\kotae{\shoumonkai{1} $(\gamma^0)^2=I$，$(\gamma^1)^2=-I$（$4\times4$ の単位行列） \shoumonkai{2} どちらも $0$ \shoumonkai{3} 対角のブロックが $0$，非対角のブロックがどちらも $\sigma_i$ \shoumonkai{4} $\gamma^5$ は非対角のブロックが $I$，$(\gamma^5)^2=I$}
+\kenzan (1)(2) は $\gamma^\mu\gamma^\nu+\gamma^\nu\gamma^\mu=2g^{\mu\nu}I$ の $g^{00}=1$，$g^{11}=-1$，$g^{01}=g^{12}=0$ と一致する。$(\gamma^5)^2=I$ なので $\gamma^5$ の固有値は $\pm1$ で，カイラリティが $\pm1$ をとることと整合する。
+\tsumazuki $\gamma^1\gamma^2$ の対角のブロックを $\sigma_2\sigma_1$ と逆順にすると符号が反転し，$\gamma^5$ の符号を誤る。ブロックの積でも左の行列のブロックを左に書く。
+\end{tadashii}
+\end{mondai}
+
+% toubun: kiroku\toubun\素粒子物理学\029_2026-12-13.tex
+\mondaibangou{2}
+\begin{mondai}{029-spin}{計算}{ハミルトニアン $\hat{H}_D$ の行列，スピン演算子と $\hat{\vect{s}}^2=3/4$，運動する粒子ではスピンが $\hat{H}_D$ と交換しないこと}
+\begin{teisuu}
+  電子の質量 & $\melec$ & \qty{0.511}{\mega\electronvolt}\\
+  ミューオンの質量 & $m_\mu$ & \qty{106}{\mega\electronvolt}\\
+  荷電パイ中間子の質量 & $m_\pi$ & \qty{140}{\mega\electronvolt}\\
+\end{teisuu}
+運動量 $\vect{p}=(p,0,0)$（$p>0$）の平面波 $\Psi=u\,\ee^{\ii(\vect{p}\cdot\vect{x}-Et)}$ を考える。この $\Psi$ に作用するとき，$\hat{H}_D$ の中の $\hat{\vect{p}}$ は $\vect{p}$ に置き換えてよい。
+  \begin{shoumon}
+    \item $\hat{H}_D$ を $4\times4$ 行列で書け。
+    \item $\hat{\vect{s}}^2=\hat{s}_x^2+\hat{s}_y^2+\hat{s}_z^2$ を計算し，スピン1/2の $s(s+1)$ と比べよ。
+    \item $[\hat{H}_D,\hat{s}_z]$ と $[\hat{H}_D,\hat{s}_y]$ を計算し，$\gamma^0\gamma^i$ を使って表せ。また，講義の公式 $[\hat{H}_D,\hat{\vect{s}}]=\ii\gamma^0\vect{\gamma}\times\hat{\vect{p}}$（$\vect{\gamma}=(\gamma^1,\gamma^2,\gamma^3)$）の $z$ 成分・$y$ 成分と一致することを確かめよ。
+    \item 粒子が静止している（$p=0$）とき，$[\hat{H}_D,\hat{\vect{s}}]$ はどうなるか。(3) と合わせて，スピンの $z$ 成分をエネルギーと同時に決定できるのはどのような場合かを述べよ。
+  \end{shoumon}
+\notekiroku{2026-12-13 B △◎○◎}
+\begin{kotaeutsushi}{2026-12-13}
+\toi{1}{△}{計算}
+\begin{align*}
+\hat{H}_{D}&=\begin{pmatrix}m&\vect{\sigma}\cdot\vect{p}\\\vect{\sigma}\cdot\vect{p}&-m\end{pmatrix}=\begin{pmatrix}m&p\sigma_{1}\\p\sigma_{1}&-m\end{pmatrix}\\
+&=\ayamari{\begin{pmatrix}m&m&0&p\\m&m&p&0\\0&p&-m&-m\\p&0&-m&-m\end{pmatrix}}{\begin{pmatrix}m&0&0&p\\0&m&p&0\\0&p&-m&0\\p&0&0&-m\end{pmatrix}}
+\end{align*}
+\naze{ブロックで書いた $m$ は $mI$（$2\times2$ の単位行列の $m$ 倍）なので，$4\times4$ に直すと対角のブロックは $\begin{pmatrix}m&0\\0&m\end{pmatrix}$ で，非対角の成分は $0$ である。ブロックの形 $\begin{pmatrix}m&p\sigma_{1}\\p\sigma_{1}&-m\end{pmatrix}$ までは正しい。}
+\toi{2}{◎}{}
+\begin{align*}
+\hat{s}_{x}^{2}&=\frac{1}{2}\begin{pmatrix}\sigma_{1}&0\\0&\sigma_{1}\end{pmatrix}\cdot\frac{1}{2}\begin{pmatrix}\sigma_{1}&0\\0&\sigma_{1}\end{pmatrix}=\frac{1}{4}\begin{pmatrix}\sigma_{1}^{2}&0\\0&\sigma_{1}^{2}\end{pmatrix}\\
+&=\frac{1}{4}I
+\end{align*}
+\[ \hat{s}_{y}^{2}=\frac{1}{4}I\qquad\hat{s}_{z}^{2}=\frac{1}{4}I\qquad\hat{\vect{s}}^{2}=\frac{3}{4}I\qquad\text{スピン $s=1/2$ の $s(s+1)=3/4$ と一致} \]
+\toi{3}{○}{記述}
+\begin{align*}
+\hat{H}_{D}\hat{s}_{z}&=\frac{1}{2}\begin{pmatrix}m&p\sigma_{1}\\p\sigma_{1}&-m\end{pmatrix}\begin{pmatrix}\sigma_{3}&0\\0&\sigma_{3}\end{pmatrix}=\frac{1}{2}\begin{pmatrix}m\sigma_{3}&p\sigma_{1}\sigma_{3}\\p\sigma_{1}\sigma_{3}&-m\sigma_{3}\end{pmatrix}\\
+&=\frac{1}{2}\begin{pmatrix}m\sigma_{3}&-\ii p\sigma_{2}\\-\ii p\sigma_{2}&-m\sigma_{3}\end{pmatrix}\\
+\hat{s}_{z}\hat{H}_{D}&=\frac{1}{2}\begin{pmatrix}\sigma_{3}&0\\0&\sigma_{3}\end{pmatrix}\begin{pmatrix}m&p\sigma_{1}\\p\sigma_{1}&-m\end{pmatrix}=\frac{1}{2}\begin{pmatrix}m\sigma_{3}&p\sigma_{3}\sigma_{1}\\p\sigma_{3}\sigma_{1}&-m\sigma_{3}\end{pmatrix}\\
+&=\frac{1}{2}\begin{pmatrix}m\sigma_{3}&\ii p\sigma_{2}\\\ii p\sigma_{2}&-m\sigma_{3}\end{pmatrix}
+\end{align*}
+\begin{align*}
+[\hat{H}_{D},\hat{s}_{z}]&=\frac{1}{2}\begin{pmatrix}0&-2\ii p\sigma_{2}\\-2\ii p\sigma_{2}&0\end{pmatrix}=-\ii p\begin{pmatrix}0&\sigma_{2}\\\sigma_{2}&0\end{pmatrix}\\
+&=-\ii p\gamma^{0}\gamma^{2}
+\end{align*}
+\[ [\hat{H}_{D},\hat{s}_{y}]=\ii p\gamma^{0}\gamma^{3}\qquad\nuke{\text{途中の計算}} \]
+\naze{$[\hat{H}_{D},\hat{s}_{y}]$ は結果だけで計算が無い（結果は正しい）。$\hat{s}_{z}$ と同じく，非対角のブロックが $\frac{1}{2}p(\sigma_{1}\sigma_{2}-\sigma_{2}\sigma_{1})=\frac{1}{2}p(2\ii\sigma_{3})=\ii p\sigma_{3}$ になる，という1行が要る。}
+\begin{align*}
+(\ii\gamma^{0}\vect{\gamma}\times\vect{p})_{y}&=\ii\gamma^{0}(\gamma^{3}p-\gamma^{1}\cdot0)=\ii p\gamma^{0}\gamma^{3}\\
+&=[\hat{H}_{D},\hat{s}_{y}]\\
+(\ii\gamma^{0}\vect{\gamma}\times\vect{p})_{z}&=\ii\gamma^{0}(\gamma^{1}\cdot0-\gamma^{2}p)=-\ii p\gamma^{0}\gamma^{2}\\
+&=[\hat{H}_{D},\hat{s}_{z}]
+\end{align*}
+\toi{4}{◎}{}
+\begin{align*}
+\hat{H}_{D}\hat{s}_{x}&=\frac{1}{2}\begin{pmatrix}m&p\sigma_{1}\\p\sigma_{1}&-m\end{pmatrix}\begin{pmatrix}\sigma_{1}&0\\0&\sigma_{1}\end{pmatrix}=\frac{1}{2}\begin{pmatrix}m\sigma_{1}&p\sigma_{1}^{2}\\p\sigma_{1}^{2}&-m\sigma_{1}\end{pmatrix}\\
+&=\frac{1}{2}\begin{pmatrix}m\sigma_{1}&p\\p&-m\sigma_{1}\end{pmatrix}\\
+\hat{s}_{x}\hat{H}_{D}&=\frac{1}{2}\begin{pmatrix}\sigma_{1}&0\\0&\sigma_{1}\end{pmatrix}\begin{pmatrix}m&p\sigma_{1}\\p\sigma_{1}&-m\end{pmatrix}=\frac{1}{2}\begin{pmatrix}m\sigma_{1}&p\sigma_{1}^{2}\\p\sigma_{1}^{2}&-m\sigma_{1}\end{pmatrix}\\
+&=\frac{1}{2}\begin{pmatrix}m\sigma_{1}&p\\p&-m\sigma_{1}\end{pmatrix}
+\end{align*}
+\[ [\hat{H}_{D},\hat{s}_{x}]=0\qquad p=0\text{ のとき}\quad[\hat{H}_{D},\hat{\vect{s}}]=0 \]
+$z$ 方向にのみ運動量をもつとき，スピンの $z$ 成分とエネルギーを同時に決定できる。
+\end{kotaeutsushi}
+\begin{kizuki}
+\item ブロック行列の $m$ や $E-m$ は単位行列の倍数（$mI$）なので，$4\times4$ に直すと対角にだけ入る。問題4 (1) では $E-m$ を正しく対角に置けている。書き直した後に $p=0$ と置いて，静止した粒子の $\hat{H}_{D}=\mathrm{diag}(m,m,-m,-m)$ に戻るかを見る（今回の行列では $m$ が非対角にも残るので気付ける）。
+\item 「同様に」で済ませる計算でも，結果を決める1行（ここでは非対角のブロック $\frac{1}{2}p(\sigma_{1}\sigma_{2}-\sigma_{2}\sigma_{1})=\ii p\sigma_{3}$）は書く。
+\end{kizuki}
+\begin{tadashii}
+\houshin $\vect{\sigma}\cdot\vect{p}=p\sigma_1$ を入れた $\hat{H}_D$ と $\hat{s}_i=\frac12\mathrm{diag}(\sigma_i,\sigma_i)$ の交換子をブロックごとに計算する。対角のブロック $\pm mI$ はどのパウリ行列とも交換するので，非対角のブロックだけが残る。
+\keisan \shoumonkai{1} $\vect{\sigma}\cdot\vect{p}=p\sigma_1$ なので
+\[ \hat{H}_D=\begin{pmatrix}mI&p\sigma_1\\p\sigma_1&-mI\end{pmatrix}=\begin{pmatrix}m&0&0&p\\0&m&p&0\\0&p&-m&0\\p&0&0&-m\end{pmatrix} \]
+である。
+\shoumonkai{2} 各成分の2乗は
+\[ \hat{s}_i^2=\frac14\mathrm{diag}(\sigma_i^2,\sigma_i^2)=\frac14I \]
+なので，3成分の和は
+\[ \hat{\vect{s}}^2=\frac34I \]
+で，$s=1/2$ の $s(s+1)=3/4$ と一致する。
+\shoumonkai{3} $\hat{s}_z=\frac12\mathrm{diag}(\sigma_3,\sigma_3)$ との積をブロックで書くと
+\[ \hat{H}_D\hat{s}_z=\frac12\begin{pmatrix}m\sigma_3&p\sigma_1\sigma_3\\p\sigma_1\sigma_3&-m\sigma_3\end{pmatrix},\qquad \hat{s}_z\hat{H}_D=\frac12\begin{pmatrix}m\sigma_3&p\sigma_3\sigma_1\\p\sigma_3\sigma_1&-m\sigma_3\end{pmatrix} \]
+である。$\sigma_3\sigma_1=\ii\sigma_2$，$\sigma_1\sigma_3=-\ii\sigma_2$ なので，差の非対角のブロックは $\frac12p(-2\ii\sigma_2)=-\ii p\sigma_2$ で
+\[ [\hat{H}_D,\hat{s}_z]=-\ii p\begin{pmatrix}0&\sigma_2\\\sigma_2&0\end{pmatrix}=-\ii p\gamma^0\gamma^2 \]
+となる。同様に $\hat{s}_y$ では非対角のブロックが
+\[ \frac12p(\sigma_1\sigma_2-\sigma_2\sigma_1)=\frac12p(2\ii\sigma_3)=\ii p\sigma_3 \]
+なので
+\[ [\hat{H}_D,\hat{s}_y]=\ii p\begin{pmatrix}0&\sigma_3\\\sigma_3&0\end{pmatrix}=\ii p\gamma^0\gamma^3 \]
+である。公式の側は，$\vect{p}=(p,0,0)$ で
+\[ (\vect{\gamma}\times\vect{p})_z=\gamma^1p_y-\gamma^2p_x=-p\gamma^2,\qquad (\vect{\gamma}\times\vect{p})_y=\gamma^3p_x-\gamma^1p_z=p\gamma^3 \]
+なので，$\ii\gamma^0(\vect{\gamma}\times\vect{p})_z=-\ii p\gamma^0\gamma^2$，$\ii\gamma^0(\vect{\gamma}\times\vect{p})_y=\ii p\gamma^0\gamma^3$ となり，上の結果と一致する。
+\shoumonkai{4} $p=0$ では $\hat{H}_D=\mathrm{diag}(mI,-mI)$ で，どのブロックも単位行列の定数倍なので，ブロック対角の $\hat{s}_i$ と交換し，$[\hat{H}_D,\hat{\vect{s}}]=0$ である。(3) から，$x$ 軸方向に運動する（$p\ne0$）と $[\hat{H}_D,\hat{s}_z]\ne0$ なので，この向きの運動では，スピンの $z$ 成分をエネルギーと同時に決定できるのは静止している場合だけである（運動方向に垂直な成分は決まらない）。一般の $\vect{p}$ では，公式の $z$ 成分 $\ii\gamma^0(\gamma^1p_y-\gamma^2p_x)$ が0になる $p_x=p_y=0$，すなわち静止しているか $z$ 軸に沿って運動する場合に交換する。$z$ 軸に沿って運動するとき，$\hat{s}_z$ はヘリシティ（$z$ 軸の負の向きに進むなら $-\hat{h}$）であり，ヘリシティが $\hat{H}_D$ と交換することと整合する。
+\kotae{\shoumonkai{1} 対角のブロックが $mI$ と $-mI$，非対角のブロックが $p\sigma_1$ \shoumonkai{2} $\hat{\vect{s}}^2=(3/4)I$，$s(s+1)=3/4$ と一致 \shoumonkai{3} $[\hat{H}_D,\hat{s}_z]=-\ii p\gamma^0\gamma^2$，$[\hat{H}_D,\hat{s}_y]=\ii p\gamma^0\gamma^3$（公式と一致） \shoumonkai{4} $[\hat{H}_D,\hat{\vect{s}}]=0$。$x$ 軸方向の運動では，$s_z$ をエネルギーと同時に決められるのは静止しているときだけ（一般には，静止しているか $z$ 軸に沿って運動するとき）}
+\kenzan 交換子は $p$ に比例し，$p\to0$ で0になって (4) とつながる。$\hat{H}_D$ と $\hat{s}_z$ はエルミートなので交換子は反エルミートであり，$\gamma^0\gamma^2$ がエルミートであることから $-\ii p\gamma^0\gamma^2$ が反エルミートであることと整合する。
+\tsumazuki $\sigma_1\sigma_3$ の符号を $+\ii\sigma_2$ と取り違えやすい。$\sigma_1\sigma_2=\ii\sigma_3$ の添字を巡回させた $\sigma_3\sigma_1=\ii\sigma_2$ から，逆順は符号が反転する。
+\end{tadashii}
+\end{mondai}
+
+% toubun: kiroku\toubun\素粒子物理学\030_2026-12-13.tex
+\mondaibangou{3}
+\begin{mondai}{030-chi}{計算}{ヘリシティの固有値方程式，2成分スピノール $\chi_\pm$ と位相の任意性，$\chi_+$ と $\chi_-$ の直交，第3回の傾いた向きのスピン状態との対応}
+\begin{teisuu}
+  電子の質量 & $\melec$ & \qty{0.511}{\mega\electronvolt}\\
+  ミューオンの質量 & $m_\mu$ & \qty{106}{\mega\electronvolt}\\
+  荷電パイ中間子の質量 & $m_\pi$ & \qty{140}{\mega\electronvolt}\\
+\end{teisuu}
+ヘリシティの固有値方程式 $\hat{h}\Psi=h\Psi$ の上の2成分は，$\vect{p}$ の向きの単位ベクトルを $\vect{n}$ として $\frac12(\vect{\sigma}\cdot\vect{n})u_A=hu_A$ である。
+  \begin{shoumon}
+    \item $\vect{p}$ が $y$ 軸の正の向き（$\vect{n}=(0,1,0)$）のとき，固有値 $h$ と，規格化した固有ベクトル $u_A$ を求めよ。
+    \item (1) の結果を，要点整理の $\chi_\pm$ で $\theta=\pi/2$，$\phi=\pi/2$ としたものと比べよ。違いがあれば，それが物理的に問題にならない理由を述べよ。
+    \item 一般の $\theta,\phi$ で $\chi_+^\dagger\chi_-=0$ と $\chi_\pm^\dagger\chi_\pm=1$ を示せ。
+    \item $\phi=0$ の $\chi_+$ は，第3回の「$z$ 軸から $x$ 軸の側へ $\theta$ 傾けた向きの上向きスピン」の状態と同じである。$\chi_+$ をスピン1/2の状態とみなしてスピンの $z$ 成分を測ったとき，$+1/2$ が得られる確率を $\theta$ で表し，$\theta=\ang{60}$ での値を求めよ。
+  \end{shoumon}
+\notekiroku{2026-12-13 A ◎◎△◎}
+\begin{kotaeutsushi}{2026-12-13}
+\toi{1}{◎}{}
+\[ \frac{1}{2}(1\cdot\sigma_{2})u_{A}=hu_{A}\qquad\begin{pmatrix}0&-\frac{\ii}{2}\\\frac{\ii}{2}&0\end{pmatrix}u_{A}\qquad\begin{vmatrix}-h&-\frac{\ii}{2}\\\frac{\ii}{2}&-h\end{vmatrix}=h^{2}-\frac{1}{4}=0\qquad\therefore h=\pm\frac{1}{2} \]
+i) $h_{+}=1/2$ のとき
+\[ \frac{1}{2}\begin{pmatrix}-1&-\ii\\\ii&-1\end{pmatrix}u_{A+}=0\qquad u_{A+}=\frac{1}{\sqrt{2}}\begin{pmatrix}1\\\ii\end{pmatrix} \]
+ii) $h_{-}=-1/2$ のとき
+\[ \frac{1}{2}\begin{pmatrix}1&-\ii\\\ii&1\end{pmatrix}u_{A-}=0\qquad u_{A-}=\frac{1}{\sqrt{2}}\begin{pmatrix}1\\-\ii\end{pmatrix} \]
+\[ h=\pm\frac{1}{2}\qquad u_{A}=\frac{1}{\sqrt{2}}\begin{pmatrix}1\\\pm\ii\end{pmatrix} \]
+\toi{2}{◎}{}
+$\theta=\pi/2$，$\phi=\pi/2$
+\[ \chi_{+}=\begin{pmatrix}\cos\frac{\pi}{4}\\\sin\frac{\pi}{4}\,\ee^{\ii\pi/2}\end{pmatrix}=\frac{1}{\sqrt{2}}\begin{pmatrix}1\\\ii\end{pmatrix}\qquad\chi_{-}=\begin{pmatrix}-\sin\frac{\pi}{4}\\\cos\frac{\pi}{4}\,\ee^{\ii\pi/2}\end{pmatrix}=\frac{1}{\sqrt{2}}\begin{pmatrix}-1\\\ii\end{pmatrix} \]
+位相が違うだけなので，物理的に問題ない。
+\toi{3}{△}{未着手}
+\begin{align*}
+\chi_{+}^{\dagger}\chi_{-}&=\begin{pmatrix}\cos\frac{\theta}{2}&\sin\frac{\theta}{2}\,\ee^{-\ii\phi}\end{pmatrix}\begin{pmatrix}-\sin\frac{\theta}{2}\\\cos\frac{\theta}{2}\,\kakimachigai{\ee^{\ii\theta/2}}{\ee^{\ii\phi}}\end{pmatrix}\\
+&=\cos\frac{\theta}{2}\left(-\sin\frac{\theta}{2}\right)+\sin\frac{\theta}{2}\cos\frac{\theta}{2}=0\\
+\chi_{-}^{\dagger}\chi_{+}&=\begin{pmatrix}-\sin\frac{\theta}{2}&\cos\frac{\theta}{2}\,\ee^{-\ii\phi}\end{pmatrix}\begin{pmatrix}\cos\frac{\theta}{2}\\\sin\frac{\theta}{2}\,\ee^{\ii\phi}\end{pmatrix}\\
+&=-\sin\frac{\theta}{2}\cos\frac{\theta}{2}+\cos\frac{\theta}{2}\sin\frac{\theta}{2}=0
+\end{align*}
+\nuke{$\chi_{\pm}^{\dagger}\chi_{\pm}=1$}
+\naze{直交は正しく示せているが，問いの後半「$\chi_{\pm}^{\dagger}\chi_{\pm}=1$ を示せ」が無い。$\chi_{+}^{\dagger}\chi_{+}=\cos^{2}(\theta/2)+\sin^{2}(\theta/2)\,\ee^{-\ii\phi}\ee^{\ii\phi}=1$，$\chi_{-}^{\dagger}\chi_{-}=\sin^{2}(\theta/2)+\cos^{2}(\theta/2)=1$ を書く。$\chi_{-}^{\dagger}\chi_{+}$ は $\chi_{+}^{\dagger}\chi_{-}$ の複素共役なので，計算し直さなくても $0$ である。}
+\toi{4}{◎}{}
+\begin{align*}
+\chi_{+}\big|_{\phi=0}&=\begin{pmatrix}\cos\frac{\theta}{2}\\\sin\frac{\theta}{2}\end{pmatrix}=\ket{\theta}\\
+&=\cos\frac{\theta}{2}\ket{1/2,+1/2}+\sin\frac{\theta}{2}\ket{1/2,-1/2}
+\end{align*}
+\[ \frac{\cos^{2}\frac{\theta}{2}}{\cos^{2}\frac{\theta}{2}+\sin^{2}\frac{\theta}{2}}=\cos^{2}\frac{\theta}{2}\qquad\theta=\ang{60}\text{ のとき }\frac{3}{4} \]
+\end{kotaeutsushi}
+\begin{kizuki}
+\item \mae{第3回 問題6 (3)・12-10} (3) は「$\chi_{+}^{\dagger}\chi_{-}=0$ と $\chi_{\pm}^{\dagger}\chi_{\pm}=1$ を示せ」の後半（規格化）を書かず，代わりに $\chi_{+}^{\dagger}\chi_{-}$ の複素共役にすぎない $\chi_{-}^{\dagger}\chi_{+}$ を計算した。問題1 (4) と同じく，「〜と〜を示せ」は示す式を先に書き出してから解き，最後に1つずつ消し込む。
+\end{kizuki}
+\begin{tadashii}
+\houshin $\vect{n}=(0,1,0)$ では $\vect{\sigma}\cdot\vect{n}=\sigma_2$ なので，$\sigma_2$ の固有値問題を解く。固有ベクトルは全体の位相の分だけ任意であることを使って $\chi_\pm$ と比べる。確率は第3回と同じく係数の絶対値の2乗である。
+\keisan \shoumonkai{1} $\sigma_2$ の固有値を $\lambda$ とすると
+\[ \det\begin{pmatrix}-\lambda&-\ii\\\ii&-\lambda\end{pmatrix}=\lambda^2-(-\ii)(\ii)=\lambda^2-1=0 \]
+より $\lambda=\pm1$ で，$h=\lambda/2=\pm1/2$ である。$\lambda=1$ では1行目の $-a-\ii b=0$ から $b=\ii a$，$\lambda=-1$ では $a-\ii b=0$ から $b=-\ii a$ なので，規格化すると
+\[ h=+\frac12:\ u_A=\frac{1}{\sqrt2}\begin{pmatrix}1\\\ii\end{pmatrix},\qquad h=-\frac12:\ u_A=\frac{1}{\sqrt2}\begin{pmatrix}1\\-\ii\end{pmatrix} \]
+である。確かめると $\sigma_2(1,\ii)^{\mathsf{T}}=((-\ii)\ii,\ii)^{\mathsf{T}}=(1,\ii)^{\mathsf{T}}$ である。
+\shoumonkai{2} $\theta=\pi/2$，$\phi=\pi/2$ では
+\[ \cos\frac{\theta}{2}=\sin\frac{\theta}{2}=\frac{1}{\sqrt2},\qquad \ee^{\ii\phi}=\ii \]
+なので
+\[ \chi_+=\frac{1}{\sqrt2}\begin{pmatrix}1\\\ii\end{pmatrix},\qquad \chi_-=\frac{1}{\sqrt2}\begin{pmatrix}-1\\\ii\end{pmatrix}=-\frac{1}{\sqrt2}\begin{pmatrix}1\\-\ii\end{pmatrix} \]
+である。$\chi_+$ は (1) と一致し，$\chi_-$ は (1) と全体の符号 $-1$ だけが違う。固有ベクトルは定数倍しても同じ固有値の固有ベクトルであり，絶対値1の位相を掛けても規格化も確率も変わらないので，同じ状態を表す。
+\shoumonkai{3} 複素共役をとって内積を計算すると
+\begin{align*}
+\chi_+^\dagger\chi_-&=\cos\frac{\theta}{2}\left(-\sin\frac{\theta}{2}\right)+\sin\frac{\theta}{2}\,\ee^{-\ii\phi}\cos\frac{\theta}{2}\,\ee^{\ii\phi}=0,\\
+\chi_\pm^\dagger\chi_\pm&=\cos^2\frac{\theta}{2}+\sin^2\frac{\theta}{2}=1
+\end{align*}
+である。
+\shoumonkai{4} $\chi_+$ は
+\[ \chi_+=\cos\frac{\theta}{2}\ket{1/2,+1/2}+\sin\frac{\theta}{2}\,\ee^{\ii\phi}\ket{1/2,-1/2} \]
+と展開でき，規格化されているので，$+1/2$ が得られる確率は係数の絶対値の2乗 $\cos^2(\theta/2)$ である。$\theta=\ang{60}$ では $\cos^2\ang{30}=3/4$ である。
+\kotae{\shoumonkai{1} $h=+1/2$：$(1,\ii)^{\mathsf{T}}/\sqrt2$，$h=-1/2$：$(1,-\ii)^{\mathsf{T}}/\sqrt2$ \shoumonkai{2} $\chi_+$ は一致，$\chi_-$ は全体の符号だけが違い同じ状態 \shoumonkai{3} 計算のとおり \shoumonkai{4} $\cos^2(\theta/2)$，$\theta=\ang{60}$ で $3/4$}
+\kenzan (4) は $\theta=0$（$\vect{p}$ が $z$ 軸の正の向き）で確率1，$\theta=\pi$ で0となり，ヘリシティ $+1/2$ のスピンが運動方向を向くことと整合する。(1) で $p_y$ 方向の上向きスピン $(1,\ii)/\sqrt2$ の $s_z$ の確率は $1/2$ で，(4) の $\theta=\pi/2$ と一致する。
+\end{tadashii}
+\end{mondai}
+
+% toubun: kiroku\toubun\素粒子物理学\031_2026-12-13.tex
+\mondaibangou{4}
+\begin{mondai}{031-norm}{計算}{平面波解がディラック方程式を満たすこと，$u_A$ と $u_B$ の関係，規格化 $u^\dagger u=2E$ から $N=\sqrt{E+m}$ を決めること}
+\begin{teisuu}
+  電子の質量 & $\melec$ & \qty{0.511}{\mega\electronvolt}\\
+  ミューオンの質量 & $m_\mu$ & \qty{106}{\mega\electronvolt}\\
+  荷電パイ中間子の質量 & $m_\pi$ & \qty{140}{\mega\electronvolt}\\
+\end{teisuu}
+$z$ 軸の正の向きに運動量の大きさ $p$ で進む，エネルギー $E=\sqrt{p^2+m^2}>0$ の粒子の解 $u_\uparrow=N(1,0,\kappa,0)^{\mathsf{T}}$（$\kappa=p/(E+m)$，$N>0$）を考える。
+  \begin{shoumon}
+    \item $p_\mu=(E,-\vect{p})$，$\vect{p}=(0,0,p)$ として，$\gamma^\mu p_\mu-m$ を $4\times4$ 行列で書け。
+    \item $(\gamma^\mu p_\mu-m)u_\uparrow=0$ を確かめよ。途中で $E^2-p^2=m^2$ をどこで使うかを示せ。
+    \item $u_\uparrow^\dagger u_\uparrow=2E$ となるように $N$ を決めよ。
+  \end{shoumon}
+\notekiroku{2026-12-13 S ◎◎◎}
+\begin{kotaeutsushi}{2026-12-13}
+\toi{1}{◎}{}
+\begin{align*}
+\gamma^{\mu}p_{\mu}&=\gamma^{0}E+\gamma^{1}\cdot0+\gamma^{2}\cdot0+\gamma^{3}(-p)=E\gamma^{0}-p\gamma^{3}\\
+&=\begin{pmatrix}E&0\\0&-E\end{pmatrix}-p\begin{pmatrix}0&\sigma_{3}\\-\sigma_{3}&0\end{pmatrix}=\begin{pmatrix}E&-p\sigma_{3}\\p\sigma_{3}&-E\end{pmatrix}
+\end{align*}
+\begin{align*}
+\gamma^{\mu}p_{\mu}-m&=\begin{pmatrix}E-m&-p\sigma_{3}\\p\sigma_{3}&-E-m\end{pmatrix}=\begin{pmatrix}E-m&0&-p&0\\0&E-m&0&p\\p&0&-E-m&0\\0&-p&0&-E-m\end{pmatrix}
+\end{align*}
+\toi{2}{◎}{}
+\begin{align*}
+(\gamma^{\mu}p_{\mu}-m)u_{\uparrow}&=N\begin{pmatrix}E-m&0&-p&0\\0&E-m&0&p\\p&0&-E-m&0\\0&-p&0&-E-m\end{pmatrix}\begin{pmatrix}1\\0\\\kappa\\0\end{pmatrix}
+=N\begin{pmatrix}E-m-p\kappa\\0\\p-(E+m)\kappa\\0\end{pmatrix}\\
+&=N\begin{pmatrix}E-m-\frac{p^{2}}{E+m}\\0\\p-p\\0\end{pmatrix}=N\begin{pmatrix}\frac{E^{2}-m^{2}-p^{2}}{E+m}\\0\\0\\0\end{pmatrix}\\
+&=0\qquad(\leftarrow E^{2}-p^{2}=m^{2})
+\end{align*}
+\toi{3}{◎}{}
+\begin{align*}
+u_{\uparrow}^{\dagger}u_{\uparrow}&=N^{2}\begin{pmatrix}1&0&\kappa&0\end{pmatrix}\begin{pmatrix}1\\0\\\kappa\\0\end{pmatrix}=N^{2}(1+\kappa^{2})\\
+&=N^{2}\left(1+\left(\frac{p}{E+m}\right)^{2}\right)=N^{2}\frac{E^{2}+2mE+m^{2}+p^{2}}{(E+m)^{2}}\\
+&=N^{2}\frac{2E^{2}+2mE}{(E+m)^{2}}=N^{2}\frac{2E}{E+m}\\
+&=2E\left(\frac{N^{2}}{E+m}\right)
+\end{align*}
+\[ \therefore N^{2}=E+m\qquad N=\sqrt{E+m} \]
+\end{kotaeutsushi}
+\end{mondai}
+
+\noteowari
+\end{document}
