@@ -1,0 +1,34 @@
+% 素粒子物理学 素粒子物理学-4 問題6（033-hsq） 解いた日 2026-12-15
+%% kotae
+\toi{1}{◎}{}
+\begin{align*}
+\vect{\sigma}\cdot\vect{p}&=p_{1}\sigma_{1}+p_{2}\sigma_{2}+p_{3}\sigma_{3}\\
+(\vect{\sigma}\cdot\vect{p})^{2}&=(p_{1}\sigma_{1})^{2}+(p_{2}\sigma_{2})^{2}+(p_{3}\sigma_{3})^{2}\\
+&\qquad+p_{1}p_{2}(\sigma_{1}\sigma_{2}+\sigma_{2}\sigma_{1})+p_{2}p_{3}(\sigma_{2}\sigma_{3}+\sigma_{3}\sigma_{2})+p_{3}p_{1}(\sigma_{3}\sigma_{1}+\sigma_{1}\sigma_{3})\\
+&=(p_{1}^{2}+p_{2}^{2}+p_{3}^{2})I+0+0+0=\vect{p}^{2}I
+\end{align*}
+\toi{2}{◎}{}
+\begin{align*}
+(\hat{H}_{D})^{2}&=\begin{pmatrix}mI&\vect{\sigma}\cdot\vect{p}\\\vect{\sigma}\cdot\vect{p}&-mI\end{pmatrix}\begin{pmatrix}mI&\vect{\sigma}\cdot\vect{p}\\\vect{\sigma}\cdot\vect{p}&-mI\end{pmatrix}=\begin{pmatrix}m^{2}I+(\vect{\sigma}\cdot\vect{p})^{2}&0\\0&(\vect{\sigma}\cdot\vect{p})^{2}+m^{2}I\end{pmatrix}\\
+&=\begin{pmatrix}(\vect{p}^{2}+m^{2})I&0\\0&(\vect{p}^{2}+m^{2})I\end{pmatrix}=(\vect{p}^{2}+m^{2})\begin{pmatrix}1&0&0&0\\0&1&0&0\\0&0&1&0\\0&0&0&1\end{pmatrix}
+\end{align*}
+\toi{3}{△}{計算}
+$\hat{H}_{D}$ の固有値を $\lambda$，固有状態を $\phi$ とする。$\hat{H}_{D}\phi=\lambda\phi$ に左から $\hat{H}_{D}$ を作用させる。
+\begin{align*}
+(\hat{H}_{D})^{2}\phi&=\lambda\hat{H}_{D}\phi=\lambda^{2}\phi\\
+\therefore(\vect{p}^{2}+m^{2})\phi&=\lambda^{2}\phi\qquad\therefore\lambda=\pm\sqrt{\vect{p}^{2}+m^{2}}
+\end{align*}
+\begin{align*}
+\ii\partial_{t}\Psi&=\hat{H}_{D}\Psi\\
+-\partial_{t}^{2}\Psi&=\ayamari{\pm\sqrt{\vect{p}^{2}+m^{2}}}{\hat{H}_{D}}(\ii\partial_{t}\Psi)=(\vect{p}^{2}+m^{2})\Psi
+\end{align*}
+\naze{$\hat{H}_{D}$ を固有値 $\pm\sqrt{\vect{p}^{2}+m^{2}}$ に置き換えられるのは $\Psi$ がエネルギーの固有状態のときだけで，一般の解では使えない。$\hat{H}_{D}$ は時間を含まないので $\ii\partial_{t}$ と交換し，$(\ii\partial_{t})^{2}\Psi=\ii\partial_{t}\hat{H}_{D}\Psi=\hat{H}_{D}(\ii\partial_{t}\Psi)=\hat{H}_{D}^{2}\Psi$ とする。$\hat{\vect{p}}=-\ii\nabla$ の成分は互いに交換するので，(2) は演算子でも成り立ち $\hat{H}_{D}^{2}=\hat{\vect{p}}^{2}+m^{2}$ である。}
+\begin{align*}
+&\therefore\ \ayamari{-\partial_{t}^{2}}{\partial_{t}^{2}\Psi}+(\vect{p}^{2}+m^{2})\Psi=0\\
+&(-\partial_{t}^{2}+\ayamari{\nabla^{2}}{(-\nabla^{2})}+m^{2})\Psi=0\\
+&(\partial^{\mu}\partial_{\mu}+m^{2})\Psi=0\qquad\text{クライン・ゴルドン方程式を満たす}
+\end{align*}
+\naze{$-\partial_{t}^{2}\Psi=(\hat{\vect{p}}^{2}+m^{2})\Psi$ を移項すると $\partial_{t}^{2}\Psi+(\hat{\vect{p}}^{2}+m^{2})\Psi=0$ で，$\hat{\vect{p}}^{2}=(-\ii\nabla)^{2}=-\nabla^{2}$ なので $(\partial_{t}^{2}-\nabla^{2}+m^{2})\Psi=0$ となる。計量 $(+,-,-,-)$ では $\partial^{\mu}\partial_{\mu}=\partial_{t}^{2}-\nabla^{2}$ なのでこれがクライン・ゴルドン方程式である。答案の2行目は $(-\partial^{\mu}\partial_{\mu}+m^{2})\Psi=0$ で，最後の行は符号の誤りが打ち消し合って目標の式に合っただけである。前半の固有値は，固有状態が $\phi\neq0$ なので $\lambda^{2}=\vect{p}^{2}+m^{2}$ と言える，と一言添える。}
+%% kizuki
+\item \mae{第1回 問題2 (4)・10-23} 4元の量の符号を誤った（前回は下付きの $p_{\mu}$ の空間成分の符号）。計量 $(+,-,-,-)$ で $\partial^{\mu}\partial_{\mu}=\partial_{t}^{2}-\nabla^{2}$，$\hat{\vect{p}}^{2}=(-\ii\nabla)^{2}=-\nabla^{2}$ である。書き終えたら平面波 $\ee^{\ii(\vect{p}\cdot\vect{x}-Et)}$ を代入し，$-E^{2}+\vect{p}^{2}+m^{2}=0$ になるかで符号を確かめる（答案の2行目では $-(-E^{2})-\vect{p}^{2}+m^{2}$ となり合わない）。
+\item 一般の解についての式では，演算子を固有値に置き換えない。$\hat{H}_{D}$ が時間を含まず $\ii\partial_{t}$ と交換することを使って $(\ii\partial_{t})^{2}\Psi=\hat{H}_{D}^{2}\Psi$ とし，(2) の結果 $\hat{H}_{D}^{2}=\hat{\vect{p}}^{2}+m^{2}$ につなぐ。

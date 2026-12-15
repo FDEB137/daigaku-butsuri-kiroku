@@ -1,0 +1,51 @@
+% 素粒子物理学 素粒子物理学-4 問題9（035-anti） 解いた日 2026-12-15
+%% kotae
+\toi{1}{○}{記述}
+\[ \exp[\ii(\vect{p}\cdot\vect{x}-Et)]=\exp[\ii(-\vect{p}_{0}\cdot\vect{x}+E_{0}t)]=\exp[-\ii(\vect{p}_{0}\cdot\vect{x}-E_{0}t)] \]
+エネルギー $E_{0}$ の粒子の時間軸を反転したものと読めるから。
+\naze{結論だけで，時間の反転と読める根拠の式が無い（答案に必要な論点）。最初の形を $\exp[\ii(\vect{p}\cdot\vect{x}-E_{0}(-t))]$ と書けば，正のエネルギー $E_{0}$・運動量 $\vect{p}$ の粒子の平面波で $t$ を $-t$ に替えたものであることが式で示せる。書き直した後の形は，エネルギー $E_{0}>0$・運動量 $\vect{p}_{0}$ で時間を順行する反粒子の平面波である。}
+\toi{2}{◎}{}
+\[ \Psi=v\exp[\ii p_{\mu}x^{\mu}]\qquad(\ii\gamma^{\mu}\partial_{\mu}-m)\Psi=0 \]
+\begin{align*}
+\ii\gamma^{\mu}\partial_{\mu}\Psi&=\ii\gamma^{\mu}\cdot\ii p_{\mu}\Psi=-\gamma^{\mu}p_{\mu}\Psi\\
+(\ii\gamma^{\mu}\partial_{\mu}-m)\Psi&=-(\gamma^{\mu}p_{\mu}+m)\Psi=0
+\end{align*}
+\[ \therefore(\gamma^{\mu}p_{\mu}+m)\Psi=0 \]
+\toi{3}{○}{記述}
+\begin{align*}
+\gamma^{\mu}p_{\mu}&=\gamma^{0}p_{0}-\sum_{i}\gamma^{i}p^{i}=\begin{pmatrix}p_{0}&0\\0&-p_{0}\end{pmatrix}+\sum_{i}\begin{pmatrix}0&-p^{i}\sigma_{i}\\p^{i}\sigma_{i}&0\end{pmatrix}\\
+&=\begin{pmatrix}E&0\\0&-E\end{pmatrix}+\begin{pmatrix}0&-\vect{\sigma}\cdot\vect{p}\\\vect{\sigma}\cdot\vect{p}&0\end{pmatrix}
+\end{align*}
+\[ (\gamma^{\mu}p_{\mu}+m)\begin{pmatrix}v_{A}\\v_{B}\end{pmatrix}=\begin{pmatrix}(E+m)I&-\vect{\sigma}\cdot\vect{p}\\\vect{\sigma}\cdot\vect{p}&(-E+m)I\end{pmatrix}\begin{pmatrix}v_{A}\\v_{B}\end{pmatrix}=0 \]
+\[ (E+m)v_{A}-(\vect{\sigma}\cdot\vect{p})v_{B}=0\qquad\therefore v_{A}=\frac{(\vect{\sigma}\cdot\vect{p})v_{B}}{E+m} \]
+$v_{B}=\chi_{-}$ のとき
+\[ v=\begin{pmatrix}\frac{\vect{\sigma}\cdot\vect{p}}{E+m}\chi_{-}\\\chi_{-}\end{pmatrix}=-\frac{\vect{\sigma}\cdot\vect{p}}{\abs{\vect{p}}}\begin{pmatrix}\frac{-p}{E+m}\chi_{-}\\\chi_{-}\end{pmatrix}\qquad\text{規格化因子を除いて $v_{\uparrow}$ と一致} \]
+$v_{B}=\chi_{+}$ のとき
+\[ v=\begin{pmatrix}\frac{\vect{\sigma}\cdot\vect{p}}{E+m}\chi_{+}\\\chi_{+}\end{pmatrix}=\frac{\vect{\sigma}\cdot\vect{p}}{\abs{\vect{p}}}\begin{pmatrix}\frac{p}{E+m}\chi_{+}\\\chi_{+}\end{pmatrix}\qquad\text{規格化因子を除いて $v_{\downarrow}$ と一致} \]
+\naze{$v_{A}$ を出すときに $E>0$ なので $E+m\neq0$ で割れること（$E-m$ で割る形は $p\to0$ で使えない）と，下の行 $(\vect{\sigma}\cdot\vect{p})v_{A}+(m-E)v_{B}=0$ が，代入すると $(\vect{p}^{2}-E^{2}+m^{2})v_{B}/(E+m)=0$ で自動的に満たされることが無い（答案に必要な論点）。なお前に付けた $\mp\vect{\sigma}\cdot\vect{p}/\abs{\vect{p}}$ は $\chi_{\mp}$ に作用すると $1$ なので要らず，$(\vect{\sigma}\cdot\vect{p})\chi_{\pm}=\pm p\chi_{\pm}$ を使ったと書けば十分である。}
+\toi{4}{◎}{}
+\[ \chi_{+}=\begin{pmatrix}\cos0\\\sin0\,\ee^{\ii\phi}\end{pmatrix}=\begin{pmatrix}1\\0\end{pmatrix}\qquad v_{\downarrow}=N\begin{pmatrix}\kappa\\0\\1\\0\end{pmatrix}\qquad\kappa=\frac{p}{E+m} \]
+\begin{align*}
+\hat{H}_{D}\Psi&=\begin{pmatrix}m&\vect{\sigma}\cdot\hat{\vect{p}}\\\vect{\sigma}\cdot\hat{\vect{p}}&-m\end{pmatrix}v_{\downarrow}\exp(\ii p_{\mu}x^{\mu})\\
+&=\begin{pmatrix}m&-\ii(\vect{\sigma}\cdot\nabla)\\-\ii(\vect{\sigma}\cdot\nabla)&-m\end{pmatrix}v_{\downarrow}\exp(\ii p_{\mu}x^{\mu})
+\end{align*}
+\begin{align*}
+-\ii(\vect{\sigma}\cdot\nabla)\exp(\ii p_{\mu}x^{\mu})&=-\ii\left(\sigma_{1}\pdv{}{x^{1}}+\sigma_{2}\pdv{}{x^{2}}+\sigma_{3}\pdv{}{x^{3}}\right)\exp(\ii p_{\mu}x^{\mu})\\
+&=-\ii(\ii p_{1}\sigma_{1}+\ii p_{2}\sigma_{2}+\ii p_{3}\sigma_{3})\exp(\ii p_{\mu}x^{\mu})\\
+&=-(p^{1}\sigma_{1}+p^{2}\sigma_{2}+p^{3}\sigma_{3})\exp(\ii p_{\mu}x^{\mu})=-(\vect{\sigma}\cdot\vect{p})\exp(\ii p_{\mu}x^{\mu})
+\end{align*}
+\begin{align*}
+\hat{H}_{D}\Psi&=\begin{pmatrix}m&-(\vect{\sigma}\cdot\vect{p})\\-(\vect{\sigma}\cdot\vect{p})&-m\end{pmatrix}v_{\downarrow}\exp(\ii p_{\mu}x^{\mu})\\
+&=\begin{pmatrix}m&0&-p&0\\0&m&0&p\\-p&0&-m&0\\0&p&0&-m\end{pmatrix}\begin{pmatrix}\kappa\\0\\1\\0\end{pmatrix}N\exp(\ii p_{\mu}x^{\mu})=\begin{pmatrix}m\kappa-p\\0\\-p\kappa-m\\0\end{pmatrix}N\exp(\ii p_{\mu}x^{\mu})\\
+&=\begin{pmatrix}-\frac{Ep}{E+m}\\0\\-E\\0\end{pmatrix}N\exp(\ii p_{\mu}x^{\mu})=\kakimachigai{-EE}{-E}\,v_{\downarrow}\exp(\ii p_{\mu}x^{\mu})
+\end{align*}
+\begin{align*}
+\ii\partial_{t}\Psi&=\ii v_{\downarrow}\cdot\partial_{t}(\exp(\ii p_{\mu}x^{\mu}))=\ii E\cdot\ii v_{\downarrow}\exp(\ii p_{\mu}x^{\mu})\\
+&=-Ev_{\downarrow}\exp(\ii p_{\mu}x^{\mu})\qquad\text{より一致}
+\end{align*}
+$v_{\downarrow}$ は反粒子なので，$\ii\partial_{t}$ を作用させるとエネルギーは負として求まる。
+\[ \hat{E}_{v}\Psi=-\ii\partial_{t}\Psi=Ev_{\downarrow}\exp(\ii p_{\mu}x^{\mu}) \]
+反粒子の演算子を使うと正で求まる。絶対値は同じ。
+%% kizuki
+\item 「〜と読める」「〜と一致する」を説明するときは，読み方が見える形の式を1行書く。(1) では指数を $\vect{p}\cdot\vect{x}-E_{0}(-t)$ と書けば，$t\to-t$ がそのまま式に出る。
+\item \mae{第3回 問題8 (2)・12-10} 前回は固有ベクトルの成分を選べる理由と規格化の確認を書かなかった。今回も2行の連立方程式の上の行だけから $v_{A}$ を出し，割る量 $E+m$ が $0$ でないことと，下の行が自動的に満たされることを確かめていない。片方の式から解いたら，残りの式に代入して $0$ になることを1行で確かめる（$(\vect{\sigma}\cdot\vect{p})^{2}=\vect{p}^{2}$ と $E^{2}=\vect{p}^{2}+m^{2}$ を使う）。

@@ -1,0 +1,64 @@
+% 素粒子物理学 素粒子物理学-4 問題10（036-chimass） 解いた日 2026-12-15
+%% kotae
+\toi{1}{◎}{}
+\[ \gamma^{5}\gamma^{0}=\begin{pmatrix}0&I\\I&0\end{pmatrix}\begin{pmatrix}I&0\\0&-I\end{pmatrix}=\begin{pmatrix}0&-I\\I&0\end{pmatrix}\qquad\gamma^{0}\gamma^{5}=\begin{pmatrix}0&I\\-I&0\end{pmatrix}\qquad\therefore\gamma^{5}\gamma^{0}=-\gamma^{0}\gamma^{5} \]
+（枠で囲んだメモ：$\gamma^{5}$ を左から作用させると上下反転，右から作用させると左右反転）
+\[ \gamma^{5}\gamma^{i}=\begin{pmatrix}-\sigma_{i}&0\\0&\sigma_{i}\end{pmatrix}\qquad\gamma^{i}\gamma^{5}=\begin{pmatrix}\sigma_{i}&0\\0&-\sigma_{i}\end{pmatrix}\qquad\therefore\gamma^{5}\gamma^{i}=-\gamma^{i}\gamma^{5} \]
+\toi{2}{◎}{}
+\begin{align*}
+[\gamma^{5},\hat{H}_{D}]&=[\gamma^{5},\gamma^{0}\gamma^{i}\hat{p}^{i}+\gamma^{0}m]=[\gamma^{5},\gamma^{0}\gamma^{i}\hat{p}^{i}]+[\gamma^{5},\gamma^{0}m]\\
+[\gamma^{5},\gamma^{0}m]&=m(\gamma^{5}\gamma^{0}-\gamma^{0}\gamma^{5})=m(\gamma^{5}\gamma^{0}+\gamma^{5}\gamma^{0})\\
+&=2m\gamma^{5}\gamma^{0}\\
+[\gamma^{5},\gamma^{0}\gamma^{i}\hat{p}^{i}]&=[\gamma^{5},\gamma^{0}]\gamma^{i}\hat{p}^{i}+\gamma^{0}[\gamma^{5},\gamma^{i}\hat{p}^{i}]\\
+&=2\gamma^{5}\gamma^{0}\gamma^{i}\hat{p}^{i}-\gamma^{5}\gamma^{0}\gamma^{i}\hat{p}^{i}-\gamma^{0}\gamma^{i}\hat{p}^{i}\gamma^{5}\\
+\gamma^{0}\gamma^{i}\hat{p}^{i}\gamma^{5}&=-\gamma^{0}\gamma^{5}\gamma^{i}\hat{p}^{i}=\gamma^{5}\gamma^{0}\gamma^{i}\hat{p}^{i}\\
+[\gamma^{5},\gamma^{0}\gamma^{i}\hat{p}^{i}]&=2\gamma^{5}\gamma^{0}\gamma^{i}\hat{p}^{i}-2\gamma^{5}\gamma^{0}\gamma^{i}\hat{p}^{i}=0\\
+[\gamma^{5},\hat{H}_{D}]&=0+2m\gamma^{5}\gamma^{0}=2m\gamma^{5}\gamma^{0}
+\end{align*}
+カイラリティが保存するのは $m=0$，質量0の粒子。
+\toi{3}{◎}{}
+\begin{align*}
+P_{L}\gamma^{0}&=\frac{1-\gamma^{5}}{2}\gamma^{0}=\frac{1}{2}(\gamma^{0}-\gamma^{5}\gamma^{0})\\
+&=\frac{1}{2}(\gamma^{0}+\gamma^{0}\gamma^{5})=\gamma^{0}\frac{1+\gamma^{5}}{2}\\
+&=\gamma^{0}P_{R}
+\end{align*}
+（枠で囲んだメモ：←ここまで嘘。消した計算を指す）
+\[ P_{L}+P_{R}=1\qquad P_{L}P_{R}=P_{R}P_{L}=0 \]
+\begin{align*}
+\bar{\Psi}_{L}\Psi_{L}&=\Psi^{\dagger}P_{L}\gamma^{0}P_{L}\Psi=\Psi^{\dagger}\gamma^{0}\underline{P_{R}P_{L}}\Psi & \bar{\Psi}_{R}\Psi_{R}&=\Psi^{\dagger}P_{R}\gamma^{0}P_{R}\Psi=\Psi^{\dagger}\underline{P_{R}P_{L}}\gamma^{0}\Psi\\
+&=0 & &=0
+\end{align*}
+\begin{align*}
+\bar{\Psi}\Psi&=\Psi^{\dagger}\gamma^{0}\Psi=\Psi^{\dagger}(P_{L}+P_{R})\gamma^{0}(P_{L}+P_{R})\Psi\\
+&=\Psi^{\dagger}P_{L}\gamma^{0}P_{L}\Psi+\Psi^{\dagger}P_{R}\gamma^{0}P_{R}\Psi+\Psi^{\dagger}P_{L}\gamma^{0}P_{R}\Psi+\Psi^{\dagger}P_{R}\gamma^{0}P_{L}\Psi\\
+&=\kakimachigai{\bar{\Psi}_{L}\Psi}{\bar{\Psi}_{L}\Psi_{L}}+\kakimachigai{\bar{\Psi}_{R}\Psi}{\bar{\Psi}_{R}\Psi_{R}}+\bar{\Psi}_{L}\Psi_{R}+\bar{\Psi}_{R}\Psi_{L}\\
+&=0+0+\bar{\Psi}_{L}\Psi_{R}+\bar{\Psi}_{R}\Psi_{L}
+\end{align*}
+\[ \therefore-m(\bar{\Psi}\Psi)=-m(\bar{\Psi}_{L}\Psi_{R}+\bar{\Psi}_{R}\Psi_{L}) \]
+\toi{4}{◎}{}
+$m=0$ で
+\begin{align*}
+\hat{H}_{D}&=\gamma^{0}\gamma^{i}\hat{p}^{i}=\begin{pmatrix}0&\vect{\sigma}\cdot\hat{\vect{p}}\\\vect{\sigma}\cdot\hat{\vect{p}}&0\end{pmatrix}\\
+&=\begin{pmatrix}0&p\sigma_{3}\\p\sigma_{3}&0\end{pmatrix}=\begin{pmatrix}0&0&p&0\\0&0&0&-p\\p&0&0&0\\0&-p&0&0\end{pmatrix}
+\end{align*}
+\begin{align*}
+\hat{H}_{D}u_{R}&=N\begin{pmatrix}0&0&p&0\\0&0&0&-p\\p&0&0&0\\0&-p&0&0\end{pmatrix}\begin{pmatrix}1\\0\\1\\0\end{pmatrix}=N\begin{pmatrix}p\\0\\p\\0\end{pmatrix} & \hat{H}_{D}u_{L}&=N\begin{pmatrix}0&0&p&0\\0&0&0&-p\\p&0&0&0\\0&-p&0&0\end{pmatrix}\begin{pmatrix}0\\1\\0\\-1\end{pmatrix}=N\begin{pmatrix}0\\p\\0\\-p\end{pmatrix}\\
+&=pu_{R} & &=pu_{L}
+\end{align*}
+よって $u_{R}$，$u_{L}$ は $\hat{H}_{D}$ の固有状態で，エネルギーは $E=p$。
+\begin{align*}
+\hat{h}&=\frac{\hat{\vect{s}}\cdot\hat{\vect{p}}}{\abs{\vect{p}}}=\frac{p\hat{s}_{z}}{p}\\
+&=\hat{s}_{z}
+\end{align*}
+\begin{align*}
+\hat{s}_{z}u_{R}&=\frac{N}{2}\begin{pmatrix}\sigma_{3}&0\\0&\sigma_{3}\end{pmatrix}\begin{pmatrix}1\\0\\1\\0\end{pmatrix}=\frac{N}{2}\begin{pmatrix}1&0&0&0\\0&-1&0&0\\0&0&1&0\\0&0&0&-1\end{pmatrix}\begin{pmatrix}1\\0\\1\\0\end{pmatrix}\\
+&=\frac{N}{2}\begin{pmatrix}1\\0\\1\\0\end{pmatrix}=\frac{1}{2}u_{R}\qquad\text{よってヘリシティ $+1/2$}\\
+\hat{s}_{z}u_{L}&=\frac{N}{2}\begin{pmatrix}1&0&0&0\\0&-1&0&0\\0&0&1&0\\0&0&0&-1\end{pmatrix}\begin{pmatrix}0\\1\\0\\-1\end{pmatrix}=\frac{N}{2}\begin{pmatrix}0\\-1\\0\\1\end{pmatrix}\\
+&=-\frac{1}{2}u_{L}\qquad\text{ヘリシティ $-1/2$}
+\end{align*}
+$m\neq0$ では
+\[ \hat{H}_{D}u_{R}=N\begin{pmatrix}m&0&p&0\\0&m&0&-p\\p&0&-m&0\\0&-p&0&-m\end{pmatrix}\begin{pmatrix}1\\0\\1\\0\end{pmatrix}=N\begin{pmatrix}m+p\\0\\p-m\\0\end{pmatrix} \]
+となるため，$u_{R}$ は $\hat{H}_{D}$ の固有状態でない。質量がカイラル L とカイラル R を混ぜる。
+%% kizuki
+\item \jibunmemo 枠で囲んだメモ「$\gamma^{5}$ を左から作用させると上下反転，右から作用させると左右反転」。
+\item \jibunmemo 枠で囲んだメモ「←ここまで嘘」（(3) の消した計算を指す）。

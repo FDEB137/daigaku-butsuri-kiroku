@@ -1,0 +1,34 @@
+% 素粒子物理学 素粒子物理学-4 問題11（084-jhelicity） 解いた日 2026-12-15
+%% kotae
+\toi{1}{◎}{}
+$\vect{\sigma}\cdot\vect{p}=k$ とする。
+\begin{align*}
+\hat{h}\hat{H}_{D}&=\frac{1}{2\abs{\vect{p}}}\begin{pmatrix}\vect{\sigma}\cdot\vect{p}&0\\0&\vect{\sigma}\cdot\vect{p}\end{pmatrix}\begin{pmatrix}mI&\vect{\sigma}\cdot\vect{p}\\\vect{\sigma}\cdot\vect{p}&-mI\end{pmatrix}=\frac{1}{2\abs{\vect{p}}}\begin{pmatrix}k&0\\0&k\end{pmatrix}\begin{pmatrix}mI&k\\k&-mI\end{pmatrix}\\
+&=\frac{1}{2\abs{\vect{p}}}\begin{pmatrix}mkI&k^{2}\\k^{2}&-mkI\end{pmatrix}\\
+\hat{H}_{D}\hat{h}&=\frac{1}{2\abs{\vect{p}}}\begin{pmatrix}mI&k\\k&-mI\end{pmatrix}\begin{pmatrix}k&0\\0&k\end{pmatrix}=\frac{1}{2\abs{\vect{p}}}\begin{pmatrix}mkI&k^{2}\\k^{2}&-mkI\end{pmatrix}
+\end{align*}
+\[ \therefore\hat{h}\hat{H}_{D}-\hat{H}_{D}\hat{h}=0\qquad\therefore[\hat{h},\hat{H}_{D}]=0 \]
+\toi{2}{○}{記述}
+\begin{align*}
+\hat{\vect{L}}&=\epsilon_{ijk}\hat{r}_{i}\hat{p}_{j}\hat{\vect{e}}_{k}\\
+\hat{\vect{L}}\cdot\hat{\vect{p}}&=\epsilon_{ijk}\hat{r}_{i}\hat{p}_{j}\kakimachigai{\hat{\vect{e}}_{k}}{\text{不要}}\hat{p}_{l}\delta_{kl}=\epsilon_{ijk}\hat{r}_{i}\hat{p}_{j}\hat{p}_{k}\\
+\epsilon_{ijk}\hat{r}_{i}\hat{p}_{j}\hat{p}_{k}&=\epsilon_{ikj}\hat{r}_{i}\hat{p}_{j}\hat{p}_{k}=-\epsilon_{ijk}\hat{r}_{i}\hat{p}_{j}\hat{p}_{k}
+\end{align*}
+\[ \therefore\epsilon_{ijk}\hat{r}_{i}\hat{p}_{j}\hat{p}_{k}=0\qquad\therefore\hat{\vect{L}}\cdot\hat{\vect{p}}=0 \]
+\naze{1つ目の等号では，和の添字 $j,k$ の付け替え（$\epsilon_{ikj}\hat{r}_{i}\hat{p}_{k}\hat{p}_{j}$）と $\hat{p}_{k}\hat{p}_{j}=\hat{p}_{j}\hat{p}_{k}$ を同時に使っているが，運動量の成分どうしが交換する（$j,k$ について対称である）ことが式にも文にも無い（答案に必要な論点）。「$\epsilon_{ijk}$ は $j,k$ の入れ替えで符号を変え，$\hat{p}_{j}\hat{p}_{k}$ は変わらないので，和は自分自身の $-1$ 倍になり $0$」と書く。}
+\toi{3}{◎}{}
+\begin{align*}
+\hat{h}&=\frac{\hat{\vect{s}}\cdot\hat{\vect{p}}}{\abs{\vect{p}}}=\frac{1}{\abs{\vect{p}}}(\hat{\vect{J}}-\hat{\vect{L}})\cdot\hat{\vect{p}}\\
+&=\frac{1}{\abs{\vect{p}}}(\hat{\vect{J}}\cdot\hat{\vect{p}}-\hat{\vect{L}}\cdot\hat{\vect{p}})=\frac{\hat{\vect{J}}\cdot\hat{\vect{p}}}{\abs{\vect{p}}}\\
+[\hat{h},\hat{H}_{D}]&=\frac{1}{\abs{\vect{p}}}[\hat{\vect{J}}\cdot\hat{\vect{p}},\hat{H}_{D}]=\frac{1}{\abs{\vect{p}}}\left(\hat{\vect{J}}[\hat{\vect{p}},\hat{H}_{D}]+[\hat{\vect{J}},\hat{H}_{D}]\hat{\vect{p}}\right)
+\end{align*}
+\[ [\hat{\vect{p}},\hat{H}_{D}]=0\quad\text{（自由粒子なので）} \]
+\begin{align*}
+[\hat{\vect{J}},\hat{H}_{D}]&=[\hat{\vect{L}},\hat{H}_{D}]+[\hat{\vect{s}},\hat{H}_{D}]=-\left([\hat{H}_{D},\hat{\vect{L}}]+[\hat{H}_{D},\hat{\vect{s}}]\right)\\
+&=-(-\ii\gamma^{0}\vect{\gamma}\times\hat{\vect{p}}+\ii\gamma^{0}\vect{\gamma}\times\hat{\vect{p}})=0
+\end{align*}
+\[ \therefore[\hat{h},\hat{H}_{D}]=0 \]
+運動量との内積をとることで，全角運動量のうち軌道角運動量の成分を消し，スピンの成分を取り出している。$\hat{\vect{J}}$ と $\hat{H}_{D}$ は交換するので，$\hat{h}$ と $\hat{H}_{D}$ は交換する。
+%% kizuki
+\item 「反対称なもの × 対称なもの」の和が $0$ になる議論では，両方の性質を書く。$\epsilon_{ijk}$ が $j,k$ について反対称であることに加え，$\hat{p}_{j}\hat{p}_{k}$ が対称（運動量の成分どうしは交換する）であることが要である。添字の付け替えと $\hat{p}$ の入れ替えを別の行に分けると，どこで何を使ったかが見える（問題6 (1) では $p_{1}p_{2}(\sigma_{1}\sigma_{2}+\sigma_{2}\sigma_{1})$ とまとめて対称性を正しく使えている）。
+\item $\hat{\vect{L}}\cdot\hat{\vect{p}}$ の成分計算で $\hat{\vect{e}}_{k}\cdot\hat{\vect{e}}_{l}=\delta_{kl}$ とした後は，基底ベクトルは式に残らない。
