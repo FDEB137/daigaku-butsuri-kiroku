@@ -1,0 +1,30 @@
+% 統計力学2 統計力学2-8 問題12（012-xi） 解いた日 2026-12-30
+%% kotae
+\toi{1}{◎}{}
+フェルミ
+\[ \Xi=\prod_{k=1}^{\infty}\bigl(\ee^{0}+\ee^{-\beta(\epsilon_k-\mu)}\bigr)=\prod_{k=1}^{\infty}\kakimachigai{1+\ee^{-\beta(\epsilon_k-\mu)}}{\bigl(1+\ee^{-\beta(\epsilon_k-\mu)}\bigr)} \]
+ボース
+\[ \Xi=\prod_{k=1}^{\infty}\sum_{n_k=0}^{\infty}\bigl(\ee^{-\beta(\epsilon_k-\mu)}\bigr)^{n_k}=\prod_{k=1}^{\infty}\frac{1}{1-\ee^{-\beta(\epsilon_k-\mu)}} \]
+\[ \abs{\ee^{-\beta(\epsilon_k-\mu)}}<1\qquad\therefore\ -\beta(\epsilon_k-\mu)<0\qquad\mu<\epsilon_k \]
+\toi{2}{◎}{}
+フェルミ
+\begin{align*}
+\Xi&=\bigl(1+\ee^{-\beta(0-\mu)}\bigr)\bigl(1+\ee^{-\beta(\epsilon-\mu)}\bigr)=(1+z)(1+xz)\\
+&=1+(x+1)z+xz^{2}
+\end{align*}
+\[ Z_0=1\qquad Z_1=x+1\qquad Z_2=x \]
+ボース
+\begin{align*}
+\Xi&=\frac{1}{1-\ee^{-\beta(0-\mu)}}\cdot\frac{1}{1-\ee^{-\beta(\epsilon-\mu)}}=\frac{1}{1-z}\cdot\frac{1}{1-xz}\\
+&=(1+z+z^{2})(1+xz+x^{2}z^{2})=1+(x+1)z+(x^{2}+x+1)z^{2}
+\end{align*}
+\[ Z_0=1\qquad Z_1=x+1\qquad Z_2=x^{2}+x+1 \]
+\toi{3}{◎}{}
+フェルミ
+\[ (1,1)\ E=\epsilon\qquad Z_2=\ee^{-\beta\epsilon}=x\text{ で一致} \]
+各 $k$ の因子が $z$ の1次式となるため，$\Xi$ は $z$ の3次以上の項をもたない。\qquad $Z_3=0$
+
+ボース
+\[ (0,2)\ E=2\epsilon\qquad(1,1)\ E=\epsilon\qquad(2,0)\ E=0 \]
+\[ Z_2=\ee^{-\beta\cdot0}+\ee^{-\beta\epsilon}+\ee^{-\beta\cdot2\epsilon}=1+x+x^{2}\text{ で一致}\qquad Z_3=1+x+x^{2}+x^{3} \]
+%% kizuki

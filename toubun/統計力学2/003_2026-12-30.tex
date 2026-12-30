@@ -1,0 +1,34 @@
+% 統計力学2 統計力学2-8 問題8（003-z1） 解いた日 2026-12-30
+%% kotae
+\toi{1}{◎}{}
+\begin{align*}
+Z_1&=\sum_{\alpha}\ee^{-\beta E_\alpha}=\sum_{n_x}^{\infty}\sum_{n_y}^{\infty}\sum_{n_z}^{\infty}\ee^{-\beta E_0(n_x^{2}+n_y^{2}+n_z^{2})}\\
+&=\biggl(\sum_{n}^{\infty}\ee^{-\beta E_0n^{2}}\biggr)^{3}
+\end{align*}
+\toi{2}{○}{記述}
+\begin{align*}
+Z_1&=\biggl(\int_{0}^{\infty}\ee^{-\beta E_0x^{2}}\dd x\biggr)^{3}=\biggl(\frac{1}{2}\sqrt{\frac{\pi}{\beta E_0}}\biggr)^{3}\\
+&=\Bigl(\frac{\pi\cdot2mL^{2}}{4\beta\pi^{2}\hbar^{2}}\Bigr)^{3/2}=\biggl(\sqrt{\frac{m}{2\pi\hbar^{2}\beta}}\biggr)^{3}L^{3}\\
+&=\frac{V}{\lambda^{3}}
+\end{align*}
+\naze{計算は正しい。導出の問題なので，1行目で和を積分に変えた根拠を1行書く：$\beta E_0\ll1$ では項 $\ee^{-\beta E_0n^{2}}$ が $n$ についてゆっくり変わるので，和を積分に置き換えてよい（下限を $0$ にしても変わるのは高々1項ぶん）。}
+\toi{3}{◎}{}
+\begin{align*}
+\log Z_N&=\log Z_1^{N}-\log N!=N\log\frac{V}{\lambda^{3}}-N\log N+N\\
+&=N\Bigl(\log\frac{1}{\lambda^{3}\rho}+1\Bigr)=N\bigl(1-\log(\lambda^{3}\rho)\bigr)
+\end{align*}
+\toi{4}{◎}{}
+\begin{align*}
+E&=-\pdv{}{\beta}\Bigl(N\bigl(1-\log(\lambda^{3}\rho)\bigr)\Bigr)=-\pdv{\lambda}{\beta}\pdv{}{\lambda}\Bigl(N\bigl(1-\log(\lambda^{3}\rho)\bigr)\Bigr)
+\end{align*}
+\[ \pdv{\lambda}{\beta}=\sqrt{\frac{2\pi\hbar^{2}}{m}}\cdot\frac{1}{2\sqrt{\beta}}=\frac{\lambda}{2\beta} \]
+\begin{align*}
+\pdv{}{\lambda}\Bigl(N\bigl(1-\log(\rho\lambda^{3})\bigr)\Bigr)&=-N\frac{3\rho\lambda^{2}}{\rho\lambda^{3}}=-\frac{3N}{\lambda}
+\end{align*}
+\begin{align*}
+E&=-\frac{\lambda}{2\beta}\cdot\Bigl(-\frac{3N}{\lambda}\Bigr)=\frac{3}{2}\cdot\frac{N}{\beta}\\
+&=\frac{3}{2}N\kB T
+\end{align*}
+\[ F=-\kB T\log Z_N=N\kB T\bigl(\log(\lambda^{3}\rho)-1\bigr) \]
+%% kizuki
+\item 問題1 (3) と同じ：和を積分に置き換える根拠（$\beta E_0\ll1$ なら項が $n$ についてゆっくり変わる）を書く。$Z_1=V/\lambda^{3}$ を出すまでの近似はここだけなので，計算が合っていても，この1行が無いと「どこで $\beta E_0\ll1$ を使ったか」が伝わらない。

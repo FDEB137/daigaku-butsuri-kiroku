@@ -1,0 +1,30 @@
+% 統計力学2 統計力学2-8 問題6（015-bunpu） 解いた日 2026-12-30
+%% kotae
+\toi{1}{◎}{}
+\[ f_{\mathrm{FD}}(\epsilon)=\frac{1}{\ee^{\beta(\epsilon-\mu)}+1}\qquad f_{\mathrm{FD}}(\mu)=\frac{1}{\ee^{0}+1}=\frac{1}{2} \]
+\toi{2}{◎}{}
+\begin{align*}
+f_{\mathrm{FD}}(\mu+\Delta)+f_{\mathrm{FD}}(\mu-\Delta)&=\frac{1}{\ee^{\beta\Delta}+1}+\frac{1}{\ee^{-\beta\Delta}+1}\\
+&=\frac{1}{\ee^{\beta\Delta}+1}+\frac{\ee^{\beta\Delta}}{\ee^{\beta\Delta}+1}=1
+\end{align*}
+\toi{3}{◎}{}
+\begin{align*}
+f_{\mathrm{MB}}&=\frac{1}{\ee^{\beta\cdot3\kB T}}=\frac{1}{\ee^{3}}&
+f_{\mathrm{FD}}&=\frac{1}{\ee^{\beta\cdot3\kB T}+1}=\frac{1}{\ee^{3}+1}&
+f_{\mathrm{BE}}&=\frac{1}{\ee^{\kakimachigai{\beta\kB T}{\beta\cdot3\kB T}}-1}=\frac{1}{\ee^{3}-1}\\
+&=0.0498&&=0.0474&&=0.0524
+\end{align*}
+\[ \frac{f_{\mathrm{FD}}-f_{\mathrm{MB}}}{f_{\mathrm{MB}}}=-0.0474\qquad \frac{f_{\mathrm{BE}}-f_{\mathrm{MB}}}{f_{\mathrm{MB}}}=0.0524 \]
+\toi{4}{◎}{}
+\[ f_{\mathrm{FD}}(\epsilon)=\frac{1}{\ee^{\beta(\epsilon-\mu)}+1}\qquad T\to0\text{ で }\beta\to\infty \]
+\begin{align*}
+&\text{i) }\epsilon<\mu\quad\therefore\ \epsilon-\mu<0\qquad f_{\mathrm{FD}}(\epsilon)\xrightarrow[T\to0]{}\frac{1}{0+1}=1\\
+&\text{ii) }\epsilon>\mu\quad\therefore\ \epsilon-\mu>0\qquad f_{\mathrm{FD}}(\epsilon)\xrightarrow[T\to0]{}0
+\end{align*}
+\toi{5}{◎}{}
+$\epsilon>\mu$ $\therefore$ $\epsilon-\mu>0$
+\begin{align*}
+&f_{\mathrm{BE}}(\epsilon)=\frac{1}{\ee^{\beta(\epsilon-\mu)}-1}>1\qquad\therefore\ 1>\ee^{\beta(\epsilon-\mu)}-1>0\qquad 2>\ee^{\beta(\epsilon-\mu)}>1\\
+&0<\beta(\epsilon-\mu)<\log2\qquad 0<\epsilon-\mu<\kB T\log2\qquad \mu<\epsilon<\kB T\log2+\mu
+\end{align*}
+%% kizuki

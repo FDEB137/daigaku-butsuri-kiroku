@@ -1,0 +1,28 @@
+% 統計力学2 統計力学2-8 問題3（008-irekae） 解いた日 2026-12-30
+%% kotae
+\toi{1}{◎}{}
+i) $\hat{P}_{12}f_{\mathrm{A}}=\ee^{-a(x_1^{2}+x_2^{2})}=+1\cdot f_{\mathrm{A}}$ より固有関数，固有値 $+1$
+
+ii) $\hat{P}_{12}f_{\mathrm{B}}=(x_2-x_1)\ee^{-a(x_1^{2}+x_2^{2})}=-1\cdot f_{\mathrm{B}}$ より固有関数，固有値 $-1$
+
+iii) $\hat{P}_{12}f_{\mathrm{C}}=x_2\ee^{-a(x_1^{2}+x_2^{2})}$　固有関数でない
+
+iv) $\hat{P}_{12}f_{\mathrm{D}}=\sin\bigl(b(x_2-x_1)\bigr)=-f_{\mathrm{D}}$ より固有関数，固有値 $-1$
+\toi{2}{◎}{}
+\[ f_{\mathrm{C}}=\underbrace{\frac{x_1+x_2}{2}\ee^{-a(x_1^{2}+x_2^{2})}}_{f_{\mathrm{C}}^{+}}+\underbrace{\frac{x_1-x_2}{2}\ee^{-a(x_1^{2}+x_2^{2})}}_{f_{\mathrm{C}}^{-}} \]
+\[ \hat{P}_{12}f_{\mathrm{C}}^{+}=+1\cdot f_{\mathrm{C}}^{+}\qquad \hat{P}_{12}f_{\mathrm{C}}^{-}=-1\cdot f_{\mathrm{C}}^{-} \]
+\toi{3}{△}{立式}
+\begin{align*}
+\hat{P}_{12}\hat{H}\Psi(x_1,x_2)&=-\frac{\hbar^{2}}{2m_1}\pdv[2]{}{x_2}\Psi(x_2,x_1)-\frac{\hbar^{2}}{2m_2}\pdv[2]{}{x_1}\Psi(x_2,x_1)+V(\abs{x_2-x_1})\Psi(x_2,x_1)\\
+\hat{H}\hat{P}_{12}\Psi(x_1,x_2)&=-\frac{\hbar^{2}}{2m_1}\pdv[2]{}{x_1}\Psi(x_2,x_1)-\frac{\hbar^{2}}{\kakimachigai{2m_1}{2m_2}}\pdv[2]{}{x_2}\Psi(x_2,x_1)+V(\abs{x_1-x_2})\Psi(x_2,x_1)\\
+(\hat{P}_{12}\hat{H}-\hat{H}\hat{P}_{12})\Psi(x_1,x_2)&=-\frac{\hbar^{2}}{2m_1}\Bigl(\pdv[2]{}{x_2}-\pdv[2]{}{x_1}\Bigr)\Psi(x_2,x_1)-\frac{\hbar^{2}}{2m_2}\Bigl(\pdv[2]{}{x_1}-\pdv[2]{}{x_2}\Bigr)\Psi(x_2,x_1)
+\end{align*}
+\begin{align*}
+[\hat{P}_{12},\hat{H}]=0&\iff\nuke{\Bigl(\frac{1}{m_1}-\frac{1}{m_2}\Bigr)}\Bigl(\pdv[2]{}{x_1}-\pdv[2]{}{x_2}\Bigr)\Psi(x_2,x_1)=0\\
+&\iff\ayamari{\pdv[2]{\Psi}{x_1}=\pdv[2]{\Psi}{x_2}}{m_1=m_2}
+\end{align*}
+\naze{交換子の計算は正しい。まとめると $(\hbar^{2}/2)(1/m_1-1/m_2)(\partial^{2}/\partial x_1^{2}-\partial^{2}/\partial x_2^{2})\Psi(x_2,x_1)$ で，質量の因子が前に出る。「演算子が交換する」とは，任意の $\Psi$ に作用させて $0$ になることなので，$\Psi$ のほうに条件を付けてはいけない（例えば $\Psi=x_1^{2}$ では2階微分の差は $0$ にならない）。$0$ にできるのは係数だけで，条件は $m_1=m_2$，つまり2つの粒子が同種であることである。}
+%% kizuki
+\item 演算子の等式 $[\hat{A},\hat{B}]=0$ は「どんな $\Psi$ に作用させても $0$」という意味である。条件は，$\Psi$ ではなく演算子の中の量（ここでは質量）に付く。答えに $\Psi$ が残ったら，任意の $\Psi$ で成り立つかを確かめる。
+\item この結果の意味は「同種粒子（$m_1=m_2$）なら $\hat{H}$ は粒子の番号の入れ換えで変わらない」である。だから $\hat{H}$ と $\hat{P}_{12}$ を同時に対角化でき，固有関数を完全対称・完全反対称に分けられる。第8章の出発点なので，式と結論を結びつけて覚える。
+\item 共通の因子は最後にくくり出す。$1/m_1$ の項と $1/m_2$ の項は符号が逆の同じ微分なので，くくれば $(1/m_1-1/m_2)$ が見える。
