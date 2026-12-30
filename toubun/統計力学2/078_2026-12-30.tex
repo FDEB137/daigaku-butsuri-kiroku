@@ -1,0 +1,29 @@
+% 統計力学2 統計力学2-8 問題16（078-taishou-kikaku） 解いた日 2026-12-30
+%% kotae
+\toi{1}{◎}{}
+ボース：$(3,0)\ (2,1)\ (1,2)\ (0,3)$　4通り\qquad フェルミ：0通り\qquad 区別：$2\times2\times2=8$ 通り
+\toi{2}{○}{記述}
+右に書いたのは $\hat{P}$ である。
+\begin{align*}
+&\phi_1(q_1)\phi_1(q_2)\phi_2(q_3)\quad(1\ 2\ 3) & &\phi_1(q_1)\phi_2(q_2)\phi_1(q_3)\quad(1\ 3\ 2)\\
+&\phi_1(q_1)\phi_2(q_2)\phi_1(q_3)\quad\kakimachigai{(2\ 3\ 1)}{(3\ 1\ 2)} & &\phi_1(q_1)\phi_1(q_2)\phi_2(q_3)\quad(2\ 1\ 3)\\
+&\phi_2(q_1)\phi_1(q_2)\phi_1(q_3)\quad\kakimachigai{(3\ 1\ 2)}{(2\ 3\ 1)} & &\phi_2(q_1)\phi_1(q_2)\phi_1(q_3)\quad(3\ 2\ 1)
+\end{align*}
+6つを足すと
+\[ 2\bigl(\phi_1(q_1)\phi_1(q_2)\phi_2(q_3)+\phi_1(q_1)\phi_2(q_2)\phi_1(q_3)+\phi_2(q_1)\phi_1(q_2)\phi_1(q_3)\bigr) \]
+$\downarrow$ 規格化
+\begin{align*}
+&\frac{1}{\sqrt{3}}\bigl(\phi_1(q_1)\phi_1(q_2)\phi_2(q_3)+\phi_1(q_1)\phi_2(q_2)\phi_1(q_3)+\phi_2(q_1)\phi_1(q_2)\phi_1(q_3)\bigr)=\frac{1}{\sqrt{3}}\bigl(\Psi_{112}+\Psi_{121}+\Psi_{211}\bigr)
+\end{align*}
+\naze{結果は正しいが，係数が $1/\sqrt{3}$ になる根拠が無い。3つの項はそれぞれ規格化されていて，異なる2つの項の積を積分すると $\int\phi_1^{*}(q)\phi_2(q)\dd q=0$ が必ず現れるので互いに直交する。だから括弧の中の2乗の積分は $1+1+1=3$ で，係数は $1/\sqrt{3}$ になる。}
+\toi{3}{×}{未着手}
+\mikai
+\toi{4}{◎}{}
+\begin{align*}
+\abs{\Psi^{\mathrm{S}}(q,q,q)}^{2}&=\frac{1}{3}\bigl(\Psi_{112}^{*}+\Psi_{121}^{*}+\Psi_{211}^{*}\bigr)\bigl(\Psi_{112}+\Psi_{121}+\Psi_{211}\bigr)=\frac{1}{3}\bigl(3\phi_1^{2}\phi_2\bigr)^{*}\bigl(3\phi_1^{2}\phi_2\bigr)\\
+&=3\abs{\phi_1}^{2}\abs{\phi_1}^{2}\abs{\phi_2}^{2}\qquad\text{区別できる場合の3倍}\qquad\text{$(3,0)$ は同じ}
+\end{align*}
+%% kizuki
+\item (3) は (2) の数え方を一般の $N$ に広げるだけである。$\abs{\sum_{\hat{P}}\hat{P}\Psi}^{2}$ の積分は $\hat{P}$ と $\hat{P}'$ の二重の和で，$\hat{P}\Psi$ と $\hat{P}'\Psi$ が同じ関数なら $1$，違えば直交して $0$ になる。1つの $\hat{P}$ に対して同じ関数になる $\hat{P}'$ は，同じ状態の粒子どうしの入れ換えの $n_1!\,n_2!\cdots$ 通りで，$\hat{P}$ は $N!$ 通りある。よって積分は $N!\,n_1!\,n_2!\cdots$ となる。(2) の $6\times2=12$ と，$2/\sqrt{12}=1/\sqrt{3}$ で確かめられる。
+\item \mae{第8章 問題11・12-30} 規格化で直交性を使ったのに，そう書いていない。前回（スレーター行列式の規格化）も同じである。規格化定数を書く前に「各項は規格化されていて，異なる項は $\phi_1$ と $\phi_2$ の直交性で互いに直交する」の1行を入れる，と決めておく。
+\item 置換の対応は $\hat{P}\Psi_{112}=\phi_1(q_{p_1})\phi_1(q_{p_2})\phi_2(q_{p_3})$ で，$\phi_2$ に入るのは $q_{p_3}$ である。$(p_1,p_2,p_3)=(2,3,1)$ なら $\phi_2(q_1)$ になる。今回は状態の番号のほうを並べ替えたので $(2,3,1)$ と $(3,1,2)$ が入れ替わった（和は変わらない）。

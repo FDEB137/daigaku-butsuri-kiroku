@@ -1,0 +1,22 @@
+% 統計力学2 統計力学2-8 問題14（019-weight） 解いた日 2026-12-30
+%% kotae
+\toi{1}{◎}{}
+$(0,2)$　$E=2\Delta$\qquad $(1,1)$　$E=\Delta$\qquad $(2,0)$　$E=0$
+\begin{align*}
+Z_2^{\mathrm{MB}}&=\frac{1}{0!\,2!}\ee^{-\beta\cdot2\Delta}+\frac{1}{1!\,1!}\ee^{-\beta\cdot\Delta}+\frac{1}{2!\,0!}\ee^{-\beta\cdot0}=\frac{1}{2}\ee^{-2\beta\Delta}+\ee^{-\beta\Delta}+\kakimachigai{1}{\frac{1}{2}}\\
+&=\frac{1}{2!}\bigl(1+\ee^{-\beta\Delta}\bigr)^{2}\\
+Z_2^{\mathrm{BE}}&=\ee^{-\beta\cdot2\Delta}+\ee^{-\beta\Delta}+\ee^{-\beta\cdot0}=1+\ee^{-\beta\Delta}+\ee^{-2\beta\Delta}\\
+Z_2^{\mathrm{FD}}&=0\cdot\ee^{-\beta\cdot2\Delta}+\ee^{-\beta\cdot\Delta}+0\cdot\ee^{-\beta\cdot0}=\ee^{-\beta\Delta}
+\end{align*}
+\toi{2}{▲}{未着手}
+\begin{align*}
+Z_1&=\ee^{-\beta\cdot0}+\ee^{-\beta\cdot\Delta}+\ee^{-\beta\cdot2\Delta}+\cdots=\sum_{k=0}^{\infty}\ee^{-\beta\Delta k}\\
+&=\sum_{k=0}^{\infty}x^{k}=\frac{1}{1-x}\qquad\qquad Z_2=\text{？}
+\end{align*}
+\naze{$Z_1$ は正しい。$Z_2$ は，(1) と同じ「組ごとに重みと因子を掛けて足す」を，2個が入る状態の番号の組 $(a,b)$（$a\le b$，因子は $x^{a+b}$）で行う。同じ状態の組（$a=b$）の和は $S_{=}=\sum_{a}x^{2a}=1/(1-x^{2})$，別々の状態の組（$b=a+j$，$j\ge1$）の和は $S_{<}=\sum_{a}x^{2a}\sum_{j\ge1}x^{j}=x/\{(1-x)(1-x^{2})\}$ である。別々の組の重みはどの統計でも $1$，同じ状態の組の重みは MB $1/2$・BE $1$・FD $0$ なので，$Z_2^{\mathrm{MB}}=S_{<}+S_{=}/2=1/\{2(1-x)^{2}\}$，$Z_2^{\mathrm{BE}}=S_{<}+S_{=}=1/\{(1-x)(1-x^{2})\}$，$Z_2^{\mathrm{FD}}=S_{<}=x/\{(1-x)(1-x^{2})\}$ となる。}
+\toi{3}{×}{未着手}
+\mikai
+%% kizuki
+\item 準位が無限にあっても，2粒子の状態は「別々の状態に入る組」と「同じ状態に入る組」の2種類しかない。占有数の組をすべて書き出そうとせず，$S_{<}$ と $S_{=}$ の2つの和を先に求めれば，3つの統計の $Z_2$ は $S_{<}+cS_{=}$（$c$ は MB $1/2$，BE $1$，FD $0$）で一度に出る。
+\item $S_{<}$ を直接足さない方法もある。$Z_1^{2}$ を展開すると，別々の組は2回，同じ状態の組は1回現れるので $Z_1^{2}=2S_{<}+S_{=}$ である。$S_{=}$ は $x$ を $x^{2}$ に変えた $Z_1$ なので，$S_{<}=(Z_1^{2}-S_{=})/2$ とすぐ求まる。
+\item \mae{第8章 問題5・12-30} MB の $(2,0)$ の組を $1$ と書いた（次の行では正しい形に直っている）。前回も，MB で同じ状態に入る組を「1つと数える」とした。MB では同じ状態の組の重みは $1/2$ である。展開した形で $x\to1$ とした値が $Z_1^{2}/2!$（ここでは $2^{2}/2=2$）になるかを確かめれば，$1/2+1+1=2.5$ で合わないと気付ける。

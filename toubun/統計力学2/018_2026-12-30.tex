@@ -1,0 +1,30 @@
+% 統計力学2 統計力学2-8 問題13（018-mb） 解いた日 2026-12-30
+%% kotae
+\toi{1}{◎}{}
+\begin{align*}
+\Xi^{\mathrm{MB}}&=\sum_{N=0}^{\infty}\frac{1}{N!}\biggl(\sum_{k=1}^{\infty}\ee^{-\beta\epsilon_k}\biggr)^{N}\bigl(\ee^{\beta\mu}\bigr)^{N}=\exp\biggl(\sum_{k=1}^{\infty}\ee^{-\beta\epsilon_k+\beta\mu}\biggr)\\
+&=\exp\biggl(\sum_{k=1}^{\infty}\ee^{-\beta(\epsilon_k-\mu)}\biggr)
+\end{align*}
+\toi{2}{◎}{}
+\begin{align*}
+\expval{n_k}_{\mathrm{eq}}^{\mathrm{MB}}&=-\frac{1}{\beta}\pdv{}{\epsilon_k}\sum_{\ell=1}^{\infty}\ee^{-\beta(\epsilon_\ell-\mu)}=-\frac{1}{\beta}\,\kakimachigai{\pdv{}{\epsilon_k}}{\sum_{\ell}\pdv{}{\epsilon_k}}\,\ee^{-\beta(\epsilon_\ell-\mu)}\delta_{k\ell}\\
+&=-\frac{1}{\beta}\cdot\kakimachigai{-\beta}{(-\beta)}\,\ee^{-\beta(\epsilon_k-\mu)}=\ee^{-\beta(\epsilon_k-\mu)}
+\end{align*}
+\begin{align*}
+\frac{1}{\beta}\pdv{}{\mu}\bigl(\log\Xi^{\mathrm{MB}}\bigr)&=\frac{1}{\beta}\pdv{}{\mu}\biggl(\sum_{k=1}^{\infty}\ee^{-\beta(\epsilon_k-\mu)}\biggr)=\frac{1}{\beta}\biggl(\sum_{k=1}^{\infty}\beta\,\ee^{-\beta(\epsilon_k-\mu)}\biggr)\\
+&=\sum_{k=1}^{\infty}\ee^{-\beta(\epsilon_k-\mu)}=\sum_{k=1}^{\infty}\expval{n_k}_{\mathrm{eq}}^{\mathrm{MB}}\\
+&=\expval{N}_{\mathrm{eq}}
+\end{align*}
+\toi{3}{◎}{}
+\begin{align*}
+\frac{f_{\mathrm{BE}}-f_{\mathrm{MB}}}{f_{\mathrm{MB}}}&=\frac{\frac{1}{x_k-1}-\frac{1}{x_k}}{\frac{1}{x_k}}=\frac{x_k}{x_k-1}-1 & \frac{f_{\mathrm{FD}}-f_{\mathrm{MB}}}{f_{\mathrm{MB}}}&=\frac{\frac{1}{x_k+1}-\frac{1}{x_k}}{\frac{1}{x_k}}=\frac{x_k}{x_k+1}-1\\
+&=\frac{1}{x_k-1}\simeq\frac{1}{x_k} & &=\frac{-1}{x_k+1}\simeq\frac{-1}{x_k}
+\end{align*}
+\toi{4}{○}{記述}
+\[ N=\ee^{\beta\mu}\sum_{k=1}^{\infty}\ee^{-\beta\epsilon_k}=\ee^{\beta\mu}\frac{V}{\lambda^{3}}\qquad\therefore\ \ee^{\beta\mu}=\lambda^{3}\rho\qquad\beta\mu=\log(\lambda^{3}\rho)\qquad\mu=\frac{1}{\beta}\log(\lambda^{3}\rho) \]
+$\epsilon_1\to0$ で
+\[ x_1=\ee^{-\beta\mu}=\frac{1}{\lambda^{3}\rho}\qquad\pm\kakimachigai{\frac{1}{x_k}}{\frac{1}{x_1}}=\pm\lambda^{3}\rho\qquad\text{$\lambda^{3}\rho\ll1$ で MB でいい} \]
+\naze{計算と条件は正しい。足りないのは，基底状態だけを見て「MB でいい」と言える理由である。$\epsilon_k\ge\epsilon_1$ なので $x_k\ge x_1$，よってどの状態のずれ $1/x_k$ も基底状態のずれ $1/x_1=\lambda^{3}\rho$ 以下になる。最もずれの大きい基底状態で $\lambda^{3}\rho\ll1$ なら，すべての状態で3つの統計が一致する。}
+%% kizuki
+\item 「基底状態で示せば十分」の理由は，$x_k=\ee^{\beta(\epsilon_k-\mu)}$ が $\epsilon_k$ の増加関数で，$k=1$ のとき最も小さく，ずれ $1/x_k$ が最も大きいことである。1つの状態で調べて全体の条件にするときは，「その状態がいちばん厳しい」の1行を必ず添える。
+\item \mae{第8章 問題7・12-30} $k=1$ の式に添字 $k$ が残る書き間違い。前回は $\expval{n_1}_{\mathrm{eq}}$ の右辺に $\epsilon_k$，今回は $x_1$ を求めた次の式で $1/x_k$ と書いた。一般の $k$ から基底状態に移ったら，その行から後の添字をすべて $1$ にそろえ，書き終えたら左辺と右辺の添字を見比べる。

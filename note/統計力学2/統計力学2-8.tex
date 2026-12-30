@@ -4,7 +4,7 @@
 %% note-moto	problems\統計力学2\shou08\統計力学2-8.tex
 \begin{document}
 \begin{kirokuichiran}
-  \ichiranshuukei{1}{3}{8}{0}{10}{\fukushuu{bt-m-001-levels}{1}\fukushuu{bt-m-008-irekae}{3}\fukushuu{bt-m-010-kazoe}{5}\fukushuu{bt-m-004-entropy}{9}}
+  \ichiranshuukei{1}{4}{8}{3}{6}{\fukushuu{bt-m-001-levels}{1}\fukushuu{bt-m-008-irekae}{3}\fukushuu{bt-m-010-kazoe}{5}\fukushuu{bt-m-004-entropy}{9}\fukushuu{bt-m-019-weight}{14}\fukushuu{bt-m-067-spin-2fermi}{15}\fukushuu{bt-m-078-taishou-kikaku}{16}}
   \ichirangyou[y]{\hyperlink{bt-m-001-levels}{1}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{△}}{B}{2026-12-30}{2回目}{(3)未着手}
   \ichirangyou{\hyperlink{bt-m-002-lambda}{2}}{L1・計算}{\hantei{○}\hantei{◎}\hantei{◎}}{A}{2026-10-25}{}{(1)単位}
   \ichirangyou[y]{\hyperlink{bt-m-008-irekae}{3}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{△}}{B}{2026-12-30}{}{(3)立式}
@@ -17,10 +17,10 @@
   \ichirangyou{\hyperlink{bt-m-005-senyuu}{10}}{L2・計算}{\hantei{○}\hantei{◎}\hantei{◎}\hantei{◎}}{B}{2026-12-30}{ヒント1 2回目}{(1)記述 \saihatsu}
   \ichirangyou{\hyperlink{bt-m-011-slater}{11}}{L2・導出}{\hantei{○}\hantei{○}\hantei{◎}}{B}{2026-12-30}{ヒント1}{(1)記述 (2)記述}
   \ichirangyou{\hyperlink{bt-m-012-xi}{12}}{L2・計算}{\hantei{◎}\hantei{◎}\hantei{◎}}{B}{2026-12-30}{ヒント1}{}
-  \ichirangyou{13}{L2・導出}{}{未着手}{}{}{}
-  \ichirangyou{14}{L2・計算}{}{未着手}{}{}{}
-  \ichirangyou{15}{L2・計算}{}{未着手}{}{}{}
-  \ichirangyou{16}{L2・導出}{}{未着手}{}{}{}
+  \ichirangyou{\hyperlink{bt-m-018-mb}{13}}{L2・導出}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{○}}{A}{2026-12-30}{}{(4)記述 \saihatsu}
+  \ichirangyou[y]{\hyperlink{bt-m-019-weight}{14}}{L2・計算}{\hantei{◎}\hantei{▲}\hantei{×}}{D}{2026-12-30}{}{(2)未着手 (3)未着手 \saihatsu}
+  \ichirangyou[y]{\hyperlink{bt-m-067-spin-2fermi}{15}}{L2・計算}{\hantei{◎}\hantei{○}\hantei{×}\hantei{×}}{D}{2026-12-30}{ヒント2}{(2)記述 (3)未着手 (4)未着手}
+  \ichirangyou[y]{\hyperlink{bt-m-078-taishou-kikaku}{16}}{L2・導出}{\hantei{◎}\hantei{○}\hantei{×}\hantei{◎}}{C}{2026-12-30}{}{(2)記述 (3)未着手 \saihatsu}
   \ichirangyou{17}{L3・導出}{}{未着手}{}{}{}
   \ichirangyou{18}{L3・説明}{}{未着手}{}{}{}
   \ichirangyou{19}{L3・導出}{}{未着手}{}{}{}
@@ -877,6 +877,344 @@ iii) ii) と同様に，i) より $q_1=q_2$ のとき $0$
 \[ (0,2)\ E=2\epsilon\qquad(1,1)\ E=\epsilon\qquad(2,0)\ E=0 \]
 \[ Z_2=\ee^{-\beta\cdot0}+\ee^{-\beta\epsilon}+\ee^{-\beta\cdot2\epsilon}=1+x+x^{2}\text{ で一致}\qquad Z_3=1+x+x^{2}+x^{3} \]
 \end{kotaeutsushi}
+\end{mondai}
+
+% toubun: kiroku\toubun\統計力学2\018_2026-12-30.tex
+\mondaibangou{13}
+\begin{mondai}{018-mb}{導出}{MB 統計の大分配関数・占有数と，量子統計と一致する条件 $\lambda^{3}\rho\ll1$}
+\begin{teisuu}
+  換算プランク定数 & $\hbar$ & \qty{1.05e-34}{\joule\second}\\
+  ボルツマン定数 & $\kB$ & \qty{1.38e-23}{\joule\per\kelvin}\\
+  ヘリウム4原子の質量 & $m_{\mathrm{He}}$ &\qty{6.65e-27}{\kilogram}\\
+  電子の質量 & $\melec$ & \qty{9.11e-31}{\kilogram}\\
+\end{teisuu}
+MB 統計では，$N$ 粒子の分配関数を
+  \[ Z_N=\frac{1}{N!}\biggl(\sum_{k=1}^{\infty}\ee^{-\beta\epsilon_k}\biggr)^{N} \]
+  とし，大分配関数を
+  \[ \Xi^{\mathrm{MB}}=\sum_{N=0}^{\infty}Z_N\ee^{\beta\mu N} \]
+  とする。
+  \begin{shoumon}
+    \item 次の式を示せ。
+    \[ \Xi^{\mathrm{MB}}=\exp\biggl(\sum_{k=1}^{\infty}\ee^{-\beta(\epsilon_k-\mu)}\biggr) \]
+    \item $\expval{n_k}_{\mathrm{eq}}^{\mathrm{MB}}=-(1/\beta)\,\partial\log\Xi^{\mathrm{MB}}/\partial\epsilon_k$ を計算せよ。また，$(1/\beta)\,\partial\log\Xi^{\mathrm{MB}}/\partial\mu$ が，すべての1粒子状態についての $\expval{n_k}_{\mathrm{eq}}^{\mathrm{MB}}$ の和 $\expval{N}_{\mathrm{eq}}$ になることを示せ。
+    \item $x_k=\ee^{\beta(\epsilon_k-\mu)}\gg1$ のとき，$f_{\mathrm{BE}}(\epsilon_k)$ と $f_{\mathrm{FD}}(\epsilon_k)$ の MB からのずれの割合 $(f-f_{\mathrm{MB}})/f_{\mathrm{MB}}$ を，$1/x_k$ の1次まで求めよ。
+    \item 3次元の自由粒子（体積 $V$，粒子数 $N$，$\rho=N/V$）では，1粒子の分配関数（$Z_N$ の式の括弧の中の和）は $V/\lambda^{3}$ である。MB 統計で $\expval{N}_{\mathrm{eq}}=N$ として $\mu$ を $\rho$ と $\lambda$ で表せ。さらに，熱力学極限（$\epsilon_1\to0$）で，基底状態についての (3) のずれの割合が $\pm\lambda^{3}\rho$ になることを示し，MB 統計でよい条件を述べよ。
+  \end{shoumon}
+\notekiroku{2026-12-30 A ◎◎◎○}
+\begin{kotaeutsushi}{2026-12-30}
+\toi{1}{◎}{}
+\begin{align*}
+\Xi^{\mathrm{MB}}&=\sum_{N=0}^{\infty}\frac{1}{N!}\biggl(\sum_{k=1}^{\infty}\ee^{-\beta\epsilon_k}\biggr)^{N}\bigl(\ee^{\beta\mu}\bigr)^{N}=\exp\biggl(\sum_{k=1}^{\infty}\ee^{-\beta\epsilon_k+\beta\mu}\biggr)\\
+&=\exp\biggl(\sum_{k=1}^{\infty}\ee^{-\beta(\epsilon_k-\mu)}\biggr)
+\end{align*}
+\toi{2}{◎}{}
+\begin{align*}
+\expval{n_k}_{\mathrm{eq}}^{\mathrm{MB}}&=-\frac{1}{\beta}\pdv{}{\epsilon_k}\sum_{\ell=1}^{\infty}\ee^{-\beta(\epsilon_\ell-\mu)}=-\frac{1}{\beta}\,\kakimachigai{\pdv{}{\epsilon_k}}{\sum_{\ell}\pdv{}{\epsilon_k}}\,\ee^{-\beta(\epsilon_\ell-\mu)}\delta_{k\ell}\\
+&=-\frac{1}{\beta}\cdot\kakimachigai{-\beta}{(-\beta)}\,\ee^{-\beta(\epsilon_k-\mu)}=\ee^{-\beta(\epsilon_k-\mu)}
+\end{align*}
+\begin{align*}
+\frac{1}{\beta}\pdv{}{\mu}\bigl(\log\Xi^{\mathrm{MB}}\bigr)&=\frac{1}{\beta}\pdv{}{\mu}\biggl(\sum_{k=1}^{\infty}\ee^{-\beta(\epsilon_k-\mu)}\biggr)=\frac{1}{\beta}\biggl(\sum_{k=1}^{\infty}\beta\,\ee^{-\beta(\epsilon_k-\mu)}\biggr)\\
+&=\sum_{k=1}^{\infty}\ee^{-\beta(\epsilon_k-\mu)}=\sum_{k=1}^{\infty}\expval{n_k}_{\mathrm{eq}}^{\mathrm{MB}}\\
+&=\expval{N}_{\mathrm{eq}}
+\end{align*}
+\toi{3}{◎}{}
+\begin{align*}
+\frac{f_{\mathrm{BE}}-f_{\mathrm{MB}}}{f_{\mathrm{MB}}}&=\frac{\frac{1}{x_k-1}-\frac{1}{x_k}}{\frac{1}{x_k}}=\frac{x_k}{x_k-1}-1 & \frac{f_{\mathrm{FD}}-f_{\mathrm{MB}}}{f_{\mathrm{MB}}}&=\frac{\frac{1}{x_k+1}-\frac{1}{x_k}}{\frac{1}{x_k}}=\frac{x_k}{x_k+1}-1\\
+&=\frac{1}{x_k-1}\simeq\frac{1}{x_k} & &=\frac{-1}{x_k+1}\simeq\frac{-1}{x_k}
+\end{align*}
+\toi{4}{○}{記述}
+\[ N=\ee^{\beta\mu}\sum_{k=1}^{\infty}\ee^{-\beta\epsilon_k}=\ee^{\beta\mu}\frac{V}{\lambda^{3}}\qquad\therefore\ \ee^{\beta\mu}=\lambda^{3}\rho\qquad\beta\mu=\log(\lambda^{3}\rho)\qquad\mu=\frac{1}{\beta}\log(\lambda^{3}\rho) \]
+$\epsilon_1\to0$ で
+\[ x_1=\ee^{-\beta\mu}=\frac{1}{\lambda^{3}\rho}\qquad\pm\kakimachigai{\frac{1}{x_k}}{\frac{1}{x_1}}=\pm\lambda^{3}\rho\qquad\text{$\lambda^{3}\rho\ll1$ で MB でいい} \]
+\naze{計算と条件は正しい。足りないのは，基底状態だけを見て「MB でいい」と言える理由である。$\epsilon_k\ge\epsilon_1$ なので $x_k\ge x_1$，よってどの状態のずれ $1/x_k$ も基底状態のずれ $1/x_1=\lambda^{3}\rho$ 以下になる。最もずれの大きい基底状態で $\lambda^{3}\rho\ll1$ なら，すべての状態で3つの統計が一致する。}
+\end{kotaeutsushi}
+\begin{kizuki}
+\item 「基底状態で示せば十分」の理由は，$x_k=\ee^{\beta(\epsilon_k-\mu)}$ が $\epsilon_k$ の増加関数で，$k=1$ のとき最も小さく，ずれ $1/x_k$ が最も大きいことである。1つの状態で調べて全体の条件にするときは，「その状態がいちばん厳しい」の1行を必ず添える。
+\item \mae{第8章 問題7・12-30} $k=1$ の式に添字 $k$ が残る書き間違い。前回は $\expval{n_1}_{\mathrm{eq}}$ の右辺に $\epsilon_k$，今回は $x_1$ を求めた次の式で $1/x_k$ と書いた。一般の $k$ から基底状態に移ったら，その行から後の添字をすべて $1$ にそろえ，書き終えたら左辺と右辺の添字を見比べる。
+\end{kizuki}
+\begin{tadashii}
+\houshin $N$ についての和を指数関数の級数として実行し，$\log\Xi^{\mathrm{MB}}$ を $\epsilon_k$ と $\mu$ で微分する。量子統計とのずれは $1/x_k$ で展開し，自由粒子では $\ee^{\beta\mu}$ を $\rho\lambda^{3}$ で表す。
+\keisan \shoumonkai{1} 1粒子の分配関数（$Z_N$ の式の括弧の中の和）を $Z_1$ とおくと
+\begin{align*}
+\Xi^{\mathrm{MB}}&=\sum_{N=0}^{\infty}\frac{Z_1^{N}}{N!}\ee^{\beta\mu N}=\sum_{N=0}^{\infty}\frac{(Z_1\ee^{\beta\mu})^{N}}{N!}\\
+&=\exp\bigl(Z_1\ee^{\beta\mu}\bigr)=\exp\biggl(\sum_{k=1}^{\infty}\ee^{-\beta(\epsilon_k-\mu)}\biggr)
+\end{align*}
+である。\daiji{$Z_N=Z_1^{N}/N!$ と書けるので，$N$ についての和に指数関数の級数 $\ee^{y}=1+y+y^{2}/2!+\cdots$ を使った。}
+
+\shoumonkai{2} (1) から
+\[ \log\Xi^{\mathrm{MB}}=\sum_{\ell=1}^{\infty}\ee^{-\beta(\epsilon_\ell-\mu)} \]
+である。\daiji{$\epsilon_k$ で微分すると $\ell=k$ の項だけが残るので}
+\[ \expval{n_k}_{\mathrm{eq}}^{\mathrm{MB}}=-\frac{1}{\beta}\pdv{\log\Xi^{\mathrm{MB}}}{\epsilon_k}=-\frac{1}{\beta}\bigl(-\beta\,\ee^{-\beta(\epsilon_k-\mu)}\bigr)=\ee^{-\beta(\epsilon_k-\mu)} \]
+である。一方，\daiji{$\mu$ で微分するとすべての項が残り}
+\[ \frac{1}{\beta}\pdv{\log\Xi^{\mathrm{MB}}}{\mu}=\frac{1}{\beta}\sum_{\ell=1}^{\infty}\beta\,\ee^{-\beta(\epsilon_\ell-\mu)}=\sum_{\ell=1}^{\infty}\expval{n_\ell}_{\mathrm{eq}}^{\mathrm{MB}}=\expval{N}_{\mathrm{eq}} \]
+となる。
+
+\shoumonkai{3} $f_{\mathrm{MB}}=1/x_k$ なので
+\begin{align*}
+\frac{f_{\mathrm{BE}}-f_{\mathrm{MB}}}{f_{\mathrm{MB}}}&=\frac{x_k}{x_k-1}-1=\frac{1}{x_k-1}=\frac{1}{x_k}\cdot\frac{1}{1-1/x_k}\simeq\frac{1}{x_k}\\
+\frac{f_{\mathrm{FD}}-f_{\mathrm{MB}}}{f_{\mathrm{MB}}}&=\frac{x_k}{x_k+1}-1=-\frac{1}{x_k+1}=-\frac{1}{x_k}\cdot\frac{1}{1+1/x_k}\simeq-\frac{1}{x_k}
+\end{align*}
+である（\daiji{$x_k\gg1$ として $1/x_k$ の2次以上を落とした}）。
+
+\shoumonkai{4} (2) から
+\[ \expval{N}_{\mathrm{eq}}=\ee^{\beta\mu}\sum_{k=1}^{\infty}\ee^{-\beta\epsilon_k}=\frac{\ee^{\beta\mu}V}{\lambda^{3}} \]
+である。これを $N$ に等しいとおくと $\ee^{\beta\mu}=N\lambda^{3}/V=\rho\lambda^{3}$ なので
+\[ \mu=\frac{1}{\beta}\log\bigl(\rho\lambda^{3}\bigr) \]
+である。\daiji{熱力学極限で $\epsilon_1\to0$ とすると}，$x_1=\ee^{\beta(\epsilon_1-\mu)}\to\ee^{-\beta\mu}=1/(\rho\lambda^{3})$ である。よって (3) のずれの割合は，基底状態について
+\[ \pm\frac{1}{x_1}=\pm\lambda^{3}\rho \]
+となる（$+$ は BE，$-$ は FD）。\daiji{$\epsilon_k\geq\epsilon_1$ なのでほかの状態のずれはこれより小さい。}したがって，3つの統計が一致して MB 統計でよい条件は $\lambda^{3}\rho\ll1$ である。
+\kotae{\shoumonkai{1} 上の計算のとおり \shoumonkai{2} $\expval{n_k}_{\mathrm{eq}}^{\mathrm{MB}}=\ee^{-\beta(\epsilon_k-\mu)}$。$\mu$ 微分はすべての状態の占有数の和 $\expval{N}_{\mathrm{eq}}$ \shoumonkai{3} BE は $+1/x_k$，FD は $-1/x_k$ \shoumonkai{4} $\mu=\kB T\log(\rho\lambda^{3})$。基底状態のずれの割合は $\pm\lambda^{3}\rho$ で，MB 統計でよい条件は $\lambda^{3}\rho\ll1$}
+\begin{ronten}
+  \item \shoumonkai{1} $Z_N$ を $Z_1^{N}/N!$ と書き，$N$ についての和が指数関数の級数になることを述べる。
+  \item \shoumonkai{2} $\log\Xi^{\mathrm{MB}}$ が状態ごとの項の和なので，$\epsilon_k$ で微分すると状態 $k$ の項だけが，$\mu$ で微分するとすべての項が残ることを書く。
+  \item \shoumonkai{3} $x_k\gg1$ として $1/x_k$ の2次以上を落とすことを明記する。
+  \item \shoumonkai{4} 熱力学極限で $\epsilon_1\to0$ とすることと，$\epsilon_k\ge\epsilon_1$ なので基底状態のずれが最も大きく，基底状態で示せば十分であることを述べる。
+\end{ronten}
+\kenzan $\lambda^{3}\rho$ は（長さ${}^{3}$）×（1/長さ${}^{3}$）で無次元であり，ずれの割合として正しい次元をもつ。$\lambda^{3}\rho\ll1$ では $\mu=\kB T\log(\rho\lambda^{3})$ が大きな負の値になり，$x_1=\ee^{-\beta\mu}\gg1$ と合う。(3) は Level 1 の分布関数の問題 (3)（$x=\ee^{3}$ でずれが $\pm0.05$ 程度）とも合う。
+\tsumazuki $\expval{n_k}_{\mathrm{eq}}^{\mathrm{MB}}$ を $\mu$ 微分で求めると，すべての状態の和 $\expval{N}_{\mathrm{eq}}$ になってしまう。1つの状態の占有数は $\epsilon_k$ 微分で取り出す。条件 $\lambda^{3}\rho\ll1$ は「高温・低密度」を意味し，温度だけ・密度だけでは決まらない。
+\end{tadashii}
+\end{mondai}
+
+% toubun: kiroku\toubun\統計力学2\019_2026-12-30.tex
+\mondaibangou{14}
+\begin{mondai}{019-weight}{計算}{占有数で書いた MB 統計の重み $1/(n_1!\,n_2!\cdots)$ と BE・FD の重みの違い，MB 統計がよい条件}
+\begin{teisuu}
+  換算プランク定数 & $\hbar$ & \qty{1.05e-34}{\joule\second}\\
+  ボルツマン定数 & $\kB$ & \qty{1.38e-23}{\joule\per\kelvin}\\
+  ヘリウム4原子の質量 & $m_{\mathrm{He}}$ &\qty{6.65e-27}{\kilogram}\\
+  電子の質量 & $\melec$ & \qty{9.11e-31}{\kilogram}\\
+\end{teisuu}
+相互作用の無い2粒子（$N=2$）の分配関数 $Z_2$ を，占有数の組 $\{n_k\}$（占有数の合計が2）についての和で書く。各組の重みは，MB 統計では $1/(n_1!\,n_2!\cdots)$，BE 統計では1，FD 統計ではすべての $n_k$ が0か1の組だけ1（それ以外は0）である。各組には因子 $\ee^{-\beta(\epsilon_1n_1+\epsilon_2n_2+\cdots)}$ が掛かる。
+  \begin{shoumon}
+    \item 1粒子状態が2つ（$\epsilon_1=0$，$\epsilon_2=\Delta$）のとき，占有数の組 $(n_1,n_2)$ をすべて挙げ，$Z_2^{\mathrm{MB}}$，$Z_2^{\mathrm{BE}}$，$Z_2^{\mathrm{FD}}$ を求めよ。また，$Z_2^{\mathrm{MB}}$ が $(1/2!)(1+\ee^{-\beta\Delta})^{2}$ に一致することを確かめよ。
+    \item 1粒子状態のエネルギーが $\epsilon_k=k\Delta$（$k=0,1,2,\dots$）と等間隔に無限に並ぶとき，$x=\ee^{-\beta\Delta}$ とおいて $Z_1$，$Z_2^{\mathrm{MB}}$，$Z_2^{\mathrm{BE}}$，$Z_2^{\mathrm{FD}}$ を $x$ で表せ。
+    \item (2) の場合に $Z_2^{\mathrm{BE}}/Z_2^{\mathrm{MB}}$ と $Z_2^{\mathrm{FD}}/Z_2^{\mathrm{MB}}$ を求め，高温（$\beta\Delta\to0$）と低温（$\beta\Delta\to\infty$）での値を述べよ。$\kB T=\Delta$ と $\kB T=10\Delta$ での2つの比を有効数字3桁で求めよ。さらに，2つの比を $Z_1$ で表し，$Z_1\gg1$ で $1/Z_1$ の1次まで展開して，MB 統計がよい近似になる条件を，粒子数と熱的に占有されうる1粒子状態の数の関係として説明せよ。
+  \end{shoumon}
+\notekiroku{2026-12-30 D ◎▲×}
+\begin{kotaeutsushi}{2026-12-30}
+\toi{1}{◎}{}
+$(0,2)$　$E=2\Delta$\qquad $(1,1)$　$E=\Delta$\qquad $(2,0)$　$E=0$
+\begin{align*}
+Z_2^{\mathrm{MB}}&=\frac{1}{0!\,2!}\ee^{-\beta\cdot2\Delta}+\frac{1}{1!\,1!}\ee^{-\beta\cdot\Delta}+\frac{1}{2!\,0!}\ee^{-\beta\cdot0}=\frac{1}{2}\ee^{-2\beta\Delta}+\ee^{-\beta\Delta}+\kakimachigai{1}{\frac{1}{2}}\\
+&=\frac{1}{2!}\bigl(1+\ee^{-\beta\Delta}\bigr)^{2}\\
+Z_2^{\mathrm{BE}}&=\ee^{-\beta\cdot2\Delta}+\ee^{-\beta\Delta}+\ee^{-\beta\cdot0}=1+\ee^{-\beta\Delta}+\ee^{-2\beta\Delta}\\
+Z_2^{\mathrm{FD}}&=0\cdot\ee^{-\beta\cdot2\Delta}+\ee^{-\beta\cdot\Delta}+0\cdot\ee^{-\beta\cdot0}=\ee^{-\beta\Delta}
+\end{align*}
+\toi{2}{▲}{未着手}
+\begin{align*}
+Z_1&=\ee^{-\beta\cdot0}+\ee^{-\beta\cdot\Delta}+\ee^{-\beta\cdot2\Delta}+\cdots=\sum_{k=0}^{\infty}\ee^{-\beta\Delta k}\\
+&=\sum_{k=0}^{\infty}x^{k}=\frac{1}{1-x}\qquad\qquad Z_2=\text{？}
+\end{align*}
+\naze{$Z_1$ は正しい。$Z_2$ は，(1) と同じ「組ごとに重みと因子を掛けて足す」を，2個が入る状態の番号の組 $(a,b)$（$a\le b$，因子は $x^{a+b}$）で行う。同じ状態の組（$a=b$）の和は $S_{=}=\sum_{a}x^{2a}=1/(1-x^{2})$，別々の状態の組（$b=a+j$，$j\ge1$）の和は $S_{<}=\sum_{a}x^{2a}\sum_{j\ge1}x^{j}=x/\{(1-x)(1-x^{2})\}$ である。別々の組の重みはどの統計でも $1$，同じ状態の組の重みは MB $1/2$・BE $1$・FD $0$ なので，$Z_2^{\mathrm{MB}}=S_{<}+S_{=}/2=1/\{2(1-x)^{2}\}$，$Z_2^{\mathrm{BE}}=S_{<}+S_{=}=1/\{(1-x)(1-x^{2})\}$，$Z_2^{\mathrm{FD}}=S_{<}=x/\{(1-x)(1-x^{2})\}$ となる。}
+\toi{3}{×}{未着手}
+\mikai
+\end{kotaeutsushi}
+\begin{kizuki}
+\item 準位が無限にあっても，2粒子の状態は「別々の状態に入る組」と「同じ状態に入る組」の2種類しかない。占有数の組をすべて書き出そうとせず，$S_{<}$ と $S_{=}$ の2つの和を先に求めれば，3つの統計の $Z_2$ は $S_{<}+cS_{=}$（$c$ は MB $1/2$，BE $1$，FD $0$）で一度に出る。
+\item $S_{<}$ を直接足さない方法もある。$Z_1^{2}$ を展開すると，別々の組は2回，同じ状態の組は1回現れるので $Z_1^{2}=2S_{<}+S_{=}$ である。$S_{=}$ は $x$ を $x^{2}$ に変えた $Z_1$ なので，$S_{<}=(Z_1^{2}-S_{=})/2$ とすぐ求まる。
+\item \mae{第8章 問題5・12-30} MB の $(2,0)$ の組を $1$ と書いた（次の行では正しい形に直っている）。前回も，MB で同じ状態に入る組を「1つと数える」とした。MB では同じ状態の組の重みは $1/2$ である。展開した形で $x\to1$ とした値が $Z_1^{2}/2!$（ここでは $2^{2}/2=2$）になるかを確かめれば，$1/2+1+1=2.5$ で合わないと気付ける。
+\end{kizuki}
+\begin{tadashii}
+\houshin 占有数の組を書き出し，統計ごとの重みと因子 $\ee^{-\beta\sum\epsilon_kn_k}$ を掛けて足す。準位が無限にあるときは，2粒子が別々の状態に入る組と同じ状態に入る組に分けて，等比級数で和をとる。
+\keisan \shoumonkai{1} 組は $(n_1,n_2)=(2,0)$，$(1,1)$，$(0,2)$ の3つで，因子はそれぞれ $1$，$\ee^{-\beta\Delta}$，$\ee^{-2\beta\Delta}$ である。重みは，MB 統計で $1/2!$，$1/(1!\,1!)=1$，$1/2!$，BE 統計ですべて1，FD 統計で $(1,1)$ だけ1 なので
+\begin{align*}
+Z_2^{\mathrm{MB}}&=\frac{1}{2}+\ee^{-\beta\Delta}+\frac{1}{2}\ee^{-2\beta\Delta}=\frac{1}{2}\bigl(1+\ee^{-\beta\Delta}\bigr)^{2}\\
+Z_2^{\mathrm{BE}}&=1+\ee^{-\beta\Delta}+\ee^{-2\beta\Delta}\\
+Z_2^{\mathrm{FD}}&=\ee^{-\beta\Delta}
+\end{align*}
+である。MB 統計の式は $(1+\ee^{-\beta\Delta})^{2}=1+2\ee^{-\beta\Delta}+\ee^{-2\beta\Delta}$ を2で割ったものに一致し，1粒子の分配関数 $1+\ee^{-\beta\Delta}$ の2乗を $2!$ で割った形と合う。
+
+\shoumonkai{2} \daiji{$0<x<1$ なので等比級数の和が使える。}1粒子の分配関数は
+\[ Z_1=\sum_{k=0}^{\infty}x^{k}=\frac{1}{1-x} \]
+である。2粒子が入る状態の番号を $a\le b$ とし，$b=a+j$（$j=0,1,2,\dots$）とおくと，組 $(a,b)$ の因子は $x^{a+b}=x^{2a}x^{j}$ である。$a=b$（$j=0$）の組だけの和と，$a<b$（$j\ge1$）の組だけの和は
+\begin{align*}
+S_{=}&=\sum_{a=0}^{\infty}x^{2a}=\frac{1}{1-x^{2}}\\
+S_{<}&=\sum_{a=0}^{\infty}x^{2a}\sum_{j=1}^{\infty}x^{j}=\frac{x}{(1-x)(1-x^{2})}
+\end{align*}
+である。\daiji{$a<b$ の組の重みは3つの統計とも1，$a=b$ の組の重みは MB で $1/2$，BE で1，FD で0 なので}
+\begin{align*}
+Z_2^{\mathrm{MB}}&=S_{<}+\frac{1}{2}S_{=}=\frac{2x+(1-x)}{2(1-x)(1-x^{2})}=\frac{1+x}{2(1-x)(1-x^{2})}=\frac{1}{2(1-x)^{2}}\\
+Z_2^{\mathrm{BE}}&=S_{<}+S_{=}=\frac{x+(1-x)}{(1-x)(1-x^{2})}=\frac{1}{(1-x)(1-x^{2})}\\
+Z_2^{\mathrm{FD}}&=S_{<}=\frac{x}{(1-x)(1-x^{2})}
+\end{align*}
+である。$Z_2^{\mathrm{MB}}=Z_1^{2}/2$ となり，(1) と同じく1粒子の分配関数の2乗を $2!$ で割った形になる。
+
+\shoumonkai{3} (2) から
+\begin{align*}
+\frac{Z_2^{\mathrm{BE}}}{Z_2^{\mathrm{MB}}}&=\frac{2(1-x)^{2}}{(1-x)(1-x^{2})}=\frac{2}{1+x}\\
+\frac{Z_2^{\mathrm{FD}}}{Z_2^{\mathrm{MB}}}&=\frac{2x(1-x)^{2}}{(1-x)(1-x^{2})}=\frac{2x}{1+x}
+\end{align*}
+である。高温（$\beta\Delta\to0$）では $x\to1$ なので，どちらの比も1に近づく。低温（$\beta\Delta\to\infty$）では $x\to0$ なので，BE の比は2，FD の比は0に近づく。数値は，$\kB T=\Delta$ で $x=\ee^{-1}=\num{0.3679}$ より
+\[ \frac{Z_2^{\mathrm{BE}}}{Z_2^{\mathrm{MB}}}=\frac{2}{\num{1.3679}}=\num{1.46},\qquad \frac{Z_2^{\mathrm{FD}}}{Z_2^{\mathrm{MB}}}=\frac{\num{0.7358}}{\num{1.3679}}=\num{0.538} \]
+$\kB T=10\Delta$ で $x=\ee^{-0.1}=\num{0.9048}$ より
+\[ \frac{Z_2^{\mathrm{BE}}}{Z_2^{\mathrm{MB}}}=\frac{2}{\num{1.9048}}=\num{1.05},\qquad \frac{Z_2^{\mathrm{FD}}}{Z_2^{\mathrm{MB}}}=\frac{\num{1.8097}}{\num{1.9048}}=\num{0.950} \]
+である。$Z_1$ で表すため $x=1-1/Z_1$ を代入すると，$1+x=2-1/Z_1$ なので
+\begin{align*}
+\frac{Z_2^{\mathrm{BE}}}{Z_2^{\mathrm{MB}}}&=\frac{1}{1-1/(2Z_1)}\simeq1+\frac{1}{2Z_1}\\
+\frac{Z_2^{\mathrm{FD}}}{Z_2^{\mathrm{MB}}}&=\frac{1-1/Z_1}{1-1/(2Z_1)}\simeq1-\frac{1}{2Z_1}
+\end{align*}
+となる（\daiji{$Z_1\gg1$ として $1/Z_1$ の2次以上を落とした}）。\daiji{高温では $Z_1\simeq1/(\beta\Delta)=\kB T/\Delta$ で，熱的に占有されうる準位の数の目安になっている。}3つの統計の違いは同じ状態に2粒子が入る組の重みだけで，その組の寄与は全体の $1/Z_1$ 程度の割合しかない。\daiji{したがって，粒子数（ここでは2）に比べて熱的に占有されうる1粒子状態の数 $Z_1$ が十分多く，同じ状態に2個以上の粒子が入ることがまれなとき，MB 統計がよい近似になる。}自由粒子では $Z_1=V/\lambda^{3}$ なので，この条件は $N\ll V/\lambda^{3}$，すなわち $\lambda^{3}\rho\ll1$ に当たる。
+\kotae{\shoumonkai{1} 組は $(2,0)$・$(1,1)$・$(0,2)$。$Z_2^{\mathrm{MB}}=(1+\ee^{-\beta\Delta})^{2}/2$，$Z_2^{\mathrm{BE}}=1+\ee^{-\beta\Delta}+\ee^{-2\beta\Delta}$，$Z_2^{\mathrm{FD}}=\ee^{-\beta\Delta}$ \shoumonkai{2} $Z_1=1/(1-x)$，$Z_2^{\mathrm{MB}}=1/\{2(1-x)^{2}\}$，$Z_2^{\mathrm{BE}}=1/\{(1-x)(1-x^{2})\}$，$Z_2^{\mathrm{FD}}=x/\{(1-x)(1-x^{2})\}$ \shoumonkai{3} 比は $2/(1+x)$ と $2x/(1+x)$。高温でどちらも1，低温で2と0。$\kB T=\Delta$ で \num{1.46} と \num{0.538}，$\kB T=10\Delta$ で \num{1.05} と \num{0.950}。$Z_1\gg1$ で $1\pm1/(2Z_1)$ なので，熱的に占有されうる状態の数 $Z_1$ が粒子数より十分多いとき（自由粒子では $\lambda^{3}\rho\ll1$）MB 統計でよい}
+\begin{ronten}
+  \item \shoumonkai{2} 2粒子の組を $a<b$（別々の状態）と $a=b$（同じ状態）に分け，統計によって重みが違うのは $a=b$ の組だけであることを述べる。
+  \item \shoumonkai{2} $0<x<1$ なので等比級数の和が収束することを書く。
+  \item \shoumonkai{3} $Z_1\gg1$ として $1/Z_1$ の2次以上を落とすことと，$Z_1$ が熱的に占有されうる1粒子状態の数の目安（高温で $Z_1\simeq\kB T/\Delta$）であることを述べる。
+  \item \shoumonkai{3} 比の1からのずれは同じ状態に2粒子が入る組から来るので，粒子数が $Z_1$ より十分少なく，同じ状態に2個入ることがまれなら無視できる，と結論づける。
+\end{ronten}
+\kenzan (1) で $\Delta\to\infty$ とすると，MB では2粒子とも基底状態に入る項 $1/2$，BE では $1$，FD では $0$ が残る。FD で0 になるのはパウリの排他律（同じ状態に2個入れない）と合う。(2) で $Z_2^{\mathrm{BE}}+Z_2^{\mathrm{FD}}=(1+x)/\{(1-x)(1-x^{2})\}=Z_1^{2}$ となる。同じ状態に入る組の重みは BE と FD で $1$ と $0$，和が MB の重み $1/2$ の2倍なので，2つの和は $2Z_2^{\mathrm{MB}}=Z_1^{2}$ に等しくなるはずで，合っている。(3) の数値も2つの比の和が2になっている。
+\tsumazuki MB 統計の重み $1/(n_1!\,n_2!\cdots)$ は，$1/N!$ と多項係数 $N!/(n_1!\,n_2!\cdots)$ の積である。同じ状態に入る組で重みが $1/2$ になる点が，BE 統計（重み1）との違いである。$\kB T=10\Delta$ の比 \num{1.05} と展開 $1+1/(2Z_1)=\num{1.048}$ の差は，$1/Z_1^{2}$ の項による。
+\end{tadashii}
+\end{mondai}
+
+% toubun: kiroku\toubun\統計力学2\067_2026-12-30.tex
+\mondaibangou{15}
+\begin{mondai}{067-spin-2fermi}{計算}{スピン $1/2$ の2個のフェルミ粒子：空間部分とスピン部分の対称性の組み合わせ，全スピンごとの状態の数，相互作用が無くても全スピンの確率が温度で変わること}
+\begin{teisuu}
+  換算プランク定数 & $\hbar$ & \qty{1.05e-34}{\joule\second}\\
+  ボルツマン定数 & $\kB$ & \qty{1.38e-23}{\joule\per\kelvin}\\
+  ヘリウム4原子の質量 & $m_{\mathrm{He}}$ &\qty{6.65e-27}{\kilogram}\\
+  電子の質量 & $\melec$ & \qty{9.11e-31}{\kilogram}\\
+\end{teisuu}
+相互作用の無いスピン $1/2$ の同種フェルミ粒子2個を考える。1粒子のハミルトニアンはスピンによらず，空間部分の固有関数 $\phi_1(q)$，$\phi_2(q)$，$\phi_3(q)$ の固有値は $\epsilon_1=0$，$\epsilon_2=\Delta$，$\epsilon_3=2\Delta$（$\Delta>0$）で，それぞれにスピンの $z$ 成分が上向き（$\uparrow$）・下向き（$\downarrow$）の2つの状態がある。2粒子のスピン部分は，全スピン $S=0$ の一重項 $(\uparrow\downarrow-\downarrow\uparrow)/\sqrt{2}$（粒子の入れ換えで反対称）と，$S=1$ の三重項 $\uparrow\uparrow$，$(\uparrow\downarrow+\downarrow\uparrow)/\sqrt{2}$，$\downarrow\downarrow$（入れ換えで対称）に分けられる。$x=\ee^{-\beta\Delta}$ とする。
+  \begin{shoumon}
+    \item 6つの1粒子状態（空間部分とスピンの組）の占有数で2粒子の状態を表し，状態の総数を求めよ。
+    \item 2粒子の波動関数を，空間部分（$\phi_k(q_1)\phi_l(q_2)$ を対称化または反対称化したもの）とスピン部分の積で書く。全体が反対称になる組み合わせを挙げ，$S=0$ と $S=1$ の状態の数をそれぞれ求めて (1) と合うことを確かめよ。また，2粒子が同じ $\phi_k$ に入る状態の全スピンを答えよ。
+    \item カノニカル分布の分配関数 $Z_2$ を $x$ の多項式で表せ。$x\to1$ での値の意味を述べよ。
+    \item 全スピンが $S=1$ である確率 $P_1$ を $x$ で表し，$T\to0$ と $T\to\infty$ の極限を求めよ。2つのスピンが独立にでたらめな向きをとるときの値 $3/4$ と比べ，$T\to\infty$ の値が小さい理由を述べよ。
+  \end{shoumon}
+\notekiroku{2026-12-30 D ◎○×× (ヒント2)}
+\begin{kotaeutsushi}{2026-12-30}
+\toi{1}{◎}{}
+\[ (\phi_1\!\uparrow,\ \phi_1\!\downarrow,\ \phi_2\!\uparrow,\ \phi_2\!\downarrow,\ \phi_3\!\uparrow,\ \phi_3\!\downarrow)\qquad\text{$0$ か $1$ なので}\quad\frac{6!}{4!\,2!}=15\text{ 通り} \]
+\toi{2}{○}{記述}
+○ を対称，× を反対称とする。
+\begin{align*}
+k=l&\begin{cases}\text{空間 ○…3　スピン ×…1}\ \to\ \text{3通り}\\ \text{空間 ×…0　スピン ○…3}\ \to\ \text{0通り}\end{cases} & k>l&\begin{cases}\text{空間 ○…3　スピン ×…1}\ \to\ \text{3通り}\\ \text{空間 ×…3　スピン ○…3}\ \to\ \text{9通り}\end{cases}
+\end{align*}
+同じ状態に入るとき $S=0$\qquad 合計 15通り\qquad\nuke{$S=0$ は6個，$S=1$ は9個}
+\naze{組み合わせの表も合計も正しい。問われているのは全スピンごとの数なので，表を $S$ でまとめ直して答える。スピン部分が反対称（×）なら一重項で $S=0$，対称（○）なら三重項で $S=1$ なので，$S=0$ は $3+3=6$ 個，$S=1$ は $0+9=9$ 個である。}
+\toi{3}{×}{未着手}
+\[ Z_2=\qquad\text{（ここで止まっている）} \]
+\naze{(2) の表の状態に，エネルギーのボルツマン因子を付けて足せばよい。エネルギーはスピンによらず $\epsilon_k+\epsilon_l$ である。$k=l$ の組は $0$，$2\Delta$，$4\Delta$ で各1個，$k\ne l$ の組は $\Delta$，$2\Delta$，$3\Delta$ で各 $1+3=4$ 個なので，$Z_2=(1+x^{2}+x^{4})+4(x+x^{2}+x^{3})=1+4x+5x^{2}+4x^{3}+x^{4}$ となる。$x\to1$ で $15$ となり，(1) の状態の総数に等しい。}
+\toi{4}{×}{未着手}
+\mikai
+\end{kotaeutsushi}
+\begin{kizuki}
+\item カノニカル分布の $Z_2$ は「2粒子の状態を1つずつ挙げて $\ee^{-\beta E}$ を足す」だけである。(2) で15個の状態を分類できていれば，各組 $(k,l)$ にエネルギー $\epsilon_k+\epsilon_l$ と状態の数（$k=l$ は1個，$k\ne l$ は4個）を書き足した表がそのまま $Z_2$ になる。状態を数えたら，次にエネルギーを並べる，と手順を決めておく。
+\item (4) も同じ表から出る。$S=1$ の状態だけの和 $3(x+x^{2}+x^{3})$ を $Z_2$ で割ったものが $P_1$ で，$T\to\infty$ では状態の数の比 $9/15=3/5$ になる。$3/4$ より小さいのは，同じ $\phi_k$ に入る3個の状態が一重項に限られるからで，(2) の「同じ状態に入るとき $S=0$」がそのまま理由になる。
+\item 状態を数え終えたら，問題文の問い（ここでは $S=0$ と $S=1$ の数）の言葉に直して答えを書く。$k=l$・$k>l$ は自分の数え方の分類で，問われている分類ではない。
+\end{kizuki}
+\begin{tadashii}
+\houshin 1粒子状態をスピンまで含めて6つと数え，占有数で状態を数える。波動関数では，全体の反対称性を空間部分とスピン部分の対称性の組み合わせで実現し，全スピンごとに状態とエネルギーを分ける。
+\keisan \shoumonkai{1} 6つの1粒子状態の占有数は $0$ か $1$ で，和が $2$ なので，状態は6つから2つを選ぶ組み合わせで決まる。総数は
+\[ \binom{6}{2}=15 \]
+である。
+
+\shoumonkai{2} \daiji{入れ換えの符号は空間部分とスピン部分の符号の積なので}，全体が反対称になるのは「空間部分が対称×一重項」と「空間部分が反対称×三重項」である。空間部分は
+\begin{align*}
+  k<l:&\quad \frac{1}{\sqrt{2}}\bigl[\phi_k(q_1)\phi_l(q_2)\pm\phi_l(q_1)\phi_k(q_2)\bigr],\\
+  k=l:&\quad \phi_k(q_1)\phi_k(q_2)\quad(\text{対称のみ})
+\end{align*}
+で，\daiji{$k=l$ を反対称化すると 0 になる。}対称な空間部分は $k<l$ の3つと $k=l$ の3つの計6つで，それぞれ一重項と組むので $S=0$ の状態は6個である。反対称な空間部分は $k<l$ の3つで，それぞれ三重項の3つと組むので $S=1$ の状態は9個である。合計 $6+9=15$ で (1) と合う。\daiji{2粒子が同じ $\phi_k$ に入る状態は $S=0$（一重項）だけである。}
+
+\shoumonkai{3} $S=0$ の状態は空間部分の組 $(1,1)$，$(2,2)$，$(3,3)$，$(1,2)$，$(1,3)$，$(2,3)$ で，エネルギーは $0$，$2\Delta$，$4\Delta$，$\Delta$，$2\Delta$，$3\Delta$ である。$S=1$ の状態は $(1,2)$，$(1,3)$，$(2,3)$ がそれぞれ3個ずつある。よって
+\begin{align*}
+  Z_2&=\bigl(1+x+2x^{2}+x^{3}+x^{4}\bigr)+3\bigl(x+x^{2}+x^{3}\bigr)\\
+  &=1+4x+5x^{2}+4x^{3}+x^{4}
+\end{align*}
+となる。$x\to1$（$T\to\infty$）では $Z_2\to15$ で，状態の総数に等しい。
+
+\shoumonkai{4} $S=1$ の状態のボルツマン因子の和を $Z_2$ で割る。$Z_2=(1+x+x^{2})(1+3x+x^{2})$ と因数分解できるので
+\[ P_1=\frac{3x(1+x+x^{2})}{1+4x+5x^{2}+4x^{3}+x^{4}}=\frac{3x}{1+3x+x^{2}} \]
+である。$T\to0$（$x\to0$）では $P_1\simeq3x=3\ee^{-\Delta/(\kB T)}\to0$ で，基底状態（2粒子とも $\phi_1$）は一重項になる。$T\to\infty$（$x\to1$）では $P_1\to9/15=3/5$ である。
+
+独立なスピンなら，どの空間部分にも4つのスピン状態がつき，そのうち3つが $S=1$ なので $3/4$ になる。\daiji{フェルミ粒子では，同じ $\phi_k$ に2個入る3つの空間部分には，排他律のために反対向きのスピンの組（一重項）しかつかない。}この3つの状態のぶん $S=0$ が多く，$P_1$ は $3/4$ より小さい。$k<l$ の状態だけで数えると $9/12=3/4$ になることからも分かる。
+\kotae{\shoumonkai{1} 15 \shoumonkai{2} 空間対称×一重項（6個，$S=0$），空間反対称×三重項（9個，$S=1$）。同じ $\phi_k$ に入る状態は $S=0$ \shoumonkai{3} $Z_2=1+4x+5x^{2}+4x^{3}+x^{4}$（$x\to1$ で状態の総数 15） \shoumonkai{4} $P_1=3x(1+x+x^{2})/Z_2=3x/(1+3x+x^{2})$。$T\to0$ で $0$，$T\to\infty$ で $3/5$（$3/4$ より小さい）}
+\begin{ronten}
+  \item \shoumonkai{2} 全体の反対称性が，空間部分とスピン部分の入れ換えの符号の積で決まることを書く。
+  \item \shoumonkai{2} 同じ $\phi_k$ に2個入る空間部分は反対称化できないので，一重項としか組めないことを書く。
+  \item \shoumonkai{4} $T\to\infty$ の値が $3/4$ より小さい理由として，同じ空間状態に入る組が一重項に限られることを述べる。
+\end{ronten}
+\kenzan 1粒子の分配関数 $Z_1=2(1+x+x^{2})$（スピンの2を含む）を使うと，2個のフェルミ粒子の分配関数は Level 3 の2粒子の分配関数の問題の $Z_2^{\mathrm{FD}}=[Z_1(\beta)^{2}-Z_1(2\beta)]/2$ でも求められ，
+\[ \frac{4(1+x+x^{2})^{2}-2(1+x^{2}+x^{4})}{2}=1+4x+5x^{2}+4x^{3}+x^{4} \]
+で (3) と一致する。$x=1/2$ では $Z_2=\num{4.8125}$，$P_1=\num{0.545}$ で，$0$ と $3/5$ の間にある。
+\tsumazuki 相互作用はスピンによらないのに，全スピンの確率が温度で変わる。スピンの向きの組と空間部分の対称性が，反対称性の要請で結びついているためである。
+\end{tadashii}
+\end{mondai}
+
+% toubun: kiroku\toubun\統計力学2\078_2026-12-30.tex
+\mondaibangou{16}
+\begin{mondai}{078-taishou-kikaku}{導出}{同じ1粒子状態に複数の粒子が入る完全対称な波動関数の構成と規格化定数 $1/\sqrt{N!\,n_1!\,n_2!\cdots}$，統計による微視的状態の数の違い，ボース粒子が同じ位置に集まりやすいこと}
+\begin{teisuu}
+  換算プランク定数 & $\hbar$ & \qty{1.05e-34}{\joule\second}\\
+  ボルツマン定数 & $\kB$ & \qty{1.38e-23}{\joule\per\kelvin}\\
+  ヘリウム4原子の質量 & $m_{\mathrm{He}}$ &\qty{6.65e-27}{\kilogram}\\
+  電子の質量 & $\melec$ & \qty{9.11e-31}{\kilogram}\\
+\end{teisuu}
+相互作用の無い同種粒子を考え，スピンは考えない。1粒子固有関数 $\phi_k(q)$ は規格直交とする。(1)(2)(4) では粒子は3個で，1粒子状態は $k=1,2$ の2つだけとする。
+  \begin{shoumon}
+    \item ボース粒子とフェルミ粒子のそれぞれについて，とりうる状態を占有数の組 $(n_1,n_2)$ ですべて挙げよ。粒子を区別できるとしたときの状態の数とも比べよ。
+    \item ボース粒子で $(n_1,n_2)=(2,1)$ の状態を考える。$\Psi_{112}(q_1,q_2,q_3)=\phi_1(q_1)\phi_1(q_2)\phi_2(q_3)$ に6通りの置換をすべて行って足し，完全対称な波動関数を作れ。さらに規格化せよ。
+    \item 一般に，$N$ 個のボース粒子の占有数が $n_1,n_2,\dots$ のとき，規格化した完全対称な波動関数が
+    \[ \Psi^{\mathrm{S}}=\frac{1}{\sqrt{N!\,n_1!\,n_2!\cdots}}\sum_{\hat{P}}\hat{P}\Psi_{k_1\cdots k_N} \]
+    であることを示せ（和は $N!$ 通りの置換についてとる）。
+    \item (2) の状態で，3個の粒子がすべて同じ位置 $q$ にある確率密度 $\abs{\Psi^{\mathrm{S}}(q,q,q)}^{2}$ を求め，粒子を区別できるとしたときの状態 $\Psi_{112}$ での値と比べよ。$(n_1,n_2)=(3,0)$ の場合はどうなるか。
+  \end{shoumon}
+\notekiroku{2026-12-30 C ◎○×◎}
+\begin{kotaeutsushi}{2026-12-30}
+\toi{1}{◎}{}
+ボース：$(3,0)\ (2,1)\ (1,2)\ (0,3)$　4通り\qquad フェルミ：0通り\qquad 区別：$2\times2\times2=8$ 通り
+\toi{2}{○}{記述}
+右に書いたのは $\hat{P}$ である。
+\begin{align*}
+&\phi_1(q_1)\phi_1(q_2)\phi_2(q_3)\quad(1\ 2\ 3) & &\phi_1(q_1)\phi_2(q_2)\phi_1(q_3)\quad(1\ 3\ 2)\\
+&\phi_1(q_1)\phi_2(q_2)\phi_1(q_3)\quad\kakimachigai{(2\ 3\ 1)}{(3\ 1\ 2)} & &\phi_1(q_1)\phi_1(q_2)\phi_2(q_3)\quad(2\ 1\ 3)\\
+&\phi_2(q_1)\phi_1(q_2)\phi_1(q_3)\quad\kakimachigai{(3\ 1\ 2)}{(2\ 3\ 1)} & &\phi_2(q_1)\phi_1(q_2)\phi_1(q_3)\quad(3\ 2\ 1)
+\end{align*}
+6つを足すと
+\[ 2\bigl(\phi_1(q_1)\phi_1(q_2)\phi_2(q_3)+\phi_1(q_1)\phi_2(q_2)\phi_1(q_3)+\phi_2(q_1)\phi_1(q_2)\phi_1(q_3)\bigr) \]
+$\downarrow$ 規格化
+\begin{align*}
+&\frac{1}{\sqrt{3}}\bigl(\phi_1(q_1)\phi_1(q_2)\phi_2(q_3)+\phi_1(q_1)\phi_2(q_2)\phi_1(q_3)+\phi_2(q_1)\phi_1(q_2)\phi_1(q_3)\bigr)=\frac{1}{\sqrt{3}}\bigl(\Psi_{112}+\Psi_{121}+\Psi_{211}\bigr)
+\end{align*}
+\naze{結果は正しいが，係数が $1/\sqrt{3}$ になる根拠が無い。3つの項はそれぞれ規格化されていて，異なる2つの項の積を積分すると $\int\phi_1^{*}(q)\phi_2(q)\dd q=0$ が必ず現れるので互いに直交する。だから括弧の中の2乗の積分は $1+1+1=3$ で，係数は $1/\sqrt{3}$ になる。}
+\toi{3}{×}{未着手}
+\mikai
+\toi{4}{◎}{}
+\begin{align*}
+\abs{\Psi^{\mathrm{S}}(q,q,q)}^{2}&=\frac{1}{3}\bigl(\Psi_{112}^{*}+\Psi_{121}^{*}+\Psi_{211}^{*}\bigr)\bigl(\Psi_{112}+\Psi_{121}+\Psi_{211}\bigr)=\frac{1}{3}\bigl(3\phi_1^{2}\phi_2\bigr)^{*}\bigl(3\phi_1^{2}\phi_2\bigr)\\
+&=3\abs{\phi_1}^{2}\abs{\phi_1}^{2}\abs{\phi_2}^{2}\qquad\text{区別できる場合の3倍}\qquad\text{$(3,0)$ は同じ}
+\end{align*}
+\end{kotaeutsushi}
+\begin{kizuki}
+\item (3) は (2) の数え方を一般の $N$ に広げるだけである。$\abs{\sum_{\hat{P}}\hat{P}\Psi}^{2}$ の積分は $\hat{P}$ と $\hat{P}'$ の二重の和で，$\hat{P}\Psi$ と $\hat{P}'\Psi$ が同じ関数なら $1$，違えば直交して $0$ になる。1つの $\hat{P}$ に対して同じ関数になる $\hat{P}'$ は，同じ状態の粒子どうしの入れ換えの $n_1!\,n_2!\cdots$ 通りで，$\hat{P}$ は $N!$ 通りある。よって積分は $N!\,n_1!\,n_2!\cdots$ となる。(2) の $6\times2=12$ と，$2/\sqrt{12}=1/\sqrt{3}$ で確かめられる。
+\item \mae{第8章 問題11・12-30} 規格化で直交性を使ったのに，そう書いていない。前回（スレーター行列式の規格化）も同じである。規格化定数を書く前に「各項は規格化されていて，異なる項は $\phi_1$ と $\phi_2$ の直交性で互いに直交する」の1行を入れる，と決めておく。
+\item 置換の対応は $\hat{P}\Psi_{112}=\phi_1(q_{p_1})\phi_1(q_{p_2})\phi_2(q_{p_3})$ で，$\phi_2$ に入るのは $q_{p_3}$ である。$(p_1,p_2,p_3)=(2,3,1)$ なら $\phi_2(q_1)$ になる。今回は状態の番号のほうを並べ替えたので $(2,3,1)$ と $(3,1,2)$ が入れ替わった（和は変わらない）。
+\end{kizuki}
+\begin{tadashii}
+\houshin 占有数で状態を数え，対称化した和の中に同じ項が何回現れるかを数えて規格化定数を決める。
+\keisan \shoumonkai{1} ボース粒子では $n_1+n_2=3$ となる組はすべて許されるので，$(3,0)$，$(2,1)$，$(1,2)$，$(0,3)$ の4つである。フェルミ粒子では $n_1,n_2\leq1$ なので $n_1+n_2$ は $2$ までで，3個の粒子が入る状態は無い（$0$ 個）。粒子を区別できるとすると，各粒子が $k=1,2$ のどちらかをとるので $2^{3}=8$ 個である。
+
+\shoumonkai{2} 6通りの置換のうち，$\phi_2$ に入る座標が $q_3$，$q_2$，$q_1$ のものが2つずつあるので
+\[ \sum_{\hat{P}}\hat{P}\Psi_{112}=2\bigl[\phi_1(q_1)\phi_1(q_2)\phi_2(q_3)+\phi_1(q_1)\phi_2(q_2)\phi_1(q_3)+\phi_2(q_1)\phi_1(q_2)\phi_1(q_3)\bigr] \]
+である。括弧の中の3つの項はそれぞれ規格化されていて，\daiji{異なる2つの項では，ある座標について $\phi_1$ と $\phi_2$ の積の積分が現れるので直交する。}したがって括弧の中の関数の2乗の積分は $3$ で，規格化した波動関数は
+\[ \Psi^{\mathrm{S}}=\frac{1}{\sqrt{3}}\bigl[\phi_1(q_1)\phi_1(q_2)\phi_2(q_3)+\phi_1(q_1)\phi_2(q_2)\phi_1(q_3)+\phi_2(q_1)\phi_1(q_2)\phi_1(q_3)\bigr] \]
+となる。
+
+\shoumonkai{3} 対称化した和の2乗を積分すると
+\[ \int\Bigl|\sum_{\hat{P}}\hat{P}\Psi_{k_1\cdots k_N}\Bigr|^{2}\dd q_1\cdots\dd q_N=\sum_{\hat{P}}\sum_{\hat{P}'}\int(\hat{P}\Psi_{k_1\cdots k_N})^{*}(\hat{P}'\Psi_{k_1\cdots k_N})\,\dd q_1\cdots\dd q_N \]
+である。\daiji{$\phi_k$ の規格直交性より，右辺の積分は，すべての座標で2つの項の1粒子状態が一致すれば $1$，1つでも違えば $0$ である。}$\hat{P}$ を1つ決めたとき，一致する $\hat{P}'$ は，\daiji{同じ1粒子状態 $k$ にある $n_k$ 個の粒子どうしの置換だけ違うもの（$\hat{P}$ 自身を含む）で，$n_1!\,n_2!\cdots$ 通りある。}$\hat{P}$ は $N!$ 通りあるので，積分の値は $N!\,n_1!\,n_2!\cdots$ となる。これを $1$ にする定数は $1/\sqrt{N!\,n_1!\,n_2!\cdots}$ である。(2) では $1/\sqrt{3!\,2!\,1!}=1/\sqrt{12}$ で，$2/\sqrt{12}=1/\sqrt{3}$ となって合う。すべての $n_k$ が $0$ か $1$ なら $1/\sqrt{N!}$ で，スレーター行列式の規格化定数と同じになる。
+
+\shoumonkai{4} (2) の結果で $q_1=q_2=q_3=q$ とおくと3つの項がすべて等しくなるので
+\[ \Psi^{\mathrm{S}}(q,q,q)=\frac{3}{\sqrt{3}}\phi_1(q)^{2}\phi_2(q),\qquad \abs{\Psi^{\mathrm{S}}(q,q,q)}^{2}=3\abs{\phi_1(q)}^{4}\abs{\phi_2(q)}^{2} \]
+である。区別できる場合の $\abs{\Psi_{112}(q,q,q)}^{2}=\abs{\phi_1(q)}^{4}\abs{\phi_2(q)}^{2}$ の $3$ 倍になる。\daiji{完全対称な波動関数では，入れ換えた項が同じ位置で同じ符号で足し合わされるので，ボース粒子は同じ位置に集まりやすい。}$(3,0)$ の場合は6つの項がはじめから同じ関数で，$\Psi^{\mathrm{S}}=\phi_1(q_1)\phi_1(q_2)\phi_1(q_3)$ となり，区別できる場合と同じ値（$1$ 倍）である。一般には $N!/(n_1!\,n_2!\cdots)$ 倍になる。
+\kotae{\shoumonkai{1} ボース粒子は $(3,0)$，$(2,1)$，$(1,2)$，$(0,3)$ の4個，フェルミ粒子は $0$ 個，区別できる場合は $8$ 個 \shoumonkai{2} $\Psi^{\mathrm{S}}=\{\phi_1(q_1)\phi_1(q_2)\phi_2(q_3)+\phi_1(q_1)\phi_2(q_2)\phi_1(q_3)+\phi_2(q_1)\phi_1(q_2)\phi_1(q_3)\}/\sqrt{3}$ \shoumonkai{3} 本文のとおり \shoumonkai{4} $3\abs{\phi_1(q)}^{4}\abs{\phi_2(q)}^{2}$ で，区別できる場合の $3$ 倍。$(3,0)$ では同じ}
+\begin{ronten}
+  \item \shoumonkai{2} 和に現れる異なる項が互いに直交することを，$\phi_1$ と $\phi_2$ の直交性から述べる。
+  \item \shoumonkai{3} 積分が $0$ にならない置換の組が，同じ1粒子状態にある粒子どうしの置換だけ違うものであることを書き，$n_1!\,n_2!\cdots$ を数える。
+  \item \shoumonkai{4} 同じ位置で各項が同じ符号で足し合わされることを，確率密度が大きくなる理由として述べる。
+\end{ronten}
+\end{tadashii}
 \end{mondai}
 
 \noteowari
