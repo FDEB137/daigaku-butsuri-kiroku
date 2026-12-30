@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>統計力学2 期末試験：解かなければいけない問題と予想問題</title>
+<meta name="roadmap-label" content="統計力学2の期末対策">
+<script>window.MathJax={tex:{inlineMath:[['$','$']],packages:{'[+]':['physics']},macros:{vect:['\\boldsymbol{#1}',1],tens:['\\mathsf{#1}',1],Tr:'\\operatorname{Tr}',dd:'\\mathrm{d}',ii:'\\mathrm{i}',ee:'\\mathrm{e}'}},loader:{load:['[tex]/physics']}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+<style>:root{--bg:#f8fafc;--card:#fff;--line:#e2e8f0;--text:#0f172a;--sub:#64748b;--acc:#4f46e5;--acc2:#eef2ff;--m:#16a34a;--v:#f97316;--g:#cbd5e1;--rS:#166534;--rA:#15803d;--rB:#22a35a;--rC:#d97706;--rD:#ea580c;--rE:#dc2626;--rad:12px;--sh:0 1px 2px rgba(15,23,42,.05),0 1px 3px rgba(15,23,42,.07)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:system-ui,-apple-system,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI","Meiryo",sans-serif;background:var(--bg);color:var(--text);font-size:15px;line-height:1.6;overflow-x:clip}
+a{color:var(--acc);text-decoration:none}
+.hide{display:none!important}
+.hd{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line)}
+.hd .row{display:flex;align-items:baseline;gap:10px;padding:8px 14px 2px;max-width:960px;margin:0 auto}
+.hd h1{font-size:1.05em;margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.hd .date{margin-left:auto;font-size:.78em;color:var(--sub);white-space:nowrap}
+.nav{display:flex;gap:8px;padding:6px 14px 10px;max-width:960px;margin:0 auto;overflow-x:auto;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nb{flex:0 0 auto;min-height:42px;display:inline-flex;align-items:center;gap:4px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:#f1f5f9;color:#334155;font-size:.86em;font-weight:600;white-space:nowrap}
+.nb.home{background:#fff;color:var(--acc);border-color:#c7d2fe}
+.nb.cur{background:var(--acc);border-color:var(--acc);color:#fff}
+main{max-width:960px;margin:0 auto;padding:14px 14px 48px;min-width:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);box-shadow:var(--sh);min-width:0}
+.pad{padding:14px 16px}
+.sum h2{font-size:1.1em;margin:0 0 6px;line-height:1.5;overflow-wrap:anywhere}
+.lead{font-size:.9em;color:#334155;line-height:1.7}.lead p{margin:4px 0 8px}
+.pbar{display:flex;height:10px;background:#e2e8f0;border-radius:5px;overflow:hidden;margin:10px 0 6px}
+.pbar i{display:block;height:100%}.pbar i.m{background:var(--m)}.pbar i.v{background:var(--v)}
+.pnum{display:flex;flex-wrap:wrap;gap:2px 14px;font-size:.84em;color:var(--sub)}
+.pnum b{color:var(--text);font-size:1.08em}.pnum .rv b{color:var(--rC)}
+.lg{font-size:.75em;color:var(--sub);margin-top:6px}
+.lg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin:0 4px 0 12px;vertical-align:-1px}.lg i:first-child{margin-left:0}
+.lg i.m{background:var(--m)}.lg i.v{background:var(--v)}.lg i.g{background:#e2e8f0}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}
+.seg{display:inline-flex;background:#e2e8f0;border-radius:10px;padding:3px;max-width:100%;overflow-x:auto}
+.seg button{border:0;background:transparent;padding:0 14px;border-radius:8px;font:inherit;font-size:.84em;color:#334155;min-height:38px;white-space:nowrap;cursor:pointer}
+.seg button.on{background:#fff;color:var(--acc);font-weight:700;box-shadow:var(--sh)}
+.go{display:inline-flex;align-items:center;min-height:42px;padding:0 16px;border-radius:10px;background:var(--acc);color:#fff;font-weight:600;font-size:.86em}
+details>summary{list-style:none;cursor:pointer}
+summary::-webkit-details-marker{display:none}
+details.box{margin:14px 0}
+details.box>summary,.stage details>summary{min-height:48px;display:flex;align-items:center;gap:8px;padding:0 16px;font-weight:600;font-size:.9em;color:#334155}
+details>summary::after{content:'\25BE';margin-left:auto;color:var(--sub);transition:transform .15s}
+details[open]>summary::after{transform:rotate(180deg)}
+details.box[open]>summary{border-bottom:1px solid var(--line)}
+.md{font-size:.9em;line-height:1.7;overflow-wrap:anywhere;min-width:0}
+.box>.md{padding:6px 16px 14px}
+.md h2{font-size:1em;margin:16px 0 6px}.md h2:first-child{margin-top:8px}
+.md p{margin:6px 0}.md ul,.md ol{padding-left:1.3em;margin:6px 0}.md li{margin:4px 0}
+.md code{background:#f1f5f9;padding:0 4px;border-radius:4px;font-size:.92em;overflow-wrap:anywhere}
+.tw{max-width:100%;overflow-x:auto;margin:8px 0}
+.md table{border-collapse:collapse;font-size:.9em;min-width:100%}
+.md th,.md td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+.md th{color:var(--sub);font-weight:600;white-space:nowrap}
+ol.tl{list-style:none;margin:20px 0 0;padding:0;position:relative}
+ol.tl::before{content:'';position:absolute;left:17px;top:20px;bottom:30px;width:3px;background:#e2e8f0;border-radius:2px}
+.step{position:relative;padding-left:50px;margin:0}
+.arw{padding-left:50px;text-align:center;color:#94a3b8;font-size:1.15em;line-height:1;margin:6px 0 8px;font-weight:700}
+.node{position:absolute;left:0;top:12px;width:37px;height:37px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.95em;background:#fff;border:3px solid var(--g);color:var(--sub);z-index:1}
+.done .node{background:var(--m);border-color:var(--m);color:#fff}
+.active .node{background:var(--acc);border-color:var(--acc);color:#fff;box-shadow:0 0 0 5px var(--acc2)}
+.next .node{border-color:var(--acc);color:var(--acc)}
+.goal .node{background:#fff7ed;border-color:var(--v);color:var(--v)}
+.goal.done .node{background:var(--m);border-color:var(--m);color:#fff}
+.stage{padding:12px 14px 0;border-left:5px solid var(--g);scroll-margin-top:110px}
+.todo .stage{background:#fbfcfe}.todo .stage h3{color:#475569}
+.done .stage{border-left-color:var(--m)}
+.active .stage{border-color:#a5b4fc;border-left-color:var(--acc);box-shadow:0 0 0 2px var(--acc2),var(--sh)}
+.next .stage{border-left-color:#a5b4fc}
+.goal .stage{border-left-color:var(--v);background:#fffbf5;padding-bottom:12px}
+.goal.done .stage{border-left-color:var(--m);background:#f0fdf4}
+.sh{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;font-size:.78em}
+.sno{color:var(--sub);font-weight:700;letter-spacing:.03em}
+.sb{display:inline-flex;align-items:center;gap:3px;border-radius:999px;padding:1px 10px;font-weight:700}
+.sb.done{background:#dcfce7;color:#166534}.sb.active{background:var(--acc);color:#fff}.sb.next{background:var(--acc2);color:var(--acc)}.sb.todo{background:#f1f5f9;color:#64748b}
+.stage h3{font-size:1.02em;margin:6px 0 2px;line-height:1.55;overflow-wrap:anywhere}
+.scnt{font-size:.8em;color:var(--sub);overflow-wrap:anywhere}
+.stage details{margin:10px -14px 0;border-top:1px solid var(--line)}
+.stage details>summary{padding:0 14px;font-size:.86em;color:var(--acc)}
+.sbody{padding:2px 14px 14px}
+.sbody h4{font-size:.8em;color:var(--sub);margin:14px 0 6px;font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips a,.chips span{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border-radius:999px;background:var(--acc2);font-size:.8em}
+.plist{display:grid;gap:8px}
+.prob{display:grid;grid-template-columns:2.3em minmax(0,1fr);gap:4px 10px;border:1px solid var(--line);border-left:4px solid var(--g);border-radius:10px;padding:9px 10px;background:#fff;min-width:0}
+.prob.s-ok{border-left-color:var(--m)}.prob.s-redo{border-left-color:var(--v)}
+.pm{display:flex;justify-content:center;padding-top:2px}
+.badge{display:inline-block;min-width:1.8em;text-align:center;border-radius:6px;color:#fff;font-weight:700;font-size:.9em;padding:0 4px;height:1.6em;line-height:1.6em}
+.bS{background:var(--rS)}.bA{background:var(--rA)}.bB{background:var(--rB)}.bC{background:var(--rC)}.bD{background:var(--rD)}.bE{background:var(--rE)}
+.pst{font-size:.75em;color:var(--sub);border:1px dashed #cbd5e1;border-radius:6px;padding:0 5px;height:1.9em;line-height:1.9em}
+.pt{font-size:.9em;font-weight:600;line-height:1.65;overflow-wrap:anywhere;min-width:0}
+.pi{display:flex;flex-wrap:wrap;gap:2px 8px;font-size:.75em;color:var(--sub);margin-top:3px}
+.tag{border-radius:6px;padding:0 7px;font-weight:700}.tag.req{background:var(--acc2);color:var(--acc)}.tag.opt{background:#f1f5f9;color:#64748b}
+.px{font-size:.78em;color:#b45309;background:#fffbeb;border-radius:6px;padding:1px 8px;margin-top:5px;display:inline-block}
+.pl{display:flex;flex-wrap:wrap;gap:8px;margin-top:7px}
+.pl a{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border-radius:8px;border:1px solid #c7d2fe;background:#fff;font-size:.78em;font-weight:600}
+.emp{font-size:.84em;color:var(--sub);padding:8px 0}
+main[data-f=req] .prob[data-req="0"],main[data-f=left] .prob.s-ok{display:none}
+.gtx{font-size:.88em;color:#334155;margin-top:4px}
+.ft{font-size:.78em;color:var(--sub);text-align:center;margin:22px 0 0}
+mjx-container{max-width:100%;overflow-x:auto;overflow-y:hidden;vertical-align:middle}
+mjx-container[display="true"]{display:block}
+@media (max-width:768px){
+.md table.stk thead{display:none}
+.md table.stk,.md table.stk tbody,.md table.stk tr,.md table.stk td{display:block;width:100%}
+.md table.stk{min-width:0}
+.md table.stk tr{border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin:10px 0;background:#fff;box-shadow:var(--sh)}
+.md table.stk td{border:0;padding:3px 0;line-height:1.6}
+.md table.stk td::before{content:attr(data-label);display:block;font-size:.75em;color:var(--sub);font-weight:600}
+.md table.stk td:empty{display:none}
+.tw{overflow-x:visible}
+}
+@media (min-width:769px){
+main{padding:20px 20px 56px}
+.hd .row,.nav{padding-left:20px;padding-right:20px}
+.plist{grid-template-columns:repeat(2,minmax(0,1fr))}
+.step,.arw{padding-left:60px}
+ol.tl::before{left:21px}
+.node{width:45px;height:45px;top:10px}
+}</style></head><body>
+<header class="hd" id="hd"></header>
+<main id="c" data-f="all"><noscript>このページの表示には JavaScript が必要です。</noscript></main>
+<script>window.RM_STR={"top":"学習記録トップ","updated":"更新 {0}","summary":"全体の進み具合","mastered":"習得","review":"要復習","untouched":"未着手","ofTotal":"習得 {0} / 全 {1} 問","reviewN":"要復習 {0}","reqProg":"必須 {0} / {1}","stDone":"達成","stActive":"現在地（進行中）","stNext":"次はここから","stTodo":"未着手","step":"段階 {0}","goal":"ゴール","goalText":"すべての段階の必須の問題を習得すると準備完了","goalDone":"必須の問題をすべて習得した","details":"詳細と問題の一覧","why":"この段階で身につけること","files":"対象の教材（タップで科目の記録へ）","problems":"問題","show":"表示","filterAll":"すべて","filterReq":"必須だけ","filterLeft":"未習得だけ","req":"必須","opt":"発展","notYet":"未","note":"ノート","record":"科目の記録","about":"このロードマップについて（選び方・進め方）","mondai":"問題{0}","level":"Level {0}","chapter":"第{0}章","kai":"第{0}回","empty":"この表示条件に当たる問題はない","toCurrent":"現在地へ","noscript":"このページの表示には JavaScript が必要です。"};window.RM_MODEL={"title":"統計力学2 期末試験：解かなければいけない問題と予想問題","label":"統計力学2の期末対策","goal":"統計力学2の期末試験（2027-02-03）。過去問の大問4題の型ごとに必須の問題を解き，最後に予想問題2回分を解く","updated":"2026-12-30 15:05","top":"index.html","intro":"作成日 2026-12-30。2023・2024年度の期末試験（`problems\\統計力学2\\kakomon.md`）と，今年度の授業サイトの Quiz 1〜7 をもとに，作成済みの79問から必須を選んだ。5科目全体の週ごとの計画は `roadmap-kimatsu-2027.md`。","pre":[{"title":"過去問の型と選び方","body":"| 大問 | 2023年度 | 2024年度 | 今年度の Quiz | 段階 |\n|:-:|---|---|---|:-:|\n| 1（第8章） | 2粒子の完全対称・完全反対称な波動関数 | 大分配関数からボース分布・フェルミ分布 | Quiz 1（スピン 1/2 の2粒子） | 1 |\n| 2（第9章） | フェルミエネルギー，絶対零度のエネルギー，分布関数の図と比熱の説明 | 2023年度とほぼ同じ | Quiz 2（鉄の電子），Quiz 3（3次元・2次元の状態密度） | 1 |\n| 3（第10章） | 光子気体のグランドポテンシャルと圧力 | 調和ポテンシャル中のボース–アインシュタイン凝縮 | Quiz 4（2次元では凝縮しない），Quiz 5（凝縮相のエントロピー） | 2 |\n| 4（第11・12章） | 1次元イジングモデルの平均場近似と厳密な相関 | ファン・デル・ワールス気体の臨界点と臨界指数 | Quiz 6（キュムラント），Quiz 7（圧力の動径分布関数による表示） | 3 |\n\n- **必須**は，過去問の小問にそのまま対応する問題と，Quiz に対応する問題。**発展**は，まだ出ていない範囲と，必須の先の内容。\n- 過去問は2回分しかないので，出題の予想は確かではない。大問2は2年続けてほぼ同じ文面だったので，最優先で解く。\n- 試験は文字式だけなので，数値を求める小問は飛ばしてよい（区分の欄に書いた）。\n- 「記録」の列は学習記録の最新の評価から自動で付く：☐ はまだ解いていない，☑ は習得（S・A・B），↻ は要復習（C 以下）。\n- 時間が足りないときは，段階1の第9章の4問 → 段階2 → 段階3の #33・#56・#76 → 段階1の第8章 の順に優先する。"}],"stages":[{"no":"1","name":"大問1・2の型：統計性と理想フェルミ気体","count":"12問（必須8）","desc":"","rows":[{"st":"none","r":"","subj":"統計力学2","ch":"8","u":"s","num":"7","ser":"16","lv":"1","kind":"計算","title":"1粒子状態ごとの因子からボース分布・フェルミ分布を導く（2024 大問1）","req":true,"extra":"","note":"note/%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62/%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62-8.pdf","page":"kamoku-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62.html#f-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62-8"},{"st":"none","r":"","subj":"統計力学2","ch":"8","u":"s","num":"12","ser":"12","lv":"2","kind":"計算","title":"大分配関数の積の形の評価，$Z_N$ との関係（2024 大問1）","req":true,"extra":"","note":"note/%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62/%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62-8.pdf","page":"kamoku-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62.html#f-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62-8"},{"st":"none","r":"","subj":"統計力学2","ch":"8","u":"s","num":"16","ser":"78","lv":"2","kind":"導出","title":"完全対称な波動関数の構成と規格化（2023 大問1）","req":true,"extra":"","note":"note/%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62/%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62-8.pdf","page":"kamoku-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62.html#f-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62-8"},{"st":"none","r":"","subj":"統計力学2","ch":"8","u":"s","num":"15","ser":"67","lv":"2","kind":"計算","title":"スピン 1/2 の2個のフェルミ粒子（Quiz 1）","req":true,"extra":"","note":"note/%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62/%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62-8.pdf","page":"kamoku-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62.html#f-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62-8"},{"st":"none","r":"","subj":"統計力学2","ch":"9","u":"s","num":"1","ser":"17","lv":"1","kind":"計算","title":"箱の準位から状態密度とフェルミエネルギー（大問2 (1)・Quiz 3）","req":true,"extra":"","note":"","page":"kamoku-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62.html#f-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62-9"},{"st":"none","r":"","subj":"統計力学2","ch":"9","u":"s","num":"11","ser":"22","lv":"3","kind":"導出","title":"絶対零度のエネルギー $E=(3/5)N\\epsilon_f$ と縮退圧（大問2 (2)）","req":true,"extra":"数値の (5) は飛ばす","note":"","page":"kamoku-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62.html#f-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62-9"},{"st":"none","r":"","subj":"統計力学2","ch":"9","u":"s","num":"9","ser":"70","lv":"2","kind":"説明","title":"フェルミ分布関数の図と，電子比熱が小さい理由（大問2 (3)）","req":true,"extra":"","note":"","page":"kamoku-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62.html#f-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62-9"},{"st":"none","r":"","subj":"統計力学2","ch":"9","u":"s","num":"10","ser":"21","lv":"3","kind":"導出","title":"2次元の状態密度とフェルミエネルギー（Quiz 3）","req":true,"extra":"数値の (5) は飛ばす","note":"","page":"kamoku-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62.html#f-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62-9"},{"st":"none","r":"","subj":"統計力学2","ch":"8","u":"s","num":"11","ser":"11","lv":"2","kind":"導出","title":"スレーター行列式とパウリの排他律","req":false,"extra":"","note":"note/%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62/%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62-8.pdf","page":"kamoku-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62.html#f-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62-8"},{"st":"none","r":"","subj":"統計力学2","ch":"9","u":"s","num":"4","ser":"20","lv":"2","kind":"計算","title":"金属の電子の縮退の判定（Quiz 2）","req":false,"extra":"","note":"","page":"kamoku-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62.html#f-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62-9"},{"st":"none","r":"","subj":"統計力学2","ch":"9","u":"s","num":"7","ser":"27","lv":"2","kind":"計算","title":"パウリ常磁性（授業で2回扱ったが未出題）","req":false,"extra":"数値の (3) は飛ばす","note":"","page":"kamoku-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62.html#f-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62-9"},{"st":"none","r":"","subj":"統計力学2","ch":"9","u":"s","num":"6","ser":"26","lv":"2","kind":"計算","title":"ゾンマーフェルト展開による低温の比熱（未出題）","req":false,"extra":"","note":"","page":"kamoku-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62.html#f-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62-9"}]},{"no":"2","name":"大問3の型：理想ボース気体","count":"7問（必須5）","desc":"","rows":[{"st":"none","r":"","subj":"統計力学2","ch":"10","u":"s","num":"3","ser":"45","lv":"1","kind":"計算","title":"転移温度と凝縮した粒子の割合（基本の手順）","req":true,"extra":"数値の (3) は飛ばす","note":"","page":"kamoku-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62.html#f-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62-10"},{"st":"none","r":"","subj":"統計力学2","ch":"10","u":"s","num":"8","ser":"72","lv":"2","kind":"計算","title":"調和ポテンシャル中の凝縮（2024 大問3）","req":true,"extra":"","note":"","page":"kamoku-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62.html#f-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62-10"},{"st":"none","r":"","subj":"統計力学2","ch":"10","u":"s","num":"6","ser":"48","lv":"2","kind":"計算","title":"光子気体のグランドポテンシャルと圧力（2023 大問3）","req":true,"extra":"数値の (4) は飛ばす","note":"","page":"kamoku-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62.html#f-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62-10"},{"st":"none","r":"","subj":"統計力学2","ch":"10","u":"s","num":"11","ser":"52","lv":"3","kind":"導出","title":"2次元で凝縮が起きない理由（Quiz 4）","req":true,"extra":"","note":"","page":"kamoku-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62.html#f-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62-10"},{"st":"none","r":"","subj":"統計力学2","ch":"10","u":"s","num":"9","ser":"50","lv":"3","kind":"導出","title":"凝縮相の比熱とエントロピー（Quiz 5）","req":true,"extra":"","note":"","page":"kamoku-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62.html#f-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62-10"},{"st":"none","r":"","subj":"統計力学2","ch":"10","u":"s","num":"5","ser":"47","lv":"2","kind":"計算","title":"凝縮相の圧力が密度によらないこと","req":false,"extra":"","note":"","page":"kamoku-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62.html#f-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62-10"},{"st":"none","r":"","subj":"統計力学2","ch":"10","u":"s","num":"13","ser":"73","lv":"3","kind":"導出","title":"状態密度のべきと凝縮の有無","req":false,"extra":"","note":"","page":"kamoku-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62.html#f-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62-10"}]},{"no":"3","name":"大問4の型：実在気体とイジングモデル","count":"12問（必須7）","desc":"","rows":[{"st":"none","r":"","subj":"統計力学2","ch":"11","u":"s","num":"3","ser":"33","lv":"1","kind":"計算","title":"配置積分から状態方程式（2024 大問4 (1)）","req":true,"extra":"","note":"","page":"kamoku-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62.html#f-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62-11"},{"st":"none","r":"","subj":"統計力学2","ch":"11","u":"s","num":"8","ser":"74","lv":"2","kind":"導出","title":"状態方程式・等温圧縮率・臨界点の一続きの導出（2024 大問4 (1)〜(3)）","req":true,"extra":"","note":"","page":"kamoku-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62.html#f-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62-11"},{"st":"none","r":"","subj":"統計力学2","ch":"11","u":"s","num":"12","ser":"75","lv":"3","kind":"導出","title":"共存密度の差と臨界指数 $\\beta$（2024 大問4 (4)）","req":true,"extra":"","note":"","page":"kamoku-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62.html#f-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62-11"},{"st":"none","r":"","subj":"統計力学2","ch":"11","u":"s","num":"6","ser":"36","lv":"2","kind":"計算","title":"動径分布関数による相互作用エネルギー（Quiz 7 と同じ考え方）","req":true,"extra":"","note":"","page":"kamoku-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62.html#f-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62-11"},{"st":"none","r":"","subj":"統計力学2","ch":"12","u":"s","num":"2","ser":"55","lv":"1","kind":"計算","title":"1次元イジングモデルの厳密な分配関数","req":true,"extra":"","note":"","page":"kamoku-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62.html#f-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62-12"},{"st":"none","r":"","subj":"統計力学2","ch":"12","u":"s","num":"3","ser":"56","lv":"1","kind":"計算","title":"平均場近似のハミルトニアン・自己無撞着方程式・転移温度（2023 大問4 (1)〜(3)）","req":true,"extra":"数値の (2) は飛ばす","note":"","page":"kamoku-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62.html#f-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62-12"},{"st":"none","r":"","subj":"統計力学2","ch":"12","u":"s","num":"10","ser":"76","lv":"2","kind":"導出","title":"結合定数の微分による相関と，平均場近似が無視した項（2023 大問4 (4)(5)）","req":true,"extra":"","note":"","page":"kamoku-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62.html#f-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62-12"},{"st":"none","r":"","subj":"統計力学2","ch":"11","u":"s","num":"9","ser":"38","lv":"3","kind":"計算","title":"臨界点の近くの等温圧縮率と臨界等温線","req":false,"extra":"","note":"","page":"kamoku-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62.html#f-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62-11"},{"st":"none","r":"","subj":"統計力学2","ch":"11","u":"s","num":"10","ser":"39","lv":"3","kind":"導出","title":"圧力のビリアル表示（Quiz 7 の前提）","req":false,"extra":"","note":"","page":"kamoku-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62.html#f-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62-11"},{"st":"none","r":"","subj":"統計力学2","ch":"12","u":"s","num":"5","ser":"58","lv":"2","kind":"計算","title":"平均場近似の帯磁率と1次元の厳密解の比較","req":false,"extra":"","note":"","page":"kamoku-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62.html#f-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62-12"},{"st":"none","r":"","subj":"統計力学2","ch":"12","u":"s","num":"8","ser":"68","lv":"2","kind":"計算","title":"平均場近似の臨界指数","req":false,"extra":"","note":"","page":"kamoku-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62.html#f-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62-12"},{"st":"none","r":"","subj":"統計力学2","ch":"12","u":"s","num":"9","ser":"69","lv":"2","kind":"導出","title":"磁場のある1次元イジングモデルの転送行列","req":false,"extra":"","note":"","page":"kamoku-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62.html#f-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62-12"}]},{"no":"4","name":"予想問題 第1回（90分で通して解く）","count":"4問","desc":"段階1〜3の必須が終わってから，教科書を見ずに通して解く。印刷は `problems\\統計力学2\\shou13\\統計力学2-13_insatsu.pdf`（ヒント・解答なし）。","rows":[{"st":"none","r":"","subj":"統計力学2","ch":"13","u":"s","num":"1","ser":"80","lv":"1","kind":"計算","title":"2粒子の波動関数と微視的状態の数","req":true,"extra":"","note":"","page":"kamoku-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62.html#f-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62-13"},{"st":"none","r":"","subj":"統計力学2","ch":"13","u":"s","num":"2","ser":"81","lv":"2","kind":"計算","title":"2次元の理想フェルミ気体","req":true,"extra":"","note":"","page":"kamoku-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62.html#f-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62-13"},{"st":"none","r":"","subj":"統計力学2","ch":"13","u":"s","num":"3","ser":"82","lv":"2","kind":"計算","title":"2次元の調和ポテンシャルと箱でのボース–アインシュタイン凝縮","req":true,"extra":"","note":"","page":"kamoku-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62.html#f-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62-13"},{"st":"none","r":"","subj":"統計力学2","ch":"13","u":"s","num":"4","ser":"83","lv":"3","kind":"導出","title":"反強磁性イジングモデルの平均場近似","req":true,"extra":"","note":"","page":"kamoku-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62.html#f-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62-13"}]},{"no":"5","name":"予想問題 第2回（90分で通して解く）","count":"4問","desc":"印刷は `problems\\統計力学2\\shou14\\統計力学2-14_insatsu.pdf`。過去2回に出ていない範囲を多めに入れた。","rows":[{"st":"none","r":"","subj":"統計力学2","ch":"14","u":"s","num":"1","ser":"84","lv":"1","kind":"計算","title":"大分配関数と占有数の期待値","req":true,"extra":"","note":"","page":"kamoku-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62.html#f-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62-14"},{"st":"none","r":"","subj":"統計力学2","ch":"14","u":"s","num":"2","ser":"85","lv":"2","kind":"計算","title":"絶対零度のフェルミ気体の磁化","req":true,"extra":"","note":"","page":"kamoku-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62.html#f-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62-14"},{"st":"none","r":"","subj":"統計力学2","ch":"14","u":"s","num":"3","ser":"86","lv":"2","kind":"計算","title":"凝縮相の圧力・エントロピー・断熱変化","req":true,"extra":"","note":"","page":"kamoku-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62.html#f-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62-14"},{"st":"none","r":"","subj":"統計力学2","ch":"14","u":"s","num":"4","ser":"87","lv":"3","kind":"導出","title":"キュムラント展開による実在気体の状態方程式と臨界点","req":true,"extra":"","note":"","page":"kamoku-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62.html#f-%E7%B5%B1%E8%A8%88%E5%8A%9B%E5%AD%A62-14"}]}],"post":[],"nav":[{"label":"電磁気学2","href":"roadmap-denjiki2.html","cur":false},{"label":"核・素粒子の基礎","href":"roadmap-kaku-soryuushi-kiso.html","cur":false},{"label":"期末試験 2027","href":"roadmap-kimatsu-2027.html","cur":false},{"label":"核・素粒子の量子力学","href":"roadmap-ryoushi-kaku-soryuushi.html","cur":false},{"label":"統計力学2の準備","href":"roadmap-toukei2-junbi.html","cur":false},{"label":"統計力学2の期末対策","href":"roadmap-toukei2-kimatsu.html","cur":true}]};</script>
+<script>
+(function(){
+var M=window.RM_MODEL,S=window.RM_STR,d=document,MATH=[];
+function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function fmt(t){var a=arguments;return String(t).replace(/\{(\d)\}/g,function(m,i){return a[+i+1]})}
+function prot(s){return String(s||'').replace(/\$([^$\n]+?)\$/g,function(x){MATH.push(x);return 'QQMATH'+(MATH.length-1)+'QQ'})}
+function back(h){return h.replace(/QQMATH(\d+)QQ/g,function(x,i){return esc(MATH[+i])})}
+function md(s){if(!s)return '';if(!window.marked)return '<p>'+esc(s)+'</p>';return back(marked.parse(prot(s),{gfm:true}))}
+function mdi(s){if(!s)return '';if(!window.marked)return esc(s);return back(marked.parseInline(prot(s)))}
+function bar(ok,rv,n){var a=n?ok*100/n:0,b=n?rv*100/n:0;return '<div class="pbar"><i class="m" style="width:'+a.toFixed(2)+'%"></i><i class="v" style="width:'+b.toFixed(2)+'%"></i></div>'}
+function stat(rows){var s={n:rows.length,ok:0,rv:0,req:0,reqOk:0};rows.forEach(function(r){if(r.st==='ok')s.ok++;if(r.st==='redo')s.rv++;if(r.req){s.req++;if(r.st==='ok')s.reqOk++}});return s}
+function nums(s,withReq){return '<div class="pnum"><span>'+fmt(S.ofTotal,'<b>'+s.ok+'</b>',s.n)+'</span>'+(s.rv?'<span class="rv">'+fmt(S.reviewN,'<b>'+s.rv+'</b>')+'</span>':'')+(withReq?'<span>'+fmt(S.reqProg,s.reqOk,s.req)+'</span>':'')+'</div>'}
+var all=[],stages=M.stages||[];
+stages.forEach(function(g){g.s=stat(g.rows||[]);all=all.concat(g.rows||[]);
+ var s=g.s;g.state=(s.req?s.reqOk===s.req:s.ok===s.n)?'done':((s.ok+s.rv)>0?'active':'todo')});
+var hasActive=stages.some(function(g){return g.state==='active'});
+if(!hasActive){for(var i=0;i<stages.length;i++){if(stages[i].state!=='done'){stages[i].state='next';break}}}
+var first=null;stages.forEach(function(g){if(!first&&(g.state==='active'||g.state==='next'))first=g});
+var T=stat(all),allDone=stages.length&&stages.every(function(g){return g.state==='done'});
+var lab={done:S.stDone,active:S.stActive,next:S.stNext,todo:S.stTodo};
+// header
+var h='<div class="row"><h1>'+esc(M.label||M.title)+'</h1><span class="date">'+esc(fmt(S.updated,M.updated))+'</span></div><nav class="nav"><a class="nb home" href="'+esc(M.top)+'">\u2190 '+esc(S.top)+'</a>';
+(M.nav||[]).forEach(function(o){h+=o.cur?'<span class="nb cur" aria-current="page">'+esc(o.label)+'</span>':'<a class="nb" href="'+esc(o.href)+'">'+esc(o.label)+'</a>'});
+d.getElementById('hd').innerHTML=h+'</nav>';
+var nc=d.querySelector('.nav .cur');if(nc)nc.parentNode.scrollLeft=Math.max(0,nc.offsetLeft-60);
+// summary
+var c='<section class="card pad sum"><h2>'+esc(M.title)+'</h2>'+(M.intro?'<div class="lead">'+md(M.intro)+'</div>':'')+bar(T.ok,T.rv,T.n)+nums(T,true)
+ +'<div class="lg"><i class="m"></i>'+esc(S.mastered)+' (S\u30fbA\u30fbB)<i class="v"></i>'+esc(S.review)+' (C\u30fbD\u30fbE)<i class="g"></i>'+esc(S.untouched)+'</div>'
+ +'<div class="tools"><div class="seg" role="group"><button type="button" data-f="all">'+esc(S.filterAll)+'</button><button type="button" data-f="req">'+esc(S.filterReq)+'</button><button type="button" data-f="left">'+esc(S.filterLeft)+'</button></div>'
+ +(first?'<a class="go" href="#s'+esc(first.no)+'">'+esc(S.toCurrent)+' \u2193</a>':'')+'</div></section>';
+if((M.pre||[]).length){c+='<details class="card box"><summary>'+esc(S.about)+'</summary><div class="md">';M.pre.forEach(function(p){c+='<h2>'+mdi(p.title)+'</h2>'+md(p.body)});c+='</div></details>'}
+// timeline
+c+='<ol class="tl">';
+stages.forEach(function(g,k){var s=g.s,st=g.state,rows=g.rows||[];
+ var subj=[],chs={},pages={},ku={};function cf(x,y){return fmt(ku[x]?S.kai:S.chapter,y)}rows.forEach(function(r){if(r.u==='k')ku[r.subj]=1;if(!chs[r.subj]){chs[r.subj]=[];subj.push(r.subj)}if(chs[r.subj].indexOf(r.ch)<0){chs[r.subj].push(r.ch);pages[r.subj+'-'+r.ch]=r.page}});
+ var where=subj.map(function(x){return esc(x)+' '+esc(cf(x,chs[x].slice().sort(function(a,b){return a-b}).join('\u30fb')))}).join('\uff0c');
+ var chips='';subj.forEach(function(x){chs[x].slice().sort(function(a,b){return a-b}).forEach(function(y){var p=pages[x+'-'+y],t=esc(x)+' '+esc(cf(x,y));chips+=p?'<a href="'+esc(p)+'">'+t+'</a>':'<span>'+t+'</span>'})});
+ var list='';rows.forEach(function(r){
+  list+='<div class="prob s-'+r.st+'" data-req="'+(r.req?1:0)+'"><div class="pm">'+(r.st==='none'?'<span class="pst">'+esc(S.notYet)+'</span>':'<span class="badge b'+esc(r.r)+'">'+esc(r.r)+'</span>')+'</div><div style="min-width:0"><div class="pt">'+mdi(r.title)+'</div>'
+  +'<div class="pi"><span class="tag '+(r.req?'req':'opt')+'">'+esc(r.req?S.req:S.opt)+'</span><span>'+esc(r.subj)+' '+esc(cf(r.subj,r.ch))+'</span><span>'+esc(fmt(S.mondai,r.num))+'</span>'+(r.lv?'<span>'+esc(fmt(S.level,r.lv))+'</span>':'')+(r.kind?'<span>'+esc(r.kind)+'</span>':'')+'<span>#'+esc(r.ser)+'</span></div>'
+  +(r.extra?'<div class="px">'+mdi(r.extra)+'</div>':'')
+  +((r.note||r.page)?'<div class="pl">'+(r.note?'<a href="'+esc(r.note)+'">'+esc(S.note)+'</a>':'')+(r.page?'<a href="'+esc(r.page)+'">'+esc(S.record)+'</a>':'')+'</div>':'')+'</div></div>'});
+ if(k>0)c+='<li class="arw" aria-hidden="true">\u2193</li>';
+ c+='<li class="step '+st+'"><div class="node">'+(st==='done'?'\u2713':esc(g.no))+'</div><article class="card stage" id="s'+esc(g.no)+'"><div class="sh"><span class="sno">'+esc(fmt(S.step,g.no))+'</span><span class="sb '+st+'">'+(st==='done'?'\u2713 ':'')+esc(lab[st])+'</span></div>'
+  +'<h3>'+mdi(g.name)+'</h3><div class="scnt">'+(g.count?esc(g.count)+'\u3000':'')+where+'</div>'+bar(s.ok,s.rv,s.n)+nums(s,true)
+  +'<details><summary>'+esc(S.details)+'</summary><div class="sbody">'+(g.desc?'<h4>'+esc(S.why)+'</h4><div class="md">'+md(g.desc)+'</div>':'')
+  +'<h4>'+esc(S.files)+'</h4><div class="chips">'+chips+'</div><h4>'+esc(S.problems)+'</h4><div class="plist">'+list+'</div><div class="emp hide">'+esc(S.empty)+'</div></div></details></article></li>'});
+if(stages.length)c+='<li class="arw" aria-hidden="true">\u2193</li>';
+c+='<li class="step goal'+(allDone?' done':'')+'"><div class="node">'+(allDone?'\u2713':'\u2691')+'</div><article class="card stage"><div class="sh"><span class="sb '+(allDone?'done':'next')+'">'+esc(S.goal)+'</span></div><h3>'+mdi(M.goal||M.title)+'</h3><div class="gtx">'+esc(allDone?S.goalDone:S.goalText)+'</div>'+bar(T.reqOk,0,T.req)+'<div class="pnum"><span>'+fmt(S.reqProg,'<b>'+T.reqOk+'</b>',T.req)+'</span></div></article></li></ol>';
+(M.post||[]).forEach(function(p){c+='<details class="card box"><summary>'+mdi(p.title)+'</summary><div class="md">'+md(p.body)+'</div></details>'});
+c+='<p class="ft">'+esc(fmt(S.updated,M.updated))+'</p>';
+var main=d.getElementById('c');main.innerHTML=c;
+// tables in Markdown: scroll on a PC, stacked cards on a phone
+[].forEach.call(main.querySelectorAll('.md table'),function(t){var hs=[].map.call(t.querySelectorAll('thead th'),function(x){return x.textContent});
+ [].forEach.call(t.querySelectorAll('tbody tr'),function(tr){[].forEach.call(tr.children,function(td,i){td.setAttribute('data-label',hs[i]||'')})});
+ t.classList.add('stk');var w=d.createElement('div');w.className='tw';t.parentNode.insertBefore(w,t);w.appendChild(t)});
+// filter (all / required / not yet mastered), remembered
+var bs=[].slice.call(main.querySelectorAll('.seg button'));
+function setF(f){main.setAttribute('data-f',f);bs.forEach(function(b){b.classList.toggle('on',b.getAttribute('data-f')===f)});
+ [].forEach.call(main.querySelectorAll('.plist'),function(pl){var n=0;[].forEach.call(pl.children,function(p){var hid=(f==='req'&&p.getAttribute('data-req')==='0')||(f==='left'&&p.classList.contains('s-ok'));if(!hid)n++});pl.nextElementSibling.classList.toggle('hide',n>0)});
+ try{localStorage.setItem('rmFilter',f)}catch(e){}}
+bs.forEach(function(b){b.addEventListener('click',function(){setF(b.getAttribute('data-f'))})});
+var f0='all';try{f0=localStorage.getItem('rmFilter')||'all'}catch(e){}setF(f0);
+// #sN opens that step
+function openHash(){var el=location.hash?d.getElementById(location.hash.slice(1)):null;if(el){var dt=el.querySelector('details');if(dt)dt.open=true;el.scrollIntoView()}}
+window.addEventListener('hashchange',openHash);openHash();
+if(window.MathJax&&MathJax.typesetPromise){MathJax.typesetPromise([main]).catch(function(){})}
+})();</script>
+</body></html>
