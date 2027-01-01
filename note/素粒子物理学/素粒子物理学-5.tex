@@ -1,0 +1,231 @@
+\documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
+\input{../../../templates/note.tex}
+\noteprint{素粒子物理学　第5回「陽電子とミュー粒子の発見」}{2027-01-01}
+%% note-moto	problems\素粒子物理学\kai05\素粒子物理学-5.tex
+\begin{document}
+\begin{kirokuichiran}
+  \ichiranshuukei{0}{1}{2}{0}{10}{}
+  \ichirangyou{\hyperlink{bt-m-038-curvature}{1}}{L1・計算}{\hantei{○}\hantei{◎}\hantei{○}}{B}{2027-01-01}{}{(1)記述 (3)記述 \saihatsu}
+  \ichirangyou{2}{L1・計算}{}{未着手}{}{}{}
+  \ichirangyou{\hyperlink{bt-m-040-quark}{3}}{L1・説明}{\hantei{○}\hantei{◎}\hantei{○}\hantei{○}}{B}{2027-01-01}{}{(1)記述 (3)記述 (4)記述 \saihatsu}
+  \ichirangyou{\hyperlink{bt-m-041-pid}{4}}{L2・計算}{\hantei{◎}\hantei{◎}\hantei{○}\hantei{◎}}{A}{2027-01-01}{}{(3)単位 \saihatsu}
+  \ichirangyou{5}{L2・計算}{}{未着手}{}{}{}
+  \ichirangyou{6}{L2・導出}{}{未着手}{}{}{}
+  \ichirangyou{7}{L2・計算}{}{未着手}{}{}{}
+  \ichirangyou{8}{L2・説明}{}{未着手}{}{}{}
+  \ichirangyou{9}{L3・導出}{}{未着手}{}{}{}
+  \ichirangyou{10}{L3・計算}{}{未着手}{}{}{}
+  \ichirangyou{11}{L3・導出}{}{未着手}{}{}{}
+  \ichirangyou{12}{L3・説明}{}{未着手}{}{}{}
+  \ichirangyou{13}{L4・導出}{}{未着手}{}{}{}
+\end{kirokuichiran}
+
+\mondaihen
+\level{1}
+% toubun: kiroku\toubun\素粒子物理学\038_2027-01-01.tex
+\mondaibangou{1}
+\begin{mondai}{038-curvature}{計算}{磁場中の飛跡の曲率半径から運動量 $p_\perp=eBr$・$p=0.3B r$ を求めること，磁場に平行な成分と全運動量，粒子の仮定による運動エネルギーの違い}
+\begin{teisuu}
+  換算プランク定数×光速 & $\hbar c$ & \qty{197}{\mega\electronvolt\femto\metre}\\
+  微細構造定数 & $\alpha$ & $1/137$\\
+  光速 & $c$ & \qty{3.00e8}{\metre\per\second}\\
+  電子の質量 & $\melec$ & \qty{0.511}{\mega\electronvolt}\\
+  ミューオンの質量 & $m_\mu$ & \qty{106}{\mega\electronvolt}\\
+  荷電パイ中間子の質量 & $m_\pi$ & \qty{140}{\mega\electronvolt}\\
+  陽子の質量 & $\mprot$ & \qty{938}{\mega\electronvolt}\\
+\end{teisuu}
+自然単位系で運動量をエネルギーの単位で表す。一様な磁場 $B=\qty{1.20}{\tesla}$ の中を電荷 $\pm e$ の粒子が通り，磁場に垂直な平面に射影した飛跡の曲率半径は $r=\qty{0.850}{\metre}$ であった。粒子の運動量は磁場の向きと \ang{60.0} の角をなしていた。
+  \begin{shoumon}
+    \item 円運動の式 $\gamma mv_\perp^2/r=ev_\perp B$ から $p_\perp=eBr$ を導け。また，$p_\perp c$ を \unit{\giga\electronvolt} で表すと $p_\perp=0.300\,B(\unit{\tesla})\,r(\unit{\metre})$ となることを示せ。
+    \item $p_\perp$，$p_\parallel$，$p$ を \unit{\mega\electronvolt} で有効数字3桁で求めよ。
+    \item この粒子が電子だとしたときの全エネルギー $E$ と運動エネルギー $K$，陽子だとしたときの $\beta$ と $K$ を有効数字3桁で求めよ。それぞれ相対論的か非相対論的かを述べよ。
+  \end{shoumon}
+\notekiroku{2027-01-01 B ○◎○}
+\begin{kotaeutsushi}{2027-01-01}
+\toi{1}{○}{記述}
+\[ \frac{\gamma mv_{\perp}^{2}}{r}=ev_{\perp}B\qquad\therefore\ p_{\perp}=\gamma mv_{\perp}=eBr \]
+\[ p_{\perp}c\,(\unit{\electronvolt})=B(\unit{\tesla})\,r(\unit{\metre})\,c=\num{3.0e8}\,B(\unit{\tesla})\,r(\unit{\metre})\qquad\text{（$\qty{1}{\tesla}\cdot\qty{1}{\metre}\cdot c=\qty{3.0e8}{\volt}$）} \]
+\[ p_{\perp}c\,(\unit{\giga\electronvolt})=0.3\,B(\unit{\tesla})\,r(\unit{\metre}) \]
+\naze{式変形と単位の換算は正しい。磁場は粒子に仕事をしないので速さと $\gamma$ が一定であり，そのため $\gamma mv_{\perp}$ を大きさ一定の運動量として扱える，という根拠が無い（答案に必要な論点）。}
+\toi{2}{◎}{}
+\[ p_{\perp}=\qty{0.306}{\giga\electronvolt}=\qty{306}{\mega\electronvolt}\qquad p_{\parallel}=176.66\cdots\quad\text{よって}\ \qty{177}{\mega\electronvolt} \]
+\[ p=\sqrt{p_{\perp}^{2}+p_{\parallel}^{2}}=353.33\cdots\qquad\text{よって}\ \qty{353}{\mega\electronvolt} \]
+\toi{3}{○}{記述}
+電子：$p\gg m$ より相対論的。
+\[ E\approx p=\qty{353}{\mega\electronvolt}\qquad K=E-mc^{2}=\qty{353}{\mega\electronvolt} \]
+陽子：\nuke{ほぼ非相対論的}
+\[ E=\sqrt{(pc)^{2}+(mc^{2})^{2}}=1002.3\cdots\qquad\text{よって}\ \qty{1.00}{\giga\electronvolt} \]
+\[ \beta=\frac{pc}{E}=0.35250\cdots\quad\text{よって}\ 0.353\qquad K=E-mc^{2}=64.34\cdots\quad\text{よって}\ \qty{64.3}{\mega\electronvolt} \]
+\naze{数値はすべて正しいが，陽子が相対論的か非相対論的かの判定が無い（答案に必要な論点）。$K/\mprot=64.3/938\simeq0.069\ll1$ なので，ほぼ非相対論的である。}
+\end{kotaeutsushi}
+\begin{kizuki}
+\item \mae{第4回 問題1 (4)・問題3 (3)・12-13，第1回 問題4 (4)・10-23} (3) は「それぞれ相対論的か非相対論的かを述べよ」に電子の分しか答えていない。「それぞれ」とあれば対象（電子・陽子）の数だけ答えを並べ，最後に1つずつ消し込む。
+\item 相対論的かどうかは $K/m$（または $p/m$）で決める。同じ $p=\qty{353}{\mega\electronvolt}$ でも，電子は $p/m\simeq690$ で相対論的，陽子は $p/m\simeq0.38$，$K/m\simeq0.069$ でほぼ非相対論的になる。
+\item 磁場の力は速度に垂直で仕事をしないので，$\gamma$ は一定である。円運動の式で質量を $\gamma m$ に替えるだけでよいのはこのためである。
+\end{kizuki}
+\begin{tadashii}
+\houshin 磁場中の円運動の式から垂直成分の運動量を出し，単位を換算する。磁場となす角で全運動量に直し，粒子の質量を仮定してエネルギーを求める。 % 出典: スライド p.20・p.25
+\keisan \shoumonkai{1} \daiji{磁場は粒子に仕事をしないので，速さと $\gamma$ は一定である。}\daiji{運動量の垂直成分は $p_\perp=\gamma mv_\perp$} なので，円運動の式の両辺を $v_\perp$ で割って $r$ を掛けると
+\[ \gamma mv_\perp=eBr\quad\to\quad p_\perp=eBr \]
+となる。$p_\perp c=eBrc$ を \unit{\electronvolt} で表すと，$e$ を除いた $Brc$ が電圧（\unit{\volt}）になる。$B=\qty{1}{\tesla}$，$r=\qty{1}{\metre}$ のとき
+\[ Brc=\qty{1}{\tesla}\times\qty{1}{\metre}\times\qty{3.00e8}{\metre\per\second}=\qty{3.00e8}{\volt} \]
+なので $p_\perp c=\qty{3.00e8}{\electronvolt}=\qty{0.300}{\giga\electronvolt}$ である。$p_\perp$ は $B$ と $r$ に比例するので，$p_\perp(\unit{\giga\electronvolt})=0.300\,B(\unit{\tesla})\,r(\unit{\metre})$ となる。
+
+\shoumonkai{2} (1) から
+\[ p_\perp=0.300\times1.20\times0.850\ \unit{\giga\electronvolt}=\qty{0.306}{\giga\electronvolt}=\qty{306}{\mega\electronvolt} \]
+運動量と磁場のなす角が \ang{60.0} なので，$p_\perp=p\sin\ang{60.0}$，$p_\parallel=p\cos\ang{60.0}$ である。
+\begin{align*}
+  p&=\frac{306}{\sin\ang{60.0}}\ \unit{\mega\electronvolt}=\frac{306}{0.8660}\ \unit{\mega\electronvolt}=\qty{353}{\mega\electronvolt},\\
+  p_\parallel&=p\cos\ang{60.0}=353.3\times0.500\ \unit{\mega\electronvolt}=\qty{177}{\mega\electronvolt}
+\end{align*}
+
+\shoumonkai{3} 電子なら $\melec=\qty{0.511}{\mega\electronvolt}\ll p$ なので
+\[ E=\sqrt{p^2+\melec^2}\simeq\qty{353}{\mega\electronvolt},\qquad K=E-\melec=\qty{353}{\mega\electronvolt} \]
+で，\daiji{$K\gg\melec$ の相対論的な粒子である}。陽子なら
+\[ E=\sqrt{353.34^2+938^2}\ \unit{\mega\electronvolt}=\qty{1002.3}{\mega\electronvolt},\qquad \beta=\frac{p}{E}=\frac{353.34}{1002.3}=0.35253 \]
+\[ K=E-\mprot=(1002.3-938)\ \unit{\mega\electronvolt}=\qty{64.3}{\mega\electronvolt} \]
+で，$\beta=0.353$，\daiji{$K/\mprot\simeq0.069\ll1$ なので，ほぼ非相対論的である}（$\beta$ は4桁目が5なので，$p$ を3桁に丸めてから割らない）。
+\kotae{\shoumonkai{1} $p_\perp=eBr$，$p_\perp(\unit{\giga\electronvolt})=0.300B(\unit{\tesla})r(\unit{\metre})$ \shoumonkai{2} $p_\perp=\qty{306}{\mega\electronvolt}$，$p_\parallel=\qty{177}{\mega\electronvolt}$，$p=\qty{353}{\mega\electronvolt}$ \shoumonkai{3} 電子：$E=\qty{353}{\mega\electronvolt}$，$K=\qty{353}{\mega\electronvolt}$（相対論的）。陽子：$\beta=0.353$，$K=\qty{64.3}{\mega\electronvolt}$（ほぼ非相対論的）}
+\begin{ronten}
+  \item \shoumonkai{1} 磁場は仕事をしないので $\gamma$ が一定であり，$\gamma mv_\perp$ を運動量として扱えることを述べる。
+  \item \shoumonkai{3} 相対論的かどうかを $K$ と質量の比で判定したことを書く。
+\end{ronten}
+\kenzan 単位は $\unit{\tesla}\cdot\unit{\metre}\cdot\unit{\metre\per\second}=\unit{\volt}$ で，$e$ を掛けてエネルギーになる。陽子の $K$ を非相対論の式 $p^2/(2\mprot)=353.3^2/1876\ \unit{\mega\electronvolt}=\qty{66.5}{\mega\electronvolt}$ で見積もると $\qty{64.3}{\mega\electronvolt}$ に近く，ほぼ非相対論的という判定と合う。$\ang{90}$ なら $p=p_\perp$ に戻る。
+\tsumazuki 射影した飛跡の曲率半径から得られるのは $p_\perp$ だけである。全運動量にするには，磁場となす角で割る必要がある。
+\end{tadashii}
+\end{mondai}
+
+% toubun: kiroku\toubun\素粒子物理学\040_2027-01-01.tex
+\mondaibangou{3}
+\begin{mondai}{040-quark}{説明}{クォークによるハドロンの電荷，レプトン・メソン・バリオンの分類，ミューオンが質量によらずレプトンに分類されること，スピン1/2の2自由度（第4回の4成分スピノールを使う）}
+\begin{teisuu}
+  換算プランク定数×光速 & $\hbar c$ & \qty{197}{\mega\electronvolt\femto\metre}\\
+  微細構造定数 & $\alpha$ & $1/137$\\
+  光速 & $c$ & \qty{3.00e8}{\metre\per\second}\\
+  電子の質量 & $\melec$ & \qty{0.511}{\mega\electronvolt}\\
+  ミューオンの質量 & $m_\mu$ & \qty{106}{\mega\electronvolt}\\
+  荷電パイ中間子の質量 & $m_\pi$ & \qty{140}{\mega\electronvolt}\\
+  陽子の質量 & $\mprot$ & \qty{938}{\mega\electronvolt}\\
+\end{teisuu}
+\begin{shoumon}
+    \item 陽子 $uud$，中性子 $udd$，$\pi^+$（$u\bar{d}$），$\pi^-$（$\bar{u}d$），反陽子 $\bar{u}\bar{u}\bar{d}$ の電荷を，クォークの電荷から求めよ（反クォークの電荷はクォークと正負が逆）。
+    \item $e^-$，$\mu^+$，$\nu_\mu$，$\pi^+$，$\pi^0$，$p$，$n$ を，レプトン・メソン・バリオンに分類せよ。
+    \item パイ中間子（メソン）は，その質量が陽子と電子の中間であることから「中間子」と名付けられた。ミューオンも質量は \qty{106}{\mega\electronvolt} で陽子と電子の中間であるのに，メソンではなくレプトンに分類される。分類が何で決まるかに触れて，その理由を説明せよ。
+    \item スピン1/2の粒子がもつ2つの自由度を表す3通りの見方を挙げよ。また，電子と陽電子を合わせると状態はいくつあり，それが第4回のディラック方程式の波動関数の何と対応するかを述べよ。
+  \end{shoumon}
+\notekiroku{2027-01-01 B ○◎○○}
+\begin{kotaeutsushi}{2027-01-01}
+\toi{1}{○}{記述}
+i) $uud$：$+1$\qquad ii) $udd$：$0$\qquad iii) $\pi^{+}$（$u\bar{d}$）：$+1$\qquad iv) $\pi^{-}$（$\bar{u}d$）：$-1$\qquad v) $\bar{u}\bar{u}\bar{d}$：$-1$
+\naze{値はすべて正しいが，「クォークの電荷から求めよ」に対して足し算が無い。$u$ が $+2/3$，$d$ が $-1/3$（単位 $e$），反クォークは逆符号なので，$uud$ は $2/3+2/3-1/3=+1$，$u\bar{d}$ は $2/3+1/3=+1$ のように1行ずつ書く。}
+\toi{2}{◎}{}
+レプトン：$e^{-}$，$\mu^{+}$，$\nu_{\mu}$\qquad メソン：$\pi^{+}$，$\pi^{0}$\qquad バリオン：$p$，$n$
+\toi{3}{○}{記述}
+質量でなく構成で分類される。
+\naze{分類の基準が構成であることは正しいが，ミューオンがどちらに当たるかが無い（答案に必要な論点）。メソンはクォークと反クォークからなる粒子で，ミューオンはクォークを含まない素粒子であり，電子と同じ荷電レプトンの仲間（第2世代）である。だから質量が中間でもレプトンに分類される，まで書く。}
+\toi{4}{○}{記述}
+$z$ 方向 $\pm\frac{1}{2}$，ヘリシティ $\pm\frac{1}{2}$，カイラリティ L，R。
+
+電子，陽電子で4つ状態があり，ディラック方程式の解に対応する。
+\naze{3通りの見方と状態の数は正しい。「波動関数の何と対応するか」には，波動関数が4成分のスピノールであること（4つの独立な解 $u_{\uparrow},u_{\downarrow},v_{\uparrow},v_{\downarrow}$）に対応する，と成分の数まで書く（答案に必要な論点）。4は，電子のスピン2状態と陽電子のスピン2状態の和である。}
+\end{kotaeutsushi}
+\begin{kizuki}
+\item \mae{第4回 問題8 (3)・12-15，第3回 問題4 (2)・12-10} (3) は一般の基準だけを書き，問われている粒子に当てはめていない。「なぜ〜は…か」には，基準（クォークを含むかどうか）→当てはめ（ミューオンは含まない）→結論（レプトン）の3つを並べて答える。
+\item メソン・バリオンはクォークでできた粒子，レプトンはクォークを含まない素粒子である。「中間子」は質量から付いた名前だが，今の分類は質量を使わない。
+\item スピン1/2の粒子と反粒子では，2（スピン）×2（粒子・反粒子）＝4 が，4成分のスピノールの4に対応する。
+\end{kizuki}
+\begin{tadashii}
+\houshin クォークの電荷を足し合わせて電荷を出し，構成要素で粒子を分類する。スピン1/2の自由度は第4回のディラック方程式の結果と結びつける。 % 出典: スライド p.12--14・p.31・p.39，第4回 スライド
+\keisan \shoumonkai{1} $u$ は $+2/3$，$d$ は $-1/3$（単位 $e$），反クォークは符号が逆なので
+\begin{align*}
+  p\ (uud)&:\ \tfrac{2}{3}+\tfrac{2}{3}-\tfrac{1}{3}=+1, & n\ (udd)&:\ \tfrac{2}{3}-\tfrac{1}{3}-\tfrac{1}{3}=0,\\
+  \pi^+\ (u\bar{d})&:\ \tfrac{2}{3}+\tfrac{1}{3}=+1, & \pi^-\ (\bar{u}d)&:\ -\tfrac{2}{3}-\tfrac{1}{3}=-1,\\
+  \bar{p}\ (\bar{u}\bar{u}\bar{d})&:\ -\tfrac{2}{3}-\tfrac{2}{3}+\tfrac{1}{3}=-1
+\end{align*}
+となる。反陽子の電荷は陽子と正負が逆で，反粒子の性質と合う。
+
+\shoumonkai{2} クォークを含まない電子の仲間がレプトン，クォークと反クォークがメソン，クォーク3個がバリオンである。
+\begin{itemize}
+  \item レプトン：$e^-$，$\mu^+$，$\nu_\mu$
+  \item メソン：$\pi^+$，$\pi^0$
+  \item バリオン：$p$，$n$
+\end{itemize}
+
+\shoumonkai{3} 「中間子」という名前は湯川の予言のとき，質量が陽子と電子の中間であることから付いた。\daiji{しかし分類は質量ではなく構成で決まる。}メソンはクォークと反クォークからなる粒子であり，\daiji{ミューオンはクォークを含まない素粒子で，電子と同じ荷電レプトンの第2世代にあたる。}そのため，質量が陽子と電子の中間でもレプトンに分類される。
+
+\shoumonkai{4} スピン1/2の粒子の2自由度は，スピンの $z$ 成分 $s_z=\pm1/2$，運動方向への射影であるヘリシティ $h=\pm1/2$，$\gamma^5$ の固有値によるカイラル L・R のどれでも表せる。\daiji{電子のスピン2状態と陽電子のスピン2状態で合わせて4状態あり，第4回のディラック方程式の波動関数が4成分のスピノールであること（4つの解 $u_\uparrow,u_\downarrow,v_\uparrow,v_\downarrow$）に対応する。}
+\kotae{\shoumonkai{1} $p$：$+e$，$n$：$0$，$\pi^+$：$+e$，$\pi^-$：$-e$，$\bar{p}$：$-e$ \shoumonkai{2} レプトン $e^-,\mu^+,\nu_\mu$／メソン $\pi^+,\pi^0$／バリオン $p,n$ \shoumonkai{3} 分類は構成で決まり，ミューオンはクォークを含まない荷電レプトンだから \shoumonkai{4} $s_z$・ヘリシティ・カイラリティ。4状態で，4成分のスピノールに対応}
+\begin{ronten}
+  \item \shoumonkai{3} メソン・バリオン・レプトンの分類が，質量ではなくクォークを含むかどうか（構成）で決まることを述べる。
+  \item \shoumonkai{3} ミューオンがクォークを含まない素粒子で，電子と同じ荷電レプトンの仲間であることを書く。
+  \item \shoumonkai{4} 粒子と反粒子のスピン2状態ずつで4状態となり，4成分のスピノールと対応することを書く。
+\end{ronten}
+\kenzan 中性の $\pi^0=(u\bar{u}-d\bar{d})/\sqrt{2}$ はどちらの項も電荷0で，表の電荷0と合う。陽子と中性子の電荷の差 $+1$ は，$d$ を $u$ に替えた差 $2/3-(-1/3)=1$ と一致する。
+\end{tadashii}
+\end{mondai}
+
+\level{2}
+% toubun: kiroku\toubun\素粒子物理学\041_2027-01-01.tex
+\mondaibangou{4}
+\begin{mondai}{041-pid}{計算}{磁場中の運動量と飛跡の濃さ（$\beta\gamma$）から質量を決めて粒子を識別すること，低速での $\dd E/\dd X\propto 1/v^2$ による飛跡の濃さの比較}
+\begin{teisuu}
+  換算プランク定数×光速 & $\hbar c$ & \qty{197}{\mega\electronvolt\femto\metre}\\
+  微細構造定数 & $\alpha$ & $1/137$\\
+  光速 & $c$ & \qty{3.00e8}{\metre\per\second}\\
+  電子の質量 & $\melec$ & \qty{0.511}{\mega\electronvolt}\\
+  ミューオンの質量 & $m_\mu$ & \qty{106}{\mega\electronvolt}\\
+  荷電パイ中間子の質量 & $m_\pi$ & \qty{140}{\mega\electronvolt}\\
+  陽子の質量 & $\mprot$ & \qty{938}{\mega\electronvolt}\\
+\end{teisuu}
+霧箱を一様な磁場 $B=\qty{0.500}{\tesla}$ の中に置いた。電荷 $\pm e$ の粒子が磁場に垂直な平面内を進み，飛跡の曲率半径は $r=\qty{0.400}{\metre}$ であった。飛跡の濃さ（$\dd E/\dd X$）から $\beta\gamma=0.430$ と分かった。
+  \begin{shoumon}
+    \item 運動量 $p$ を \unit{\mega\electronvolt} で求めよ。
+    \item 粒子の質量を有効数字3桁で求め，電子・ミューオン・荷電パイ中間子・陽子のどれかを答えよ。
+    \item この粒子の $\beta$ と運動エネルギー $K$ を有効数字3桁で求めよ。
+    \item 同じ運動量のミューオンの $\beta$ を求めよ。低速では $\dd E/\dd X\propto 1/v^2$ が成り立つとして，(2) の粒子とミューオンの飛跡の濃さの比（(2) の粒子／ミューオン）を有効数字3桁で求め，どちらの飛跡が濃いかを答えよ。
+  \end{shoumon}
+\notekiroku{2027-01-01 A ◎◎○◎}
+\begin{kotaeutsushi}{2027-01-01}
+\toi{1}{◎}{}
+\[ p=0.3\cdot0.5\cdot0.4=\qty{0.06}{\giga\electronvolt}\qquad\text{よって}\ \qty{60.0}{\mega\electronvolt} \]
+\toi{2}{◎}{}
+\[ mc^{2}=\frac{pc}{\beta\gamma}=139.53\cdots\qquad\text{よって}\ \qty{140}{\mega\electronvolt}\qquad\text{荷電パイ中間子} \]
+\toi{3}{○}{単位}
+\[ E=\sqrt{(pc)^{2}+(mc^{2})^{2}}=\ayamari{152.31\cdots}{151.89}\qquad\text{よって}\ \qty{152}{\mega\electronvolt} \]
+\[ \beta=\frac{pc}{E}=0.39393\cdots\quad\text{よって}\ 0.394\qquad K=E-mc^{2}=\ayamari{12.78\cdots}{12.35}\quad\text{よって}\ \qty{12.8}{\mega\electronvolt} \]
+\naze{式は正しいが，$E$ には3桁に丸めた $mc^{2}=140$ を，$K$ の引き算には丸める前の $139.53$ を使っている。$139.53$ で通すと $E=\qty{151.89}{\mega\electronvolt}$，$\beta=60.0/151.89=0.395$，$K=151.89-139.53=12.35\cdots$ から \qty{12.4}{\mega\electronvolt} となる。$\gamma=\sqrt{1+(\beta\gamma)^{2}}=1.0885$ から $\beta=0.430/\gamma$，$K=(\gamma-1)mc^{2}$ とすれば，質量の丸めは $\beta$ に入らない。}
+\toi{4}{◎}{}
+\[ E_{\mu}=121.80\cdots\quad\text{よって}\ \qty{122}{\mega\electronvolt}\qquad\beta_{\mu}=\frac{pc}{E_{\mu}}=0.4925\cdots\quad\text{よって}\ 0.493 \]
+\[ \frac{1/\beta^{2}}{1/\beta_{\mu}^{2}}=\frac{\beta_{\mu}^{2}}{\beta^{2}}=1.5636\cdots\qquad\text{よって}\ 1.56\qquad\text{パイオンの方が濃い} \]
+\end{kotaeutsushi}
+\begin{kizuki}
+\item \mae{第2回 問題2 (2)・10-28，第1回 問題5 (5)・10-25} 丸めた途中の値を次の計算に使い，3桁目がずれた。$K=E-mc^{2}$ は近い値どうしの引き算で，質量の \qty{0.5}{\mega\electronvolt} の丸めがそのまま $K$（約 \qty{12}{\mega\electronvolt}）に響く。電卓には丸める前の値を残し，$E$ と $mc^{2}$ に同じ値を使う。
+\item 検算には，引き算を使わない $K=(\gamma-1)mc^{2}$ を使う。$\beta\gamma$ が与えられたら，まず $\gamma=\sqrt{1+(\beta\gamma)^{2}}$ を出すのが近道である。
+\end{kizuki}
+\begin{tadashii}
+\houshin 曲率半径から運動量を出し，$p=\gamma\beta m$ で質量を決めて粒子を識別する。同じ運動量のミューオンと速さを比べ，$\dd E/\dd X\propto1/v^2$ で飛跡の濃さを比べる。 % 出典: スライド p.18・p.20
+\keisan \shoumonkai{1} 飛跡は磁場に垂直な平面内なので $p=p_\perp$ で
+\[ p=0.3\times0.500\times0.400\ \unit{\giga\electronvolt}=\qty{0.0600}{\giga\electronvolt}=\qty{60.0}{\mega\electronvolt} \]
+
+\shoumonkai{2} $p=\gamma\beta m$ より
+\[ m=\frac{p}{\beta\gamma}=\frac{60.0}{0.430}\ \unit{\mega\electronvolt}=\qty{139.53}{\mega\electronvolt}\simeq\qty{140}{\mega\electronvolt} \]
+で，荷電パイ中間子（\qty{140}{\mega\electronvolt}）である。
+
+\shoumonkai{3} $\gamma^2=1+(\beta\gamma)^2$ より
+\[ \gamma=\sqrt{1+0.430^2}=1.08853,\qquad \beta=\frac{\beta\gamma}{\gamma}=\frac{0.430}{1.08853}=0.395 \]
+運動エネルギーは
+\[ K=(\gamma-1)m=0.08853\times139.53\ \unit{\mega\electronvolt}=\qty{12.4}{\mega\electronvolt} \]
+
+\shoumonkai{4} 同じ運動量のミューオンでは
+\[ \beta\gamma=\frac{60.0}{106}=0.566,\qquad \gamma=\sqrt{1+0.566^2}=1.149,\qquad \beta_\mu=\frac{0.566}{1.149}=0.493 \]
+低速で $\dd E/\dd X\propto1/v^2$ なので，濃さの比は
+\[ \frac{(\dd E/\dd X)_\pi}{(\dd E/\dd X)_\mu}=\Bigl(\frac{\beta_\mu}{\beta_\pi}\Bigr)^2=\Bigl(\frac{0.4926}{0.3950}\Bigr)^2=1.56 \]
+で，同じ運動量では重いパイ中間子の方が遅く，飛跡が濃い。
+\kotae{\shoumonkai{1} $p=\qty{60.0}{\mega\electronvolt}$ \shoumonkai{2} $m=\qty{140}{\mega\electronvolt}$，荷電パイ中間子 \shoumonkai{3} $\beta=0.395$，$K=\qty{12.4}{\mega\electronvolt}$ \shoumonkai{4} $\beta_\mu=0.493$，比は $1.56$ でパイ中間子の飛跡が濃い}
+\kenzan $K/m=12.4/140=0.088$ で，非相対論の $K\simeq p^2/(2m)=3600/279\ \unit{\mega\electronvolt}=\qty{12.9}{\mega\electronvolt}$ と近い。質量が大きいほど同じ運動量で遅くなり，$\dd E/\dd X$ が大きくなるという向きも合う。
+\tsumazuki $\beta\gamma$ を $\beta$ と取り違えて $K$ を計算しないこと。$\beta\gamma=0.430$ のとき $\beta=0.395$ である。
+\end{tadashii}
+\end{mondai}
+
+\noteowari
+\end{document}
