@@ -1,17 +1,17 @@
 \documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
 \input{../../../templates/note.tex}
-\noteprint{熱物理学　第3章「熱力学で使う数学（偏微分・全微分・線積分）」}{2026-12-09}
+\noteprint{熱物理学　第3章「熱力学で使う数学（偏微分・全微分・線積分）」}{2027-01-02}
 %% note-moto	problems\熱物理学\shou03\熱物理学-3.tex
 \begin{document}
 \begin{kirokuichiran}
-  \ichiranshuukei{1}{2}{1}{2}{4}{\fukushuu{bt-m-017-pfaff}{2}\fukushuu{bt-m-019-joutai}{4}\fukushuu{bt-m-021-setsumei}{6}}
+  \ichiranshuukei{3}{1}{0}{2}{4}{\fukushuu{bt-m-017-pfaff}{2}\fukushuu{bt-m-019-joutai}{4}\fukushuu{bt-m-021-setsumei}{6}}
   \ichirangyou{\hyperlink{bt-m-016-zenbibun}{1}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-11-24}{2回目}{}
   \ichirangyou[y]{\hyperlink{bt-m-017-pfaff}{2}}{L1・計算}{\hantei{▲}\hantei{◎}\hantei{△}}{C}{2026-11-12}{}{(1)方針 (3)未着手}
   \ichirangyou{3}{L1・計算}{}{未着手}{}{}{}
   \ichirangyou[y]{\hyperlink{bt-m-019-joutai}{4}}{L2・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{◎}\hantei{△}}{A}{2026-11-12}{}{(5)計算}
-  \ichirangyou{\hyperlink{bt-m-020-henkan}{5}}{L2・導出}{\hantei{○}\hantei{○}\hantei{◎}}{B}{2026-11-12}{}{(1)記述 (2)記述}
+  \ichirangyou{\hyperlink{bt-m-020-henkan}{5}}{L2・導出}{\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-11-12}{}{}
   \ichirangyou[y]{\hyperlink{bt-m-021-setsumei}{6}}{L2・説明}{\hantei{△}\hantei{△}}{C}{2026-11-12}{}{(1)記述 (2)記述}
-  \ichirangyou{\hyperlink{bt-m-022-genshi}{7}}{L2・計算}{\hantei{◎}\hantei{◎}\hantei{○}}{A}{2026-11-12}{}{(3)記述}
+  \ichirangyou{\hyperlink{bt-m-022-genshi}{7}}{L2・計算}{\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-11-12}{}{}
   \ichirangyou{8}{L3・導出}{}{未着手}{}{}{}
   \ichirangyou{9}{L3・計算}{}{未着手}{}{}{}
   \ichirangyou{10}{L4・導出}{}{未着手}{}{}{}
@@ -251,9 +251,9 @@ F(T,V)&=\int(2TV^{2}+b)\,\dd T\\
     \item 独立変数を $(V,p)$ に選んだときの $(\partial X/\partial V)_{p}$ と $(\partial X/\partial p)_{V}$ を，$\alpha$，$\kappa_{T}$，$V$ と $(\partial X/\partial T)_{V}$，$(\partial X/\partial V)_{T}$ で表せ（$\alpha \neq 0$ とする）。さらに $X = T$ とおいた結果が \noteshiki{3.2}・\noteshiki{3.4} と整合することを確かめよ。
     \item 状態方程式 $p(V - nb) = nRT$ に従う気体（$b$ は正の定数。体膨張率は $\alpha = (V - nb)/(TV)$）で，$X(T,V) = cT + k/V$（$c$，$k$ は定数）とする。$(\partial X/\partial T)_{p}$ を \noteshiki{3.5} で求め，$V$ を $(T,p)$ で表して直接微分した結果と一致することを確かめよ。
   \end{shoumon}
-\notekiroku{2026-11-12 B ○○◎}
+\notekiroku{2026-11-12 S ◎◎◎}
 \begin{kotaeutsushi}{2026-11-12}
-\toi{1}{○}{記述}
+\toi{1}{◎}{}
 \[ \dd V=\left(\pdv{V}{T}\right)_{p}\dd T+\left(\pdv{V}{p}\right)_{T}\dd p \]
 \[ \alpha=\frac{1}{V}\left(\pdv{V}{T}\right)_{p} \quad \therefore\ \left(\pdv{V}{T}\right)_{p}=\alpha V \]
 \[ \kappa_{T}=-\frac{1}{V}\left(\pdv{V}{p}\right)_{T} \quad \therefore\ \left(\pdv{V}{p}\right)_{T}=-\kappa_{T}V \]
@@ -267,8 +267,7 @@ F(T,V)&=\int(2TV^{2}+b)\,\dd T\\
 \end{align*}
 \[ \left(\pdv{X}{T}\right)_{p}=\left(\pdv{X}{T}\right)_{V}+\alpha V\left(\pdv{X}{V}\right)_{T} \]
 \[ \left(\pdv{X}{p}\right)_{T}=-\kappa_{T}V\left(\pdv{X}{V}\right)_{T} \]
-\naze{係数を比べる相手の全微分 $\dd X=(\partial X/\partial T)_{p}\,\dd T+(\partial X/\partial p)_{T}\,\dd p$（$X$ を $(T,p)$ の関数とみたもの）と，係数を比べてよい理由（$\dd T$ と $\dd p$ が独立に選べる）が書かれていない。}
-\toi{2}{○}{記述}
+\toi{2}{◎}{}
 \begin{align*}
 \dd X&=\left(\pdv{X}{V}\right)_{p}\dd V+\left(\pdv{X}{p}\right)_{V}\dd p\\
 &=\left(\pdv{X}{V}\right)_{p}(\alpha V\,\dd T-\kappa_{T}V\,\dd p)\\
@@ -278,7 +277,6 @@ F(T,V)&=\int(2TV^{2}+b)\,\dd T\\
 \end{align*}
 \[ \left(\pdv{X}{T}\right)_{p}=\alpha V\left(\pdv{X}{V}\right)_{p} \]
 \[ \therefore\ \left(\pdv{X}{V}\right)_{p}=\frac{1}{\alpha V}\left(\pdv{X}{T}\right)_{V}+\left(\pdv{X}{V}\right)_{T} \]
-\nuke{$\alpha\neq0$ だから}
 \[ \left(\pdv{X}{p}\right)_{T}=\left(\pdv{X}{p}\right)_{V}-\kappa_{T}V\left(\pdv{X}{V}\right)_{p} \]
 \begin{align*}
 \therefore\ \left(\pdv{X}{p}\right)_{V}&=-\kappa_{T}V\left(\pdv{X}{V}\right)_{T}+\kappa_{T}V\left(\pdv{X}{V}\right)_{p}\\
@@ -292,7 +290,6 @@ F(T,V)&=\int(2TV^{2}+b)\,\dd T\\
 \end{align*}
 \[ \left(\pdv{V}{T}\right)_{p}\left(\pdv{T}{V}\right)_{p}=\alpha V\cdot\frac{1}{\alpha V}=1 \]
 \[ \left(\pdv{p}{T}\right)_{V}=\frac{\alpha}{\kappa_{T}} \]
-\naze{(1) と同じく，$\dd T$ と $\dd p$ が独立に選べるので係数を比べてよい，という根拠が無い。また $1/(\alpha V)$ を作るときに $\alpha\neq0$ を使ったことを明記していない。}
 \toi{3}{◎}{}
 \begin{align*}
 \left(\pdv{X}{T}\right)_{p}&=\left(\pdv{X}{T}\right)_{V}+\alpha V\left(\pdv{X}{V}\right)_{T}\\
@@ -308,42 +305,6 @@ c-\frac{k(V-nb)}{TV^{2}}&=c-\frac{k\frac{nRT}{p}}{T\left(\frac{nRT}{p}+nb\right)
 \end{align*}
 一致する。
 \end{kotaeutsushi}
-\begin{kizuki}
-\item 係数を比べるときは，比べる相手の全微分（ここでは $X$ を $(T,p)$ の関数とみた $\dd X$）を書き，比べる2つの微小量（$\dd T$ と $\dd p$）が独立に選べることを一言添える。$\dd T$，$\dd V$，$\dd p$ は状態方程式で結ばれていて，独立に選べるのは2つだけである。
-\item 割り算をしたら，割った量が0でないこと（ここでは $\alpha\neq0$）を書く。$\alpha=0$ の状態（水の \qty{4}{\degreeCelsius} 付近）では $(V,p)$ を独立変数に選べない。
-\end{kizuki}
-\begin{tadashii}
-\houshin 変数を切り替えるには，一方の組の全微分にもう一方の組の全微分を代入し，独立に動かせる微小量の係数を比べる。\daiji{$\dd T$ と $\dd p$（または $\dd V$ と $\dd p$）は独立に選べるので，係数が一致しなければならない}。
-\keisan \shoumonkai{1} \daiji{$V$ を $(T,p)$ の関数とみた全微分に，$\alpha$，$\kappa_{T}$ の定義を入れる}。
-\[ \dd V = \left(\pdv{V}{T}\right)_{p}\dd T + \left(\pdv{V}{p}\right)_{T}\dd p = \alpha V\,\dd T - \kappa_{T}V\,\dd p \]
-これを \noteshiki{3.1} の $\dd V$ に代入すると
-\[ \dd X = \left[\left(\pdv{X}{T}\right)_{V} + \alpha V\left(\pdv{X}{V}\right)_{T}\right]\dd T - \kappa_{T}V\left(\pdv{X}{V}\right)_{T}\dd p \]
-一方，$X$ を $(T,p)$ の関数とみると
-\[ \dd X = \left(\pdv{X}{T}\right)_{p}\dd T + \left(\pdv{X}{p}\right)_{T}\dd p \]
-$\dd p = 0$ とおけば $\dd T$ の係数，$\dd T = 0$ とおけば $\dd p$ の係数が等しくなるので，\noteshiki{3.5}・\noteshiki{3.6} が得られる。
-\shoumonkai{2} $\dd V = \alpha V\,\dd T - \kappa_{T}V\,\dd p$ を \daiji{$\dd T$ について解く（$\alpha \neq 0$ を使う）}。
-\[ \dd T = \frac{1}{\alpha V}\dd V + \frac{\kappa_{T}}{\alpha}\dd p \]
-これを \noteshiki{3.1} の $\dd T$ に代入すると
-\[ \dd X = \left[\left(\pdv{X}{V}\right)_{T} + \frac{1}{\alpha V}\left(\pdv{X}{T}\right)_{V}\right]\dd V + \frac{\kappa_{T}}{\alpha}\left(\pdv{X}{T}\right)_{V}\dd p \]
-$X$ を $(V,p)$ の関数とみた全微分と係数を比べて
-\[ \left(\pdv{X}{V}\right)_{p} = \left(\pdv{X}{V}\right)_{T} + \frac{1}{\alpha V}\left(\pdv{X}{T}\right)_{V}, \qquad \left(\pdv{X}{p}\right)_{V} = \frac{\kappa_{T}}{\alpha}\left(\pdv{X}{T}\right)_{V} \]
-$X = T$ とおくと $(\partial T/\partial T)_{V} = 1$，$(\partial T/\partial V)_{T} = 0$ なので
-\[ \left(\pdv{T}{V}\right)_{p} = \frac{1}{\alpha V}, \qquad \left(\pdv{T}{p}\right)_{V} = \frac{\kappa_{T}}{\alpha} \]
-第1式は $(\partial V/\partial T)_{p} = \alpha V$ の逆数で \noteshiki{3.2} と，第2式は \noteshiki{3.4} の逆数で整合する。
-\shoumonkai{3} $(\partial X/\partial T)_{V} = c$，$(\partial X/\partial V)_{T} = -k/V^{2}$ を \noteshiki{3.5} に入れる。
-\[ \left(\pdv{X}{T}\right)_{p} = c + \frac{V - nb}{TV}\cdot V\cdot\left(-\frac{k}{V^{2}}\right) = c - \frac{k(V - nb)}{TV^{2}} \]
-直接計算では，$V = nRT/p + nb$ を代入した $X = cT + k/V(T,p)$ を $p$ 固定で微分する。$(\partial V/\partial T)_{p} = nR/p$ なので
-\[ \left(\pdv{X}{T}\right)_{p} = c - \frac{k}{V^{2}}\cdot\frac{nR}{p} \]
-状態方程式から $nR/p = (V - nb)/T$ なので，上と一致する。
-\kotae{\shoumonkai{1} 本文の導出のとおり \shoumonkai{2} $(\partial X/\partial V)_{p} = (\partial X/\partial V)_{T} + (\partial X/\partial T)_{V}/(\alpha V)$，$(\partial X/\partial p)_{V} = (\kappa_{T}/\alpha)(\partial X/\partial T)_{V}$。$X = T$ で $(\partial T/\partial V)_{p} = 1/(\alpha V)$，$(\partial T/\partial p)_{V} = \kappa_{T}/\alpha$ \shoumonkai{3} $(\partial X/\partial T)_{p} = c - k(V - nb)/(TV^{2})$}
-\begin{ronten}
-  \item \shoumonkai{1} $V$ を $(T,p)$ の関数とみて全微分を書き，その係数が $\alpha$，$\kappa_{T}$ の定義から $\alpha V$，$-\kappa_{T}V$ になることを述べる。
-  \item 係数を比べてよいのは，比べる2つの微小量（(1) では $\dd T$ と $\dd p$，(2) では $\dd V$ と $\dd p$）が独立に選べるからであることを書く。
-  \item \shoumonkai{2} $\dd T$ について解くときに $\alpha \neq 0$ を使ったことを明記する。
-\end{ronten}
-\kenzan (2) で $X = V$ とおくと $(\partial V/\partial V)_{p} = 1$，$(\partial V/\partial p)_{V} = 0$ となり正しい。(3) は $k = 0$ で $c$ に戻り，$b \to 0$ で $c - k/(TV)$ となる（理想気体では $\alpha V = V/T$）。
-\tsumazuki 係数を比べてよいのは，比べる2つの微小量が独立に選べるときだけである。$\dd T$，$\dd V$，$\dd p$ の3つは状態方程式で結ばれているので，3つを同時に独立とみてはいけない。
-\end{tadashii}
 \end{mondai}
 
 % toubun: kiroku\toubun\熱物理学\021_2026-11-12.tex
@@ -421,7 +382,7 @@ Pfaff 形式 $\omega = V^{2}\,\dd T + 2TV\,\dd V$ を考える。$T_{0}$，$V_{0
     \item 基準点を $(T^{*},V^{*})$ として，\noteshiki{3.10} の構成で原始関数 $F(T,V)$ を求めよ。さらに $(\partial F/\partial T)_{V} = V^{2}$ と $(\partial F/\partial V)_{T} = 2TV$ を確かめよ。
     \item 点 $\mathrm{P} = (T_{0},V_{0})$ から点 $\mathrm{Q} = (2T_{0},V_{0}/2)$ に至る曲線 $C$：$(T,V) = (T_{0}(1+s),V_{0}(1-s/2))$（$0 \le s \le 1$）に沿った $\omega$ の線積分を，原始関数を使わずに媒介変数表示で直接計算せよ。その値が $F(\mathrm{Q}) - F(\mathrm{P})$ に等しいことを確かめよ。
   \end{shoumon}
-\notekiroku{2026-11-12 A ◎◎○}
+\notekiroku{2026-11-12 S ◎◎◎}
 \begin{kotaeutsushi}{2026-11-12}
 \toi{1}{◎}{}
 \[ \frac{\partial}{\partial V}V^{2}=2V, \qquad \frac{\partial}{\partial T}(2TV)=2V \]
@@ -434,10 +395,10 @@ F(T,V)&=\int_{T^{*}}^{T}V^{*2}\,\dd T'+\int_{V^{*}}^{V}2TV'\,\dd V'\\
 &=TV^{2}-T^{*}V^{*2}
 \end{align*}
 \[ \left(\pdv{F}{T}\right)_{V}=V^{2}, \qquad \left(\pdv{F}{V}\right)_{T}=2TV \]
-\toi{3}{○}{記述}
+\toi{3}{◎}{}
 $T=T_{0}(1+s)$，$V=V_{0}(1-s/2)$，$\dd T=T_{0}\,\dd s$，$\dd V=-\frac{1}{2}V_{0}\,\dd s$
 \begin{align*}
-\ayamari{F(T,V)}{I_{C}}&=\int_{C}\omega=\int_{C}V^{2}\,\dd T+2TV\,\dd V\\
+\kakimachigai{F(T,V)}{I_{C}}&=\int_{C}\omega=\int_{C}V^{2}\,\dd T+2TV\,\dd V\\
 &=\int_{0}^{1}V_{0}^{2}\left(1-\frac{s}{2}\right)^{2}T_{0}\,\dd s\\
 &\qquad+\int_{0}^{1}2T_{0}V_{0}(1+s)\left(1-\frac{s}{2}\right)\\
 &\qquad\qquad\cdot\left(-\frac{1}{2}V_{0}\right)\dd s\\
@@ -445,45 +406,15 @@ $T=T_{0}(1+s)$，$V=V_{0}(1-s/2)$，$\dd T=T_{0}\,\dd s$，$\dd V=-\frac{1}{2}V_
 &\qquad-(1+s)\left(1-\frac{s}{2}\right)\biggr)\dd s\\
 &=T_{0}V_{0}^{2}\left[-\frac{3}{4}s^{2}+\frac{1}{4}s^{3}\right]_{0}^{1}=-\frac{1}{2}T_{0}V_{0}^{2}
 \end{align*}
-\naze{線積分 $\int_{C}\omega$ は曲線 $C$ で決まる1つの数で，$(T,V)$ の関数 $F$ ではない（等しいのは $F(\mathrm{Q})-F(\mathrm{P})$）。$I_{C}$ のように別の名前を付ける。}
 \begin{align*}
 F(\mathrm{Q})-F(\mathrm{P})&=2T_{0}\left(\frac{V_{0}}{2}\right)^{2}-T_{0}V_{0}^{2}\\
 &=-\frac{1}{2}T_{0}V_{0}^{2}
 \end{align*}
 一致。
-\naze{両者が等しくなる理由が無い。$\omega$ は (1) で条件2を確かめた全微分なので，線積分は原始関数の終点と始点の値の差 $F(\mathrm{Q})-F(\mathrm{P})$ になる（基準点による定数 $T^{*}V^{*2}$ は差で消える）。}
 \end{kotaeutsushi}
 \begin{kizuki}
-\item 線積分 $\int_{C}\omega$ が $F(\text{終点})-F(\text{始点})$ に等しいのは，$\omega$ が全微分（原始関数をもつ）ときだけである。(1) で確かめた条件2を理由として書き，線積分には $I_{C}$ など原始関数 $F$ と別の名前を付ける。
 \item (2) では最初に第2項の $T$ を $T^{*}$ にしかけて自分で直した。原始関数の構成の第2項 $\int_{V^{*}}^{V}B(T,V')\,\dd V'$ の $T$ は終点の $T$（固定した値）である。
 \end{kizuki}
-\begin{tadashii}
-\houshin (2) は \noteshiki{3.10} の2本の線分に沿って積分する。(3) は媒介変数表示で $s$ の積分にし（\noteshiki{3.7}），\noteshiki{3.11} と比べる。
-\keisan \shoumonkai{1} $A = V^{2}$，$B = 2TV$ より
-\[ \left(\pdv{A}{V}\right)_{T} = 2V, \qquad \left(\pdv{B}{T}\right)_{V} = 2V \]
-で恒等的に等しい。
-\shoumonkai{2} \daiji{\noteshiki{3.10} の第2項では，$T$ を終点の値に固定したまま $V'$ について積分する}。\noteshiki{3.10} より
-\[ F(T,V) = \int_{T^{*}}^{T} V^{*2}\,\dd T' + \int_{V^{*}}^{V} 2TV'\,\dd V' = V^{*2}(T - T^{*}) + T(V^{2} - V^{*2}) = TV^{2} - T^{*}V^{*2} \]
-これを微分すると $(\partial F/\partial T)_{V} = V^{2}$，$(\partial F/\partial V)_{T} = 2TV$ で，$A$，$B$ に一致する。
-\shoumonkai{3} $T = T_{0}(1+s)$，$V = V_{0}(1 - s/2)$ より $\dd T/\dd s = T_{0}$，$\dd V/\dd s = -V_{0}/2$。被積分関数は
-\begin{align*}
-A\dv{T}{s} + B\dv{V}{s} &= V_{0}^{2}\left(1 - \frac{s}{2}\right)^{2}T_{0} + 2T_{0}(1+s)V_{0}\left(1 - \frac{s}{2}\right)\left(-\frac{V_{0}}{2}\right)\\
-&= T_{0}V_{0}^{2}\left(1 - \frac{s}{2}\right)\left[\left(1 - \frac{s}{2}\right) - (1+s)\right]\\
-&= -\frac{3}{2}T_{0}V_{0}^{2}\,s\left(1 - \frac{s}{2}\right)
-\end{align*}
-これを $s$ について $0$ から $1$ まで積分する。
-\[ \int_{C}\omega = -\frac{3}{2}T_{0}V_{0}^{2}\left[\frac{s^{2}}{2} - \frac{s^{3}}{6}\right]_{0}^{1} = -\frac{3}{2}T_{0}V_{0}^{2}\cdot\frac{1}{3} = -\frac{1}{2}T_{0}V_{0}^{2} \]
-一方，(2) の $F$ では
-\[ F(\mathrm{Q}) - F(\mathrm{P}) = 2T_{0}\cdot\frac{V_{0}^{2}}{4} - T_{0}V_{0}^{2} = -\frac{1}{2}T_{0}V_{0}^{2} \]
-\daiji{（定数 $T^{*}V^{*2}$ は差で消える）}で一致する。\daiji{(1) で条件2を確かめた全微分なので，線積分は経路によらず $F(\mathrm{Q}) - F(\mathrm{P})$ に等しい}。
-\kotae{\shoumonkai{1} $(\partial A/\partial V)_{T} = (\partial B/\partial T)_{V} = 2V$ \shoumonkai{2} $F = TV^{2} - T^{*}V^{*2}$ \shoumonkai{3} $C$ に沿った $\omega$ の線積分は $-T_{0}V_{0}^{2}/2 = F(\mathrm{Q}) - F(\mathrm{P})$}
-\begin{ronten}
-  \item \shoumonkai{2} \noteshiki{3.10} の第2項では，$T$ を終点の値に固定したまま $V'$ について積分することを明記する。
-  \item \shoumonkai{3} 線積分が $F(\mathrm{Q}) - F(\mathrm{P})$ に等しくなるのは (1) で条件2を確かめた全微分だからであり，基準点による定数は差で消えることを述べる。
-\end{ronten}
-\kenzan 次元はどれも $[T][V]^{2}$ でそろう。基準点を変えると $F$ は定数だけ変わり，差 $F(\mathrm{Q}) - F(\mathrm{P})$ は変わらない。$s = 0$，$1$ で被積分関数が $0$，負になり，積分が負になるのとも合う。
-\tsumazuki \noteshiki{3.10} の第2項では，$T$ は終点の $T$（固定した値）で，$T^{*}$ ではない。ここを $T^{*}$ にすると $F$ が $V$ の項で合わなくなる。
-\end{tadashii}
 \end{mondai}
 
 \noteowari

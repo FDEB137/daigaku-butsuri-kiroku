@@ -1,14 +1,14 @@
 \documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
 \input{../../../templates/note.tex}
-\noteprint{数理物理2　第1章「複素数と複素平面（極形式・$n$ 乗根・振動と波）」}{2026-12-09}
+\noteprint{数理物理2　第1章「複素数と複素平面（極形式・$n$ 乗根・振動と波）」}{2027-01-02}
 %% note-moto	problems\数理物理2\shou01\数理物理2-1.tex
 \begin{document}
 \begin{kirokuichiran}
-  \ichiranshuukei{1}{2}{1}{0}{4}{\fukushuu{bt-m-006-kyousei}{4}}
+  \ichiranshuukei{1}{3}{0}{0}{4}{\fukushuu{bt-m-006-kyousei}{4}}
   \ichirangyou{\hyperlink{bt-m-001-enzan}{1}}{L1・計算}{\hantei{◎}\hantei{○}\hantei{◎}\hantei{◎}}{A}{2026-11-04}{}{(2)記述}
   \ichirangyou{\hyperlink{bt-m-002-roots}{2}}{L1・計算}{\hantei{◎}\hantei{○}\hantei{◎}}{A}{2026-11-04}{}{(2)記述}
   \ichirangyou{\hyperlink{bt-m-003-demoivre}{3}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-11-04}{}{}
-  \ichirangyou[y]{\hyperlink{bt-m-006-kyousei}{4}}{L2・計算}{\hantei{◎}\hantei{○}\hantei{△}\hantei{○}}{B}{2026-11-04}{}{(2)記述 (3)立式 (4)記述}
+  \ichirangyou[y]{\hyperlink{bt-m-006-kyousei}{4}}{L2・計算}{\hantei{◎}\hantei{◎}\hantei{△}\hantei{◎}}{A}{2026-11-04}{}{(3)立式}
   \ichirangyou{5}{L2・計算}{}{未着手}{}{}{}
   \ichirangyou{6}{L3・導出}{}{未着手}{}{}{}
   \ichirangyou{7}{L3・導出}{}{未着手}{}{}{}
@@ -249,20 +249,19 @@ I&=\frac{1}{8}\int_{0}^{2\pi}\kakimachigai{\cos4\theta-4\cos2\theta+3}{(\cdots)}
     \item $A=\abs{A}\ee^{-\ii\delta}$（$0<\delta<\pi$）と書くとき、$\abs{A}$ と $\tan\delta$ を求めよ。また、このときの $x(t)$ を実数の三角関数で表せ。
     \item $m=\qty{0.50}{\kilogram}$、$k=\qty{8.0}{\newton\per\metre}$、$\gamma=\qty{1.0}{\newton\second\per\metre}$、$F_{0}=\qty{2.0}{\newton}$ とする。$\omega=\qty{3.0}{\radian\per\second}$ と $\omega=\qty{4.0}{\radian\per\second}$ のそれぞれについて、振幅 $\abs{A}$ と位相の遅れ $\delta$ を有効数字2桁で求めよ（$\delta$ はラジアンで答え、ちょうど $\pi$ の有理数倍になる場合はその形で答えよ）。
   \end{shoumon}
-\notekiroku{2026-11-04 B ◎○△○}
+\notekiroku{2026-11-04 A ◎◎△◎}
 \begin{kotaeutsushi}{2026-11-04}
 \toi{1}{◎}{}
 $m,\gamma,k,F_{0}$ は実数なので
 \[ \Re\Bigl(m\kakimachigai{\frac{\dd z^{2}}{\dd t^{2}}}{\dv[2]{z}{t}}+\gamma\dv{z}{t}+kz-F_{0}\ee^{\ii\omega t}\Bigr)=0 \]
 \[ \therefore\ m\kakimachigai{\frac{\dd x^{2}}{\dd t^{2}}}{\dv[2]{x}{t}}+\gamma\dv{x}{t}+kx-F_{0}\cos\omega t=0 \]
-\toi{2}{○}{記述}
+\toi{2}{◎}{}
 \begin{align*}
 &m(\ii\omega)^{2}A\ee^{\ii\omega t}+\gamma(\ii\omega)A\ee^{\ii\omega t}+kA\ee^{\ii\omega t}\\
 &\qquad=F_{0}\ee^{\ii\omega t}\\
 &-m\omega^{2}A+\ii\gamma\omega A+kA=F_{0}
 \end{align*}
 \[ A=\frac{F_{0}}{k-m\omega^{2}+\ii\gamma\omega} \]
-\naze{$\gamma\omega>0$ なので分母 $k-m\omega^{2}+\ii\gamma\omega$ は0にならず，$A$ が定まる，の一言が要る。}
 \toi{3}{△}{立式}
 \begin{align*}
 A^{-1}&=\frac{k-m\omega^{2}}{F_{0}}+\ii\frac{\gamma\omega}{F_{0}}\\
@@ -283,11 +282,10 @@ x(t)&=\ayamari{\abs{A}\cos\delta\cos\omega t}{\abs{A}\cos(\omega t-\delta)}\\
 &=\frac{(k-m\omega^{2})F_{0}}{(k-m\omega^{2})^{2}+(\gamma\omega)^{2}}\cos\omega t
 \end{align*}
 \naze{$\abs{A}\cos\delta\cos\omega t$ は $\Re(A)\cos\omega t$ で，$\Re(A\ee^{\ii\omega t})$ ではない（$A$ の虚部が $\sin\omega t$ の係数として入る項が落ちている）。正しくは $x(t)=\Re\bigl(\abs{A}\ee^{\ii(\omega t-\delta)}\bigr)=\abs{A}\cos(\omega t-\delta)$。以降はこの誤りを引き継ぐ。また，$\tan\delta$ だけでは象限が決まらないので，$\sin\delta=\abs{A}\gamma\omega/F_{0}>0$ から $0<\delta<\pi$ と確かめる（$k<m\omega^{2}$ では第2象限）。}
-\toi{4}{○}{記述}
+\toi{4}{◎}{}
 $\omega=\qty{3.0}{\radian\per\second}$　$\abs{A}=\qty{0.43}{\metre}$　$\delta=\qty{0.71}{\radian}$
 
 $\omega=\qty{4.0}{\radian\per\second}$　$\abs{A}=\qty{0.50}{\metre}$　$\delta=\pi/2$
-\naze{$\omega=\qty{4.0}{\radian\per\second}$ では $k-m\omega^{2}=0$ で $\tan\delta$ が定まらない。$\cos\delta=\abs{A}(k-m\omega^{2})/F_{0}=0$ と $\sin\delta>0$ から $\delta=\pi/2$ とする，の根拠が要る。}
 \end{kotaeutsushi}
 \begin{kizuki}
 \item 複素数の積の実部は，実部どうしの積ではない。$A=a+b\ii$ とすると $\Re(A\ee^{\ii\omega t})=a\cos\omega t-b\sin\omega t$ で，虚部 $b$ も $\sin\omega t$ の係数として入る。極形式で $\Re(\abs{A}\ee^{\ii(\omega t-\delta)})=\abs{A}\cos(\omega t-\delta)$ と書けば落ちない。

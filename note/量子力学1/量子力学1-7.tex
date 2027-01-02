@@ -1,15 +1,15 @@
 \documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
 \input{../../../templates/note.tex}
-\noteprint{量子力学1　第7章「反射・透過とトンネル効果」}{2026-12-09}
+\noteprint{量子力学1　第7章「反射・透過とトンネル効果」}{2027-01-02}
 %% note-moto	problems\量子力学1\shou07\量子力学1-7.tex
 \begin{document}
 \begin{kirokuichiran}
-  \ichiranshuukei{0}{3}{1}{0}{9}{\fukushuu{bt-m-089-step}{1}}
+  \ichiranshuukei{1}{2}{1}{0}{9}{\fukushuu{bt-m-089-step}{1}}
   \ichirangyou[y]{\hyperlink{bt-m-089-step}{1}}{L1・計算}{\hantei{○}\hantei{◎}\hantei{◎}\hantei{△}}{B}{2026-11-21}{}{(1)記述 (4)方針 \saihatsu}
   \ichirangyou{\hyperlink{bt-m-090-wall}{2}}{L1・計算}{\hantei{◎}\hantei{○}\hantei{◎}}{A}{2026-11-21}{}{(2)記述 \saihatsu}
   \ichirangyou{\hyperlink{bt-m-091-delta}{3}}{L1・計算}{\hantei{◎}\hantei{○}\hantei{○}\hantei{◎}}{A}{2026-11-21}{}{(2)記述 (3)記述 \saihatsu}
   \ichirangyou{4}{L1・計算}{}{未着手}{}{}{}
-  \ichirangyou{\hyperlink{bt-m-101-barrier}{5}}{L2・導出}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{○}}{A}{2026-11-21}{}{(4)記述}
+  \ichirangyou{\hyperlink{bt-m-101-barrier}{5}}{L2・導出}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-11-21}{}{}
   \ichirangyou{6}{L2・計算}{}{未着手}{}{}{}
   \ichirangyou{7}{L2・計算}{}{未着手}{}{}{}
   \ichirangyou{8}{L2・計算}{}{未着手}{}{}{}
@@ -397,7 +397,7 @@ $\beta$ と $k$ は次のとおり。
     \item 透過率が次の形になることを示し，$R+T=1$ を確かめよ。
       \[ T=\left[1+\left(\frac{k_{1}^{2}+\kappa^{2}}{2k_{1}\kappa}\right)^{2}\sinh^{2}(\kappa a)\right]^{-1} \]
   \end{shoumon}
-\notekiroku{2026-11-21 A ◎◎◎○}
+\notekiroku{2026-11-21 S ◎◎◎◎}
 \begin{kotaeutsushi}{2026-11-21}
 \toi{1}{◎}{}
 （図：$0\le x\le a$ に高さ $V_{0}$ の障壁。$x<0$ に右向きの $A\ee^{\ii k_{1}x}$ と左向きの $B\ee^{-\ii k_{1}x}$，障壁内に $C\ee^{\kappa x}$ と $D\ee^{-\kappa x}$，$x>a$ に右向きの $F\ee^{\ii k_{1}x}$）
@@ -471,18 +471,15 @@ B&=\frac{(\kappa+\ii k_{1})(\ii k_{1}-\kappa)}{4\ii k_{1}\kappa}\ee^{\ii k_{1}a}
 &=2(\kappa^{2}+k_{1}^{2})\sinh(\kappa a)
 \end{align*}
 \[ B=\frac{\kappa^{2}+k_{1}^{2}}{2\ii k_{1}\kappa}\sinh(\kappa a)F\ee^{\ii k_{1}a} \]
-\toi{4}{○}{記述}
+\toi{4}{◎}{}
 \[ R=\frac{\abs{B}^{2}}{\abs{A}^{2}} \]
 \begin{align*}
 \abs{A}^{2}&=\abs{\frac{k_{1}^{2}-\kappa^{2}}{2\ii k_{1}\kappa}\sinh(\kappa a)+\cosh(\kappa a)}^{2}\\
-&\qquad\times\ayamari{F^{2}}{\abs{F}^{2}}\\
+&\qquad\times\kakimachigai{F^{2}}{\abs{F}^{2}}\\
 \abs{B}^{2}&=\abs{\frac{\kappa^{2}+k_{1}^{2}}{2\ii k_{1}\kappa}\sinh(\kappa a)}^{2}F^{2}
 \end{align*}
-\naze{$F$ は複素数なので $F^{2}$ ではなく $\abs{F}^{2}$ である（問題1 (1) と同じ）。}
 \[ R=\frac{\left(\frac{k_{1}^{2}+\kappa^{2}}{2k_{1}\kappa}\sinh(\kappa a)\right)^{2}}{\left(\frac{k_{1}^{2}-\kappa^{2}}{2k_{1}\kappa}\sinh(\kappa a)\right)^{2}+\cosh^{2}(\kappa a)} \]
-\[ \nuke{T=\abs{F}^{2}/\abs{A}^{2}} \]
 \[ T=\frac{1}{\left(\frac{k_{1}^{2}-\kappa^{2}}{\kakimachigai{k_{1}\kappa}{2k_{1}\kappa}}\sinh(\kappa a)\right)^{2}+(\cosh(\kappa a))^{2}} \]
-\naze{$T=\abs{F}^{2}/\abs{A}^{2}$ とする根拠が無い。入射側と透過側の波数が同じ $k_{1}$ で速さが等しいので，確率流の比が振幅の2乗の比になる（問題1 の段差のように波数が違えば $q/k$ が付く）。}
 \begin{align*}
 &\left(\frac{k_{1}^{2}-\kappa^{2}}{2k_{1}\kappa}\right)^{2}\sinh^{2}(\kappa a)+\cosh^{2}(\kappa a)\\
 &\qquad=1+\left(\frac{k_{1}^{2}+\kappa^{2}}{2k_{1}\kappa}\right)^{2}\sinh^{2}(\kappa a)
@@ -492,57 +489,7 @@ B&=\frac{(\kappa+\ii k_{1})(\ii k_{1}-\kappa)}{4\ii k_{1}\kappa}\ee^{\ii k_{1}a}
 \end{kotaeutsushi}
 \begin{kizuki}
 \item 問題1 (1) と同じ。$\abs{A}^{2}$ を書く行で $F$ にも $\abs{\cdot}$ を付ける。
-\item $T=\abs{F}^{2}/\abs{A}^{2}$ が使えるのは両側の波数が同じときだけである。使う前に「両側とも $k_{1}$」と1行書く。
 \end{kizuki}
-\begin{tadashii}
-\houshin \daiji{ポテンシャルの跳びは有限なので，$x=0$ と $x=a$ で $\phi$ と $\phi'$ が連続。}$x=a$ の2本で $C,D$ を，$x=0$ の2本で $A,B$ を出す。最後に $\abs{A}^{2}$・$\abs{B}^{2}$ を比べる。
-\keisan \shoumonkai{1} $\phi_{1}'=\ii k_{1}(A\ee^{\ii k_{1}x}-B\ee^{-\ii k_{1}x})$，$\phi_{2}'=\kappa(C\ee^{\kappa x}-D\ee^{-\kappa x})$，$\phi_{3}'=\ii k_{1}F\ee^{\ii k_{1}x}$ だから，
-\begin{align*}
-  x=0:&\quad A+B=C+D, \qquad \ii k_{1}(A-B)=\kappa(C-D),\\
-  x=a:&\quad C\ee^{\kappa a}+D\ee^{-\kappa a}=F\ee^{\ii k_{1}a}, \qquad \kappa(C\ee^{\kappa a}-D\ee^{-\kappa a})=\ii k_{1}F\ee^{\ii k_{1}a} .
-\end{align*}
-\shoumonkai{2} $x=a$ の2本で，第2式を $\kappa$ で割って第1式と足し引きする。
-\[ C=\frac{1}{2}\left(1+\frac{\ii k_{1}}{\kappa}\right)F\ee^{\ii k_{1}a}\ee^{-\kappa a},\qquad D=\frac{1}{2}\left(1-\frac{\ii k_{1}}{\kappa}\right)F\ee^{\ii k_{1}a}\ee^{\kappa a} . \]
-\shoumonkai{3} まず $C+D$ と $C-D$ を求める。$\ee^{\kappa a}+\ee^{-\kappa a}=2\cosh(\kappa a)$，$\ee^{\kappa a}-\ee^{-\kappa a}=2\sinh(\kappa a)$ を使うと，
-\begin{align*}
-  C+D&=\frac{F\ee^{\ii k_{1}a}}{2}\left[(\ee^{\kappa a}+\ee^{-\kappa a})-\frac{\ii k_{1}}{\kappa}(\ee^{\kappa a}-\ee^{-\kappa a})\right]
-     =\left[\cosh(\kappa a)-\frac{\ii k_{1}}{\kappa}\sinh(\kappa a)\right]F\ee^{\ii k_{1}a},\\
-  C-D&=\frac{F\ee^{\ii k_{1}a}}{2}\left[-(\ee^{\kappa a}-\ee^{-\kappa a})+\frac{\ii k_{1}}{\kappa}(\ee^{\kappa a}+\ee^{-\kappa a})\right]
-     =\left[-\sinh(\kappa a)+\frac{\ii k_{1}}{\kappa}\cosh(\kappa a)\right]F\ee^{\ii k_{1}a} .
-\end{align*}
-$x=0$ の第2式を $\ii k_{1}$ で割ると $A-B=\kappa(C-D)/(\ii k_{1})$ となり，第1式 $A+B=C+D$ と足し引きして
-\[ A=\frac{1}{2}\left[(C+D)+\frac{\kappa}{\ii k_{1}}(C-D)\right],\qquad B=\frac{1}{2}\left[(C+D)-\frac{\kappa}{\ii k_{1}}(C-D)\right] . \]
-ここで
-\[ \frac{\kappa}{\ii k_{1}}(C-D)=\left[\cosh(\kappa a)-\frac{\kappa}{\ii k_{1}}\sinh(\kappa a)\right]F\ee^{\ii k_{1}a} \]
-だから，
-\begin{align*}
-  A&=\left[\cosh(\kappa a)-\frac{1}{2}\left(\frac{\ii k_{1}}{\kappa}+\frac{\kappa}{\ii k_{1}}\right)\sinh(\kappa a)\right]F\ee^{\ii k_{1}a},\\
-  B&=\frac{1}{2}\left(\frac{\kappa}{\ii k_{1}}-\frac{\ii k_{1}}{\kappa}\right)\sinh(\kappa a)\,F\ee^{\ii k_{1}a} .
-\end{align*}
-通分すると
-\[ \frac{\ii k_{1}}{\kappa}+\frac{\kappa}{\ii k_{1}}=\frac{\kappa^{2}-k_{1}^{2}}{\ii k_{1}\kappa},\qquad \frac{\kappa}{\ii k_{1}}-\frac{\ii k_{1}}{\kappa}=\frac{\kappa^{2}+k_{1}^{2}}{\ii k_{1}\kappa} \]
-なので，
-\[ A=\left[\frac{k_{1}^{2}-\kappa^{2}}{2\ii k_{1}\kappa}\sinh(\kappa a)+\cosh(\kappa a)\right]F\ee^{\ii k_{1}a},\qquad B=\frac{\kappa^{2}+k_{1}^{2}}{2\ii k_{1}\kappa}\sinh(\kappa a)\,F\ee^{\ii k_{1}a} \]
-となり，要点整理の関係に一致する。
-\shoumonkai{4} $A$ の角括弧の中は実部 $\cosh(\kappa a)$ と虚部 $-(k_{1}^{2}-\kappa^{2})\sinh(\kappa a)/(2k_{1}\kappa)$ に分かれ，$\abs{\ee^{\ii k_{1}a}}=1$ だから，
-\begin{align*}
-  \frac{\abs{A}^{2}}{\abs{F}^{2}}
-  &=\cosh^{2}(\kappa a)+\left(\frac{k_{1}^{2}-\kappa^{2}}{2k_{1}\kappa}\right)^{2}\sinh^{2}(\kappa a)
-   =1+\frac{4k_{1}^{2}\kappa^{2}+(k_{1}^{2}-\kappa^{2})^{2}}{4k_{1}^{2}\kappa^{2}}\sinh^{2}(\kappa a)\\
-  &=1+\left(\frac{k_{1}^{2}+\kappa^{2}}{2k_{1}\kappa}\right)^{2}\sinh^{2}(\kappa a) .
-\end{align*}
-ここで $\cosh^{2}=1+\sinh^{2}$ と $(k_{1}^{2}-\kappa^{2})^{2}+4k_{1}^{2}\kappa^{2}=(k_{1}^{2}+\kappa^{2})^{2}$ を使った。\daiji{入射側と透過側の波数はどちらも $k_{1}$ で速さが等しいので，$T=\abs{F}^{2}/\abs{A}^{2}$ である。}$T$ は上の式の逆数である。また
-\[ \frac{\abs{B}^{2}}{\abs{F}^{2}}=\left(\frac{k_{1}^{2}+\kappa^{2}}{2k_{1}\kappa}\right)^{2}\sinh^{2}(\kappa a)=\frac{\abs{A}^{2}}{\abs{F}^{2}}-1 \]
-なので \daiji{$\abs{A}^{2}=\abs{B}^{2}+\abs{F}^{2}$，両辺を $\abs{A}^{2}$ で割って $R+T=1$}。
-\kotae{\shoumonkai{1} $A+B=C+D$，$\ii k_{1}(A-B)=\kappa(C-D)$，$C\ee^{\kappa a}+D\ee^{-\kappa a}=F\ee^{\ii k_{1}a}$，$\kappa(C\ee^{\kappa a}-D\ee^{-\kappa a})=\ii k_{1}F\ee^{\ii k_{1}a}$ \shoumonkai{2} $C=\frac{\kappa+\ii k_{1}}{2\kappa}F\ee^{(\ii k_{1}-\kappa)a}$，$D=\frac{\kappa-\ii k_{1}}{2\kappa}F\ee^{(\ii k_{1}+\kappa)a}$ \shoumonkai{3} 要点整理の $A$・$B$ の式（導出は本文） \shoumonkai{4} $\abs{A}^{2}=\abs{B}^{2}+\abs{F}^{2}$ より $R+T=1$}
-\begin{ronten}
-  \item \shoumonkai{1} ポテンシャルの跳びが有限なので，$x=0$ と $x=a$ の両方で $\phi$ と $\phi'$ が連続であることを述べる。
-  \item \shoumonkai{4} 入射側と透過側で波数が同じ $k_{1}$ なので，透過率が $\abs{F}^{2}/\abs{A}^{2}$ になることを述べる。
-  \item \shoumonkai{4} $R+T=1$ は $T$ から $1-T$ を作るのではなく，$\abs{B}^{2}$ を別に計算して $\abs{A}^{2}=\abs{B}^{2}+\abs{F}^{2}$ を示すことで確かめる。
-\end{ronten}
-\kenzan $a\to0$ では $\sinh(\kappa a)\to0$ で $B\to0$，$A\to F$，$T\to1$（障壁が無い）。(4) の $T$ に $k_{1}^{2}=2mE/\hbar^{2}$，$\kappa^{2}=2m(V_{0}-E)/\hbar^{2}$ を入れると $(k_{1}^{2}+\kappa^{2})^{2}/(4k_{1}^{2}\kappa^{2})=V_{0}^{2}/[4E(V_{0}-E)]$ となり，要点整理の $T$ の式と一致する。(2) から $\abs{C/D}=\ee^{-2\kappa a}$（$\abs{\kappa+\ii k_{1}}=\abs{\kappa-\ii k_{1}}$ のため）で，$\kappa a\gg1$ なら $x=a$ の近く以外では減衰する解 $D\ee^{-\kappa x}$ が主になることとも合う。
-\tsumazuki $x=a$ での $\phi_{3}$ は $F\ee^{\ii k_{1}a}$ で，$F$ だけではない。この位相を落とすと $A$・$B$ の $\ee^{\ii k_{1}a}$ が出ない（$\abs{A}$ には効かないので $T$ だけを見ると気づきにくい）。
-\end{tadashii}
 \end{mondai}
 
 \noteowari

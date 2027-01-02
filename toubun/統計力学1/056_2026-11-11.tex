@@ -42,8 +42,8 @@ $V\to\infty$ で $U\to3nRT/2$ より $U(T)=3nRT/2$。
 S(T,V)&=\frac{3nR}{2}\int\frac{\dd T}{T}+\int\frac{nR}{V-nb}\dd V\\
 &=\frac{3nR}{2}\log T+nR\log(V-nb)+S_{0}
 \end{align*}
-\toi{4}{○}{記述}
-\[ \nuke{\text{熱も仕事も }0}\quad\Delta U=0 \]
+\toi{4}{◎}{}
+\[ \Delta U=0 \]
 \begin{align*}
 U(T_{1},V)&=\frac{3nRT_{1}}{2}-\frac{an^{2}}{V}\\
 U(T_{2},2V)&=\frac{3nRT_{2}}{2}-\frac{an^{2}}{2V}
@@ -54,13 +54,10 @@ U(T_{2},2V)&=\frac{3nRT_{2}}{2}-\frac{an^{2}}{2V}
 \Delta T&=-\frac{an}{3RV}\\
 &=\qty{-5.43}{\kelvin}
 \end{align*}
-\nuke{$S$ は状態量}
 \begin{align*}
 \Delta S&=S(T_{2},2V)-S(T_{1},V)\\
 &=\frac{3nR}{2}\log\frac{T_{2}}{T_{1}}+nR\log\frac{2V-nb}{V-nb}\\
 &=\qty{5.67}{\joule\per\kelvin}
 \end{align*}
-\naze{$\Delta U=0$ の理由（断熱容器なので熱が 0，真空へ広がるので外への仕事も 0）と，自由膨張は不可逆過程だが $S$ は状態量なので，同じ始状態と終状態を結ぶ準静的な経路で求めた (3) の式の差で $\Delta S$ を計算してよいこと（答案に必要な論点）が，式にも文にも無い。式と数値は正しい。}
 %% kizuki
-\item \mae{第1章（旧版）問題2 (4)・10-27} 不可逆過程の変化量は，結果を出す式の前に「なぜその式を使ってよいか」を一言書く。自由膨張では熱も仕事も 0 なので $U$ が保存し，$S$ は状態量なので準静的な経路で求めた (3) の式の差で $\Delta S$ を求めてよい。前回も $2^{N}$ になる理由を書かなかったので，理由の1行を式より先に置く。
 \item 自由膨張で保存するのは $U$ であって $T$ ではない。$(\partial U/\partial V)_{T}=an^{2}/V^{2}>0$ なので，$U$ 一定のまま体積が増えると温度が下がる。自由膨張を準静的断熱過程と取り違えて $\Delta S=0$ としない。

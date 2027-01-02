@@ -1,13 +1,13 @@
 \documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
 \input{../../../templates/note.tex}
-\noteprint{量子力学1　第21章「調和振動子の時間発展とコヒーレント状態」}{2026-12-09}
+\noteprint{量子力学1　第21章「調和振動子の時間発展とコヒーレント状態」}{2027-01-02}
 %% note-moto	problems\量子力学1\shou21\量子力学1-21.tex
 \begin{document}
 \begin{kirokuichiran}
   \ichiranshuukei{0}{0}{2}{1}{7}{\fukushuu{bt-m-151-coherent}{1}}
   \ichirangyou[y]{\hyperlink{bt-m-151-coherent}{1}}{L1・計算}{\hantei{△}\hantei{△}\hantei{△}}{C}{2026-12-08}{}{(1)計算 (2)計算 (3)立式 \saihatsu}
   \ichirangyou{\hyperlink{bt-m-104-heisenberg}{2}}{L2・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{◎}}{B}{2026-12-08}{ヒント1}{}
-  \ichirangyou{\hyperlink{bt-m-170-lemma}{3}}{L2・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{○}}{B}{2026-12-08}{ヒント1}{(4)記述}
+  \ichirangyou{\hyperlink{bt-m-170-lemma}{3}}{L2・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{◎}}{B}{2026-12-08}{ヒント1}{}
   \ichirangyou{4}{L3・計算}{}{未着手}{}{}{}
   \ichirangyou{5}{L3・計算}{}{未着手}{}{}{}
   \ichirangyou{6}{L3・計算}{}{未着手}{}{}{}
@@ -192,7 +192,7 @@ $\alpha=2$ では $\expval{\hat{n}}=4$，$\delta n=2$，$\delta n/\expval{\hat{n
     \item $[\hat{a},\hat{a}^{\dagger}]=1$，$\hat{n}=\hat{a}^{\dagger}\hat{a}$，$\theta$ を実数とする。$\ee^{\ii\theta\hat{n}}\hat{a}\,\ee^{-\ii\theta\hat{n}}$ と $\ee^{\ii\theta\hat{n}}\hat{a}^{\dagger}\ee^{-\ii\theta\hat{n}}$ を求めよ。
     \item この小問に限り，$\hat{X}_{1},\hat{X}_{2}$ を無次元の演算子 $\hat{X}_{1}=(\hat{a}+\hat{a}^{\dagger})/\sqrt{2}$，$\hat{X}_{2}=\ii(\hat{a}^{\dagger}-\hat{a})/\sqrt{2}$（$[\hat{X}_{1},\hat{X}_{2}]=\ii$）とする。$\ee^{\ii\theta\hat{n}}\hat{X}_{1}\,\ee^{-\ii\theta\hat{n}}$ と $\ee^{\ii\theta\hat{n}}\hat{X}_{2}\,\ee^{-\ii\theta\hat{n}}$ を $\hat{X}_{1},\hat{X}_{2},\theta$ で表せ。さらに $\theta=\pi/2$ のとき $\hat{X}_{1},\hat{X}_{2}$ がそれぞれ何に移るかを答え，$(X_{1},X_{2})$ 平面の図形的な操作として解釈せよ。
   \end{shoumon}
-\notekiroku{2026-12-08 B ◎◎◎○ (ヒント1)}
+\notekiroku{2026-12-08 B ◎◎◎◎ (ヒント1)}
 \begin{kotaeutsushi}{2026-12-08}
 \toi{1}{◎}{}
 \begin{align*}
@@ -229,7 +229,7 @@ $\alpha=2$ では $\expval{\hat{n}}=4$，$\delta n=2$，$\delta n/\expval{\hat{n
 &=\hat{a}^{\dagger}
 \end{align*}
 \[ \ee^{\ii\theta\hat{n}}\hat{a}^{\dagger}\ee^{-\ii\theta\hat{n}}=\ee^{\ii\theta}\hat{a}^{\dagger} \]
-\toi{4}{○}{記述}
+\toi{4}{◎}{}
 \begin{align*}
 \ee^{\ii\theta\hat{n}}\hat{X}_{1}\ee^{-\ii\theta\hat{n}}
 &=\frac{1}{\sqrt{2}}\bigl(\ee^{\ii\theta\hat{n}}\hat{a}\,\ee^{-\ii\theta\hat{n}}\\
@@ -251,38 +251,12 @@ $\alpha=2$ では $\expval{\hat{n}}=4$，$\delta n=2$，$\delta n/\expval{\hat{n
 $\theta=\pi/2$
 \[ \ee^{\ii\pi\hat{n}/2}\hat{X}_{1}\ee^{-\ii\pi\hat{n}/2}=\hat{X}_{2} \]
 \[ \ee^{\ii\pi\hat{n}/2}\hat{X}_{2}\ee^{-\ii\pi\hat{n}/2}=-\hat{X}_{1} \]
-$(\hat{X}_{1},\hat{X}_{2})$ を $\theta$ \nuke{時計回りに} 回転
+$(\hat{X}_{1},\hat{X}_{2})$ を $\theta$ 回転
 \[ \begin{pmatrix}\ee^{\ii\theta\hat{n}}\hat{X}_{1}\ee^{-\ii\theta\hat{n}}\\ \ee^{\ii\theta\hat{n}}\hat{X}_{2}\ee^{-\ii\theta\hat{n}}\end{pmatrix}=\begin{pmatrix}\cos\theta&\sin\theta\\-\sin\theta&\cos\theta\end{pmatrix}\begin{pmatrix}\hat{X}_{1}\\ \kakimachigai{\hat{X}_{1}}{\hat{X}_{2}}\end{pmatrix} \]
-\naze{回転の向きが無い。正の角 $\theta$ の回転はふつう反時計回りを指すので，「$\theta$ 回転」だけでは逆向きに読める。書いた行列は点 $(X_{1},X_{2})=(1,0)$ を $(\cos\theta,-\sin\theta)$ に移すので，原点のまわりの角度 $\theta$ の時計回りの回転である（$\theta=\pi/2$ で $X_{1}$ 軸が $X_{2}$ 軸へ，$X_{2}$ 軸が $-X_{1}$ 軸へ移ることと同じ）。}
 \end{kotaeutsushi}
 \begin{kizuki}
 \item 位相空間の回転の向きは，点 $(1,0)$ がどこへ移るかで決めて言葉で書く。ここでは $(1,0)\to(\cos\theta,-\sin\theta)$ で時計回りである。$\theta=\omega t$ とすると問題2 (3) の $\hat{x}_{\mathrm{H}}=\hat{x}\cos\omega t+\hat{p}\sin(\omega t)/(m\omega)$ と同じ形で，調和振動子の時間発展が位相空間の時計回りの回転であることにつながる。
 \end{kizuki}
-\begin{tadashii}
-\houshin $\ee^{sB}$ の微分が $B\ee^{sB}=\ee^{sB}B$ であることを使い，$F(s)$ の微分方程式を立てて解く。解の一意性は，$s=0$ でのすべての階数の微分が決まればテイラー展開が決まることから言える。
-\keisan
-\shoumonkai{1} 積の微分より
-  \[
-    \dv{F}{s}=B\ee^{sB}A\ee^{-sB}+\ee^{sB}A(-B)\ee^{-sB}=\ee^{sB}(BA-AB)\ee^{-sB}=BF(s)-F(s)B=[B,F(s)] .
-  \]
-\shoumonkai{2} (i) $\dv{F}{s}=\ee^{sB}[B,A]\ee^{-sB}=c$。$F(0)=A$ から積分して $F(s)=A+cs$。
-  (ii) $\dv{F}{s}=\ee^{sB}\lambda A\ee^{-sB}=\lambda F(s)$。繰り返すと $F$ の $n$ 階微分は $\lambda^{n}F(s)$ で，$s=0$ で $\lambda^{n}A$。テイラー展開すると
-  \[
-    F(s)=\sum_{n=0}^{\infty}\frac{(\lambda s)^{n}}{n!}A=\ee^{\lambda s}A .
-  \]
-\shoumonkai{3} $[\hat{n},\hat{a}]=\hat{a}^{\dagger}\hat{a}\hat{a}-\hat{a}\hat{a}^{\dagger}\hat{a}=[\hat{a}^{\dagger},\hat{a}]\hat{a}=-\hat{a}$，$[\hat{n},\hat{a}^{\dagger}]=\hat{a}^{\dagger}[\hat{a},\hat{a}^{\dagger}]=\hat{a}^{\dagger}$。$B=\ii\hat{n}$，$s=\theta$ とすると $[\ii\hat{n},\hat{a}]=-\ii\hat{a}$（$\lambda=-\ii$），$[\ii\hat{n},\hat{a}^{\dagger}]=\ii\hat{a}^{\dagger}$（$\lambda=\ii$）。(2)(ii) より $\ee^{\ii\theta\hat{n}}\hat{a}\,\ee^{-\ii\theta\hat{n}}=\ee^{-\ii\theta}\hat{a}$，$\ee^{\ii\theta\hat{n}}\hat{a}^{\dagger}\ee^{-\ii\theta\hat{n}}=\ee^{\ii\theta}\hat{a}^{\dagger}$。
-\shoumonkai{4} (3) を代入して
-  \begin{align*}
-    \ee^{\ii\theta\hat{n}}\hat{X}_{1}\,\ee^{-\ii\theta\hat{n}}&=\frac{\ee^{-\ii\theta}\hat{a}+\ee^{\ii\theta}\hat{a}^{\dagger}}{\sqrt{2}}\\
-    &=\cos\theta\,\frac{\hat{a}+\hat{a}^{\dagger}}{\sqrt{2}}+\sin\theta\,\frac{\ii(\hat{a}^{\dagger}-\hat{a})}{\sqrt{2}}=\hat{X}_{1}\cos\theta+\hat{X}_{2}\sin\theta,\\
-    \ee^{\ii\theta\hat{n}}\hat{X}_{2}\,\ee^{-\ii\theta\hat{n}}&=\frac{\ii(\ee^{\ii\theta}\hat{a}^{\dagger}-\ee^{-\ii\theta}\hat{a})}{\sqrt{2}}\\
-    &=\cos\theta\,\frac{\ii(\hat{a}^{\dagger}-\hat{a})}{\sqrt{2}}-\sin\theta\,\frac{\hat{a}+\hat{a}^{\dagger}}{\sqrt{2}}=\hat{X}_{2}\cos\theta-\hat{X}_{1}\sin\theta .
-  \end{align*}
-  （$\ee^{\pm\ii\theta}=\cos\theta\pm\ii\sin\theta$ を展開し，$\hat{a}$ と $\hat{a}^{\dagger}$ の係数をまとめた。）$\theta=\pi/2$ では $\hat{X}_{1}\to\hat{X}_{2}$，$\hat{X}_{2}\to-\hat{X}_{1}$。$(X_{1},X_{2})$ 平面上の点 $(X_{1},X_{2})$ を $(X_{1}\cos\theta+X_{2}\sin\theta,\,-X_{1}\sin\theta+X_{2}\cos\theta)$ に移す操作，すなわち原点のまわりの角度 $\theta$ の時計回りの回転である。
-\kotae{\shoumonkai{1} $\dv{F}{s}=[B,F(s)]$ \shoumonkai{2} (i) $F(s)=A+cs$，(ii) $F(s)=\ee^{\lambda s}A$ \shoumonkai{3} $\ee^{-\ii\theta}\hat{a}$，$\ee^{\ii\theta}\hat{a}^{\dagger}$ \shoumonkai{4} $\hat{X}_{1}\cos\theta+\hat{X}_{2}\sin\theta$，$\hat{X}_{2}\cos\theta-\hat{X}_{1}\sin\theta$。$\theta=\pi/2$ で $\hat{X}_{1}\to\hat{X}_{2}$，$\hat{X}_{2}\to-\hat{X}_{1}$。位相空間の角度 $\theta$ の時計回りの回転}
-\kenzan $\theta=0$ で恒等変換，$\theta=2\pi$ で元に戻る。(3) の2式は互いにエルミート共役で整合する。変換後も交換関係が保たれる：$[\hat{X}_{1}\cos\theta+\hat{X}_{2}\sin\theta,\ \hat{X}_{2}\cos\theta-\hat{X}_{1}\sin\theta]=\cos^{2}\theta\,[\hat{X}_{1},\hat{X}_{2}]-\sin^{2}\theta\,[\hat{X}_{2},\hat{X}_{1}]=\ii$（ユニタリ変換は交換関係を保つ）。(2)(i) は $[B,A]$ が数なので展開公式の級数が1次で止まる場合に当たる。
-\tsumazuki $[\hat{n},\hat{a}]=-\hat{a}$ の符号を逆にすると，(3) の位相 $\ee^{\mp\ii\theta}$ が入れ替わる。$\hat{a}$ は $\hat{n}$ を1下げるので負符号になる，と覚えるとよい。
-\end{tadashii}
 \end{mondai}
 
 \noteowari

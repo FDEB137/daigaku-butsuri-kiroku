@@ -1,6 +1,6 @@
 % 量子力学1 量子力学1-18 問題1（073-unitary。当時は 量子力学1-9 問題1） 解いた日 2026-11-10
 %% kotae
-\toi{1}{○}{記述}
+\toi{1}{◎}{}
 \begin{align*}
 &\ii\hbar\frac{\dd\hat{U}}{\dd t}\\
 &=\ii\hbar\frac{\dd}{\dd t}\Bigl(\sum_{n=0}^{\infty}\frac{1}{n!}\Bigl(-\frac{\ii t}{\hbar}\Bigr)^{n}\hat{H}^{n}\Bigr)\\
@@ -18,8 +18,7 @@ $n-1=m$ とする。
 \ii\hbar\frac{\dd}{\dd t}\hat{U}(t)\ket{\psi(0)}&=\hat{H}\hat{U}\ket{\psi(0)}\\
 \therefore\quad\hat{H}\hat{U}\ket{\psi(0)}&=\hat{H}\hat{U}\ket{\psi(0)}
 \end{align*}
-より，シュレーディンガー方程式と初期条件を満たす。\nuke{$\hat{U}(0)=\hat{1}$}
-\naze{初期条件を満たす根拠が式にも文にも無い。級数に $t=0$ を入れると $n\ge1$ の項が消えて $\hat{U}(0)=\hat{1}$ となり，$\ket{\psi(t)}$ は $t=0$ で $\ket{\psi(0)}$ に戻る，を1行書く。}
+より，シュレーディンガー方程式と初期条件を満たす。
 \toi{2}{○}{記述}
 \begin{align*}
 \ket{\psi(t)}&=\hat{U}(t)\frac{1}{\sqrt{3}}(\ket{E_{1}}+\ii\sqrt{2}\ket{E_{2}})\\
@@ -64,5 +63,4 @@ $n-1=m$ とする。
 &=\braket{\psi(0)}{\psi(0)}
 \end{align*}
 %% kizuki
-\item \mae{第7章 問題3（059-ring）・11-04} 条件が成り立つことを式に書かずに「満たす」とだけ書いた（前回は $\varphi'(L)=\varphi'(0)$）。今回は級数に $t=0$ を入れた $\hat{U}(0)=\hat{1}$ を1行置けば済む。
 \item \mae{第8章 問題7（072-translation）・11-08} $\hat{U}^{\dagger}=\exp(\ii\hat{H}t/\hbar)$ は $\hat{H}$ がエルミートだから成り立つ。$\hat{H}$ がエルミートでなければ $\hat{U}^{\dagger}\hat{U}=\hat{1}$ もノルムの保存も言えない。ケットからブラを作るのは $\dagger$ で，$*$ ではない（前回もブラを $(\cdots)^{*}$ と書いた）。

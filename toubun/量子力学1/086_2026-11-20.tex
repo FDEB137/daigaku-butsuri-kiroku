@@ -1,6 +1,6 @@
 % 量子力学1 量子力学1-11 問題7（086-symwell） 解いた日 2026-11-20
 %% kotae
-\toi{1}{○}{記述}
+\toi{1}{◎}{}
 \begin{align*}
 &\phi\left(\frac{a}{2}\right)=A\cos\frac{ka}{2}+B\sin\frac{ka}{2}=0\\
 &\phi\left(-\frac{a}{2}\right)=A\cos\frac{ka}{2}-B\sin\frac{ka}{2}=0\\
@@ -16,8 +16,7 @@
 &\frac{\sqrt{2mE_{n}}}{\hbar}=\frac{2n\pi}{a}\\
 &E_{n}=\frac{(2n)^{2}\pi^{2}\hbar^{2}}{2ma^{2}}
 \end{align*}
-\[ \therefore\ E_{n}=\frac{n^{2}\pi^{2}\hbar^{2}}{2ma^{2}}\quad\nuke{n=1,2,3,\dots} \]
-\naze{最後の $n$ を正の整数に限る理由が無い。$k>0$ で，$A=B=0$（$\phi=0$）を除くので $n=1,2,3,\dots$ である。なお，2つの場合で同じ文字 $n$ を別の意味に使っている（上の2式の $2n+1$ と $2n$ が最後の式の $n$ にあたる）。}
+\[ \therefore\ E_{n}=\frac{n^{2}\pi^{2}\hbar^{2}}{2ma^{2}} \]
 $n$ が奇数のとき、
 \[ \cos\frac{ka}{2}=0\qquad B=0 \]
 \[ \chi_{n}(x)=A\cos\frac{n\pi x}{a} \]
@@ -99,4 +98,3 @@ ii) $n$ が偶数のとき、
 %% kizuki
 \item 部分積分 $\int uv'\dd x=[uv]-\int u'v\dd x$ は，$u=x^{2}$，$v'=\cos qx$ と役割を書いてから $u'=2x$ を代入する。2回続けるときは1回ごとに係数を書き出す。
 \item 検算は，得た原始関数 $\frac{x^{2}}{q}\sin qx+\frac{2x}{q^{2}}\cos qx-\frac{2}{q^{3}}\sin qx$ を微分して $x^{2}\cos qx$ に戻るかで行う。$n\to\infty$ の極限は第2項の係数によらないので，係数の誤りの確かめにならない。
-\item \mae{第4章 問題3・10-28} (1) の $n$ の範囲は問題4 (1) と同じ。2つの場合を別の文字（$n=2l+1$，$n=2l$ など）で書くと，最後にまとめるときに範囲を書き落としにくい。

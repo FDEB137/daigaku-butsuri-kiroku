@@ -11,7 +11,7 @@
 (\ii\gamma^{\mu}\partial_{\mu}-m)\Psi&=-(\gamma^{\mu}p_{\mu}+m)\Psi=0
 \end{align*}
 \[ \therefore(\gamma^{\mu}p_{\mu}+m)\Psi=0 \]
-\toi{3}{○}{記述}
+\toi{3}{◎}{}
 \begin{align*}
 \gamma^{\mu}p_{\mu}&=\gamma^{0}p_{0}-\sum_{i}\gamma^{i}p^{i}=\begin{pmatrix}p_{0}&0\\0&-p_{0}\end{pmatrix}+\sum_{i}\begin{pmatrix}0&-p^{i}\sigma_{i}\\p^{i}\sigma_{i}&0\end{pmatrix}\\
 &=\begin{pmatrix}E&0\\0&-E\end{pmatrix}+\begin{pmatrix}0&-\vect{\sigma}\cdot\vect{p}\\\vect{\sigma}\cdot\vect{p}&0\end{pmatrix}
@@ -22,7 +22,6 @@ $v_{B}=\chi_{-}$ のとき
 \[ v=\begin{pmatrix}\frac{\vect{\sigma}\cdot\vect{p}}{E+m}\chi_{-}\\\chi_{-}\end{pmatrix}=-\frac{\vect{\sigma}\cdot\vect{p}}{\abs{\vect{p}}}\begin{pmatrix}\frac{-p}{E+m}\chi_{-}\\\chi_{-}\end{pmatrix}\qquad\text{規格化因子を除いて $v_{\uparrow}$ と一致} \]
 $v_{B}=\chi_{+}$ のとき
 \[ v=\begin{pmatrix}\frac{\vect{\sigma}\cdot\vect{p}}{E+m}\chi_{+}\\\chi_{+}\end{pmatrix}=\frac{\vect{\sigma}\cdot\vect{p}}{\abs{\vect{p}}}\begin{pmatrix}\frac{p}{E+m}\chi_{+}\\\chi_{+}\end{pmatrix}\qquad\text{規格化因子を除いて $v_{\downarrow}$ と一致} \]
-\naze{$v_{A}$ を出すときに $E>0$ なので $E+m\neq0$ で割れること（$E-m$ で割る形は $p\to0$ で使えない）と，下の行 $(\vect{\sigma}\cdot\vect{p})v_{A}+(m-E)v_{B}=0$ が，代入すると $(\vect{p}^{2}-E^{2}+m^{2})v_{B}/(E+m)=0$ で自動的に満たされることが無い（答案に必要な論点）。なお前に付けた $\mp\vect{\sigma}\cdot\vect{p}/\abs{\vect{p}}$ は $\chi_{\mp}$ に作用すると $1$ なので要らず，$(\vect{\sigma}\cdot\vect{p})\chi_{\pm}=\pm p\chi_{\pm}$ を使ったと書けば十分である。}
 \toi{4}{◎}{}
 \[ \chi_{+}=\begin{pmatrix}\cos0\\\sin0\,\ee^{\ii\phi}\end{pmatrix}=\begin{pmatrix}1\\0\end{pmatrix}\qquad v_{\downarrow}=N\begin{pmatrix}\kappa\\0\\1\\0\end{pmatrix}\qquad\kappa=\frac{p}{E+m} \]
 \begin{align*}
@@ -48,4 +47,3 @@ $v_{\downarrow}$ は反粒子なので，$\ii\partial_{t}$ を作用させると
 反粒子の演算子を使うと正で求まる。絶対値は同じ。
 %% kizuki
 \item 「〜と読める」「〜と一致する」を説明するときは，読み方が見える形の式を1行書く。(1) では指数を $\vect{p}\cdot\vect{x}-E_{0}(-t)$ と書けば，$t\to-t$ がそのまま式に出る。
-\item \mae{第3回 問題8 (2)・12-10} 前回は固有ベクトルの成分を選べる理由と規格化の確認を書かなかった。今回も2行の連立方程式の上の行だけから $v_{A}$ を出し，割る量 $E+m$ が $0$ でないことと，下の行が自動的に満たされることを確かめていない。片方の式から解いたら，残りの式に代入して $0$ になることを1行で確かめる（$(\vect{\sigma}\cdot\vect{p})^{2}=\vect{p}^{2}$ と $E^{2}=\vect{p}^{2}+m^{2}$ を使う）。

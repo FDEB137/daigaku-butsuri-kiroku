@@ -1,18 +1,18 @@
 \documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
 \input{../../../templates/note.tex}
-\noteprint{量子力学1　第11章「連続スペクトル：運動量の固有関数と運動量表示」}{2026-12-09}
+\noteprint{量子力学1　第11章「連続スペクトル：運動量の固有関数と運動量表示」}{2027-01-02}
 %% note-moto	problems\量子力学1\shou11\量子力学1-11.tex
 \begin{document}
 \begin{kirokuichiran}
-  \ichiranshuukei{0}{3}{2}{3}{3}{\fukushuu{bt-m-058-delta}{2}\fukushuu{bt-m-059-ring}{3}\fukushuu{bt-m-060-meaning}{4}\fukushuu{bt-m-132-continuum}{7}\fukushuu{bt-m-054-mom}{8}}
-  \ichirangyou{\hyperlink{bt-m-057-eigen}{1}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{○}}{A}{2026-11-04}{}{(3)記述 \saihatsu}
+  \ichiranshuukei{2}{1}{2}{3}{3}{\fukushuu{bt-m-058-delta}{2}\fukushuu{bt-m-059-ring}{3}\fukushuu{bt-m-060-meaning}{4}\fukushuu{bt-m-132-continuum}{7}\fukushuu{bt-m-054-mom}{8}}
+  \ichirangyou{\hyperlink{bt-m-057-eigen}{1}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-11-04}{}{}
   \ichirangyou[y]{\hyperlink{bt-m-058-delta}{2}}{L1・計算}{\hantei{◎}\hantei{△}\hantei{◎}}{B}{2026-11-04}{}{(2)計算 \saihatsu}
-  \ichirangyou[y]{\hyperlink{bt-m-059-ring}{3}}{L1・計算}{\hantei{○}\hantei{△}\hantei{△}\hantei{△}}{C}{2026-11-04}{}{(1)記述 (2)立式 (3)未着手 (4)未着手 \saihatsu}
+  \ichirangyou[y]{\hyperlink{bt-m-059-ring}{3}}{L1・計算}{\hantei{◎}\hantei{△}\hantei{△}\hantei{△}}{C}{2026-11-04}{}{(2)立式 (3)未着手 (4)未着手 \saihatsu}
   \ichirangyou[y]{\hyperlink{bt-m-060-meaning}{4}}{L2・計算}{\hantei{▲}\hantei{◎}\hantei{◎}\hantei{◎}}{B}{2026-11-07}{}{(1)立式 \saihatsu}
-  \ichirangyou{\hyperlink{bt-m-061-gauss}{5}}{L2・計算}{\hantei{◎}\hantei{○}\hantei{◎}}{A}{2026-11-07}{}{(2)記述 \saihatsu}
+  \ichirangyou{\hyperlink{bt-m-061-gauss}{5}}{L2・計算}{\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-11-07}{}{}
   \ichirangyou{\hyperlink{bt-m-062-complete}{6}}{L2・計算}{\hantei{○}\hantei{◎}\hantei{◎}}{A}{2026-11-07}{}{(1)記述 \saihatsu}
   \ichirangyou[y]{\hyperlink{bt-m-132-continuum}{7}}{L2・計算}{\hantei{▲}\hantei{◎}\hantei{△}\hantei{△}}{C}{2026-11-07}{}{(1)方針 (3)未着手 (4)立式 \saihatsu}
-  \ichirangyou[y]{\hyperlink{bt-m-054-mom}{8}}{L3・導出}{\hantei{◎}\hantei{○}\hantei{◎}\hantei{△}\hantei{×}}{C}{2026-11-07}{}{(2)記述 (4)未着手 (5)未着手 \saihatsu}
+  \ichirangyou[y]{\hyperlink{bt-m-054-mom}{8}}{L3・導出}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{△}\hantei{×}}{C}{2026-11-07}{}{(4)未着手 (5)未着手 \saihatsu}
   \ichirangyou{9}{L3・導出}{}{未着手}{}{}{}
   \ichirangyou{10}{L3・導出}{}{未着手}{}{}{}
   \ichirangyou{11}{L4・計算}{}{未着手}{}{}{}
@@ -38,7 +38,7 @@
       \[ \chi(\vect{r})=\frac{1}{\sqrt{2}}\left[\phi_{\vect{k}}(\vect{r})+\phi_{-\vect{k}}(\vect{r})\right] \]
       は $\hat{\vect{p}}$ の固有関数か。$\hat{\vect{p}}^{2}=\hat{\vect{p}}\cdot\hat{\vect{p}}$ の固有関数か。また，状態 $\chi$ で位置 $\vect{a}$ と $\vect{b}$ のまわりの同じ体積 $\dd V$ に粒子を見出す確率の比を求めよ。
   \end{shoumon}
-\notekiroku{2026-11-04 A ◎◎○}
+\notekiroku{2026-11-04 S ◎◎◎}
 \begin{kotaeutsushi}{2026-11-04}
 \toi{1}{◎}{}
 \begin{align*}
@@ -57,14 +57,12 @@
 \end{align*}
 \[ \int\abs{\phi_{\vect{k}}(\vect{r})}^{2}\dd V\longrightarrow\infty \]
 相対的に読む。位置は全く定まらない。
-\toi{3}{○}{記述}
+\toi{3}{◎}{}
 \begin{align*}
 \hat{\vect{p}}\chi(\vect{r})&=-\ii\hbar\nabla\frac{1}{\sqrt{2}}\bigl[\phi_{\vect{k}}(\vect{r})+\phi_{-\vect{k}}(\vect{r})\bigr]\\
 &=\frac{(2\pi)^{-3/2}}{\sqrt{2}}\hbar\bigl(\vect{k}\,\ee^{\ii\vect{k}\cdot\vect{r}}-\vect{k}\,\ee^{-\ii\vect{k}\cdot\vect{r}}\bigr)\\
 &=\hbar\vect{k}\Bigl(\frac{1}{\sqrt{2}}\bigl[\phi_{\vect{k}}(\vect{r})-\phi_{-\vect{k}}(\vect{r})\bigr]\Bigr)
-\end{align*}
-\nuke{$\chi$ の定数倍でない理由}\ 固有関数でない。
-\naze{結果が $\chi$ の定数倍かどうかの判定が書かれていない。$\vect{k}\neq\vect{0}$ では $\phi_{\vect{k}}$ と $\phi_{-\vect{k}}$ は比例しない関数なので，$\phi_{\vect{k}}-\phi_{-\vect{k}}$ は $\chi\propto\phi_{\vect{k}}+\phi_{-\vect{k}}$ の定数倍にならない，まで書く。}
+\end{align*}\ 固有関数でない。
 \begin{align*}
 \hat{\vect{p}}^{2}\chi(\vect{r})&=-\hbar^{2}\nabla^{2}\Bigl(\frac{1}{\sqrt{2}}\bigl[\phi_{\vect{k}}(\vect{r})+\phi_{-\vect{k}}(\vect{r})\bigr]\Bigr)
 \end{align*}
@@ -95,33 +93,9 @@
 \[ \frac{\abs{\chi(\vect{a})}^{2}\dd V}{\abs{\chi(\vect{b})}^{2}\dd V}=\frac{\cos^{2}(\vect{k}\cdot\vect{a})}{\cos^{2}(\vect{k}\cdot\vect{b})} \]
 \end{kotaeutsushi}
 \begin{kizuki}
-\item \mae{第5章 問題7・10-30} 「固有関数でない」と結論だけを書き，理由を書かなかった（前回も成り立たないことを示しただけで「定数倍にならない」理由が無かった）。固有関数かどうかは「作用させた結果が元の関数の定数倍か」で決まる。$\hat{\vect{p}}\chi\propto\phi_{\vect{k}}-\phi_{-\vect{k}}$ を出したら，$\vect{k}\neq\vect{0}$ で $\phi_{\pm\vect{k}}$ が比例しないので $\chi$ の定数倍でない，と1文で判定する。
 \item 重ね合わせ $c_{1}\phi_{1}+c_{2}\phi_{2}$ が固有関数になるのは，2つの固有値が等しいときだけである。$\hat{\vect{p}}$ では $\pm\hbar\vect{k}$ と違い，$\hat{\vect{p}}^{2}$ では2乗が等しいので固有関数になる。
 \item (2) で左辺を $\abs{\phi_{\vect{k}}(\vect{a})}^{2}$ と書き，右辺にだけ $\dd V$ を付けた。等式を書いたら両辺に同じ量（$\dd V$）があるかを確かめる。
 \end{kizuki}
-\begin{tadashii}
-\houshin 運動量演算子を成分ごとに作用させて固有値方程式を確かめる。確率は $\abs{\phi}^{2}\dd V$ で，平面波の絶対値が一定であることを使う。重ね合わせは2つの固有関数への作用を別々に計算する。
-\keisan \shoumonkai{1} $\vect{k}\cdot\vect{r}=k_{x}x+k_{y}y+k_{z}z$ なので，$x$ 成分は
-\[ \hat{p}_{x}\phi_{\vect{k}}=-\ii\hbar\pdv{}{x}\left[\frac{1}{(2\pi)^{3/2}}\ee^{\ii(k_{x}x+k_{y}y+k_{z}z)}\right]=-\ii\hbar\,(\ii k_{x})\,\phi_{\vect{k}}=\hbar k_{x}\phi_{\vect{k}} \]
-である。$y$ 成分・$z$ 成分は，微分する変数を $y$・$z$ に替えると $\ii k_{y}$・$\ii k_{z}$ が出るので $\hbar k_{y}\phi_{\vect{k}}$・$\hbar k_{z}\phi_{\vect{k}}$ になる。よって $\hat{\vect{p}}\phi_{\vect{k}}=\hbar\vect{k}\,\phi_{\vect{k}}$ で，固有値は $\hbar\vect{k}$ である。
-
-\shoumonkai{2} $\vect{k}\cdot\vect{a}$ は実数なので $\abs{\ee^{\ii\vect{k}\cdot\vect{a}}}^{2}=1$ であり，
-\[ \abs{\phi_{\vect{k}}(\vect{a})}^{2}\dd V=\frac{1}{(2\pi)^{3}}\abs{\ee^{\ii\vect{k}\cdot\vect{a}}}^{2}\dd V=\frac{\dd V}{(2\pi)^{3}} \]
-となり，$\vect{a}$ を含まない。\daiji{全空間で積分すると，被積分関数が定数 $1/(2\pi)^{3}$ なので体積とともに発散し，$\phi_{\vect{k}}$ は規格化できない。したがってこの量は絶対的な確率ではなく，相対的な確率（比）として読む。}位置 $\vect{a}$ と $\vect{b}$ のまわりの同じ体積 $\dd V$ に見出す確率の比は $1$ で，粒子はどこにも同じ割合で見出される。つまり運動量が確定した状態では，粒子の位置はまったく定まらない。
-
-\shoumonkai{3} (1) から $\hat{\vect{p}}\phi_{\pm\vect{k}}=\pm\hbar\vect{k}\,\phi_{\pm\vect{k}}$ なので
-\[ \hat{\vect{p}}\chi=\frac{\hbar\vect{k}}{\sqrt{2}}\left[\phi_{\vect{k}}-\phi_{-\vect{k}}\right] \]
-である。\daiji{$\vect{k}\neq\vect{0}$ では $\phi_{\vect{k}}$ と $\phi_{-\vect{k}}$ は比例しない関数なので，これは $\chi$ の定数倍ではなく}，$\chi$ は $\hat{\vect{p}}$ の固有関数でない。一方，$\hat{\vect{p}}\cdot\hat{\vect{p}}\,\phi_{\pm\vect{k}}=(\pm\hbar\vect{k})\cdot(\pm\hbar\vect{k})\,\phi_{\pm\vect{k}}=\hbar^{2}k^{2}\phi_{\pm\vect{k}}$（$k=\abs{\vect{k}}$）は符号によらないので，$\hat{\vect{p}}^{2}\chi=\hbar^{2}k^{2}\chi$ となり，$\chi$ は $\hat{\vect{p}}^{2}$ の固有関数である。確率密度は $\ee^{\ii\theta}+\ee^{-\ii\theta}=2\cos\theta$ から
-\[ \abs{\chi(\vect{r})}^{2}=\frac{1}{2(2\pi)^{3}}\abs{2\cos(\vect{k}\cdot\vect{r})}^{2}=\frac{2\cos^{2}(\vect{k}\cdot\vect{r})}{(2\pi)^{3}} \]
-なので，確率の比は $\cos^{2}(\vect{k}\cdot\vect{a})/\cos^{2}(\vect{k}\cdot\vect{b})$ である。
-\kotae{\shoumonkai{1} $\hat{\vect{p}}\phi_{\vect{k}}=\hbar\vect{k}\,\phi_{\vect{k}}$（固有値 $\hbar\vect{k}$） \shoumonkai{2} $\dd V/(2\pi)^{3}$（$\vect{a}$ によらない。規格化できないので比として読み，位置はまったく定まらない） \shoumonkai{3} $\hat{\vect{p}}$ の固有関数ではなく，$\hat{\vect{p}}^{2}$ の固有関数（固有値 $\hbar^{2}k^{2}$）。確率の比は $\cos^{2}(\vect{k}\cdot\vect{a})/\cos^{2}(\vect{k}\cdot\vect{b})$}
-\begin{ronten}
-  \item \shoumonkai{2} 全空間での積分が発散して規格化できないことを示してから，絶対的な確率ではなく比として読むことを述べる。
-  \item \shoumonkai{3} $\vect{k}\neq\vect{0}$ では $\phi_{\vect{k}}$ と $\phi_{-\vect{k}}$ が比例しないので，$\hat{\vect{p}}\chi$ が $\chi$ の定数倍にならないことを書く。
-\end{ronten}
-\kenzan 次元：$\phi_{\vect{k}}$ は無次元なので $\abs{\phi_{\vect{k}}}^{2}\dd V$ は体積の次元をもち，無次元の確率ではない。これは $\phi_{\vect{k}}$ がデルタ関数で規格化される（3次元のデルタ関数は長さの $3$ 乗の次元）ことと合っており，比として読むしかないことの裏づけになる。特殊ケース：$\vect{k}\to\vect{0}$ では $\cos^{2}\to1$ で $\chi$ の確率密度も一様になり，$\chi$ は固有値 $\vect{0}$ の運動量の固有関数（定数）に戻る。
-\tsumazuki 「確率が $\vect{a}$ によらず一定」は「確率が $0$」ではない。規格化できないので1点あたりの確率の絶対値はいえないが，比は意味をもつ。運動エネルギー（$\hat{\vect{p}}^{2}$）が定まっていても，運動量の向きが定まっていなければ位置の分布に干渉の縞が出る。
-\end{tadashii}
 \end{mondai}
 
 % toubun: kiroku\toubun\量子力学1\058_2026-11-04.tex
@@ -215,16 +189,14 @@ $\sin^{2}(kx_{0})$ の1周期平均は $1/2$。
     \item 運動量の固有関数はエネルギーの固有関数でもある。エネルギー準位 $E_{n}$ を求め，縮退の様子を述べよ。また，電子（質量 $\melec$）で $L=\qty{1.00}{\nano\metre}$ のとき，$p_{1}$ と $E_{1}$ を有効数字3桁で求めよ（$E_{1}$ は \unit{\joule} と \unit{\electronvolt} の両方で）。
     \item 幅 $L$ の無限に深い井戸（境界条件 $\phi(0)=\phi(L)=0$）のエネルギー準位は $E_{n}^{\text{井戸}}=n^{2}\pi^{2}\hbar^{2}/(2mL^{2})$（$n=1,2,\ldots$。第5章）である。(3) の $E_{n}$ と比べよ。また，井戸では運動量の固有関数がエネルギーの固有関数になりえない理由を述べ，井戸のエネルギーの固有状態で運動量について何がいえるかを答えよ。
   \end{shoumon}
-\notekiroku{2026-11-04 C ○△△△}
+\notekiroku{2026-11-04 C ◎△△△}
 \begin{kotaeutsushi}{2026-11-04}
-\toi{1}{○}{記述}
+\toi{1}{◎}{}
 \[ \hat{p}\phi=-\ii\hbar\frac{\dd}{\dd x}\phi=p_{n}\phi \]
 \[ \therefore\ \frac{\dd}{\dd x}\phi=\frac{\ii p_{n}}{\hbar}\phi,\qquad\phi=\ee^{\ii p_{n}x/\hbar} \]
 $\phi(L)=\phi(0)$ より
 \[ \ee^{\ii p_{n}L/\hbar}=\ee^{0}\qquad\therefore\ \frac{p_{n}L}{\hbar}=2n\pi \]
-\[ p_{n}=\frac{2n\pi\hbar}{L}\quad\nuke{n=0,\pm1,\ldots} \]
-\nuke{$\phi'(L)=\phi'(0)$}
-\naze{周期的境界条件のもう1つの条件 $\phi'(L)=\phi'(0)$ に触れていない。$\phi'=(\ii p/\hbar)\phi$ なので，$\phi(L)=\phi(0)$ が成り立てば自動的に成り立つ，と一言書く。$n$ が整数 $0,\pm1,\pm2,\ldots$ であることも書く。}
+\[ p_{n}=\frac{2n\pi\hbar}{L} \]
 \toi{2}{△}{立式}
 \[ \braket{x}{n}=\nuke{\frac{1}{\sqrt{L}}}\exp\Bigl[\ii\frac{2n\pi}{L}x\Bigr] \]
 \naze{規格化をしていない。$\phi=A\,\ee^{2\pi\ii nx/L}$ とおくと $\int_{0}^{L}\abs{\phi}^{2}\dd x=\abs{A}^{2}L=1$ で，$x=0$ で正の実数になる位相をとって $A=1/\sqrt{L}$，$\braket{x}{n}=\ee^{2\pi\ii nx/L}/\sqrt{L}$ である。}
@@ -423,7 +395,7 @@ $k/\kappa-1=u$ とおく。
     \item $u=x-x_{0}$ とおいて指数を平方完成し，$\tilde{\psi}(k)$ を求めよ。
     \item $\abs{\tilde{\psi}(k)}^{2}$ を求め，$x_{0}$ によらないことを示せ。$\expval{p}$ を求め，$x_{0}$ と $k_{0}$ がそれぞれ $\tilde{\psi}(k)$ のどこに現れるかを述べよ。
   \end{shoumon}
-\notekiroku{2026-11-07 A ◎○◎}
+\notekiroku{2026-11-07 S ◎◎◎}
 \begin{kotaeutsushi}{2026-11-07}
 \toi{1}{◎}{}
 \begin{align*}
@@ -436,7 +408,7 @@ $k/\kappa-1=u$ とおく。
 &\qquad+\int\dd x\,x_{0}\exp(\quad)\biggr)\\
 &=\Bigl(\frac{2}{\pi}\Bigr)^{1/2}\frac{1}{\xi}\cdot x_{0}\sqrt{\frac{\xi^{2}\pi}{2}}=x_{0}
 \end{align*}
-\toi{2}{○}{記述}
+\toi{2}{◎}{}
 \begin{align*}
 \tilde{\psi}(k)&=\frac{1}{\sqrt{2\pi}}\int\dd x\,\ee^{-\ii kx}\cdot\Bigl(\frac{2}{\pi}\Bigr)^{1/4}\Bigl(\frac{1}{\xi}\Bigr)^{1/2}\\
 &\qquad\times\exp\Bigl[-\frac{(x-x_{0})^{2}}{\xi^{2}}+\ii k_{0}x\Bigr]\\
@@ -449,9 +421,7 @@ $k/\kappa-1=u$ とおく。
 &=-\frac{1}{\xi^{2}}\Bigl(u+\frac{\ii\xi^{2}(k-k_{0})}{2}\Bigr)^{2}-\frac{\xi^{2}(k-k_{0})^{2}}{4}\\
 &\qquad-\ii(k-k_{0})x_{0}
 \end{align*}
-\nuke{$u$ の積分と係数}
 \[ \tilde{\psi}(k)=\Bigl(\frac{\xi^{2}}{2\pi}\Bigr)^{1/4}\exp\Bigl[-\frac{\xi^{2}(k-k_{0})^{2}}{4}-\ii(k-k_{0})x_{0}\Bigr] \]
-\naze{答えは正しいが，平方完成からすぐ答えを書いている。$v=u/\xi$ とおくと指数の第1項は $-(v-\ii a)^{2}$（$a=-(k-k_{0})\xi/2$）で，$a$ が実数なので要点整理のガウス積分が使え，$u$ の積分は $\xi\sqrt{\pi}\,\ee^{-\xi^{2}(k-k_{0})^{2}/4}$ になる。係数は $(2\pi\xi)^{-1/2}(2/\pi)^{1/4}\cdot\xi\sqrt{\pi}=(\xi^{2}/(2\pi))^{1/4}$ である。この2つを書く。}
 \toi{3}{◎}{}
 \[ \abs{\tilde{\psi}(k)}^{2}=\frac{\xi}{\sqrt{2\pi}}\exp\Bigl[-\frac{\xi^{2}(k-k_{0})^{2}}{2}\Bigr] \]
 \begin{align*}
@@ -463,42 +433,7 @@ $k_{0}$：中心，$x_{0}$：位相のみ
 \end{kotaeutsushi}
 \begin{kizuki}
 \item 要点整理の $\int\ee^{-(x-\ii a)^{2}}\dd x=\sqrt{\pi}$ は $a$ が実数のときの式である。平方完成で出た $u+\ii\xi^{2}(k-k_{0})/2$ を $v=u/\xi$ で $v-\ii a$ の形に直し，$a=-(k-k_{0})\xi/2$ が実数であることを1行書いてから使う。これがこの問題の要点である。
-\item \mae{第7章 問題1・11-04，第6章 問題3・11-01} 途中を飛ばして答えだけを書いた（前回も理由の1文が無かった）。係数 $(2\pi\xi)^{-1/2}(2/\pi)^{1/4}\cdot\xi\sqrt{\pi}=(\xi^{2}/(2\pi))^{1/4}$ を1行書いておけば，(3) の $\int\abs{\tilde{\psi}}^{2}\dd k=1$ で検算できる。
 \end{kizuki}
-\begin{tadashii}
-\houshin (1) は $\abs{\psi}^{2}$ がガウス関数になることを使う。(2) は $x$ によらない因子を積分の外に出し，指数を平方完成してから要点整理のガウス積分（虚数のずれを含む形）を使う。
-\keisan \shoumonkai{1} $\abs{\ee^{\ii k_{0}x}}=1$ なので
-\[ \abs{\psi(x)}^{2}=\sqrt{\frac{2}{\pi}}\,\frac{1}{\xi}\exp\left[-\frac{2(x-x_{0})^{2}}{\xi^{2}}\right] \]
-である。$\alpha>0$ に対して $\ee^{-\alpha u^{2}}$ の全範囲の積分は，$s=\sqrt{\alpha}\,u$ とおいて $\sqrt{\pi/\alpha}$ になる。$\alpha=2/\xi^{2}$ として
-\[ \int_{-\infty}^{\infty}\abs{\psi}^{2}\dd x=\sqrt{\frac{2}{\pi}}\,\frac{1}{\xi}\sqrt{\frac{\pi\xi^{2}}{2}}=1 \]
-で規格化されている。\daiji{$\abs{\psi}^{2}$ は $x=x_{0}$ について対称なので $\expval{x}=x_{0}$ である}（$(x-x_{0})\abs{\psi}^{2}$ は $x_{0}$ について奇関数で，積分は $0$）。
-
-\shoumonkai{2} $N=(2/\pi)^{1/4}\xi^{-1/2}$，$q=k-k_{0}$ とおく。$\ee^{\ii k_{0}x}\ee^{-\ii kx}=\ee^{-\ii qx}$ で，$x=u+x_{0}$ とすると $\ee^{-\ii qx}=\ee^{-\ii qx_{0}}\ee^{-\ii qu}$ なので
-\[ \tilde{\psi}(k)=\frac{N}{\sqrt{2\pi}}\,\ee^{-\ii qx_{0}}\int_{-\infty}^{\infty}\exp\left(-\frac{u^{2}}{\xi^{2}}-\ii qu\right)\dd u \]
-である。指数を平方完成すると
-\[ -\frac{u^{2}}{\xi^{2}}-\ii qu=-\frac{1}{\xi^{2}}\left(u^{2}+\ii q\xi^{2}u\right)=-\frac{1}{\xi^{2}}\left(u+\frac{\ii q\xi^{2}}{2}\right)^{2}-\frac{q^{2}\xi^{2}}{4} \]
-となる。最後の項は
-\[ -\frac{1}{\xi^{2}}\cdot\left(-\frac{q^{2}\xi^{4}}{4}\right) \]
-を移したものである。$v=u/\xi$ とおくと $\dd u=\xi\dd v$ で，指数の第1項は $-(v+\ii q\xi/2)^{2}=-(v-\ii a)^{2}$（$a=-q\xi/2$ は実数）になる。\daiji{虚数方向のずれ $a$ が実数なので，要点整理のガウス積分が使える。}その式から
-\[ \int_{-\infty}^{\infty}\exp\left(-\frac{u^{2}}{\xi^{2}}-\ii qu\right)\dd u=\xi\sqrt{\pi}\,\ee^{-q^{2}\xi^{2}/4} \]
-である。係数をまとめると
-\[ \frac{N}{\sqrt{2\pi}}\,\xi\sqrt{\pi}=\left(\frac{2}{\pi}\right)^{1/4}\frac{\sqrt{\xi}}{\sqrt{2}}=2^{1/4-1/2}\pi^{-1/4}\xi^{1/2}=\left(\frac{\xi^{2}}{2\pi}\right)^{1/4} \]
-なので
-\[ \tilde{\psi}(k)=\left(\frac{\xi^{2}}{2\pi}\right)^{1/4}\exp\left[-\frac{\xi^{2}(k-k_{0})^{2}}{4}-\ii(k-k_{0})x_{0}\right] \]
-である。
-
-\shoumonkai{3} 位相因子 $\ee^{-\ii(k-k_{0})x_{0}}$ は絶対値 $1$ なので
-\[ \abs{\tilde{\psi}(k)}^{2}=\frac{\xi}{\sqrt{2\pi}}\exp\left[-\frac{\xi^{2}(k-k_{0})^{2}}{2}\right] \]
-で，$x_{0}$ を含まない。\daiji{これは $k=k_{0}$ について対称なので，$\expval{p}=\hbar\expval{k}=\hbar k_{0}$ である。}$x_{0}$（位置のずれ）は $\tilde{\psi}$ の位相 $-(k-k_{0})x_{0}$ にだけ現れ，運動量の分布を変えない。$k_{0}$（$\ee^{\ii k_{0}x}$ による波数のずれ）は $\abs{\tilde{\psi}}^{2}$ の中心を $k=k_{0}$ に移す。
-\kotae{\shoumonkai{1} 規格化されている。$\expval{x}=x_{0}$ \shoumonkai{2} $\tilde{\psi}(k)=(\xi^{2}/(2\pi))^{1/4}\exp[-\xi^{2}(k-k_{0})^{2}/4-\ii(k-k_{0})x_{0}]$ \shoumonkai{3} $\abs{\tilde{\psi}(k)}^{2}=\frac{\xi}{\sqrt{2\pi}}\ee^{-\xi^{2}(k-k_{0})^{2}/2}$（$x_{0}$ によらない）。$\expval{p}=\hbar k_{0}$。$x_{0}$ は位相に，$k_{0}$ は分布の中心に現れる}
-\begin{ronten}
-  \item \shoumonkai{1} $\expval{x}=x_{0}$ の根拠として，$\abs{\psi}^{2}$ が $x=x_{0}$ について対称であることを書く。
-  \item \shoumonkai{2} 平方完成のあとで要点整理のガウス積分を使えるのは，虚数方向のずれ $a=-q\xi/2$ が実数だからであることを述べる。
-  \item \shoumonkai{3} $\expval{p}=\hbar k_{0}$ の根拠として，$\abs{\tilde{\psi}(k)}^{2}$ が $k=k_{0}$ について対称であることを書く。
-\end{ronten}
-\kenzan 規格化：$\abs{\tilde{\psi}}^{2}$ を $k$ で積分すると，$\alpha=\xi^{2}/2$ として $\frac{\xi}{\sqrt{2\pi}}\sqrt{2\pi/\xi^{2}}=1$ で，$\psi$ の規格化と一致する（要点整理）。次元：$\xi k$ は無次元，$\abs{\tilde{\psi}}^{2}$ は長さ（$\xi$）の次元で，$\abs{\tilde{\psi}}^{2}\dd k$ は無次元。特殊ケース：$x_{0}=k_{0}=0$ では $\tilde{\psi}(k)=(\xi^{2}/(2\pi))^{1/4}\ee^{-\xi^{2}k^{2}/4}$ で，実数の偶関数のガウス関数は再び実数の偶関数のガウス関数に移る。$\xi$ が小さいほど $\abs{\tilde{\psi}}^{2}$ の幅（$\propto1/\xi$）が広がり，位置が定まるほど運動量が定まらない。
-\tsumazuki $\ee^{\ii k_{0}x}$ を $x=u+x_{0}$ で書き直したときに出る $\ee^{\ii k_{0}x_{0}}$ を落とすと，位相が $-(k-k_{0})x_{0}$ ではなく $-kx_{0}$ になる（$\abs{\tilde{\psi}}^{2}$ は変わらないが，$\tilde{\psi}$ としては誤り）。
-\end{tadashii}
 \end{mondai}
 
 % toubun: kiroku\toubun\量子力学1\062_2026-11-07.tex
@@ -730,25 +665,24 @@ $k_{n}$ は間隔 $\Delta k=2\pi/L$ で並ぶので，その数はおよそ
     \item (3) で $\tilde{\psi}(p,t)=\tilde{\phi}(p)\ee^{-\ii Et/\hbar}$（$E$ は実定数）とおき，$\tilde{\phi}(p)$ の満たす1階の微分方程式を導いて解け。積分定数は $C$ とする。
     \item (4) の $\abs{\tilde{\phi}(p)}^{2}$ を求め，運動量の確率分布の特徴を述べよ。また，その特徴を，一様な力のもとでの古典力学の運動（運動量が時間とともにどう変わるか）と結びつけて説明せよ。
   \end{shoumon}
-\notekiroku{2026-11-07 C ◎○◎△×}
+\notekiroku{2026-11-07 C ◎◎◎△×}
 \begin{kotaeutsushi}{2026-11-07}
 \toi{1}{◎}{}
 \begin{align*}
 \ii\hbar\pdv{\tilde{\psi}}{p}&=\frac{\ii\hbar}{\sqrt{2\pi\hbar}}\int_{-\infty}^{\infty}\frac{-\ii x}{\hbar}\ee^{-\ii px/\hbar}\psi(x,t)\dd x\\
 &=\frac{1}{\sqrt{2\pi\hbar}}\int\ee^{-\ii px/\hbar}x\psi(x,t)\dd x
 \end{align*}
-\toi{2}{○}{記述}
+\toi{2}{◎}{}
 \begin{align*}
 &\int_{-\infty}^{\infty}\ee^{-\ii px/\hbar}\psi\dd x\\
 &=\Bigl[-\frac{\hbar}{\ii p}\ee^{-\ii px/\hbar}\psi\Bigr]_{-\infty}^{\infty}\\
 &\qquad+\int_{-\infty}^{\infty}\frac{\hbar}{\ii p}\ee^{-\ii px/\hbar}\pdv{\psi}{x}\dd x\\
-&=\nuke{\text{境界項は }0}\frac{\hbar}{\ii p}\int_{-\infty}^{\infty}\ee^{-\ii px/\hbar}\pdv{\psi}{x}\dd x\\
+&=\frac{\hbar}{\ii p}\int_{-\infty}^{\infty}\ee^{-\ii px/\hbar}\pdv{\psi}{x}\dd x\\
 &=\frac{\hbar}{\ii p}\Bigl[-\frac{\hbar}{\ii p}\ee^{-\ii px/\hbar}\pdv{\psi}{x}\Bigr]_{-\infty}^{\infty}\\
 &\qquad+\int_{-\infty}^{\infty}-\frac{\hbar^{2}}{p^{2}}\ee^{-\ii px/\hbar}\pdv[2]{\psi}{x}\dd x\\
 &=-\frac{\hbar^{2}}{p^{2}}\int_{-\infty}^{\infty}\ee^{-\ii px/\hbar}\pdv[2]{\psi}{x}\dd x
 \end{align*}
 \[ \therefore\ -\frac{p^{2}}{\hbar^{2}}\tilde{\psi}=\frac{1}{\sqrt{2\pi\hbar}}\int_{-\infty}^{\infty}\ee^{-\ii px/\hbar}\pdv[2]{\psi}{x}\dd x \]
-\naze{結果は正しいが，部分積分の境界項を $0$ として落とした理由が無い。$\abs{\ee^{-\ii px/\hbar}}=1$ で，$\psi$ と $\partial\psi/\partial x$ が $x\to\pm\infty$ で $0$ になる（問題文の仮定）ので境界項は消える，と1行書く。}
 \toi{3}{◎}{}
 \[ \ii\hbar\pdv{\tilde{\psi}}{t}=-\frac{\hbar^{2}}{2m}\cdot\Bigl(-\frac{p^{2}}{\hbar^{2}}\Bigr)\tilde{\psi}-F\ii\hbar\pdv{\tilde{\psi}}{p} \]
 \[ \ii\hbar\Bigl(\pdv{\tilde{\psi}}{t}+F\pdv{\tilde{\psi}}{p}\Bigr)=\frac{p^{2}}{2m}\tilde{\psi} \]
@@ -765,7 +699,6 @@ $k_{n}$ は間隔 $\Delta k=2\pi/L$ で並ぶので，その数はおよそ
 \mikai
 \end{kotaeutsushi}
 \begin{kizuki}
-\item 部分積分で境界項を落とすときは，消える理由を1行書く：$\abs{\ee^{-\ii px/\hbar}}=1$ で，$\psi$ と $\partial\psi/\partial x$ が $x\to\pm\infty$ で $0$ になるから。問題文に仮定として書いてあることは，使った場所で名前を挙げる。
 \item \mae{第4章 問題7・10-28} 小問の途中で終わった（前回も (2) が途中，(3)(4) が未着手）。(4) は変数分離形で，$\dd\tilde{\phi}/\tilde{\phi}=(\text{$p$ の関数})\dd p$ を積分するだけである。解いたら $p$ で微分して元の方程式に戻るかで検算する。
 \item (5) の要点：指数の肩は純虚数（$E$，$p$，$F$，$\hbar$，$m$ は実数）なので $\abs{\tilde{\phi}}^{2}=\abs{C}^{2}$ で $p$ によらない。古典力学では $\dd p/\dd t=F$ が一定で，どの幅 $\dd p$ にも同じ時間 $\dd p/F$ だけとどまることと対応する。
 \end{kizuki}

@@ -1,12 +1,12 @@
 \documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
 \input{../../../templates/note.tex}
-\noteprint{量子力学1　第4章「数学的準備：デルタ関数・フーリエ級数・フーリエ変換」}{2026-12-09}
+\noteprint{量子力学1　第4章「数学的準備：デルタ関数・フーリエ級数・フーリエ変換」}{2027-01-02}
 %% note-moto	problems\量子力学1\shou04\量子力学1-4.tex
 \begin{document}
 \begin{kirokuichiran}
-  \ichiranshuukei{1}{2}{0}{0}{8}{}
+  \ichiranshuukei{2}{1}{0}{0}{8}{}
   \ichirangyou{\hyperlink{bt-m-019-fourier}{1}}{L1・計算}{\hantei{◎}\hantei{◎}}{S}{2026-10-18}{}{}
-  \ichirangyou{\hyperlink{bt-m-028-delta}{2}}{L1・計算}{\hantei{◎}\hantei{○}\hantei{◎}}{A}{2026-10-28}{}{(2)記述}
+  \ichirangyou{\hyperlink{bt-m-028-delta}{2}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-10-28}{}{}
   \ichirangyou{3}{L1・計算}{}{未着手}{}{}{}
   \ichirangyou{\hyperlink{bt-m-032-deltaprop}{4}}{L2・導出}{\hantei{◎}\hantei{○}\hantei{◎}\hantei{◎}}{A}{2026-11-30}{2回目}{(2)計算 \saihatsu}
   \ichirangyou{5}{L2・計算}{}{未着手}{}{}{}
@@ -78,14 +78,12 @@ $a$ を大きくすると，$k_{1}$ は小さくなるため，関数が鋭く�
     \item 次の積分を，$\delta(x)=\dd \theta/\dd x$ を使わずに部分積分で求めよ（表面項の値も確かめること）。また，その結果が $\delta(x-1)$ を使って計算した値と一致することを確かめよ。
     \[ \int_{-\infty}^{\infty}\ee^{-x^{2}}\,\dv{\theta(x-1)}{x}\dd x \]
   \end{shoumon}
-\notekiroku{2026-10-28 A ◎○◎}
+\notekiroku{2026-10-28 S ◎◎◎}
 \begin{kotaeutsushi}{2026-10-28}
 \toi{1}{◎}{}
 \[ 2^{2}+3\cdot2=10 \]
-\toi{2}{○}{記述}
+\toi{2}{◎}{}
 \[ 0 \]
-\nuke{$x=-1$ は区間外}
-\naze{答えの 0 は正しいが根拠が無い。$\delta(x+1)$ が値をもつ $x=-1$ は積分区間 $0\le x<\infty$ の外にあるので積分は 0 になる，の一言が要る。}
 \toi{3}{◎}{}
 \begin{align*}
 &\int_{-\infty}^{\infty}\ee^{-x^{2}}\dv{\theta(x-1)}{x}\dd x\\
@@ -97,32 +95,6 @@ $a$ を大きくすると，$k_{1}$ は小さくなるため，関数が鋭く�
 \[ =\int_{0}^{1/\ee}\dd z=\frac{1}{\ee} \]
 \[ \int_{-\infty}^{\infty}\ee^{-x^{2}}\kakimachigai{\delta(x-1)}{\delta(x-1)\dd x}=\frac{1}{\ee} \]
 \end{kotaeutsushi}
-\begin{kizuki}
-\item デルタ関数の積分では，まず $\delta$ の立つ点（$\delta(x+1)$ なら $x=-1$）が積分区間に入っているかを書く。入っていなければ 0，入っていればその点での値になる。答えが 0 のときは，この一言がそのまま答えの根拠になる。
-\end{kizuki}
-\begin{tadashii}
-\houshin デルタ関数の定義 $\int f(x)\delta(x-a)\dd x=f(a)$ を，$x=a$ が積分区間に入っているかに注意して使う。(3) は部分積分で微分を $\ee^{-x^{2}}$ に移す。
-\keisan \shoumonkai{1} $x=2$ は積分区間に入っているので，$f(x)=x^{2}+3x$ の $x=2$ での値になる。
-\[ \int_{-\infty}^{\infty}(x^{2}+3x)\delta(x-2)\dd x=2^{2}+3\cdot 2=10 \]
-
-\shoumonkai{2} $\delta(x+1)=\delta(x-(-1))$ は $x=-1$ にだけ寄与をもつ。\daiji{積分区間 $0\le x<\infty$ は $x=-1$ を含まないので，積分は 0 である。}
-
-\shoumonkai{3} 部分積分で微分を $\ee^{-x^{2}}$ に移す。
-\begin{align*}
-\int_{-\infty}^{\infty}\ee^{-x^{2}}\dv{\theta(x-1)}{x}\dd x&=\Bigl[\ee^{-x^{2}}\theta(x-1)\Bigr]_{-\infty}^{\infty}-\int_{-\infty}^{\infty}\bigl(-2x\ee^{-x^{2}}\bigr)\theta(x-1)\dd x
-\end{align*}
-\daiji{表面項は，$x\to\infty$ で $\ee^{-x^{2}}\to 0$，$x\to-\infty$ で $\theta(x-1)=0$ なので 0。}\daiji{第2項は $\theta(x-1)$ が $x\ge 1$ でだけ 1 なので，積分区間は $x\ge 1$ に狭まり}，
-\[ \int_{1}^{\infty}2x\ee^{-x^{2}}\dd x=\Bigl[-\ee^{-x^{2}}\Bigr]_{1}^{\infty}=\ee^{-1} \]
-一方，$\dd \theta(x-1)/\dd x=\delta(x-1)$ を使えば，定義から $\ee^{-1^{2}}=\ee^{-1}$ となり，一致する。
-\kotae{\shoumonkai{1} $10$ \shoumonkai{2} $0$（$x=-1$ が積分区間の外） \shoumonkai{3} $\ee^{-1}$（$\delta(x-1)$ を使った値と一致）}
-\begin{ronten}
-  \item \shoumonkai{2} デルタ関数の立つ点 $x=-1$ が積分区間 $0\le x<\infty$ の外にあるので，積分が 0 になることを述べる。
-  \item \shoumonkai{3} 部分積分の表面項が 0 になる理由を，$x\to\infty$ と $x\to-\infty$ のそれぞれについて書く。
-  \item \shoumonkai{3} $\theta(x-1)$ が $x\ge1$ でだけ 1 なので，残る積分の区間が $x\ge1$ に狭まることを書く。
-\end{ronten}
-\kenzan (3) の値 $\ee^{-1}\approx 0.368$ は $0<\ee^{-1}<1$ で，$\ee^{-x^{2}}$ の最大値 1 を超えない。(2) は積分区間を $-\infty$ からに広げると $\ee^{1}$ になり，区間の端が効いていることが分かる。
-\tsumazuki (2) で区間を見ずに $\ee^{-(-1)}=\ee$ と答える誤りが多い。デルタ関数は「立つ点」が積分区間の中にあるときだけ値を拾う。
-\end{tadashii}
 \end{mondai}
 
 \level{2}

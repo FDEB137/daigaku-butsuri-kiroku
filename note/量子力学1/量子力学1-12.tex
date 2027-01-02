@@ -1,18 +1,18 @@
 \documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
 \input{../../../templates/note.tex}
-\noteprint{量子力学1　第12章「交換子・同時固有状態・演算子の関数」}{2026-12-09}
+\noteprint{量子力学1　第12章「交換子・同時固有状態・演算子の関数」}{2027-01-02}
 %% note-moto	problems\量子力学1\shou12\量子力学1-12.tex
 \begin{document}
 \begin{kirokuichiran}
-  \ichiranshuukei{2}{5}{0}{0}{4}{\fukushuu{bt-m-046-comm}{1}}
+  \ichiranshuukei{5}{2}{0}{0}{4}{\fukushuu{bt-m-046-comm}{1}}
   \ichirangyou[y]{\hyperlink{bt-m-046-comm}{1}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{△}}{A}{2026-11-01}{}{(4)計算 \saihatsu}
-  \ichirangyou{\hyperlink{bt-m-048-free}{2}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{○}}{A}{2026-11-01}{}{(3)記述 \saihatsu}
+  \ichirangyou{\hyperlink{bt-m-048-free}{2}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-11-01}{}{}
   \ichirangyou{\hyperlink{bt-m-047-shift}{3}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{○}}{A}{2026-11-08}{}{(3)記述 \saihatsu}
-  \ichirangyou{\hyperlink{bt-m-167-dagger}{4}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{○}\hantei{◎}}{A}{2026-11-30}{}{(3)記述 \saihatsu}
+  \ichirangyou{\hyperlink{bt-m-167-dagger}{4}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-11-30}{}{\saihatsu}
   \ichirangyou{\hyperlink{bt-m-168-comm}{5}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-11-30}{}{}
   \ichirangyou{6}{L2・説明}{}{未着手}{}{}{}
   \ichirangyou{\hyperlink{bt-m-052-transl}{7}}{L2・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-12-02}{2回目}{}
-  \ichirangyou{\hyperlink{bt-m-172-bch}{8}}{L2・導出}{\hantei{◎}\hantei{◎}\hantei{○}\hantei{◎}\hantei{◎}}{A}{2026-12-02}{}{(3)記述 \saihatsu}
+  \ichirangyou{\hyperlink{bt-m-172-bch}{8}}{L2・導出}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-12-02}{}{\saihatsu}
   \ichirangyou{9}{L3・導出}{}{未着手}{}{}{}
   \ichirangyou{10}{L3・導出}{}{未着手}{}{}{}
   \ichirangyou{11}{L4・導出}{}{未着手}{}{}{}
@@ -102,7 +102,7 @@
     \item 自由粒子（$V=0$）で，エネルギー $E$ と運動量 $p$ を同時に正確に定めることができるか。理由とともに答えよ。できるなら，同時固有関数の例と，そのときの $E$ と $p$ の値を波数 $k$ で表せ。
     \item 一様な力 $F$（$F>0$，$x$ の正の向き）を受ける粒子（$V(x)=-Fx$）で，$E$ と $p$ を同時に正確に定めることができるか。理由とともに答えよ。
   \end{shoumon}
-\notekiroku{2026-11-01 A ◎◎○}
+\notekiroku{2026-11-01 S ◎◎◎}
 \begin{kotaeutsushi}{2026-11-01}
 \toi{1}{◎}{}
 \begin{align*}
@@ -123,36 +123,13 @@ $V=0$ なら $\comm{\hat{H}}{\hat{p}}=0$ より同時に観測可能。
 &=\kakimachigai{C\frac{\hbar^{2}k^{2}}{2m}\psi}{\frac{\hbar^{2}k^{2}}{2m}\psi}
 \end{align*}
 \[ E=\frac{\hbar^{2}k^{2}}{2m} \]
-\toi{3}{○}{記述}
+\toi{3}{◎}{}
 \[ \comm{\hat{H}}{\hat{p}}=\ii\hbar\cdot(-F)\neq0 \]
-より同時観測不可能。\nuke{背理法}
-\naze{交換子が $0$ でないことだけでは，同時固有関数が1つも無いとは言えない（交換しない行列にも共通の固有ベクトルが1本だけあることがある）。同時固有関数 $\phi$（$\hat{H}\phi=E\phi$，$\hat{p}\phi=p\phi$）があったとすると $\comm{\hat{H}}{\hat{p}}\phi=pE\phi-Ep\phi=0$ となるが，左辺は $-\ii\hbar F\phi$ で $F\neq0$ なので $\phi=0$ となり，固有関数であることに反する，まで書く。}
+より同時観測不可能。
 \end{kotaeutsushi}
 \begin{kizuki}
 \item 「交換子が $0$ でないから同時に定められない」で止めない。要点は交換子が $0$ でない「定数」であること：同時固有関数に作用させると $0$ になるはずだが，$0$ でない定数をかけて $0$ になる関数は $0$ しか無いので矛盾する。交換子が演算子（行列）のときは，作用させて $0$ になる特定の状態がありうる。
-\item \mae{第5章 問題7・10-30} 前回も「成り立たない」ことを示しただけで理由の1文を書き落とした。結論を書く前に「何を仮定すると何と矛盾するか」を1行書く。
 \end{kizuki}
-\begin{tadashii}
-\houshin (1) は関数に作用させて交換子を計算する。(2)(3) は要点整理の「同時測定」を使い，交換すれば同時固有関数があり，交換子が $0$ でない数なら同時固有関数が無いことを示す。
-\keisan \shoumonkai{1} \daiji{任意の $\psi$ に作用させ，積の微分を使う。}
-\[ V\hat{p}\psi-\hat{p}(V\psi)=-\ii\hbar V\psi'+\ii\hbar\left(V'\psi+V\psi'\right)=\ii\hbar V'\psi \]
-よって $\comm{V}{\hat{p}}=\ii\hbar V'(x)$ である。\daiji{$\comm{\hat{p}^{2}}{\hat{p}}=\hat{p}^{3}-\hat{p}^{3}=0$ なので}
-\[ \comm{\hat{H}}{\hat{p}}=\frac{1}{2m}\comm{\hat{p}^{2}}{\hat{p}}+\comm{V}{\hat{p}}=\ii\hbar V'(x) \]
-\shoumonkai{2} \daiji{$V=0$ なら $\comm{\hat{H}}{\hat{p}}=0$ で交換するので，同時固有関数系がとれ，}$E$ と $p$ を同時に正確に定められる。実際，$\phi=\ee^{\ii kx}$ について
-\[ \hat{p}\phi=-\ii\hbar(\ii k)\ee^{\ii kx}=\hbar k\phi,\qquad \hat{H}\phi=\frac{(-\ii\hbar)^{2}(\ii k)^{2}}{2m}\ee^{\ii kx}=\frac{\hbar^{2}k^{2}}{2m}\phi \]
-で，\daiji{両方の固有関数になっている。}
-\shoumonkai{3} $V'=-F$ なので $\comm{\hat{H}}{\hat{p}}=-\ii\hbar F$ である。\daiji{同時固有関数 $\phi$（$\hat{H}\phi=E\phi$，$\hat{p}\phi=p\phi$）があったとすると}
-\[ \comm{\hat{H}}{\hat{p}}\phi=\hat{H}(p\phi)-\hat{p}(E\phi)=pE\phi-Ep\phi=0 \]
-となるが，\daiji{左辺は $-\ii\hbar F\phi$ で，$F\ne 0$ だから $\phi=0$ でなければならない。これは固有関数であることに反する。}よって同時固有関数は無く，$E$ と $p$ を同時に正確に定めることはできない。古典的にも，力 $F$ を受けると運動量は時間とともに変わり，一定の値をとらない。
-\kotae{\shoumonkai{1} $\comm{\hat{H}}{\hat{p}}=\ii\hbar V'(x)$ \shoumonkai{2} できる（交換する）。例 $\ee^{\ii kx}$，$p=\hbar k$，$E=\hbar^{2}k^{2}/(2m)$ \shoumonkai{3} できない（$\comm{\hat{H}}{\hat{p}}=-\ii\hbar F\ne 0$）}
-\begin{ronten}
-  \item \shoumonkai{1} 演算子の等式を任意の関数 $\psi$ に作用させて示し，$\hat{p}^{2}$ と $\hat{p}$ が交換することを述べる。
-  \item \shoumonkai{2} 交換子が $0$ なので同時固有関数系がとれることを根拠にし，例の関数が $\hat{H}$ と $\hat{p}$ の両方の固有関数であることを確かめる。
-  \item \shoumonkai{3} 同時固有関数があると仮定すると交換子を作用させて $0$ になることと，交換子が $0$ でない定数なので $\phi=0$ となり固有関数であることに反すること（背理法）を書く。
-\end{ronten}
-\kenzan 次元：$\hbar V'$ は（長さ）×（運動量）×（エネルギー）/（長さ）で，$\hat{H}\hat{p}$ と同じ（エネルギー）×（運動量）である。(2) の $E=p^{2}/(2m)$ は古典的な自由粒子の関係と同じ。(3) で $F\to 0$ とすると交換子が $0$ になり，(2) に戻る。
-\tsumazuki 交換子が $0$ でないことだけでは「同時固有関数が1つも無い」ことは言えない。(3) では交換子が $0$ でない数なので，作用させて $0$ になる関数が $0$ しか無いことを使っている。
-\end{tadashii}
 \end{mondai}
 
 % toubun: kiroku\toubun\量子力学1\047_2026-11-08.tex
@@ -235,7 +212,7 @@ f(x+a)&\ayamari{\simeq}{=}\sum_{n=0}^{\infty}\frac{a^{n}}{n!}\frac{\dd^{n}f}{\dd
       $(\ee^{X})^{\dagger}=\ee^{X^{\dagger}}$ を示し，$G$ がエルミートなら $U=\ee^{\ii G}$ がユニタリであることを示せ。
     \item $[\hat{a},\hat{a}^{\dagger}]=1$ を満たす $\hat{a}$ と複素数 $\alpha$ から作った $\hat{D}(\alpha)=\exp(\alpha\hat{a}^{\dagger}-\alpha^{*}\hat{a})$ について，$\hat{D}(\alpha)^{\dagger}=\hat{D}(-\alpha)$ を示し，$\hat{D}(\alpha)$ がユニタリであることを示せ。
   \end{shoumon}
-\notekiroku{2026-11-30 A ◎◎○◎}
+\notekiroku{2026-11-30 S ◎◎◎◎}
 \begin{kotaeutsushi}{2026-11-30}
 \toi{1}{◎}{}
 \begin{align*}
@@ -269,16 +246,15 @@ iii)
 iv)
 \[ (ABA)^{\dagger}=A^{\dagger}(AB)^{\dagger}=A^{\dagger}B^{\dagger}A^{\dagger}=ABA \]
 よってエルミート
-\toi{3}{○}{記述}
+\toi{3}{◎}{}
 \begin{align*}
 (\ee^{X})^{\dagger}&=\sum_{n=0}^{\infty}\Bigl(\frac{X^{n}}{n!}\Bigr)^{\dagger}=\sum_{n=0}^{\infty}\frac{(X^{\dagger})^{n}}{n!}\\
 &=\ee^{X^{\dagger}}
 \end{align*}
 \begin{align*}
 U^{\dagger}U&=(\ee^{\ii G})^{\dagger}\ee^{\ii G}=\ee^{-\ii G^{\dagger}}\ee^{\ii G}\\
-&=\ayamari{\ee^{\ii(G-G^{\dagger})}}{\ee^{-\ii G}\ee^{\ii G}}
+&=\kakimachigai{\ee^{\ii(G-G^{\dagger})}}{\ee^{-\ii G}\ee^{\ii G}}
 \end{align*}
-\naze{指数法則 $\ee^{A}\ee^{B}=\ee^{A+B}$ は $A$ と $B$ が交換するときだけ成り立つ。$-\ii G^{\dagger}$ と $\ii G$ は一般には交換しないので，この段階ではまとめられない。先に $G^{\dagger}=G$ を入れて $\ee^{-\ii G}\ee^{\ii G}$ とし，$-\ii G$ と $\ii G$ が交換することを書いてから $\ee^{0}=1$ とする。}
 $G$ はエルミートなので $G=G^{\dagger}$
 
 $U^{\dagger}U=I$ よって $U$ はユニタリ
@@ -298,32 +274,6 @@ $U^{\dagger}U=I$ よって $U$ はユニタリ
 \begin{kizuki}
 \item \mae{第18章 問題1 (3)（073-unitary）・11-10} 指数法則 $\ee^{A}\ee^{B}=\ee^{A+B}$ は $A$ と $B$ が交換するときだけ使える。$\ee^{-\ii G^{\dagger}}\ee^{\ii G}$ のままではまとめられないので，エルミート性 $G^{\dagger}=G$ を先に使い，「$-\ii G$ と $\ii G$ は交換する」と書いてからまとめる。前回も $\hat{H}$ のエルミート性を使う場所を書かなかった。(4) は2つの指数が $X$ と $-X$ で交換することが式から見えるので，このまままとめてよい。
 \end{kizuki}
-\begin{tadashii}
-\houshin 定義 $\langle v\vert X^{\dagger}\vert u\rangle=\langle u\vert X\vert v\rangle^{*}$ を任意のケットで確かめる。積と定数倍の共役の規則（順序の反転と係数の複素共役）を組み合わせる。
-\keisan
-\shoumonkai{1} 任意の $\lvert u\rangle,\lvert v\rangle$ に対して
-  \begin{align*}
-    \langle v\vert X^{\dagger}\vert u\rangle&=\langle u\vert X\vert v\rangle^{*}=(\langle u\vert\phi\rangle\langle\chi\vert v\rangle)^{*}\\
-    &=\langle\phi\vert u\rangle\langle v\vert\chi\rangle=\langle v\vert\bigl(\lvert\chi\rangle\langle\phi\rvert\bigr)\vert u\rangle .
-  \end{align*}
-  $\lvert u\rangle,\lvert v\rangle$ は任意なので $X^{\dagger}=\lvert\chi\rangle\langle\phi\rvert$。3つ目の等号では $\langle u\vert\phi\rangle^{*}=\langle\phi\vert u\rangle$ を使い，数どうしの積の順序を入れ替えた。
-\shoumonkai{2} $(AB)^{\dagger}=B^{\dagger}A^{\dagger}=BA$。これが $AB$ に等しいのは $[A,B]=0$ のときだけなので，一般にはどちらでもない。
-  \begin{align*}
-    [A,B]^{\dagger}&=(AB-BA)^{\dagger}=BA-AB=-[A,B],\\
-    (\ii[A,B])^{\dagger}&=(-\ii)[A,B]^{\dagger}=(-\ii)(-[A,B])=\ii[A,B],\\
-    (ABA)^{\dagger}&=A^{\dagger}B^{\dagger}A^{\dagger}=ABA .
-  \end{align*}
-  よって $[A,B]$ は反エルミート，$\ii[A,B]$ はエルミート，$ABA$ はエルミートである（積の規則を2回使う）。
-\shoumonkai{3} 積の規則を繰り返すと $(X^{n})^{\dagger}=(X^{\dagger})^{n}$。係数 $1/n!$ は実数なので複素共役を取っても変わらない。項ごとに共役を取って
-  \[
-    (\ee^{X})^{\dagger}=\sum_{n=0}^{\infty}\frac{(X^{\dagger})^{n}}{n!}=\ee^{X^{\dagger}} .
-  \]
-  $G^{\dagger}=G$ なら $(\ii G)^{\dagger}=-\ii G$ なので $U^{\dagger}=\ee^{-\ii G}$。$\ii G$ と $-\ii G$ は可換なので指数法則が使え，$U^{\dagger}U=\ee^{-\ii G+\ii G}=1$，同様に $UU^{\dagger}=1$。
-\shoumonkai{4} $X=\alpha\hat{a}^{\dagger}-\alpha^{*}\hat{a}$ とおくと $(\alpha\hat{a}^{\dagger})^{\dagger}=\alpha^{*}\hat{a}$，$(\alpha^{*}\hat{a})^{\dagger}=\alpha\hat{a}^{\dagger}$ より $X^{\dagger}=\alpha^{*}\hat{a}-\alpha\hat{a}^{\dagger}=-X$。(3) より $\hat{D}(\alpha)^{\dagger}=\ee^{-X}=\exp(-\alpha\hat{a}^{\dagger}+\alpha^{*}\hat{a})=\hat{D}(-\alpha)$。$X$ と $-X$ は可換なので $\hat{D}(\alpha)^{\dagger}\hat{D}(\alpha)=\hat{D}(\alpha)\hat{D}(\alpha)^{\dagger}=\ee^{0}=1$ となり，ユニタリである（$X=\ii G$，$G=-\ii X$ はエルミート，と見てもよい）。
-\kotae{\shoumonkai{1} $X^{\dagger}=\lvert\chi\rangle\langle\phi\rvert$ \shoumonkai{2} $AB$：一般にどちらでもない（$[A,B]=0$ のときだけエルミート），$[A,B]$：反エルミート，$\ii[A,B]$：エルミート，$ABA$：エルミート \shoumonkai{3} $(\ee^{X})^{\dagger}=\ee^{X^{\dagger}}$，$U^{\dagger}U=UU^{\dagger}=1$ \shoumonkai{4} $\hat{D}(\alpha)^{\dagger}=\hat{D}(-\alpha)=\hat{D}(\alpha)^{-1}$}
-\kenzan 1次元空間では演算子は数で，$\dagger$ は複素共役になる。このとき $\ee^{\ii G}$（$G$ 実数）は絶対値1で (3) と整合する。$A=B$ なら $[A,B]=0$ で，0 はエルミートかつ反エルミートなので (2) と矛盾しない。$\alpha=0$ で $\hat{D}(0)=1$ も (4) と整合する。
-\tsumazuki $(\alpha\hat{a}^{\dagger})^{\dagger}$ で係数の複素共役を忘れて $\alpha\hat{a}$ とする誤りが多い。また $(\ee^{X})^{\dagger}=\ee^{X^{\dagger}}$ の後に $\ee^{X^{\dagger}}\ee^{X}=\ee^{X^{\dagger}+X}$ とまとめられるのは，$X^{\dagger}$ と $X$ が可換なときだけである。
-\end{tadashii}
 \end{mondai}
 
 % toubun: kiroku\toubun\量子力学1\168_2026-11-30.tex
@@ -478,7 +428,7 @@ i)，ii) から数学的帰納法より
     \item $[\hat{a},\hat{a}^{\dagger}]=1$ のとき，(3) を用いて $\hat{D}(\alpha)=\exp(\alpha\hat{a}^{\dagger}-\alpha^{*}\hat{a})$ を $\hat{D}(\alpha)=\ee^{\lvert\alpha\rvert^{2}/2}\ee^{-\alpha^{*}\hat{a}}\ee^{\alpha\hat{a}^{\dagger}}$ と書き換えられることを示せ。
     \item 真空期待値 $\langle0\vert \hat{D}(\alpha)\vert0\rangle$ を，(4) の形と $\hat{D}(\alpha)=\ee^{-\lvert\alpha\rvert^{2}/2}\ee^{\alpha\hat{a}^{\dagger}}\ee^{-\alpha^{*}\hat{a}}$ の形の両方で計算し，一致することを確かめよ。必要なら $\langle0\vert\hat{a}^{m}(\hat{a}^{\dagger})^{n}\vert0\rangle=n!\,\delta_{mn}$ を用いてよい。
   \end{shoumon}
-\notekiroku{2026-12-02 A ◎◎○◎◎}
+\notekiroku{2026-12-02 S ◎◎◎◎◎}
 \begin{kotaeutsushi}{2026-12-02}
 \toi{1}{◎}{}
 \begin{align*}
@@ -493,12 +443,11 @@ i)，ii) から数学的帰納法より
 &=(A+\ee^{sA}B\ee^{-sA})\ee^{sA}\ee^{sB}\\
 &=(A+B+sC)F(s)
 \end{align*}
-\toi{3}{○}{記述}
+\toi{3}{◎}{}
 \begin{align*}
 \dv{G}{s}&=(A+B+sC)\exp\bigl(s(A+B)+s^{2}C/2\bigr)\\
 &=(A+B+sC)G(s)
 \end{align*}
-\naze{演算子の指数関数を $\dv{}{s}\ee^{X(s)}=X'(s)\ee^{X(s)}$ と微分できるのは，$X(s)$ と $X'(s)$ が交換するときだけである。$X(s)=s(A+B)+s^{2}C/2$，$X'(s)=A+B+sC$ で，$C$ が $A$・$B$ と交換するので $X(s)$ と $X'(s)$ は交換する。このことを書いてから微分する。}
 \[ G(0)=\exp(0)=1 \]
 同じ微分方程式と初期条件を満たす。
 
@@ -550,30 +499,6 @@ $n\ge1$ において $\hat{a}\ket{0}=0$ より，
 \begin{kizuki}
 \item \mae{第12章 問題4 (3)（167-dagger）・11-30} 演算子の指数関数を $\dv{}{s}\ee^{X(s)}=X'(s)\ee^{X(s)}$ と微分できるのは，$X(s)$ と $X'(s)$ が交換するときだけである（数の指数関数と同じ規則は，交換するときにしか使えない）。前回は指数法則 $\ee^{A}\ee^{B}=\ee^{A+B}$ を交換を確かめずに使った。この問題は交換しない演算子の指数関数が主題なので，指数関数の計算をするたびに「どれとどれが交換するから使える」を1行書く。ここでは $C$ が $A$・$B$ と交換するので $X=s(A+B)+s^{2}C/2$ と $X'=A+B+sC$ が交換する。
 \end{kizuki}
-\begin{tadashii}
-\houshin $C$ が $A,B$ と可換なので，展開公式の級数は1次で止まる。$F(s)$ の微分方程式を作り，同じ方程式と初期条件を満たす $G(s)$ と比べる（1階の線形微分方程式の解は初期条件で一意に決まる）。
-\keisan
-\shoumonkai{1} 展開公式で $[A,B]=C$，$[A,C]=0$ なので2次以降の項が消え，$\ee^{sA}B\ee^{-sA}=B+sC$。
-\shoumonkai{2} 積の微分と (1) より
-  \[
-    \dv{F}{s}=A\ee^{sA}\ee^{sB}+\ee^{sA}B\ee^{sB}=\bigl(A+\ee^{sA}B\ee^{-sA}\bigr)\ee^{sA}\ee^{sB}=(A+B+sC)F(s) .
-  \]
-\shoumonkai{3} $X(s)=s(A+B)+s^{2}C/2$ とおくと $X'(s)=A+B+sC$。$C$ は $A+B$ と可換なので $X'(s)$ と $X(s)$ は可換で，$\ee^{X(s+h)}=\ee^{X(s)}\ee^{hX'(s)+O(h^{2})}$ から $\dv{}{s}\ee^{X(s)}=X'(s)\ee^{X(s)}$。よって $G$ は (2) と同じ方程式を満たし，$G(0)=F(0)=1$。解の一意性より $F(s)=G(s)$。$s=1$ として $\ee^{A}\ee^{B}=\ee^{A+B+C/2}$。
-\shoumonkai{4} $A=-\alpha^{*}\hat{a}$，$B=\alpha\hat{a}^{\dagger}$ とすると $C=[A,B]=-\alpha^{*}\alpha[\hat{a},\hat{a}^{\dagger}]=-\lvert\alpha\rvert^{2}$（数なので $A,B$ と可換）。(3) より
-  \[
-    \ee^{-\alpha^{*}\hat{a}}\ee^{\alpha\hat{a}^{\dagger}}=\exp\Bigl(\alpha\hat{a}^{\dagger}-\alpha^{*}\hat{a}-\frac{\lvert\alpha\rvert^{2}}{2}\Bigr)=\ee^{-\lvert\alpha\rvert^{2}/2}\hat{D}(\alpha) .
-  \]
-  両辺に $\ee^{\lvert\alpha\rvert^{2}/2}$ を掛けて $\hat{D}(\alpha)=\ee^{\lvert\alpha\rvert^{2}/2}\ee^{-\alpha^{*}\hat{a}}\ee^{\alpha\hat{a}^{\dagger}}$。
-\shoumonkai{5} 正規順序の形：$\ee^{-\alpha^{*}\hat{a}}\lvert0\rangle=\lvert0\rangle$（$\hat{a}\lvert0\rangle=0$），$\langle0\rvert\ee^{\alpha\hat{a}^{\dagger}}=\langle0\rvert$（$\langle0\rvert\hat{a}^{\dagger}=(\hat{a}\lvert0\rangle)^{\dagger}=0$）より $\langle0\vert \hat{D}(\alpha)\vert0\rangle=\ee^{-\lvert\alpha\rvert^{2}/2}$。
-  (4) の形：指数を級数に展開して
-  \[
-    \langle0\vert \hat{D}(\alpha)\vert0\rangle=\ee^{\lvert\alpha\rvert^{2}/2}\sum_{m,n}\frac{(-\alpha^{*})^{m}\alpha^{n}}{m!\,n!}\langle0\vert\hat{a}^{m}(\hat{a}^{\dagger})^{n}\vert0\rangle=\ee^{\lvert\alpha\rvert^{2}/2}\sum_{n=0}^{\infty}\frac{(-\lvert\alpha\rvert^{2})^{n}}{n!}=\ee^{\lvert\alpha\rvert^{2}/2}\ee^{-\lvert\alpha\rvert^{2}}=\ee^{-\lvert\alpha\rvert^{2}/2} .
-  \]
-  両者は一致する。
-\kotae{\shoumonkai{1} $\ee^{sA}B\ee^{-sA}=B+sC$ \shoumonkai{2} $\dv{F}{s}=(A+B+sC)F(s)$ \shoumonkai{3} $\ee^{A}\ee^{B}=\ee^{A+B+C/2}$ \shoumonkai{4} $\hat{D}(\alpha)=\ee^{\lvert\alpha\rvert^{2}/2}\ee^{-\alpha^{*}\hat{a}}\ee^{\alpha\hat{a}^{\dagger}}$ \shoumonkai{5} どちらも $\langle0\vert \hat{D}(\alpha)\vert0\rangle=\ee^{-\lvert\alpha\rvert^{2}/2}$}
-\kenzan $C=0$ なら可換な場合の指数法則 $\ee^{A}\ee^{B}=\ee^{A+B}$ に戻る。$\alpha=0$ で $D=1$，$\langle0\vert D\vert0\rangle=1$。$\lvert\langle0\vert\alpha\rangle\rvert^{2}=\ee^{-\lvert\alpha\rvert^{2}}$ は，Poisson 分布の $n=0$ の確率と一致する。
-\tsumazuki 正規順序（$\hat{a}^{\dagger}$ が左）と反正規順序（$\hat{a}$ が左）で前の因子の符号が $\ee^{\mp\lvert\alpha\rvert^{2}/2}$ と逆になる。$C=[A,B]$ の順序を $[B,A]$ と取り違えると符号を誤る。
-\end{tadashii}
 \end{mondai}
 
 \noteowari

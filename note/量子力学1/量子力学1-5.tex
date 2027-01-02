@@ -1,18 +1,18 @@
 \documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
 \input{../../../templates/note.tex}
-\noteprint{量子力学1　第5章「1次元系の一般的性質と束縛状態（無限に深い井戸・デルタ関数ポテンシャル・パリティ）」}{2026-12-09}
+\noteprint{量子力学1　第5章「1次元系の一般的性質と束縛状態（無限に深い井戸・デルタ関数ポテンシャル・パリティ）」}{2027-01-02}
 %% note-moto	problems\量子力学1\shou05\量子力学1-5.tex
 \begin{document}
 \begin{kirokuichiran}
-  \ichiranshuukei{0}{4}{3}{2}{4}{\fukushuu{bt-m-081-box}{1}\fukushuu{bt-m-084-junction}{5}\fukushuu{bt-m-085-delta}{6}\fukushuu{bt-m-086-symwell}{7}\fukushuu{bt-m-136-powerlaw}{13}}
+  \ichiranshuukei{1}{3}{3}{2}{4}{\fukushuu{bt-m-081-box}{1}\fukushuu{bt-m-084-junction}{5}\fukushuu{bt-m-085-delta}{6}\fukushuu{bt-m-086-symwell}{7}\fukushuu{bt-m-136-powerlaw}{13}}
   \ichirangyou[y]{\hyperlink{bt-m-081-box}{1}}{L1・計算}{\hantei{◎}\hantei{△}\hantei{◎}}{B}{2026-11-20}{}{(2)未着手 \saihatsu}
   \ichirangyou{\hyperlink{bt-m-082-step}{2}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{○}\hantei{◎}}{A}{2026-11-20}{}{(3)計算 \saihatsu}
-  \ichirangyou{\hyperlink{bt-m-083-jump}{3}}{L1・計算}{\hantei{◎}\hantei{○}\hantei{○}\hantei{◎}}{A}{2026-11-20}{}{(2)記述 (3)記述 \saihatsu}
-  \ichirangyou{\hyperlink{bt-m-014-box}{4}}{L2・計算}{\hantei{○}\hantei{◎}\hantei{◎}}{A}{2026-11-20}{}{(1)記述 \saihatsu}
+  \ichirangyou{\hyperlink{bt-m-083-jump}{3}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{○}\hantei{◎}}{A}{2026-11-20}{}{(3)記述 \saihatsu}
+  \ichirangyou{\hyperlink{bt-m-014-box}{4}}{L2・計算}{\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-11-20}{}{}
   \ichirangyou[y]{\hyperlink{bt-m-084-junction}{5}}{L2・導出}{\hantei{◎}\hantei{○}\hantei{×}\hantei{△}}{C}{2026-11-20}{}{(2)記述 (3)未着手 (4)記述 \saihatsu}
   \ichirangyou[y]{\hyperlink{bt-m-085-delta}{6}}{L2・計算}{\hantei{▲}\hantei{◎}\hantei{◎}\hantei{◎}}{B}{2026-11-20}{}{(1)立式 \saihatsu}
-  \ichirangyou[y]{\hyperlink{bt-m-086-symwell}{7}}{L2・計算}{\hantei{○}\hantei{◎}\hantei{△}}{B}{2026-11-20}{}{(1)記述 (3)計算 \saihatsu}
-  \ichirangyou{\hyperlink{bt-m-139-parity}{8}}{L2・計算}{\hantei{◎}\hantei{◎}\hantei{○}\hantei{○}}{A}{2026-12-02}{2回目}{(3)計算 (4)記述 \saihatsu}
+  \ichirangyou[y]{\hyperlink{bt-m-086-symwell}{7}}{L2・計算}{\hantei{◎}\hantei{◎}\hantei{△}}{B}{2026-11-20}{}{(3)計算}
+  \ichirangyou{\hyperlink{bt-m-139-parity}{8}}{L2・計算}{\hantei{◎}\hantei{◎}\hantei{○}\hantei{◎}}{A}{2026-12-02}{2回目}{(3)計算}
   \ichirangyou{9}{L3・導出}{}{未着手}{}{}{}
   \ichirangyou{10}{L3・導出}{}{未着手}{}{}{}
   \ichirangyou{11}{L3・計算}{}{未着手}{}{}{}
@@ -242,7 +242,7 @@ $E$ と $B$ を一定にして $V_{1}\to\infty$ とすると $\kappa\to\infty$ �
     \item $g\to 0$ と $g\to\infty$ の極限で $\phi(x)$ はどうなるか。それぞれの物理的な意味を述べよ。
     \item $\phi(x)=\sin kx$ は，$g$ によらず $x\ne 0$ での方程式と $x=0$ での接続条件を満たすことを示せ。
   \end{shoumon}
-\notekiroku{2026-11-20 A ◎○○◎}
+\notekiroku{2026-11-20 A ◎◎○◎}
 \begin{kotaeutsushi}{2026-11-20}
 \toi{1}{◎}{}
 \begin{align*}
@@ -253,13 +253,12 @@ $E$ と $B$ を一定にして $V_{1}\to\infty$ とすると $\kappa\to\infty$ �
 シュレーディンガー方程式を満たしている。
 \[ \lim_{x\to+0}\phi(x)=\cos\alpha\qquad\phi(0)=\cos\alpha \]
 \[ \lim_{x\to-0}\phi(x)=\cos\alpha\quad\text{より連続} \]
-\toi{2}{○}{記述}
+\toi{2}{◎}{}
 \begin{align*}
 &\phi'(+0)-\phi'(-0)=\frac{2mg}{\hbar^{2}}\phi(0)\\
 &-k\sin\alpha-(+k\sin\alpha)=\frac{2mg}{\hbar^{2}}\cos\alpha\\
-&\nuke{\cos\alpha\neq0\ \text{より}}\ \therefore\ \tan\alpha=-\frac{mg}{\hbar^{2}k}
+&\ \therefore\ \tan\alpha=-\frac{mg}{\hbar^{2}k}
 \end{align*}
-\naze{両辺を $\cos\alpha$ で割るには $\cos\alpha\neq0$ が要る。$-\pi/2<\alpha\le0$ では $\cos\alpha>0$ なので割ってよい。}
 \toi{3}{○}{記述}
 \begin{align*}
 &g\to0\qquad\tan\alpha\to0\quad\therefore\ \alpha\to0\\
@@ -292,7 +291,6 @@ $\phi(x)$ は $x=0$ で連続
 \begin{kizuki}
 \item \mae{第6章 問題2・11-01，第7章 問題2・11-04，第9章 問題5・11-11} 符号の誤りが続いている。$\cos(\theta-\pi/2)$ は $\theta=\pi/2$ を入れると $\cos0=1$ になるので $+\sin\theta$ である。三角関数の変形は特別な値を1つ入れて確かめる。
 \item $g\to\infty$ のデルタ関数は「厚さ0の無限に高い壁」で，$\phi(0)=0$ は無限井戸の壁での境界条件と同じである。両側の波は互いに行き来できなくなる。
-\item 両辺をある量で割るときは，その量が0でない理由を書く（ここでは $\alpha$ の範囲から $\cos\alpha>0$）。
 \end{kizuki}
 \begin{tadashii}
 \houshin $x>0$ と $x<0$ で $\abs{x}$ を外して微分し，方程式と連続を確かめる。$\phi'$ の跳びを要点整理の式（$a=0$）に入れて $\alpha$ を決める。
@@ -334,9 +332,9 @@ $0<x<L$ では $V=0$，その外ではポテンシャルが無限大の1次元�
     \item 電子（$m=\melec$）で $L=\qty{0.500}{\nano\metre}$ のとき，$\hbar=h/(2\pi)$ と定数表の $h$ を使って，$E_{1}$，$E_{2}$，$E_{3}$ を \unit{\electronvolt} 単位で有効数字3桁で求めよ。
     \item (2) の電子が $n=2$ の状態から $n=1$ の状態に移るときに放出される光子1個の波長 $\lambda_{21}$ を有効数字3桁で求めよ。また，井戸の幅を2倍にすると $\lambda_{21}$ は何倍になるか。
   \end{shoumon}
-\notekiroku{2026-11-20 A ○◎◎}
+\notekiroku{2026-11-20 S ◎◎◎}
 \begin{kotaeutsushi}{2026-11-20}
-\toi{1}{○}{記述}
+\toi{1}{◎}{}
 \begin{align*}
 &-\frac{\hbar^{2}}{2m}\phi_{n}''(x)=E_{n}\phi_{n}(x)\\
 &\phi_{n}''(x)=-\frac{2mE_{n}}{\hbar^{2}}\phi_{n}(x)\\
@@ -347,8 +345,7 @@ $0<x<L$ では $V=0$，その外ではポテンシャルが無限大の1次元�
 &\phi_{n}(L)=B\sin\frac{\sqrt{2mE_{n}}}{\hbar}L=0
 \end{align*}
 $B\neq0$ より、
-\[ \frac{\sqrt{2mE_{n}}}{\hbar}L=n\pi\quad\nuke{n=1,2,3,\dots} \]
-\naze{$n$ の範囲が無い。$k=\sqrt{2mE_{n}}/\hbar>0$ なので $n$ は正で，$n=0$ は $\phi=0$ になるので除く（負の $n$ は正の $n$ と符号が違うだけの同じ状態）。よって $n=1,2,3,\dots$ である。}
+\[ \frac{\sqrt{2mE_{n}}}{\hbar}L=n\pi \]
 \begin{align*}
 \therefore\ 2mE_{n}&=\frac{n^{2}\pi^{2}\hbar^{2}}{L^{2}}\\
 \therefore\ E_{n}&=\frac{n^{2}\pi^{2}\hbar^{2}}{2mL^{2}}
@@ -380,35 +377,6 @@ E_{3}&=9E_{1}=\qty{13.5}{\electronvolt}
 \end{align*}
 $L\to2$ 倍\qquad $\lambda_{21}\to4$ 倍
 \end{kotaeutsushi}
-\begin{kizuki}
-\item \mae{第4章 問題3・10-28} 候補の範囲を書かなかった。量子数の範囲は答えの一部である。$k>0$ から $n$ を正に限り，$n=0$ は $\phi=0$ になるので除く（負の $n$ は符号が違うだけの同じ状態）と1行で書く。問題7 (1) も同じ。
-\end{kizuki}
-\begin{tadashii}
-\houshin 井戸の中では $V=0$ なので，時間を含まないシュレーディンガー方程式は $\phi''=-k^{2}\phi$ の形になる。一般解に両端の境界条件を課すと $k$ がとびとびの値に限られ，エネルギーが量子化される。遷移で出る光子のエネルギーは準位の差に等しい。
-\keisan
-\shoumonkai{1} $0<x<L$ で
-\[ -\frac{\hbar^{2}}{2m}\dv[2]{\phi}{x}=E\phi \]
-である。$k=\sqrt{2mE}/\hbar>0$ とおくと $\phi''=-k^{2}\phi$ で，一般解は $\phi=c_{1}\cos kx+c_{2}\sin kx$。$\phi(0)=c_{1}=0$，$\phi(L)=c_{2}\sin kL=0$ である。\daiji{0でない解には $c_{2}\neq0$ が必要なので $\sin kL=0$}，すなわち $kL=n\pi$（\daiji{$k>0$ より $n=1,2,3,\dots$}）。したがって
-\[ E_{n}=\frac{\hbar^{2}k^{2}}{2m}=\frac{n^{2}\pi^{2}\hbar^{2}}{2mL^{2}},\qquad \phi_{n}(x)=C\sin\frac{n\pi x}{L} \]
-
-\shoumonkai{2} 分母と分子を計算する。
-\begin{align*}
-  2\melec L^{2}&=2\times\num{9.109e-31}\times(\num{0.500e-9})^{2}\ \unit{\kilogram\metre\squared}=\qty{4.555e-49}{\kilogram\metre\squared},\\
-  E_{1}&=\frac{\pi^{2}\times(\num{1.0546e-34})^{2}}{\num{4.555e-49}}\ \unit{\joule}=\qty{2.410e-19}{\joule}=\qty{1.504}{\electronvolt}.
-\end{align*}
-$E_{n}=n^{2}E_{1}$ より $E_{2}=4E_{1}=\qty{6.018}{\electronvolt}$，$E_{3}=9E_{1}=\qty{13.54}{\electronvolt}$。
-
-\shoumonkai{3} 光子のエネルギーは $E_{2}-E_{1}=3E_{1}=\qty{7.230e-19}{\joule}$ なので
-\[ \lambda_{21}=\frac{hc}{E_{2}-E_{1}}=\frac{\num{6.626e-34}\times\num{2.998e8}}{\num{7.230e-19}}\ \unit{\metre}=\qty{2.747e-7}{\metre} \]
-幅を $2L$ にすると $E_{n}$ はすべて $1/4$ 倍になり，$E_{2}-E_{1}$ も $1/4$ 倍なので，$\lambda_{21}$ は4倍（約 \qty{1.10}{\micro\metre}）になる。
-\kotae{\shoumonkai{1} $E_{n}=\frac{n^{2}\pi^{2}\hbar^{2}}{2mL^{2}}$，$\phi_{n}=C\sin(n\pi x/L)$（$n=1,2,3,\dots$） \shoumonkai{2} $E_{1}=\qty{1.50}{\electronvolt}$，$E_{2}=\qty{6.02}{\electronvolt}$，$E_{3}=\qty{13.5}{\electronvolt}$ \shoumonkai{3} $\lambda_{21}=\qty{275}{\nano\metre}$，4倍}
-\begin{ronten}
-  \item \shoumonkai{1} 0でない解を求めるので $c_{2}\ne 0$ とし，そこから $\sin kL=0$ を導くことを書く。
-  \item \shoumonkai{1} $k>0$ であることから，$n$ を正の整数に限る理由を書く。
-\end{ronten}
-\kenzan 次元：$\hbar^{2}/(mL^{2})$ は $(\unit{\joule\second})^{2}/(\unit{\kilogram\metre\squared})=\unit{\joule}$。$E_{1}=h^{2}/(8\melec L^{2})$ と書き直して計算しても \qty{1.504}{\electronvolt} になる。$L\to\infty$ では準位の間隔が0に近づき，自由粒子の連続的なエネルギーに移る。\qty{275}{\nano\metre} は紫外線で，原子程度の大きさに閉じ込めた電子の準位差が \unit{\electronvolt} 程度になることと合う。
-\tsumazuki 光子のエネルギーは $E_{2}$ でも $E_{1}$ でもなく，差 $E_{2}-E_{1}=3E_{1}$ である。
-\end{tadashii}
 \end{mondai}
 
 % toubun: kiroku\toubun\量子力学1\084_2026-11-20.tex
@@ -628,9 +596,9 @@ $x\to\infty$ で $\phi(x)\to0$ より、
     \item 要点整理の $0\le x\le L$ の無限井戸で $L=a$ とした固有関数 $\phi_{n}$ を $x$ の負の向きに $a/2$ だけずらした $\phi_{n}(x+a/2)$ を，(1) の $\chi_{n}(x)$ と比べ，符号を除いて一致することを確かめよ。
     \item (1) の各固有状態で $\expval{x}$ と $\expval{x^{2}}$ を求めよ。また，$n\to\infty$ で $\expval{x^{2}}$ が，井戸の中に一様に分布した粒子での値に近づくことを確かめよ。
   \end{shoumon}
-\notekiroku{2026-11-20 B ○◎△}
+\notekiroku{2026-11-20 B ◎◎△}
 \begin{kotaeutsushi}{2026-11-20}
-\toi{1}{○}{記述}
+\toi{1}{◎}{}
 \begin{align*}
 &\phi\left(\frac{a}{2}\right)=A\cos\frac{ka}{2}+B\sin\frac{ka}{2}=0\\
 &\phi\left(-\frac{a}{2}\right)=A\cos\frac{ka}{2}-B\sin\frac{ka}{2}=0\\
@@ -646,8 +614,7 @@ $x\to\infty$ で $\phi(x)\to0$ より、
 &\frac{\sqrt{2mE_{n}}}{\hbar}=\frac{2n\pi}{a}\\
 &E_{n}=\frac{(2n)^{2}\pi^{2}\hbar^{2}}{2ma^{2}}
 \end{align*}
-\[ \therefore\ E_{n}=\frac{n^{2}\pi^{2}\hbar^{2}}{2ma^{2}}\quad\nuke{n=1,2,3,\dots} \]
-\naze{最後の $n$ を正の整数に限る理由が無い。$k>0$ で，$A=B=0$（$\phi=0$）を除くので $n=1,2,3,\dots$ である。なお，2つの場合で同じ文字 $n$ を別の意味に使っている（上の2式の $2n+1$ と $2n$ が最後の式の $n$ にあたる）。}
+\[ \therefore\ E_{n}=\frac{n^{2}\pi^{2}\hbar^{2}}{2ma^{2}} \]
 $n$ が奇数のとき、
 \[ \cos\frac{ka}{2}=0\qquad B=0 \]
 \[ \chi_{n}(x)=A\cos\frac{n\pi x}{a} \]
@@ -730,7 +697,6 @@ ii) $n$ が偶数のとき、
 \begin{kizuki}
 \item 部分積分 $\int uv'\dd x=[uv]-\int u'v\dd x$ は，$u=x^{2}$，$v'=\cos qx$ と役割を書いてから $u'=2x$ を代入する。2回続けるときは1回ごとに係数を書き出す。
 \item 検算は，得た原始関数 $\frac{x^{2}}{q}\sin qx+\frac{2x}{q^{2}}\cos qx-\frac{2}{q^{3}}\sin qx$ を微分して $x^{2}\cos qx$ に戻るかで行う。$n\to\infty$ の極限は第2項の係数によらないので，係数の誤りの確かめにならない。
-\item \mae{第4章 問題3・10-28} (1) の $n$ の範囲は問題4 (1) と同じ。2つの場合を別の文字（$n=2l+1$，$n=2l$ など）で書くと，最後にまとめるときに範囲を書き落としにくい。
 \end{kizuki}
 \begin{tadashii}
 \houshin 境界条件の和と差で $\cos$ の項と $\sin$ の項を分ける。$\expval{x}$ はパリティから，$\expval{x^{2}}$ は半角の公式と部分積分で求める。
@@ -790,7 +756,7 @@ $n$ が奇数なら（複号 $+$，$(-1)^{n}=-1$），偶数なら（複号 $-$�
     \item $\hat{P}\hat{x}=-\hat{x}\hat{P}$，$\hat{P}\hat{p}=-\hat{p}\hat{P}$ を示せ。これを使い，$\comm{\hat{P}}{\hat{H}}=0$ となるのは $V(-x)=V(x)$ のときに限ることを示せ。
     \item $\psi(x)=(\pi\sigma^{2})^{-1/4}\exp[-(x-x_{0})^{2}/(2\sigma^{2})]$（$\sigma>0$，$x_{0}$ は実数）について $\expval{\hat{P}}$ を求めよ。また，$\psi$ を偶関数と奇関数の和 $\psi=\psi_{+}+\psi_{-}$ に分け，パリティを測定して $+1$，$-1$ が得られる確率を求めよ。ただし，規格化された $\psi$ でパリティを測定して $\pm1$ が得られる確率は $\int\abs{\psi_{\pm}}^{2}\dd x$ である（測定の一般の規則は第16章で扱う）。
   \end{shoumon}
-\notekiroku{2026-11-20 B ◎◎◎○ (ヒント1) → 2026-12-02 A ◎◎○○}
+\notekiroku{2026-11-20 B ◎◎◎◎ (ヒント1) → 2026-12-02 A ◎◎○◎}
 \begin{kotaeutsushi}{2026-12-02}
 \toi{1}{◎}{}
 \begin{align*}
@@ -853,7 +819,7 @@ $x=-z$ とする。
 \[ \therefore\ \comm{\hat{P}}{V(x)}=V(-x)-V(x) \]
 \[ \comm{\hat{P}}{\hat{H}}=V(-x)-V(x)=0 \]
 \[ \therefore\ V(-x)=V(x) \]
-\toi{4}{○}{記述}
+\toi{4}{◎}{}
 \begin{align*}
 &\int\psi^{*}(x)\hat{P}\psi(x)\dd x\\
 &=\int\psi^{*}(x)\psi(-x)\dd x\\
@@ -874,14 +840,11 @@ $x=-z$ とする。
 &=\frac{1}{2}\bigl(1\pm\expval{\hat{P}}\bigr)\\
 &=\frac{1}{2}\Bigl(1\pm\exp\Bigl(-\frac{x_{0}^{2}}{\sigma^{2}}\Bigr)\Bigr)
 \end{align*}
-\naze{確率を求めるのに，偶関数と奇関数が直交することを書いていない。$\psi_{+}$ と $\psi_{-}$ は $\hat{P}$ の異なる固有値 $\pm1$ の固有関数で，$\hat{P}$ はエルミート（(2)）なので直交する。だから $\int\abs{\psi}^{2}\dd x=\int\abs{\psi_{+}}^{2}\dd x+\int\abs{\psi_{-}}^{2}\dd x$ と分かれ，各成分の積分が確率として読める。}
 \end{kotaeutsushi}
 \begin{kizuki}
 \item (3) $\hat{P}$ は関数の引数 $x$ をすべて $-x$ にするので，$\hat{P}\bigl(V(x)\psi(x)\bigr)=V(-x)\psi(-x)$ で，$V$ と $\psi$ の両方の引数が変わる。演算子の等式を作るとき，右辺が関数だけになって $\hat{P}$ が消えたら，作用させた $\psi$ の引数を落としていないかを疑う。直前の $\hat{P}\hat{x}\psi=-x\psi(-x)$ と同じ形（右に $\psi(-x)$）になるはずと見比べて検算する。
-\item \mae{第5章 問題8 (4)・11-20} 前回と同じく，確率を求めるのに偶関数と奇関数が直交すること（(2) で示した $\hat{P}$ のエルミート性）を書かなかった。$\psi_{\pm}$ を作ったら，すぐに「$\hat{P}$ の異なる固有値の固有関数で，$\hat{P}$ がエルミートなので直交する」と1行書いてから $\int\abs{\psi_{\pm}}^{2}\dd x$ を計算する。$P_{+}+P_{-}=1$ の検算もこの直交性から出る。
 \end{kizuki}
 \begin{maekizuki}{2026-11-20}
-\item \mae{第7章 問題4・11-07} 確率と読める理由を書かなかった（前回は $\abs{\tilde{\psi}}^{2}\dd k$ が確率になる理由）。測定で固有値 $\pm1$ を得る確率は，$\psi$ を固有関数どうしの直交する成分に分けたときの各成分の規格化の積分である。直交していなければ $\int\abs{\psi}^{2}=\int\abs{\psi_{+}}^{2}+\int\abs{\psi_{-}}^{2}$ が成り立たず確率と読めない。(2) のエルミート性がここで使われる。
 \item 確かめ：$P_{+}+P_{-}=1$，$x_{0}=0$（偶関数）で $P_{+}=1$ になる。
 \end{maekizuki}
 \begin{tadashii}

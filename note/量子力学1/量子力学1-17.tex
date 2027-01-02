@@ -1,12 +1,12 @@
 \documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
 \input{../../../templates/note.tex}
-\noteprint{量子力学1　第17章「ブラ・ケットと表示」}{2026-12-09}
+\noteprint{量子力学1　第17章「ブラ・ケットと表示」}{2027-01-02}
 %% note-moto	problems\量子力学1\shou17\量子力学1-17.tex
 \begin{document}
 \begin{kirokuichiran}
-  \ichiranshuukei{3}{1}{3}{0}{5}{\fukushuu{bt-m-176-transl}{3}\fukushuu{bt-m-072-translation}{10}\fukushuu{bt-m-134-propagator}{12}}
+  \ichiranshuukei{4}{0}{3}{0}{5}{\fukushuu{bt-m-176-transl}{3}\fukushuu{bt-m-072-translation}{10}\fukushuu{bt-m-134-propagator}{12}}
   \ichirangyou{\hyperlink{bt-m-065-matrix}{1}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-11-08}{}{}
-  \ichirangyou{\hyperlink{bt-m-066-delta}{2}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{○}}{A}{2026-11-30}{2回目}{(4)記述 \saihatsu}
+  \ichirangyou{\hyperlink{bt-m-066-delta}{2}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-11-30}{2回目}{}
   \ichirangyou[y]{\hyperlink{bt-m-176-transl}{3}}{L1・導出}{\hantei{◎}\hantei{◎}\hantei{△}}{B}{2026-11-30}{}{(3)計算 \saihatsu}
   \ichirangyou{4}{L1・計算}{}{未着手}{}{}{}
   \ichirangyou{5}{L1・導出}{}{未着手}{}{}{}
@@ -95,7 +95,7 @@ $\ket{u_{1}},\ket{u_{2}}$ を2次元の空間の完全系をなす規格直交�
     \[ \int_{-\infty}^{\infty}\matrixel{x}{\hat{p}}{x'}\psi(x')\dd x' \]
     を計算し，$\matrixel{x}{\hat{p}}{\psi}$ に一致することを示せ。
   \end{shoumon}
-\notekiroku{2026-11-08 B ◎○◎△ → 2026-11-30 A ◎◎◎○}
+\notekiroku{2026-11-08 B ◎○◎△ → 2026-11-30 S ◎◎◎◎}
 \begin{kotaeutsushi}{2026-11-30}
 \toi{1}{◎}{}
 \[ \hat{x}\ket{x'}=x'\kakimachigai{\ket{x}}{\ket{x'}} \]
@@ -117,7 +117,7 @@ $\ket{u_{1}},\ket{u_{2}}$ を2次元の空間の完全系をなす規格直交�
 &=\frac{\hbar k}{\sqrt{2\pi}}\ee^{\ii kx}
 \end{align*}
 一致。
-\toi{4}{○}{記述}
+\toi{4}{◎}{}
 \begin{align*}
 &\int_{-\infty}^{\infty}\matrixel{x}{\hat{p}}{x'}\psi(x')\dd x'\\
 &=-\ii\hbar\int_{-\infty}^{\infty}\psi(x')\delta'(x-x')\dd x'\\
@@ -125,47 +125,12 @@ $\ket{u_{1}},\ket{u_{2}}$ を2次元の空間の完全系をなす規格直交�
 &=-\ii\hbar\psi'(x)=-\ii\hbar\pdv{\braket{x}{\psi}}{x}
 \end{align*}
 一致。
-\naze{2行目から3行目の変形の根拠が無い（値は正しい）。$\delta'$ は奇関数なので $\delta'(x-x')=-\delta'(x'-x)$ で，第4章 問題4 (3) の $\int f(x')\delta'(x'-x)\dd x'=-f'(x)$ を使うと符号の反転が2回で打ち消して $+\psi'(x)$ になる。$x$ での微分を積分の外に出して $-\ii\hbar\,\partial_{x}\int\delta(x-x')\psi(x')\dd x'$ とする道筋がいちばん短い。}
-\naze{左辺の積分が，$\hat{p}$ と $\ket{\psi}$ の間に位置の完全性 $\int\ket{x'}\bra{x'}\dd x'=\hat{1}$ を挟んだ $\matrixel{x}{\hat{p}}{\psi}$ そのものであることが書かれていない。}
 \end{kotaeutsushi}
-\begin{kizuki}
-\item \mae{第17章 問題2 (4)・11-08} 積分の中の $\delta'$ を動かす根拠と，左辺が完全性を挟んだ $\matrixel{x}{\hat{p}}{\psi}$ そのものであることを，前回に続いて書かなかった。$\delta'(x-x')$ は「引数での微分」なので，積分変数 $x'$ で部分積分すると $\partial_{x'}\delta(x-x')=-\delta'(x-x')$ と符号が1つ出る。符号がどこで何回変わるかを1行書くか，$x$ での微分を積分の外に出す（積分変数でない変数での微分は外に出せる）。
-\end{kizuki}
 \begin{maekizuki}{2026-11-08}
 \item 位置表示の行列要素 $\matrixel{x}{\hat{A}}{x'}$ は $x$ と $x'$ の2変数の関数（連続な添字の「行列」）である。答えに両方の変数が入っているかで確かめる。
 \item \mae{第3章 問題2・10-18，10-21} 答えの式の記号の書き落とし（前回は複素定数の $\abs{A}^{2}$ を $A^{2}$ と書いた）。答えを書いたら，問題に出てくる変数（ここでは $x$ と $x'$）がすべて入っているか，絶対値や引数が落ちていないかを見直す。
 \item \mae{第4章 問題7 (1)・10-28，第7章 問題8 (2)・11-07} デルタ関数や微分を含む積分の変形の根拠が無い。積分の中の微分を動かすときは，「どの変数での微分か」「積分の外に出すのか，部分積分なのか」を毎回書く。積分変数でない変数での微分は $\int\partial_{x}F(x,x')\dd x'=\partial_{x}\int F(x,x')\dd x'$ と外に出せる。
 \end{maekizuki}
-\begin{tadashii}
-\houshin 固有ケットの性質と規格化 $\braket{x}{x'}=\delta(x-x')$ で行列要素を書く。\daiji{$\hat{p}$ の位置表示の式は任意の $\ket{\psi}$ で成り立つので，$\ket{x'}$ や $\ket{k}$ を代入できる。}
-\keisan \shoumonkai{1} $\hat{x}\ket{x'}=x'\ket{x'}$ なので
-\[ \matrixel{x}{\hat{x}}{x'}=x'\braket{x}{x'}=x'\delta(x-x') \]
-$(x-x')\delta(x-x')=0$ なので，これは $x\,\delta(x-x')$ と書いても同じである。
-
-\shoumonkai{2} 与えた式で $\ket{\psi}=\ket{x'}$ とすると，$\braket{x}{x'}=\delta(x-x')$ より
-\[ \matrixel{x}{\hat{p}}{x'}=-\ii\hbar\pdv{\delta(x-x')}{x} \]
-\shoumonkai{3} 1つ目の方法：$\hat{p}\ket{k}=\hbar k\ket{k}$ に左から $\bra{x}$ を掛けて
-\[ \matrixel{x}{\hat{p}}{k}=\hbar k\braket{x}{k}=\frac{\hbar k}{\sqrt{2\pi}}\ee^{\ii kx} \]
-2つ目の方法：与えた式で $\ket{\psi}=\ket{k}$ とすると，$\partial\ee^{\ii kx}/\partial x=\ii k\,\ee^{\ii kx}$ より
-\[ \matrixel{x}{\hat{p}}{k}=-\ii\hbar\pdv{}{x}\Bigl(\frac{\ee^{\ii kx}}{\sqrt{2\pi}}\Bigr)=-\ii\hbar\cdot\ii k\frac{\ee^{\ii kx}}{\sqrt{2\pi}}=\frac{\hbar k}{\sqrt{2\pi}}\ee^{\ii kx} \]
-両者は一致する。
-
-\shoumonkai{4} (2) を代入する。\daiji{$x$ での微分は積分変数 $x'$ に関係しないので，積分の外に出せる。}
-\begin{align*}
-\int_{-\infty}^{\infty}\matrixel{x}{\hat{p}}{x'}\psi(x')\dd x'
-&=\int_{-\infty}^{\infty}\Bigl(-\ii\hbar\pdv{\delta(x-x')}{x}\Bigr)\psi(x')\dd x'\\
-&=-\ii\hbar\pdv{}{x}\int_{-\infty}^{\infty}\delta(x-x')\psi(x')\dd x'=-\ii\hbar\dv{\psi}{x}
-\end{align*}
-一方，\daiji{位置の完全性を $\hat{p}$ と $\ket{\psi}$ の間に挟むと，左辺はちょうど $\matrixel{x}{\hat{p}}{\psi}$ であり}，与えた式 $-\ii\hbar\,\dd\psi/\dd x$ と一致する。これは，離散の場合の $A_{nm}c_{m}$ の $m$ についての和を，連続な添字 $x'$ についての積分に置きかえたものである。
-\kotae{\shoumonkai{1} $x'\delta(x-x')$（$=x\,\delta(x-x')$） \shoumonkai{2} $-\ii\hbar\,\partial\delta(x-x')/\partial x$ \shoumonkai{3} どちらも $\hbar k\,\ee^{\ii kx}/\sqrt{2\pi}$ \shoumonkai{4} $-\ii\hbar\,\dd\psi/\dd x$（$=\matrixel{x}{\hat{p}}{\psi}$）}
-\begin{ronten}
-  \item \shoumonkai{2} 与えた式が任意の $\ket{\psi}$ で成り立つことを根拠に，$\ket{\psi}=\ket{x'}$ を代入することを述べる。
-  \item \shoumonkai{4} $x$ での微分が積分変数 $x'$ に関係しないので，微分を積分の外に出せる理由を書く。
-  \item \shoumonkai{4} 左辺の積分が，$\hat{p}$ と $\ket{\psi}$ の間に位置の完全性を挟んだ $\matrixel{x}{\hat{p}}{\psi}$ そのものであることを述べる。
-\end{ronten}
-\kenzan $\delta(x-x')$ の次元は $1/\text{長さ}$ で，$\braket{x}{x'}$ と同じである。(2) は $\hbar\times(1/\text{長さ})^{2}$，(4) は $\hbar\times(\psi\text{ の次元})/\text{長さ}$ で，$\hat{p}$（運動量 $=\hbar/\text{長さ}$）を作用させた量として整合する。(3) で固有値 $\hbar k$ が出たことは，与えた式が運動量の固有ケットに正しく働く例である。
-\tsumazuki (2) で $\partial/\partial x'$ にすると符号が逆になる（$\partial\delta(x-x')/\partial x'=-\partial\delta(x-x')/\partial x$）。微分がどちらの変数についてかを確かめる。
-\end{tadashii}
 \end{mondai}
 
 % toubun: kiroku\toubun\量子力学1\176_2026-11-30.tex

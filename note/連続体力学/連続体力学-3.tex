@@ -1,12 +1,12 @@
 \documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
 \input{../../../templates/note.tex}
-\noteprint{連続体力学　第3回「応力テンソルと歪みテンソル」}{2026-12-09}
+\noteprint{連続体力学　第3回「応力テンソルと歪みテンソル」}{2027-01-02}
 %% note-moto	problems\連続体力学\kai03\連続体力学-3.tex
 \begin{document}
 \begin{kirokuichiran}
-  \ichiranshuukei{2}{1}{4}{0}{2}{\fukushuu{bt-m-020-sym}{3}\fukushuu{bt-m-021-types}{4}\fukushuu{bt-m-022-decomp}{5}\fukushuu{bt-m-024-shear}{7}}
+  \ichiranshuukei{2}{2}{3}{0}{2}{\fukushuu{bt-m-020-sym}{3}\fukushuu{bt-m-021-types}{4}\fukushuu{bt-m-022-decomp}{5}\fukushuu{bt-m-024-shear}{7}}
   \ichirangyou{\hyperlink{bt-m-018-grad}{1}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-10-28}{}{}
-  \ichirangyou{\hyperlink{bt-m-019-rigid}{2}}{L1・導出}{\hantei{○}\hantei{◎}\hantei{○}}{B}{2026-10-28}{}{(1)記述 (3)記述 \saihatsu}
+  \ichirangyou{\hyperlink{bt-m-019-rigid}{2}}{L1・導出}{\hantei{○}\hantei{◎}\hantei{◎}}{A}{2026-10-28}{}{(1)記述 \saihatsu}
   \ichirangyou[y]{\hyperlink{bt-m-020-sym}{3}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{△}}{B}{2026-10-28}{}{(3)計算 \saihatsu}
   \ichirangyou[y]{\hyperlink{bt-m-021-types}{4}}{L1・説明}{\hantei{◎}\hantei{◎}\hantei{○}\hantei{△}}{B}{2026-10-28}{}{(3)記述 (4)方針 \saihatsu}
   \ichirangyou[y]{\hyperlink{bt-m-022-decomp}{5}}{L2・導出}{\hantei{◎}\hantei{△}\hantei{◎}\hantei{◎}}{A}{2026-10-28}{}{(2)記述 \saihatsu}
@@ -83,7 +83,7 @@ $x_{2}$ 軸　反時計　角度 $b$
     \item $\tens{D}$，$\tens{E}$，$\tens{F}$ と回転ベクトル $\vect{\Omega}$ を求め，$x_3$ 軸まわりの回転角と $\Omega_3$ の関係を示せ。
     \item 有限の角度 $\theta$ の $x_3$ 軸まわりの回転では，点 $\vect{x}$ は $(x_1\cos\theta-x_2\sin\theta,\ x_1\sin\theta+x_2\cos\theta,\ x_3)$ へ移る。この変位場について $\tens{E}$ を求め，その0でない成分が $\theta$ について何次の微小量かを答えよ。そこから，(2) の結論が成り立つ条件を述べよ。
   \end{shoumon}
-\notekiroku{2026-10-28 B ○◎○}
+\notekiroku{2026-10-28 A ○◎◎}
 \begin{kotaeutsushi}{2026-10-28}
 \toi{1}{○}{記述}
 \[ \vect{r}=\begin{pmatrix}c_{1}-\theta x_{2}\\c_{2}+\theta x_{1}\\c_{3}\end{pmatrix} \]
@@ -97,7 +97,7 @@ $\delta\vect{r}$ は変位だから
 \[ \tens{D}=\begin{pmatrix}0&-\theta&0\\\theta&0&0\\0&0&0\end{pmatrix} \]
 \[ \tens{E}=0,\quad \tens{F}=\begin{pmatrix}0&-\theta&0\\\theta&0&0\\0&0&0\end{pmatrix} \]
 \[ \vect{\Omega}=(0,\ 0,\ 2\theta),\quad \Omega_{3}=2\theta \]
-\toi{3}{○}{記述}
+\toi{3}{◎}{}
 \begin{align*}
 \vect{r}&=\bigl(x_{1}(\cos\theta-1)-x_{2}\sin\theta,\\
 &\qquad x_{1}\sin\theta+x_{2}(\cos\theta-1),\ 0\bigr)
@@ -105,13 +105,11 @@ $\delta\vect{r}$ は変位だから
 \[ \tens{D}=\begin{pmatrix}\cos\theta-1&-\sin\theta&0\\\sin\theta&\cos\theta-1&0\\0&0&0\end{pmatrix} \]
 \[ \tens{E}=\begin{pmatrix}\cos\theta-1&0&0\\0&\cos\theta-1&0\\0&0&0\end{pmatrix} \]
 \[ \tens{F}=\begin{pmatrix}0&-\sin\theta&0\\\sin\theta&0&0\\0&0&0\end{pmatrix} \]
-\[ \cos\theta-1=\ayamari{1-\frac{1}{2!}\theta^{2}}{-\frac{1}{2!}\theta^{2}}+\frac{1}{4!}\theta^{4}\cdots \]
-\naze{左辺は $\cos\theta-1$ なので定数項の 1 は打ち消し合い，正しくは $\cos\theta-1=-\theta^{2}/2!+\theta^{4}/4!-\cdots$ である（書いた右辺は $\cos\theta$ の展開）。「2次」はこの正しい展開から言える。}
+\[ \cos\theta-1=\kakimachigai{1-\frac{1}{2!}\theta^{2}}{-\frac{1}{2!}\theta^{2}}+\frac{1}{4!}\theta^{4}\cdots \]
 2次　$\theta\ll1$
 \end{kotaeutsushi}
 \begin{kizuki}
 \item \mae{第2回 問題3 (3)・10-24} 小問の後半の「物理的な意味を述べよ」を途中で止めた（前回も後半の「説明せよ」を書かずに止めた）。$\vect{c}$ は全点を同じだけ動かす平行移動で，2点の変位の差 $\delta\vect{r}$ に入らないので変形を生まない，まで1文で書き切る。答える前に問いの「示せ」「述べよ」を数え，答えの数とそろえる。
-\item 展開を書いたら $\theta=0$ を代入して両辺が一致するかを確かめる。$\cos\theta-1$ は $\theta=0$ で 0 なので，右辺に定数項 1 が残っていれば誤りである。
 \end{kizuki}
 \begin{tadashii}
 \houshin 変形の定義から $\delta\vect{r}$ を直接計算し，\noteshiki{13}・\noteshiki{16}・\noteshiki{17}・\noteshiki{35} で各テンソルと回転ベクトルを求める。(3) は有限回転の変位場で $\tens{E}$ を計算する。

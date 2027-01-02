@@ -1,16 +1,16 @@
 \documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
 \input{../../../templates/note.tex}
-\noteprint{統計力学1　第3章「統計力学の基礎：ミクロカノニカル集団」}{2026-12-09}
+\noteprint{統計力学1　第3章「統計力学の基礎：ミクロカノニカル集団」}{2027-01-02}
 %% note-moto	problems\統計力学1\shou03\統計力学1-3.tex
 \begin{document}
 \begin{kirokuichiran}
-  \ichiranshuukei{2}{1}{3}{2}{6}{\fukushuu{bt-m-002-ratio}{3}\fukushuu{bt-m-092-shuuki}{4}\fukushuu{bt-m-007-rotor}{5}}
-  \ichirangyou{\hyperlink{bt-m-001-levels}{1}}{L1・計算}{\hantei{○}\hantei{◎}\hantei{○}}{B}{2026-11-24}{2回目}{(1)記述 (3)記述 \saihatsu}
+  \ichiranshuukei{4}{0}{2}{2}{6}{\fukushuu{bt-m-002-ratio}{3}\fukushuu{bt-m-092-shuuki}{4}\fukushuu{bt-m-007-rotor}{5}}
+  \ichirangyou{\hyperlink{bt-m-001-levels}{1}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-11-24}{2回目}{}
   \ichirangyou{\hyperlink{bt-m-060-spin}{2}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-11-24}{}{}
   \ichirangyou[y]{\hyperlink{bt-m-002-ratio}{3}}{L1・計算}{\hantei{◎}\hantei{○}\hantei{◎}\hantei{△}}{B}{2026-10-27}{}{(2)単位 (4)記述}
   \ichirangyou[y]{\hyperlink{bt-m-092-shuuki}{4}}{L2・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{×}}{C}{2026-11-24}{}{(4)未着手}
   \ichirangyou[y]{\hyperlink{bt-m-007-rotor}{5}}{L2・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{◎}\hantei{×}}{C}{2026-11-24}{}{(5)未着手}
-  \ichirangyou{\hyperlink{bt-m-004-extensive}{6}}{L2・導出}{\hantei{◎}\hantei{◎}\hantei{○}\hantei{◎}}{A}{2026-11-24}{2回目}{(3)記述 \saihatsu}
+  \ichirangyou{\hyperlink{bt-m-004-extensive}{6}}{L2・導出}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-11-24}{2回目}{\saihatsu}
   \ichirangyou{\hyperlink{bt-m-005-helium}{7}}{L2・計算}{\hantei{◎}\hantei{○}\hantei{○}\hantei{○}}{B}{2026-10-27}{}{(2)単位 (3)単位 (4)計算}
   \ichirangyou{\hyperlink{bt-m-006-2dgas}{8}}{L2・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2026-11-24}{2回目}{}
   \ichirangyou{9}{L3・導出}{}{未着手}{}{}{}
@@ -53,9 +53,9 @@
   \item He 原子（質量 $m_{\mathrm{He}}$）を一辺 $L=\qty{1.00}{\centi\metre}$ の容器に入れたとき，$E_{0}$ と，基底準位と第1励起準位のエネルギー差 $\Delta E$ を有効数字3桁で求めよ。
   \item $T=\qty{300}{\kelvin}$ での $\kB T$ に対する比 $\Delta E/(\kB T)$ を有効数字2桁で求めよ。また，この結果が「熱力学ではエネルギーを連続量として扱える」ことの根拠の一つになる理由を1〜2文で述べよ。
 \end{shoumon}
-\notekiroku{2026-10-27 S ◎◎◎ → 2026-11-24 B ○◎○}
+\notekiroku{2026-10-27 S ◎◎◎ → 2026-11-24 S ◎◎◎}
 \begin{kotaeutsushi}{2026-11-24}
-\toi{1}{○}{記述}
+\toi{1}{◎}{}
 $(n_{x},n_{y},n_{z})=$
 
 i) $(1,1,1)$
@@ -73,41 +73,14 @@ iii) $(2,2,1)$，$(2,1,2)$，$(1,2,2)$
 iv) $(3,1,1)$，$(1,3,1)$，$(1,1,3)$
 \[ E=E_{0}(3^{2}+1^{2}+1^{2})=11E_{0}\qquad\frac{E}{E_{0}}=11 \]
 縮退度：3
-\naze{9 の次が 11 であること，すなわち和10 が $1,4,9$ から重複を許して3つ選んだ和では作れないこと（次の候補 $(2,2,2)$ は12）が式にも文にも無い（答案に必要な論点）。並べた4つが「低い方から4つ」である根拠を一言書く。値と縮退度は正しい。}
 \toi{2}{◎}{}
 \[ E_{0}=\qty{8.26e-38}{\joule} \]
 \[ \Delta E=6E_{0}-3E_{0}=\qty{2.48e-37}{\joule} \]
-\toi{3}{○}{記述}
+\toi{3}{◎}{}
 \[ \frac{\Delta E}{\kB T}=\num{6.0e-17} \]
 \[ \therefore\ \Delta E\ll\kB T \]
-温度に対してエネルギー変化の間隔が十分小さいため，連続的に扱える。\nuke{$\delta U$ が選べる}
-\naze{間隔が小さいことと「連続量として扱える」の間に，粗視化の条件 $\Delta E_{\mathrm{level}}\ll\delta U\ll U$ を満たす幅 $\delta U$ が選べる（幅 $\delta U$ の中に非常に多くの準位が入り，離散性が見えない）という一言が要る（答案に必要な論点）。数値は正しい。}
+温度に対してエネルギー変化の間隔が十分小さいため，連続的に扱える。
 \end{kotaeutsushi}
-\begin{kizuki}
-\item 状態の数え上げでは，答えの準位だけでなく「その間に別の値が無い」ことまで示す。和の候補を $3,4,5,\dots$ と小さい順に当たり，作れない値（4，5，7，8，10）を飛ばしたことを一言書く。10 は $1+9$ に残り $0$ が，$4+4$ に残り $2$ が要るので作れない。
-\item \mae{第1章 問題3 (4)・11-11} 「理由を述べよ」では，要点整理のどの条件に当てはまるかを名指しして書く。前回は $\Delta U=0$ の理由が抜け，今回は「間隔が小さい」から「連続的に扱える」へのつなぎが抜けた。ミクロカノニカル分配関数 $w$ は幅 $\delta U$ の中の固有状態の数で，$\Delta E_{\mathrm{level}}\ll\delta U$ なら幅の中に多数の準位が入り $w$ は滑らかになり，$\delta U\ll U$ なら $U$ はほぼ一点に決まる。この両方を同時に満たせることが「連続量として扱える」の中身である。
-\end{kizuki}
-\begin{tadashii}
-\houshin 量子数の組ごとに $n_{x}^{2}+n_{y}^{2}+n_{z}^{2}$ を計算し，同じ値を与える組を数える。(2)(3) は数値を代入する。
-\keisan
-\shoumonkai{1} $n_{i}\ge1$ なので，各 $n_{i}^{2}$ は $1,4,9,\dots$ をとる。和の小さい順に並べると次のようになる。
-$(1,1,1)$：和3，1通り。$(2,1,1)$ とその並べ替え：和6，3通り。$(2,2,1)$ とその並べ替え：和9，3通り。$(3,1,1)$ とその並べ替え：和11，3通り（次は $(2,2,2)$ の和12。\daiji{和10は $1,4,9$ から3つ選んだ和では作れない}）。
-
-\shoumonkai{2} 定義に数値を代入する。
-\[E_{0}=\frac{\pi^{2}\hbar^{2}}{2m_{\mathrm{He}}L^{2}}=\frac{\num{9.870}\times(\qty{1.055e-34}{\joule\second})^{2}}{2\times\qty{6.646e-27}{\kilogram}\times(\qty{1.00e-2}{\metre})^{2}}=\frac{\num{1.0985e-67}}{\num{1.3292e-30}}\,\unit{\joule}=\qty{8.26e-38}{\joule}\]
-基底準位は $3E_{0}$，第1励起準位は $6E_{0}$ なので，$\Delta E=3E_{0}=\qty{2.48e-37}{\joule}$。
-
-\shoumonkai{3} $\kB T=\num{1.381e-23}\times300=\qty{4.143e-21}{\joule}$ より，
-\[\frac{\Delta E}{\kB T}=\frac{\num{2.479e-37}}{\num{4.143e-21}}=\num{6.0e-17}\]
-\daiji{準位間隔は $\kB T$ より桁違いに小さいので，$\Delta E_{\mathrm{level}}\ll\delta U\ll U$ を満たす幅 $\delta U$ を選べる。}
-\kotae{\shoumonkai{1} $E/E_{0}=3$（縮退度1），6（縮退度3），9（縮退度3），11（縮退度3） \shoumonkai{2} $E_{0}=\qty{8.26e-38}{\joule}$，$\Delta E=\qty{2.48e-37}{\joule}$ \shoumonkai{3} $\num{6.0e-17}$。準位間隔は熱的なエネルギーの尺度より16桁以上も小さいので，$\Delta E_{\mathrm{level}}\ll\delta U\ll U$ を満たす幅 $\delta U$ を選べ，離散性が見えなくなる。}
-\begin{ronten}
-  \item \shoumonkai{1} 和 $n_{x}^{2}+n_{y}^{2}+n_{z}^{2}$ の値を小さい順に漏れなく調べたこと（和10は $1,4,9$ から重複を許して3つ選んだ和では作れないので，4番目の準位は11）を示す。
-  \item \shoumonkai{3} 準位間隔が $\kB T$ より桁違いに小さいので，$\Delta E_{\mathrm{level}}\ll\delta U\ll U$ を満たす幅 $\delta U$ を選べることを書く。
-\end{ronten}
-\kenzan 次元：$\hbar^{2}/(mL^{2})$ は $\unit{\joule\squared\second\squared}/(\unit{\kilogram\metre\squared})=\unit{\joule}$ となり正しい。$L\to\infty$ で $E_{0}\to0$ となり準位は連続に近づく（$\Delta E\propto1/L^{2}$）。縮退度は各和での並べ替えの数（3つとも同じ→1，2つが同じ→3）と一致する。
-\tsumazuki $n=0$ は波動関数が恒等的にゼロになるので含めない。$(2,1,1)$ の並べ替えを1通りと数えない。多体系の準位間隔はこれよりはるかに小さい（Level 3 の粗視化の問題を参照）。
-\end{tadashii}
 \end{mondai}
 
 % toubun: kiroku\toubun\統計力学1\060_2026-11-24.tex
@@ -540,7 +513,7 @@ $E_{m}$ では $\sqrt{2IE_{m}}=\hbar m$ なので $A(E_{m})=4\pi\hbar m$ であ�
   \item $S'(2U,2V,2N)-2S'(U,V,N)$ を求め，$S'$ が示量的でないことを示せ。
   \item 同じ種類の理想気体が，同じ状態 $(U,V,N)$ で，仕切りで隔てられた2つの部屋に入っている。仕切りを静かに取り除いても巨視的には何も変化しない。このときのエントロピー変化を $S'$ を用いて計算するとどうなるか。また $S$ を用いるとどうなるか。この結果から，$N!$ で割ることがなぜ必要かを説明せよ。
 \end{shoumon}
-\notekiroku{2026-10-27 A ◎◎○○ → 2026-11-24 A ◎◎○◎}
+\notekiroku{2026-10-27 S ◎◎◎◎ → 2026-11-24 S ◎◎◎◎}
 \begin{kotaeutsushi}{2026-11-24}
 \toi{1}{◎}{}
 \[ w'=\frac{3N}{2}\,\frac{V^{N}(2\pi mU)^{3N/2}}{h^{3N}\Gamma(3N/2+1)}\,\frac{\delta U}{U} \]
@@ -562,16 +535,15 @@ $E_{m}$ では $\sqrt{2IE_{m}}=\hbar m$ なので $A(E_{m})=4\pi\hbar m$ であ�
 &=\lambda N\kB\biggl[\log\frac{\lambda V}{\lambda N}+\frac{3}{2}\log\frac{4\pi m\lambda U}{3\lambda Nh^{2}}+\frac{5}{2}\biggr]\\
 &=\lambda S(U,V,N)
 \end{align*}
-\toi{3}{○}{記述}
+\toi{3}{◎}{}
 \begin{align*}
-&S'(2U,2V,2N)-\ayamari{S}{2S'}(U,V,N)\\
+&S'(2U,2V,2N)-\kakimachigai{S}{2S'}(U,V,N)\\
 &=N\kB\biggl[2\log2V-2\log V+3\log\frac{8\pi mU}{6Nh^{2}}\\
 &\qquad-3\log\frac{\kakimachigai{8\pi mU}{4\pi mU}}{3Nh^{2}}+3-3\biggr]\\
 &=N\kB\left(2\log\frac{2V}{V}+0+0\right)\\
 &=2N\kB\log2\neq0
 \end{align*}
-$\ayamari{S}{S'}$ は示量変数でない。
-\naze{比べる相手は同じ系2つ分の $2S'(U,V,N)$ で，プライムと係数2が抜けている。書いた式のままでは $N!$ で割った $S$ を1つ分引いたことになる。次の行からの計算は $2S'(U,V,N)$ を引いた正しいもので，答え $2N\kB\log2\neq0$ も正しい。結論の「示量変数でない」も $S'$ についてのことである。}
+$\kakimachigai{S}{S'}$ は示量変数でない。
 \toi{4}{◎}{}
 (3) より，$S'$ の変化は $2N\kB\log2$ となる。
 
@@ -583,41 +555,10 @@ $N!$ で割らないと，状態の数を数えすぎている。
 \end{kotaeutsushi}
 \begin{kizuki}
 \item \mae{第1章（旧版）問題4 (3)(4)・10-27} 示量性で比べる相手は同じ系2つ分の $2S'(U,V,N)$ である。前回はプライムを落として $2S(U,V,N)$，今回はプライムと係数2の両方を落として $S(U,V,N)$ と書いた。計算を始める前に「示すこと：$S'(2U,2V,2N)$ と $2S'(U,V,N)$ を比べる」と1行書き，差の式はその行から写す。
-\item 確かめ方：差の両側の前の係数をそろえて見る。$S'(2U,2V,2N)$ も $2S'(U,V,N)$ も $2N\kB[\cdots]$ で，$S(U,V,N)$ なら $N\kB[\cdots]$ と半分しかない。対数の中も $(U,V,N)$ を入れたものは $4\pi mU/(3Nh^{2})$ のままで，今回は $8\pi mU$ と書き写した（次の行は正しい）。
 \end{kizuki}
 \begin{maekizuki}{2026-10-27}
-\item $S$ と $S'$ は別の関数なので，差をとるときは両方に同じ記号（$S'$ どうし，$S$ どうし）を付ける。書き終えたら，差の式の左辺と右辺で記号がそろっているかを見直す。
 \item $N!$ で割る理由は「巨視的に何も変わらない操作でエントロピーが変わってはならない」ことと，「同種粒子の入れ替えで得られる状態は同じ1つの状態である」ことの2つで言う。
 \end{maekizuki}
-\begin{tadashii}
-\houshin $\log W'=\log W+\log N!$ に Stirling の公式を使う。示量性は $U,V,N$ を同時に $\alpha$ 倍して調べる。(4) は仕切りを外す前後の $S'$ を比べる。
-\keisan
-\shoumonkai{1} \daiji{Sackur--Tetrode の式は $\log W$ から $N$ に比例しない項を落としたものなので，それに $N\gg1$ での Stirling の公式 $\log N!\simeq N\log N-N$ を加える。}
-\[\log W'\simeq N\left[\log\frac{V}{N}+\frac{3}{2}\log\frac{4\pi mU}{3Nh^{2}}+\frac{5}{2}\right]+N\log N-N=N\left[\log V+\frac{3}{2}\log\frac{4\pi mU}{3Nh^{2}}+\frac{3}{2}\right]\]
-
-\shoumonkai{2} \daiji{$S$ の中の $V/N$ と $U/N$ は，$U,V,N$ を同時に $\alpha$ 倍しても変わらず，前の係数 $N\kB$ だけが $\alpha$ 倍になる。}
-\[S(\alpha U,\alpha V,\alpha N)=\alpha N\kB\left[\log\frac{\alpha V}{\alpha N}+\frac{3}{2}\log\frac{4\pi m\alpha U}{3\alpha Nh^{2}}+\frac{5}{2}\right]=\alpha S(U,V,N)\]
-
-\shoumonkai{3} \daiji{$S'$ では $\log V$ の中の $V$ が $N$ で割られていないので，}
-\begin{align*}
-S'(2U,2V,2N)&=2N\kB\left[\log2V+\frac{3}{2}\log\frac{4\pi mU}{3Nh^{2}}+\frac{3}{2}\right]\\
-&=2S'(U,V,N)+2N\kB\log2
-\end{align*}
-よって差は $2N\kB\log2\neq0$ であり，$S'$ は示量的でない。
-
-\shoumonkai{4} 仕切りを外す前のエントロピーは2つの部屋の和 $2S(U,V,N)$，外した後は $(2U,2V,2N)$ の1つの系なので $S(2U,2V,2N)$。$S'$ を用いると $\Delta S'=2N\kB\log2>0$ となる。$S$ を用いると (2) より $\Delta S=0$ である。\daiji{仕切りを外しても（また戻しても）巨視的な状態は変わらないので，状態量であるエントロピーは変わってはならない。}\daiji{$N!$ で割らないと，同種粒子の入れ替えで得られる同じ状態を別々に数えてしまい，この矛盾が生じる。}
-\kotae{\shoumonkai{1} $S'=N\kB[\log V+(3/2)\log\{4\pi mU/(3Nh^{2})\}+3/2]$ \shoumonkai{2} $V/N$，$U/N$ が不変なので $S(\alpha U,\alpha V,\alpha N)=\alpha S$ \shoumonkai{3} $2N\kB\log2$（$\neq0$） \shoumonkai{4} $S'$ では $\Delta S'=2N\kB\log2>0$，$S$ では $\Delta S=0$。何も変化しないのにエントロピーが増えるという矛盾を，$N!$ で割ることが解消する。}
-\begin{ronten}
-  \item \shoumonkai{1} $N\gg1$ で Stirling の公式を使い，Sackur--Tetrode の式が $\log W$ から $N$ に比例しない項を落としたものであることを踏まえて $\log N!$ を加えたことを書く。
-  \item \shoumonkai{2} 対数の中が $V/N$ と $U/N$ の組み合わせだけで書かれていて $U,V,N$ を同時に $\alpha$ 倍しても変わらず，前の係数 $N\kB$ だけが $\alpha$ 倍になることを述べる。
-  \item \shoumonkai{3} $S'$ では対数の中の $V$ が $N$ で割られていないため，差が残ることを書く。
-  \item \shoumonkai{4} 仕切りを外す前は2つの部屋の和，外した後は1つの系として比べ，巨視的に何も変わらない以上，状態量のエントロピーは変わってはならないこと，$N!$ で割らないと同種粒子の入れ替えで得られる同じ状態を別々に数えてしまうことを述べる。
-\end{ronten}
-\kenzan $S'=S+\kB\log N!$ であり $S$ は示量的なので，(3) の差には $N!$ 因子の寄与だけが残る。
-\[\kB\left[\log(2N)!-2\log N!\right]\simeq\kB\left[2N\log(2N)-2N-2(N\log N-N)\right]=2N\kB\log2\]
-これは (3) の結果と一致し，まさに落とした $N!$ 因子の寄与である。単位は $\unit{\joule\per\kelvin}$ で正しい。
-\tsumazuki 異なる種類の気体を混ぜる場合は，仕切りを外すと実際にエントロピーが増える（混合エントロピー）。同種の気体の場合と混同しない。
-\end{tadashii}
 \end{mondai}
 
 % toubun: kiroku\toubun\統計力学1\005_2026-10-27.tex

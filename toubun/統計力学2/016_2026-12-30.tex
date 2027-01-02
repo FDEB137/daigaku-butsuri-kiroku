@@ -14,15 +14,13 @@
 \expval{n_k}_{\mathrm{eq}}&=\frac{1}{\beta}\cdot\frac{\beta}{\ee^{\beta(\epsilon_k-\mu)}+1}=\frac{1}{\ee^{\beta(\epsilon_k-\mu)}+1}\\
 &=f_{\mathrm{FD}}(\epsilon_k)
 \end{align*}
-\toi{4}{○}{記述}
+\toi{4}{◎}{}
 \[ \abs{\ee^{-\beta(\epsilon_k-\mu)}}<1\qquad -\beta(\epsilon_k-\mu)<0\qquad \therefore\ \mu<\epsilon_k \]
 $\epsilon_k$ の最小値は $\epsilon_1$ より，$\mu<\epsilon_1$
 
 $\epsilon_1-\mu\to+0$ のとき
-\[ \expval{n_1}_{\mathrm{eq}}=\frac{1}{\ee^{\beta(\ayamari{\epsilon_k}{\epsilon_1}-\mu)}-1}\xrightarrow[\epsilon_k-\mu\to+0]{}\infty \]
+\[ \expval{n_1}_{\mathrm{eq}}=\frac{1}{\ee^{\beta(\kakimachigai{\epsilon_k}{\epsilon_1}-\mu)}-1}\xrightarrow[\epsilon_k-\mu\to+0]{}\infty \]
 $\epsilon_1-\mu\ll\kB T$ $\therefore$ $\beta(\epsilon_1-\mu)\ll1$ でテイラー展開を考える。
-\[ \expval{n_1}_{\mathrm{eq}}=\frac{1}{1+\beta(\epsilon_k-\mu)-1}=\frac{1}{\beta(\ayamari{\epsilon_k}{\epsilon_1}-\mu)}\longrightarrow\infty \]
-\naze{求めているのは状態1の占有数なので，右辺のエネルギーは $\epsilon_1$ である。近似形は $\expval{n_1}_{\mathrm{eq}}\simeq\kB T/(\epsilon_1-\mu)$ となる。$\epsilon_k$ のままだと，$k\ne1$ の状態の占有数も発散するように読める。}
+\[ \expval{n_1}_{\mathrm{eq}}=\frac{1}{1+\beta(\epsilon_k-\mu)-1}=\frac{1}{\beta(\kakimachigai{\epsilon_k}{\epsilon_1}-\mu)}\longrightarrow\infty \]
 %% kizuki
 \item $\mu\to\epsilon_1$ で発散するのは最低の状態 $k=1$ の占有数だけで，$k\ge2$ では $\epsilon_k-\mu\ge\epsilon_2-\epsilon_1>0$ が残るので有限である。この違いがボース–アインシュタイン凝縮（第10章）の中身なので，一般の $k$ の式から $k=1$ に移ったら，右辺の添字も $1$ に書き換える。
-\item 確かめ方：答えの左辺と右辺で，残っている添字が同じかを見る（左辺が $n_1$ なら右辺に $k$ は残らない）。

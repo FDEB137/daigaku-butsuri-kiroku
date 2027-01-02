@@ -1,6 +1,6 @@
 \documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
 \input{../../../templates/note.tex}
-\noteprint{連続体力学　第2回「連続体に働く力と運動方程式」}{2026-12-09}
+\noteprint{連続体力学　第2回「連続体に働く力と運動方程式」}{2027-01-02}
 %% note-moto	problems\連続体力学\kai02\連続体力学-2.tex
 \begin{document}
 \begin{kirokuichiran}
@@ -8,8 +8,8 @@
   \ichirangyou[y]{\hyperlink{bt-m-009-stressvec}{1}}{L1・計算}{\hantei{◎}\hantei{△}\hantei{◎}}{B}{2026-10-24}{}{(2)計算}
   \ichirangyou[y]{\hyperlink{bt-m-010-gauss}{2}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{△}}{B}{2026-10-24}{}{(3)計算}
   \ichirangyou[y]{\hyperlink{bt-m-011-force}{3}}{L1・説明}{\hantei{◎}\hantei{◎}\hantei{△}}{B}{2026-10-24}{}{(3)未着手 \saihatsu}
-  \ichirangyou[y]{\hyperlink{bt-m-012-eom}{4}}{L2・導出}{\hantei{○}\hantei{×}\hantei{△}}{D}{2026-10-24}{}{(1)記述 (2)未着手 (3)記述 \saihatsu}
-  \ichirangyou[y]{\hyperlink{bt-m-013-archimedes}{5}}{L2・導出}{\hantei{○}\hantei{△}\hantei{◎}}{C}{2026-10-24}{ヒント2}{(1)記述 (2)立式}
+  \ichirangyou[y]{\hyperlink{bt-m-012-eom}{4}}{L2・導出}{\hantei{◎}\hantei{×}\hantei{△}}{C}{2026-10-24}{}{(2)未着手 (3)記述}
+  \ichirangyou[y]{\hyperlink{bt-m-013-archimedes}{5}}{L2・導出}{\hantei{◎}\hantei{△}\hantei{◎}}{C}{2026-10-24}{ヒント2}{(2)立式}
   \ichirangyou[y]{\hyperlink{bt-m-014-rotation}{6}}{L2・計算}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{△}}{A}{2026-10-25}{}{(4)計算 \saihatsu}
   \ichirangyou[y]{\hyperlink{bt-m-015-column}{7}}{L2・計算}{\hantei{○}\hantei{◎}\hantei{◎}\hantei{△}}{B}{2026-10-25}{}{(1)立式 (4)計算 \saihatsu}
   \ichirangyou{8}{L3・導出}{}{未着手}{}{}{}
@@ -291,16 +291,14 @@ $\vect{n}'=(1,-1,0)^{\mathrm{T}}/\sqrt{2}$ について同様に
   \[ \int_V \rho\frac{\mathrm{D}\vect{u}}{\mathrm{D}t}\,\dd V=\int_V \vect{K}\,\dd V \]
   となることを示し，応力（内力）が連続体全体の運動に寄与しない理由を説明せよ。
 \end{shoumon}
-\notekiroku{2026-10-24 D ○×△}
+\notekiroku{2026-10-24 C ◎×△}
 \begin{kotaeutsushi}{2026-10-24}
-\toi{1}{○}{記述}
+\toi{1}{◎}{}
 \[ \tens{P}=\begin{pmatrix}\vect{a}^{(1)}\\\vect{a}^{(2)}\\\vect{a}^{(3)}\end{pmatrix},\quad \tens{P}\cdot\vect{n}=\begin{pmatrix}\vect{a}^{(1)}\cdot\vect{n}\\\vect{a}^{(2)}\cdot\vect{n}\\\vect{a}^{(3)}\cdot\vect{n}\end{pmatrix} \]
 より
 \[ (\tens{P}\cdot\vect{n})_{i}=\vect{a}^{(i)}\cdot\vect{n} \]
 \[ \int_{S}\vect{a}^{(i)}\cdot\vect{n}\,\dd S=\int_{V}\vect{\nabla}\cdot\vect{a}^{(i)}\,\dd V \]
-\nuke{$\vect{\nabla}\cdot\vect{a}^{(i)}=(\vect{\nabla}\cdot\tens{P})_{i}$}
 \[ \therefore\ \Bigl(\int_{S}\tens{P}\cdot\vect{n}\,\dd S\Bigr)_{i}=\Bigl(\int_{V}\vect{\nabla}\cdot\tens{P}\,\dd V\Bigr)_{i} \]
-\naze{右辺の $\vect{\nabla}\cdot\vect{a}^{(i)}$ から $(\vect{\nabla}\cdot\tens{P})_{i}$ へ移る1行が要る。$\vect{\nabla}\cdot\vect{a}^{(i)}=\sum_{j}\partial P_{ij}/\partial x_{j}$ で，これは式(45) の $(\vect{\nabla}\cdot\tens{P})_{i}$ そのものである。}
 \toi{2}{×}{未着手}
 \[ \therefore\ \int_{S}\tens{P}\cdot\vect{n}\,\dd S=\int_{V}\vect{\nabla}\cdot\tens{P}\,\dd V \]
 \naze{(1) をベクトルで書き直したところで止まっている。続きは，式(11) の $i$ 成分に $\int_{S}(\tens{P}\cdot\vect{n})_{i}\,\dd S=\int_{V}(\vect{\nabla}\cdot\tens{P})_{i}\,\dd V$ を入れて $\int_{V}f_{i}\,\dd V=0$（$f_{i}=\rho\,\mathrm{D}u_{i}/\mathrm{D}t-\sum_{j}\partial P_{ij}/\partial x_{j}-K_{i}$）にまとめる。$f_{i}$ は連続なので，ある点 $\vect{x}_{0}$ で $f_{i}(\vect{x}_{0})>0$ なら $\vect{x}_{0}$ のまわりの小さな球では $f_{i}>0$ で積分が正になり，$V$ が任意であることに反する。よって $f_{i}=0$ で，式(17) が出る。}
@@ -312,7 +310,6 @@ $\vect{n}'=(1,-1,0)^{\mathrm{T}}/\sqrt{2}$ について同様に
 \naze{各点では $\vect{\nabla}\cdot\tens{P}\neq\vect{0}$ でよく，$\rho\,\mathrm{D}\vect{u}/\mathrm{D}t=\vect{K}$ は一般に成り立たない。微分形の運動方程式を $V$ で積分し，$\vect{\nabla}\cdot\tens{P}$ の項を式(43) で表面積分 $\int_{S}\vect{p}\,\dd S$ に直すと，表面で $\vect{p}=\vect{0}$ なので消える，という1段が導出の要である。}
 \end{kotaeutsushi}
 \begin{kizuki}
-\item \mae{第1回 問題4 (1)・10-20} 定義に当てはめる1行が抜けた（前回は式(4) を成分に当てはめる「$A=u_{j}$」の1行）。今回は $\vect{\nabla}\cdot\vect{a}^{(i)}=\sum_{j}\partial P_{ij}/\partial x_{j}=(\vect{\nabla}\cdot\tens{P})_{i}$ で，導出の問題ではこの「定義どおりに書くと一致する」行を飛ばさずに書く。
 \item (2) は「1つの体積積分 $\int_{V}f_{i}\,\dd V=0$ にまとめる」「$f_{i}(\vect{x}_{0})>0$ なら小さな球で積分が正になって矛盾」の2段で $f_{i}=0$ を示す。問われている「理由」はこの背理法である。
 \item 点ごとに成り立つのは $\rho\,\mathrm{D}\vect{u}/\mathrm{D}t=\vect{\nabla}\cdot\tens{P}+\vect{K}$ で，全体で積分すると $\vect{\nabla}\cdot\tens{P}$ の項が $\int_{S}\vect{p}\,\dd S=\vect{0}$ になって消える。「内力が打ち消し合う」の式の中身はこの面積分である（(3)）。
 \end{kizuki}
@@ -352,17 +349,15 @@ $\vect{n}'=(1,-1,0)^{\mathrm{T}}/\sqrt{2}$ について同様に
   を導け。物体の内部には流体の応力が無いので，発散定理をそのまま使えない点をどう扱うかも述べよ。
   \item 物体の密度が $\rho_{\mathrm{b}}$（一様）のとき，物体を静止させておくために外から（糸などで）加える力を求めよ。
 \end{shoumon}
-\notekiroku{2026-10-24 C ○△◎ (ヒント2)}
+\notekiroku{2026-10-24 C ◎△◎ (ヒント2)}
 \begin{kotaeutsushi}{2026-10-24}
-\toi{1}{○}{記述}
+\toi{1}{◎}{}
 \[ \rho_{0}\Bigl(\pdv{\vect{u}}{t}+(\vect{u}\cdot\vect{\nabla})\vect{u}\Bigr)=-\vect{\nabla}p+\rho_{0}\vect{g} \]
-\nuke{第1・第2成分：$\partial p/\partial x_{1}=\partial p/\partial x_{2}=0$}
 \[ \therefore\ \rho_{0}\underbrace{\frac{\mathrm{D}u_{3}}{\mathrm{D}t}}_{=0}=-\pdv{}{x_{3}}p(x_{3})-\rho_{0}g \]
 \[ \pdv{}{x_{3}}p(x_{3})=-\rho_{0}g \]
 \[ p(x_{3})=-\rho_{0}gx_{3}+C \]
 $p(0)=p_{\mathrm{a}}$ より
 \[ p(x_{3})=p_{\mathrm{a}}-\rho_{0}gx_{3} \]
-\naze{最初から $p(x_{3})$ と書いているが，$p$ が $x_{1}$，$x_{2}$ によらないことは Euler 方程式の第1・第2成分（静止しているので $\partial p/\partial x_{1}=\partial p/\partial x_{2}=0$）から示す。}
 \toi{2}{△}{立式}
 \[ \vect{F}=-\int_{S}p\cdot\vect{n}\,\dd S=-\int_{S}p\vect{n}\,\dd S \]
 $V$ の内部
@@ -381,7 +376,6 @@ $V$ の内部
 \end{kotaeutsushi}
 \begin{kizuki}
 \item 完全流体の応力は $-p\tens{I}$ で，圧力 $p$ はスカラーである。$-\int_{S}p\vect{n}\,\dd S$ に発散定理を使うときは，テンソル $-\tilde{p}\tens{I}$ に式(43) を当てはめ，$\vect{\nabla}\cdot(-\tilde{p}\tens{I})=-\vect{\nabla}\tilde{p}$ とする。これで3成分が一度に出る。式を書いたら，両辺がベクトルかスカラーかがそろっているかを見る。
-\item (1) は Euler 方程式の3成分を全部書き，第1・第2成分から $p$ が $x_{1}$，$x_{2}$ によらないことを示してから $p(x_{3})$ と書く。
 \end{kizuki}
 \begin{tadashii}
 \houshin 静止流体では Euler 方程式の左辺が $0$ になり，圧力勾配と重力が釣り合う。浮力は表面積分を発散定理で体積積分に直して求めるが，物体内部には流体の応力が無いので，表面で一致する仮想的な圧力場を内部に定義してから定理を使う。

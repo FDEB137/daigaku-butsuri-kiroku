@@ -1,13 +1,13 @@
 \documentclass[uplatex,dvipdfmx,a4paper,11pt]{jsarticle}
 \input{../../../templates/note.tex}
-\noteprint{素粒子物理学　第5回「陽電子とミュー粒子の発見」}{2027-01-01}
+\noteprint{素粒子物理学　第5回「陽電子とミュー粒子の発見」}{2027-01-02}
 %% note-moto	problems\素粒子物理学\kai05\素粒子物理学-5.tex
 \begin{document}
 \begin{kirokuichiran}
-  \ichiranshuukei{0}{1}{2}{0}{10}{}
-  \ichirangyou{\hyperlink{bt-m-038-curvature}{1}}{L1・計算}{\hantei{○}\hantei{◎}\hantei{○}}{B}{2027-01-01}{}{(1)記述 (3)記述 \saihatsu}
+  \ichiranshuukei{1}{2}{0}{0}{10}{}
+  \ichirangyou{\hyperlink{bt-m-038-curvature}{1}}{L1・計算}{\hantei{◎}\hantei{◎}\hantei{○}}{A}{2027-01-01}{}{(3)記述 \saihatsu}
   \ichirangyou{2}{L1・計算}{}{未着手}{}{}{}
-  \ichirangyou{\hyperlink{bt-m-040-quark}{3}}{L1・説明}{\hantei{○}\hantei{◎}\hantei{○}\hantei{○}}{B}{2027-01-01}{}{(1)記述 (3)記述 (4)記述 \saihatsu}
+  \ichirangyou{\hyperlink{bt-m-040-quark}{3}}{L1・説明}{\hantei{◎}\hantei{◎}\hantei{◎}\hantei{◎}}{S}{2027-01-01}{}{}
   \ichirangyou{\hyperlink{bt-m-041-pid}{4}}{L2・計算}{\hantei{◎}\hantei{◎}\hantei{○}\hantei{◎}}{A}{2027-01-01}{}{(3)単位 \saihatsu}
   \ichirangyou{5}{L2・計算}{}{未着手}{}{}{}
   \ichirangyou{6}{L2・導出}{}{未着手}{}{}{}
@@ -40,13 +40,12 @@
     \item $p_\perp$，$p_\parallel$，$p$ を \unit{\mega\electronvolt} で有効数字3桁で求めよ。
     \item この粒子が電子だとしたときの全エネルギー $E$ と運動エネルギー $K$，陽子だとしたときの $\beta$ と $K$ を有効数字3桁で求めよ。それぞれ相対論的か非相対論的かを述べよ。
   \end{shoumon}
-\notekiroku{2027-01-01 B ○◎○}
+\notekiroku{2027-01-01 A ◎◎○}
 \begin{kotaeutsushi}{2027-01-01}
-\toi{1}{○}{記述}
+\toi{1}{◎}{}
 \[ \frac{\gamma mv_{\perp}^{2}}{r}=ev_{\perp}B\qquad\therefore\ p_{\perp}=\gamma mv_{\perp}=eBr \]
 \[ p_{\perp}c\,(\unit{\electronvolt})=B(\unit{\tesla})\,r(\unit{\metre})\,c=\num{3.0e8}\,B(\unit{\tesla})\,r(\unit{\metre})\qquad\text{（$\qty{1}{\tesla}\cdot\qty{1}{\metre}\cdot c=\qty{3.0e8}{\volt}$）} \]
 \[ p_{\perp}c\,(\unit{\giga\electronvolt})=0.3\,B(\unit{\tesla})\,r(\unit{\metre}) \]
-\naze{式変形と単位の換算は正しい。磁場は粒子に仕事をしないので速さと $\gamma$ が一定であり，そのため $\gamma mv_{\perp}$ を大きさ一定の運動量として扱える，という根拠が無い（答案に必要な論点）。}
 \toi{2}{◎}{}
 \[ p_{\perp}=\qty{0.306}{\giga\electronvolt}=\qty{306}{\mega\electronvolt}\qquad p_{\parallel}=176.66\cdots\quad\text{よって}\ \qty{177}{\mega\electronvolt} \]
 \[ p=\sqrt{p_{\perp}^{2}+p_{\parallel}^{2}}=353.33\cdots\qquad\text{よって}\ \qty{353}{\mega\electronvolt} \]
@@ -61,7 +60,6 @@
 \begin{kizuki}
 \item \mae{第4回 問題1 (4)・問題3 (3)・12-13，第1回 問題4 (4)・10-23} (3) は「それぞれ相対論的か非相対論的かを述べよ」に電子の分しか答えていない。「それぞれ」とあれば対象（電子・陽子）の数だけ答えを並べ，最後に1つずつ消し込む。
 \item 相対論的かどうかは $K/m$（または $p/m$）で決める。同じ $p=\qty{353}{\mega\electronvolt}$ でも，電子は $p/m\simeq690$ で相対論的，陽子は $p/m\simeq0.38$，$K/m\simeq0.069$ でほぼ非相対論的になる。
-\item 磁場の力は速度に垂直で仕事をしないので，$\gamma$ は一定である。円運動の式で質量を $\gamma m$ に替えるだけでよいのはこのためである。
 \end{kizuki}
 \begin{tadashii}
 \houshin 磁場中の円運動の式から垂直成分の運動量を出し，単位を換算する。磁場となす角で全運動量に直し，粒子の質量を仮定してエネルギーを求める。 % 出典: スライド p.20・p.25
@@ -113,55 +111,23 @@
     \item パイ中間子（メソン）は，その質量が陽子と電子の中間であることから「中間子」と名付けられた。ミューオンも質量は \qty{106}{\mega\electronvolt} で陽子と電子の中間であるのに，メソンではなくレプトンに分類される。分類が何で決まるかに触れて，その理由を説明せよ。
     \item スピン1/2の粒子がもつ2つの自由度を表す3通りの見方を挙げよ。また，電子と陽電子を合わせると状態はいくつあり，それが第4回のディラック方程式の波動関数の何と対応するかを述べよ。
   \end{shoumon}
-\notekiroku{2027-01-01 B ○◎○○}
+\notekiroku{2027-01-01 S ◎◎◎◎}
 \begin{kotaeutsushi}{2027-01-01}
-\toi{1}{○}{記述}
+\toi{1}{◎}{}
 i) $uud$：$+1$\qquad ii) $udd$：$0$\qquad iii) $\pi^{+}$（$u\bar{d}$）：$+1$\qquad iv) $\pi^{-}$（$\bar{u}d$）：$-1$\qquad v) $\bar{u}\bar{u}\bar{d}$：$-1$
-\naze{値はすべて正しいが，「クォークの電荷から求めよ」に対して足し算が無い。$u$ が $+2/3$，$d$ が $-1/3$（単位 $e$），反クォークは逆符号なので，$uud$ は $2/3+2/3-1/3=+1$，$u\bar{d}$ は $2/3+1/3=+1$ のように1行ずつ書く。}
 \toi{2}{◎}{}
 レプトン：$e^{-}$，$\mu^{+}$，$\nu_{\mu}$\qquad メソン：$\pi^{+}$，$\pi^{0}$\qquad バリオン：$p$，$n$
-\toi{3}{○}{記述}
+\toi{3}{◎}{}
 質量でなく構成で分類される。
-\naze{分類の基準が構成であることは正しいが，ミューオンがどちらに当たるかが無い（答案に必要な論点）。メソンはクォークと反クォークからなる粒子で，ミューオンはクォークを含まない素粒子であり，電子と同じ荷電レプトンの仲間（第2世代）である。だから質量が中間でもレプトンに分類される，まで書く。}
-\toi{4}{○}{記述}
+\toi{4}{◎}{}
 $z$ 方向 $\pm\frac{1}{2}$，ヘリシティ $\pm\frac{1}{2}$，カイラリティ L，R。
 
 電子，陽電子で4つ状態があり，ディラック方程式の解に対応する。
-\naze{3通りの見方と状態の数は正しい。「波動関数の何と対応するか」には，波動関数が4成分のスピノールであること（4つの独立な解 $u_{\uparrow},u_{\downarrow},v_{\uparrow},v_{\downarrow}$）に対応する，と成分の数まで書く（答案に必要な論点）。4は，電子のスピン2状態と陽電子のスピン2状態の和である。}
 \end{kotaeutsushi}
 \begin{kizuki}
-\item \mae{第4回 問題8 (3)・12-15，第3回 問題4 (2)・12-10} (3) は一般の基準だけを書き，問われている粒子に当てはめていない。「なぜ〜は…か」には，基準（クォークを含むかどうか）→当てはめ（ミューオンは含まない）→結論（レプトン）の3つを並べて答える。
 \item メソン・バリオンはクォークでできた粒子，レプトンはクォークを含まない素粒子である。「中間子」は質量から付いた名前だが，今の分類は質量を使わない。
 \item スピン1/2の粒子と反粒子では，2（スピン）×2（粒子・反粒子）＝4 が，4成分のスピノールの4に対応する。
 \end{kizuki}
-\begin{tadashii}
-\houshin クォークの電荷を足し合わせて電荷を出し，構成要素で粒子を分類する。スピン1/2の自由度は第4回のディラック方程式の結果と結びつける。 % 出典: スライド p.12--14・p.31・p.39，第4回 スライド
-\keisan \shoumonkai{1} $u$ は $+2/3$，$d$ は $-1/3$（単位 $e$），反クォークは符号が逆なので
-\begin{align*}
-  p\ (uud)&:\ \tfrac{2}{3}+\tfrac{2}{3}-\tfrac{1}{3}=+1, & n\ (udd)&:\ \tfrac{2}{3}-\tfrac{1}{3}-\tfrac{1}{3}=0,\\
-  \pi^+\ (u\bar{d})&:\ \tfrac{2}{3}+\tfrac{1}{3}=+1, & \pi^-\ (\bar{u}d)&:\ -\tfrac{2}{3}-\tfrac{1}{3}=-1,\\
-  \bar{p}\ (\bar{u}\bar{u}\bar{d})&:\ -\tfrac{2}{3}-\tfrac{2}{3}+\tfrac{1}{3}=-1
-\end{align*}
-となる。反陽子の電荷は陽子と正負が逆で，反粒子の性質と合う。
-
-\shoumonkai{2} クォークを含まない電子の仲間がレプトン，クォークと反クォークがメソン，クォーク3個がバリオンである。
-\begin{itemize}
-  \item レプトン：$e^-$，$\mu^+$，$\nu_\mu$
-  \item メソン：$\pi^+$，$\pi^0$
-  \item バリオン：$p$，$n$
-\end{itemize}
-
-\shoumonkai{3} 「中間子」という名前は湯川の予言のとき，質量が陽子と電子の中間であることから付いた。\daiji{しかし分類は質量ではなく構成で決まる。}メソンはクォークと反クォークからなる粒子であり，\daiji{ミューオンはクォークを含まない素粒子で，電子と同じ荷電レプトンの第2世代にあたる。}そのため，質量が陽子と電子の中間でもレプトンに分類される。
-
-\shoumonkai{4} スピン1/2の粒子の2自由度は，スピンの $z$ 成分 $s_z=\pm1/2$，運動方向への射影であるヘリシティ $h=\pm1/2$，$\gamma^5$ の固有値によるカイラル L・R のどれでも表せる。\daiji{電子のスピン2状態と陽電子のスピン2状態で合わせて4状態あり，第4回のディラック方程式の波動関数が4成分のスピノールであること（4つの解 $u_\uparrow,u_\downarrow,v_\uparrow,v_\downarrow$）に対応する。}
-\kotae{\shoumonkai{1} $p$：$+e$，$n$：$0$，$\pi^+$：$+e$，$\pi^-$：$-e$，$\bar{p}$：$-e$ \shoumonkai{2} レプトン $e^-,\mu^+,\nu_\mu$／メソン $\pi^+,\pi^0$／バリオン $p,n$ \shoumonkai{3} 分類は構成で決まり，ミューオンはクォークを含まない荷電レプトンだから \shoumonkai{4} $s_z$・ヘリシティ・カイラリティ。4状態で，4成分のスピノールに対応}
-\begin{ronten}
-  \item \shoumonkai{3} メソン・バリオン・レプトンの分類が，質量ではなくクォークを含むかどうか（構成）で決まることを述べる。
-  \item \shoumonkai{3} ミューオンがクォークを含まない素粒子で，電子と同じ荷電レプトンの仲間であることを書く。
-  \item \shoumonkai{4} 粒子と反粒子のスピン2状態ずつで4状態となり，4成分のスピノールと対応することを書く。
-\end{ronten}
-\kenzan 中性の $\pi^0=(u\bar{u}-d\bar{d})/\sqrt{2}$ はどちらの項も電荷0で，表の電荷0と合う。陽子と中性子の電荷の差 $+1$ は，$d$ を $u$ に替えた差 $2/3-(-1/3)=1$ と一致する。
-\end{tadashii}
 \end{mondai}
 
 \level{2}

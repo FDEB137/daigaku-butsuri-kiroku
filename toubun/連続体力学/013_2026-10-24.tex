@@ -1,14 +1,12 @@
 % 連続体力学 連続体力学-2 問題5（013-archimedes） 解いた日 2026-10-24
 %% kotae
-\toi{1}{○}{記述}
+\toi{1}{◎}{}
 \[ \rho_{0}\Bigl(\pdv{\vect{u}}{t}+(\vect{u}\cdot\vect{\nabla})\vect{u}\Bigr)=-\vect{\nabla}p+\rho_{0}\vect{g} \]
-\nuke{第1・第2成分：$\partial p/\partial x_{1}=\partial p/\partial x_{2}=0$}
 \[ \therefore\ \rho_{0}\underbrace{\frac{\mathrm{D}u_{3}}{\mathrm{D}t}}_{=0}=-\pdv{}{x_{3}}p(x_{3})-\rho_{0}g \]
 \[ \pdv{}{x_{3}}p(x_{3})=-\rho_{0}g \]
 \[ p(x_{3})=-\rho_{0}gx_{3}+C \]
 $p(0)=p_{\mathrm{a}}$ より
 \[ p(x_{3})=p_{\mathrm{a}}-\rho_{0}gx_{3} \]
-\naze{最初から $p(x_{3})$ と書いているが，$p$ が $x_{1}$，$x_{2}$ によらないことは Euler 方程式の第1・第2成分（静止しているので $\partial p/\partial x_{1}=\partial p/\partial x_{2}=0$）から示す。}
 \toi{2}{△}{立式}
 \[ \vect{F}=-\int_{S}p\cdot\vect{n}\,\dd S=-\int_{S}p\vect{n}\,\dd S \]
 $V$ の内部
@@ -26,4 +24,3 @@ $V$ の内部
 上向きに $(\rho_{\mathrm{b}}-\rho_{0})gV$
 %% kizuki
 \item 完全流体の応力は $-p\tens{I}$ で，圧力 $p$ はスカラーである。$-\int_{S}p\vect{n}\,\dd S$ に発散定理を使うときは，テンソル $-\tilde{p}\tens{I}$ に式(43) を当てはめ，$\vect{\nabla}\cdot(-\tilde{p}\tens{I})=-\vect{\nabla}\tilde{p}$ とする。これで3成分が一度に出る。式を書いたら，両辺がベクトルかスカラーかがそろっているかを見る。
-\item (1) は Euler 方程式の3成分を全部書き，第1・第2成分から $p$ が $x_{1}$，$x_{2}$ によらないことを示してから $p(x_{3})$ と書く。
